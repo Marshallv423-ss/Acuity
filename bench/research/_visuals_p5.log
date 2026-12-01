@@ -1,0 +1,19 @@
+C:\Users\mrytm\AppData\Local\Programs\Python\Python312\Lib\site-packages\torchvision\models\_utils.py:208: UserWarning: The parameter 'pretrained' is deprecated since 0.13 and may be removed in the future, please use 'weights' instead.
+  warnings.warn(
+C:\Users\mrytm\AppData\Local\Programs\Python\Python312\Lib\site-packages\torchvision\models\_utils.py:223: UserWarning: Arguments other than a weight enum or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior is equivalent to passing `weights=AlexNet_Weights.IMAGENET1K_V1`. You can also use `weights=AlexNet_Weights.DEFAULT` to get the most up-to-date weights.
+  warnings.warn(msg)
+wrote research\figures_p5\bsds_test_sharp_native.png
+wrote research\figures_p5\bsds_test_blur_moderate.png
+wrote research\figures_p5\bsds_test_blur_taa.png
+wrote research\figures_p5\bsds_test_upscale_bicubic58.png
+wrote research\figures_p5\bsds_test_upscale_lanczos75.png
+wrote research\figures_p5\bsds_test_noise_grain.png
+wrote research\figures_p5\cgvqd_xess1.5x_Mushroom.png
+wrote research\figures_p5\cgvqd_xess2x_Mushroom.png
+wrote research\figures_p5\cgvqd_xess3x_Mushroom.png
+wrote research\figures_p5\cgvqd_xess1.5x_Park.png
+wrote research\figures_p5\cgvqd_xess2x_Park.png
+wrote research\figures_p5\cgvqd_xess3x_Park.png
+wrote research\figures_p5\cgvqd_xess1.5x_Street.png
+wrote research\figures_p5\cgvqd_xess2x_Street.png
+wrote research\figures_p5\cgvqd_xess3x_Street.png

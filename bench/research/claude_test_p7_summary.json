@@ -1,0 +1,534 @@
+{
+ "Input": {
+  "composite": 0.8028650943210731,
+  "sharp": {
+   "lpips": 0.0,
+   "detail_rmse": 0.0,
+   "low_detail_rmse": 0.0,
+   "texture_db": 0.0,
+   "gradient_rmse": 0.0
+  },
+  "blur": {
+   "lpips": 0.15872771819704212,
+   "detail_rmse": 26.973038283487163,
+   "low_detail_rmse": 6.11018027489384,
+   "texture_db": -6.514471601694822,
+   "gradient_rmse": 45.0748348472019
+  },
+  "upscale": {
+   "lpips": 0.1400052133313794,
+   "detail_rmse": 28.587062999606133,
+   "low_detail_rmse": 6.788560709191692,
+   "texture_db": -5.678347962598006,
+   "gradient_rmse": 47.20981312129232
+  },
+  "noise": {
+   "lpips": 0.18314728409140593,
+   "detail_rmse": 31.521282065482364,
+   "low_detail_rmse": 13.482755812151092,
+   "texture_db": -5.097853817799616,
+   "gradient_rmse": 53.062814235687256
+  },
+  "alias": {
+   "lpips": 0.2200208972208202,
+   "detail_rmse": 39.40244470040003,
+   "low_detail_rmse": 8.908009499311447,
+   "texture_db": -4.272007529934247,
+   "gradient_rmse": 67.58119483788808
+  }
+ },
+ "Acuity HQ 0.8/0.73/0.0/0.0": {
+  "composite": 0.6977459526201755,
+  "sharp": {
+   "lpips": 0.016970569578309853,
+   "detail_rmse": 10.975853015979132,
+   "low_detail_rmse": 2.1003660087784133,
+   "texture_db": 1.5641432131330173,
+   "gradient_rmse": 18.523773928483326
+  },
+  "blur": {
+   "lpips": 0.10864311166308956,
+   "detail_rmse": 23.720834743231535,
+   "low_detail_rmse": 5.898928275331855,
+   "texture_db": -4.189365544870573,
+   "gradient_rmse": 39.52617572372158
+  },
+  "upscale": {
+   "lpips": 0.08574667821327846,
+   "detail_rmse": 26.921784962217014,
+   "low_detail_rmse": 6.829622949163119,
+   "texture_db": -3.287855915970997,
+   "gradient_rmse": 44.34416913655068
+  },
+  "noise": {
+   "lpips": 0.1422962058235758,
+   "detail_rmse": 29.841037411065326,
+   "low_detail_rmse": 13.975679977309138,
+   "texture_db": -3.03187144940464,
+   "gradient_rmse": 50.55841709886278
+  },
+  "alias": {
+   "lpips": 0.1834512152709067,
+   "detail_rmse": 41.68142847220103,
+   "low_detail_rmse": 9.486946622530619,
+   "texture_db": -2.1581389444569745,
+   "gradient_rmse": 71.6234120130539
+  }
+ },
+ "Acuity Fast 0.8/0.73/0.0/0.0": {
+  "composite": 0.7044743060258492,
+  "sharp": {
+   "lpips": 0.01738674721370141,
+   "detail_rmse": 11.413779109716415,
+   "low_detail_rmse": 1.9922575081388156,
+   "texture_db": 1.582379048069318,
+   "gradient_rmse": 19.251546223958332
+  },
+  "blur": {
+   "lpips": 0.11010383906614152,
+   "detail_rmse": 23.972569276889164,
+   "low_detail_rmse": 5.962250378603737,
+   "texture_db": -4.259095267664331,
+   "gradient_rmse": 39.99543224895994
+  },
+  "upscale": {
+   "lpips": 0.08744571453361356,
+   "detail_rmse": 26.98140971859296,
+   "low_detail_rmse": 6.831746481359005,
+   "texture_db": -3.396460337829517,
+   "gradient_rmse": 44.46653073032697
+  },
+  "noise": {
+   "lpips": 0.14471066387237183,
+   "detail_rmse": 29.853412321635656,
+   "low_detail_rmse": 13.98757007860002,
+   "texture_db": -3.1053676867547138,
+   "gradient_rmse": 50.54985327663876
+  },
+  "alias": {
+   "lpips": 0.17850991478189826,
+   "detail_rmse": 41.56283907095591,
+   "low_detail_rmse": 9.376512418190638,
+   "texture_db": -2.228527508676052,
+   "gradient_rmse": 71.36802450815837
+  }
+ },
+ "Acuity Lite 0.8/0.73/0.0/0.0": {
+  "composite": 0.728211416008886,
+  "sharp": {
+   "lpips": 0.014898075819170723,
+   "detail_rmse": 13.730026563008627,
+   "low_detail_rmse": 2.584677723546823,
+   "texture_db": 1.5183185562491417,
+   "gradient_rmse": 23.53512094418208
+  },
+  "blur": {
+   "lpips": 0.11517805531851386,
+   "detail_rmse": 25.20411165182789,
+   "low_detail_rmse": 6.10255901173999,
+   "texture_db": -4.3694567604009835,
+   "gradient_rmse": 42.12710293630759
+  },
+  "upscale": {
+   "lpips": 0.09462192372949275,
+   "detail_rmse": 27.58948152429528,
+   "low_detail_rmse": 6.932467522720497,
+   "texture_db": -3.5060577427373367,
+   "gradient_rmse": 45.63776263925764
+  },
+  "noise": {
+   "lpips": 0.1490570657520688,
+   "detail_rmse": 30.431428875241966,
+   "low_detail_rmse": 14.052460610156968,
+   "texture_db": -3.23112523848457,
+   "gradient_rmse": 51.536495529469995
+  },
+  "alias": {
+   "lpips": 0.17426416937572262,
+   "detail_rmse": 41.83871082464854,
+   "low_detail_rmse": 9.39880966146787,
+   "texture_db": -2.1213514246046543,
+   "gradient_rmse": 71.8798828125
+  }
+ },
+ "Acuity HQ fixed 0.8/0.73/0.0/0.0": {
+  "composite": 0.6989684193523735,
+  "sharp": {
+   "lpips": 0.018950455453402053,
+   "detail_rmse": 11.561432788769404,
+   "low_detail_rmse": 2.5985963394244513,
+   "texture_db": 1.6593243554234505,
+   "gradient_rmse": 19.502505719661713
+  },
+  "blur": {
+   "lpips": 0.10735218221937734,
+   "detail_rmse": 23.613924357419208,
+   "low_detail_rmse": 5.816879477972785,
+   "texture_db": -4.125703297839209,
+   "gradient_rmse": 39.344112291932106
+  },
+  "upscale": {
+   "lpips": 0.08439607425760996,
+   "detail_rmse": 26.89921586049928,
+   "low_detail_rmse": 6.825510304007266,
+   "texture_db": -3.230457680778475,
+   "gradient_rmse": 44.30613899230957
+  },
+  "noise": {
+   "lpips": 0.14115592897204415,
+   "detail_rmse": 30.08994169320379,
+   "low_detail_rmse": 14.59586876488867,
+   "texture_db": -2.764496679905624,
+   "gradient_rmse": 51.07777882757641
+  },
+  "alias": {
+   "lpips": 0.18352434520299235,
+   "detail_rmse": 41.761537631352745,
+   "low_detail_rmse": 9.592867324749628,
+   "texture_db": -2.1139883821209273,
+   "gradient_rmse": 71.7667369445165
+  }
+ },
+ "Acuity Fast fixed 0.8/0.73/0.0/0.0": {
+  "composite": 0.7068407458047747,
+  "sharp": {
+   "lpips": 0.019163792914090056,
+   "detail_rmse": 11.968318035205206,
+   "low_detail_rmse": 2.4270966400702796,
+   "texture_db": 1.6690006777644157,
+   "gradient_rmse": 20.18652695417404
+  },
+  "blur": {
+   "lpips": 0.10911263666700202,
+   "detail_rmse": 23.888362056265276,
+   "low_detail_rmse": 5.903851558764775,
+   "texture_db": -4.208053349588832,
+   "gradient_rmse": 39.85372782250245
+  },
+  "upscale": {
+   "lpips": 0.0863543623854639,
+   "detail_rmse": 26.956120431423187,
+   "low_detail_rmse": 6.824165565272171,
+   "texture_db": -3.35238188070313,
+   "gradient_rmse": 44.42426864968406
+  },
+  "noise": {
+   "lpips": 0.1449787163208904,
+   "detail_rmse": 30.07455689708392,
+   "low_detail_rmse": 14.484045985199158,
+   "texture_db": -2.877408054662824,
+   "gradient_rmse": 50.98320354450317
+  },
+  "alias": {
+   "lpips": 0.17840764756935337,
+   "detail_rmse": 41.62399927775065,
+   "low_detail_rmse": 9.451501180728277,
+   "texture_db": -2.194056138396263,
+   "gradient_rmse": 71.47720384597778
+  }
+ },
+ "Acuity Lite fixed 0.8/0.73/0.0/0.0": {
+  "composite": 0.7306371595551516,
+  "sharp": {
+   "lpips": 0.01576049579307437,
+   "detail_rmse": 14.120737651983896,
+   "low_detail_rmse": 3.0112555796901384,
+   "texture_db": 1.5647610823313396,
+   "gradient_rmse": 24.207373241583507
+  },
+  "blur": {
+   "lpips": 0.11466825228186887,
+   "detail_rmse": 25.208648250748716,
+   "low_detail_rmse": 6.101251598758003,
+   "texture_db": -4.343789200502215,
+   "gradient_rmse": 42.13920411715905
+  },
+  "upscale": {
+   "lpips": 0.09405835584362243,
+   "detail_rmse": 27.605326905846592,
+   "low_detail_rmse": 6.9562532313995895,
+   "texture_db": -3.4838384526212596,
+   "gradient_rmse": 45.66915288236407
+  },
+  "noise": {
+   "lpips": 0.14978247618169657,
+   "detail_rmse": 30.64610389584586,
+   "low_detail_rmse": 14.409830032359988,
+   "texture_db": -3.091300326188849,
+   "gradient_rmse": 51.94557599794297
+  },
+  "alias": {
+   "lpips": 0.17404283505554,
+   "detail_rmse": 41.87833718458811,
+   "low_detail_rmse": 9.46094697713852,
+   "texture_db": -2.1011130660772324,
+   "gradient_rmse": 71.95124125480652
+  }
+ },
+ "RCAS 0.2/False": {
+  "composite": 0.9588600729299918,
+  "sharp": {
+   "lpips": 0.0918781893948714,
+   "detail_rmse": 24.177286386489868,
+   "low_detail_rmse": 13.526728093624115,
+   "texture_db": 3.203195141007503,
+   "gradient_rmse": 41.34459678332011
+  },
+  "blur": {
+   "lpips": 0.1095938276751743,
+   "detail_rmse": 24.87784389654795,
+   "low_detail_rmse": 6.902193733180562,
+   "texture_db": -2.9312030671596103,
+   "gradient_rmse": 41.411162850757435
+  },
+  "upscale": {
+   "lpips": 0.09646834842472647,
+   "detail_rmse": 28.57372197508812,
+   "low_detail_rmse": 7.8776963783635034,
+   "texture_db": -2.5242114832851965,
+   "gradient_rmse": 47.20364606711599
+  },
+  "noise": {
+   "lpips": 0.20252471754793078,
+   "detail_rmse": 40.99198827715147,
+   "low_detail_rmse": 31.63369516247795,
+   "texture_db": 0.15999350082572736,
+   "gradient_rmse": 71.44220444701966
+  },
+  "alias": {
+   "lpips": 0.21180105473225316,
+   "detail_rmse": 42.964540004730225,
+   "low_detail_rmse": 11.263969620068869,
+   "texture_db": -1.704678641166538,
+   "gradient_rmse": 74.01970819632213
+  }
+ },
+ "RCAS 1.0/True": {
+  "composite": 0.7719164234510834,
+  "sharp": {
+   "lpips": 0.008712897387643656,
+   "detail_rmse": 6.211044748624166,
+   "low_detail_rmse": 3.0030267710487046,
+   "texture_db": 0.899554985264937,
+   "gradient_rmse": 10.5709337691466
+  },
+  "blur": {
+   "lpips": 0.13402805440334,
+   "detail_rmse": 25.183830834304295,
+   "low_detail_rmse": 5.681749165368577,
+   "texture_db": -5.450997195517023,
+   "gradient_rmse": 41.96984663233161
+  },
+  "upscale": {
+   "lpips": 0.11664697832182153,
+   "detail_rmse": 27.771480760640568,
+   "low_detail_rmse": 6.6951476890179835,
+   "texture_db": -4.743158349560367,
+   "gradient_rmse": 45.773954616652595
+  },
+  "noise": {
+   "lpips": 0.1732596317306161,
+   "detail_rmse": 32.18051146041779,
+   "low_detail_rmse": 16.669585441549618,
+   "texture_db": -3.606225327818677,
+   "gradient_rmse": 54.57872350726809
+  },
+  "alias": {
+   "lpips": 0.21122415379310647,
+   "detail_rmse": 40.07096540927887,
+   "low_detail_rmse": 9.30015653371811,
+   "texture_db": -3.524352709452311,
+   "gradient_rmse": 68.80994880199432
+  }
+ },
+ "AMD CAS 0.0": {
+  "composite": 0.8052381645940593,
+  "sharp": {
+   "lpips": 0.03392770808810989,
+   "detail_rmse": 15.353610495726267,
+   "low_detail_rmse": 6.396158774693807,
+   "texture_db": 2.4007898469765983,
+   "gradient_rmse": 26.17418505748113
+  },
+  "blur": {
+   "lpips": 0.11810131189486128,
+   "detail_rmse": 23.691233336925507,
+   "low_detail_rmse": 5.624390987058481,
+   "texture_db": -4.384572286983408,
+   "gradient_rmse": 39.406514223665
+  },
+  "upscale": {
+   "lpips": 0.10110049539556108,
+   "detail_rmse": 27.396068882611065,
+   "low_detail_rmse": 6.814736606346237,
+   "texture_db": -3.7414646860884706,
+   "gradient_rmse": 45.12090532978376
+  },
+  "noise": {
+   "lpips": 0.17360919206181455,
+   "detail_rmse": 34.09115847803297,
+   "low_detail_rmse": 21.487985203663506,
+   "texture_db": -2.0380796625949666,
+   "gradient_rmse": 58.41190585919789
+  },
+  "alias": {
+   "lpips": 0.206675545234854,
+   "detail_rmse": 41.224707881609596,
+   "low_detail_rmse": 9.840112338463465,
+   "texture_db": -2.592497785886129,
+   "gradient_rmse": 70.93135730425517
+  }
+ },
+ "ReShade CAS 0.0/1.0": {
+  "composite": 0.7974552447860119,
+  "sharp": {
+   "lpips": 0.027023143891710788,
+   "detail_rmse": 13.574996838967005,
+   "low_detail_rmse": 6.161312818527222,
+   "texture_db": 2.1467243855198226,
+   "gradient_rmse": 23.11808733145396
+  },
+  "blur": {
+   "lpips": 0.12110400307210512,
+   "detail_rmse": 23.856603158017002,
+   "low_detail_rmse": 5.6152583401029315,
+   "texture_db": -4.578600945911603,
+   "gradient_rmse": 39.677371590087816
+  },
+  "upscale": {
+   "lpips": 0.10422527965662691,
+   "detail_rmse": 27.425414045651753,
+   "low_detail_rmse": 6.806488406327035,
+   "texture_db": -3.9270160112323036,
+   "gradient_rmse": 45.152437806129456
+  },
+  "noise": {
+   "lpips": 0.1747215919174431,
+   "detail_rmse": 33.972966492176056,
+   "low_detail_rmse": 21.245030583370298,
+   "texture_db": -2.2454612222805044,
+   "gradient_rmse": 58.14325893776758
+  },
+  "alias": {
+   "lpips": 0.20814533702408275,
+   "detail_rmse": 40.99096520741781,
+   "low_detail_rmse": 9.807729244232178,
+   "texture_db": -2.758755457897981,
+   "gradient_rmse": 70.50001172224681
+  }
+ },
+ "NIS 0.5": {
+  "composite": 0.9887164416907539,
+  "sharp": {
+   "lpips": 0.1278134499831746,
+   "detail_rmse": 41.22691039244334,
+   "low_detail_rmse": 10.86611756682396,
+   "texture_db": 5.244993716478348,
+   "gradient_rmse": 69.87414689858754
+  },
+  "blur": {
+   "lpips": 0.10223236118326895,
+   "detail_rmse": 27.401813459893066,
+   "low_detail_rmse": 6.869430837531885,
+   "texture_db": -1.620330067923836,
+   "gradient_rmse": 45.84067344665527
+  },
+  "upscale": {
+   "lpips": 0.08302350134666388,
+   "detail_rmse": 30.584096646971176,
+   "low_detail_rmse": 7.605917836229007,
+   "texture_db": -0.8988173528988327,
+   "gradient_rmse": 50.85437769360013
+  },
+  "noise": {
+   "lpips": 0.1540297758488339,
+   "detail_rmse": 38.380812616575334,
+   "low_detail_rmse": 25.154947358937495,
+   "texture_db": 0.8401265480663692,
+   "gradient_rmse": 66.85891962902886
+  },
+  "alias": {
+   "lpips": 0.17249178467318416,
+   "detail_rmse": 47.53146231174469,
+   "low_detail_rmse": 10.64606315890948,
+   "texture_db": 0.2870062856236473,
+   "gradient_rmse": 81.94464095433553
+  }
+ },
+ "LumaSharpen 0.65/0.035/1/1.0": {
+  "composite": 0.7615399528472397,
+  "sharp": {
+   "lpips": 0.025574717845302075,
+   "detail_rmse": 12.45100674033165,
+   "low_detail_rmse": 4.556644678115845,
+   "texture_db": 2.089033072193464,
+   "gradient_rmse": 20.795337319374084
+  },
+  "blur": {
+   "lpips": 0.11949424468305855,
+   "detail_rmse": 23.629304484774668,
+   "low_detail_rmse": 5.558682537637651,
+   "texture_db": -4.503849552148798,
+   "gradient_rmse": 39.351271299024425
+  },
+  "upscale": {
+   "lpips": 0.10062528140648891,
+   "detail_rmse": 27.09737988478608,
+   "low_detail_rmse": 6.69236892213424,
+   "texture_db": -3.7483461508527403,
+   "gradient_rmse": 44.62334740824169
+  },
+  "noise": {
+   "lpips": 0.16319299475955112,
+   "detail_rmse": 31.867947101593018,
+   "low_detail_rmse": 18.461626939830325,
+   "texture_db": -2.553859047879953,
+   "gradient_rmse": 54.020975532985865
+  },
+  "alias": {
+   "lpips": 0.2026513827343782,
+   "detail_rmse": 41.18999946117401,
+   "low_detail_rmse": 9.54787195722262,
+   "texture_db": -2.48562453687191,
+   "gradient_rmse": 70.91686503092448
+  }
+ },
+ "Original Acuity 1.0": {
+  "composite": 0.7777465347104918,
+  "sharp": {
+   "lpips": 0.05413935837956766,
+   "detail_rmse": 24.451627512772877,
+   "low_detail_rmse": 5.591337814927101,
+   "texture_db": 2.9006650348504386,
+   "gradient_rmse": 41.44712205727895
+  },
+  "blur": {
+   "lpips": 0.09338140191296893,
+   "detail_rmse": 26.260241183141865,
+   "low_detail_rmse": 6.44845674559474,
+   "texture_db": -2.6798588362859546,
+   "gradient_rmse": 44.02284989754359
+  },
+  "upscale": {
+   "lpips": 0.07380588089775604,
+   "detail_rmse": 29.403531710306805,
+   "low_detail_rmse": 7.458363765643703,
+   "texture_db": -1.7864307584959533,
+   "gradient_rmse": 48.86045593685574
+  },
+  "noise": {
+   "lpips": 0.13879246765282002,
+   "detail_rmse": 31.6158647721722,
+   "low_detail_rmse": 16.135850599124318,
+   "texture_db": -1.3430754008392491,
+   "gradient_rmse": 53.76833864904586
+  },
+  "alias": {
+   "lpips": 0.1569227942576011,
+   "detail_rmse": 45.571009834607445,
+   "low_detail_rmse": 10.3102821012338,
+   "texture_db": -0.42893279530107975,
+   "gradient_rmse": 78.20969367027283
+  }
+ }
+}

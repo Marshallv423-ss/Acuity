@@ -1,0 +1,62 @@
+{
+ "P7": {
+  "0.05": {
+   "blurred_vs_truth": 0.99,
+   "sharp_lowcontrast_vs_itself": 1.019
+  },
+  "0.1": {
+   "blurred_vs_truth": 0.891,
+   "sharp_lowcontrast_vs_itself": 1.031
+  },
+  "0.18": {
+   "blurred_vs_truth": 0.773,
+   "sharp_lowcontrast_vs_itself": 1.181
+  },
+  "0.26": {
+   "blurred_vs_truth": 0.54,
+   "sharp_lowcontrast_vs_itself": 1.218
+  },
+  "0.36": {
+   "blurred_vs_truth": 0.222,
+   "sharp_lowcontrast_vs_itself": 1.0
+  },
+  "0.46": {
+   "blurred_vs_truth": 0.102,
+   "sharp_lowcontrast_vs_itself": 1.0
+  }
+ },
+ "P8": {
+  "0.05": {
+   "blurred_vs_truth": 0.99,
+   "sharp_lowcontrast_vs_itself": 1.019
+  },
+  "0.1": {
+   "blurred_vs_truth": 0.891,
+   "sharp_lowcontrast_vs_itself": 1.031
+  },
+  "0.18": {
+   "blurred_vs_truth": 0.773,
+   "sharp_lowcontrast_vs_itself": 1.181
+  },
+  "0.26": {
+   "blurred_vs_truth": 0.437,
+   "sharp_lowcontrast_vs_itself": 1.0
+  },
+  "0.36": {
+   "blurred_vs_truth": 0.222,
+   "sharp_lowcontrast_vs_itself": 1.0
+  },
+  "0.46": {
+   "blurred_vs_truth": 0.102,
+   "sharp_lowcontrast_vs_itself": 1.0
+  }
+ },
+ "max_input_difference_code_values": {
+  "0.05": 1.0,
+  "0.1": 0.0,
+  "0.18": 1.0,
+  "0.26": 2.0,
+  "0.36": 3.0,
+  "0.46": 5.0
+ }
+}

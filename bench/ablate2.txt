@@ -1,0 +1,10 @@
+base_p4                        meanLP 0.0743 | 0.0237 0.1174 0.0618 0.1366 0.0679 0.0386 | flick 15.63 noise 1.23 edge w 0.80 os  0.8% haloS 0.44
+    {'A': 3.052, 'B': 1.122, 'Fr': -0.273, 'qc': 0.903, 'q0': 0.216, 'ov_rel': 0.015}
+hardclip                       meanLP 0.0743 | 0.0240 0.1172 0.0618 0.1370 0.0676 0.0384 | flick 15.85 noise 1.23 edge w 0.77 os  0.9% haloS 0.45
+    {'A': 3.083, 'B': 0.949, 'Fr': -0.238, 'qc': 0.908, 'q0': 0.215, 'ov_rel': 0.011}
+rng_far                        meanLP 0.0758 | 0.0227 0.1203 0.0610 0.1429 0.0672 0.0408 | flick 15.91 noise 1.22 edge w 0.84 os  1.1% haloS 1.82
+    {'A': 2.91, 'B': 0.678, 'Fr': -0.177, 'qc': 0.927, 'q0': 0.211, 'ov_rel': 0.007}
+per_channel                    meanLP 0.0737 | 0.0226 0.1152 0.0601 0.1363 0.0658 0.0420 | flick 15.82 noise 1.26 edge w 0.76 os  1.1% haloS 0.70
+    {'A': 2.964, 'B': 1.351, 'Fr': -0.287, 'qc': 0.896, 'q0': 0.223, 'ov_rel': 0.018}
+linear                         meanLP nan | nan nan nan nan nan nan | flick   nan noise nan edge w nan os  0.0% haloS nan
+    {'A': nan, 'B': nan, 'Fr': nan, 'qc': nan, 'q0': nan, 'ov_rel': nan}

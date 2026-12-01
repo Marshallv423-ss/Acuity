@@ -1,0 +1,87 @@
+C:\Users\mrytm\AppData\Local\Programs\Python\Python312\Lib\site-packages\torchvision\models\_utils.py:208: UserWarning: The parameter 'pretrained' is deprecated since 0.13 and may be removed in the future, please use 'weights' instead.
+  warnings.warn(
+C:\Users\mrytm\AppData\Local\Programs\Python\Python312\Lib\site-packages\torchvision\models\_utils.py:223: UserWarning: Arguments other than a weight enum or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior is equivalent to passing `weights=AlexNet_Weights.IMAGENET1K_V1`. You can also use `weights=AlexNet_Weights.DEFAULT` to get the most up-to-date weights.
+  warnings.warn(msg)
+bsds_sharp done
+bsds_blur done
+bsds_blur done
+bsds_blur done
+bsds_blur done
+bsds_blur done
+bsds_blur done
+bsds_blur done
+bsds_blur done
+bsds_upscale done
+bsds_upscale done
+bsds_upscale done
+bsds_upscale done
+bsds_upscale done
+bsds_upscale done
+bsds_noise done
+bsds_noise done
+bsds_noise done
+bsds_noise done
+bsds_noise done
+bsds_noise done
+bsds_noise done
+bsds_alias done
+== bsds_sharp
+Input                  gmid 1.000 ghf 1.000 det 0.00 lp 0.0000 psnr 120.00 chg 0.0 oor 0.00
+P8 HQ s0.8             gmid 1.064 ghf 1.331 det 10.14 lp 0.0201 psnr 38.30 chg 12.9 oor 0.64
+P8 HQ s1.6             gmid 1.104 ghf 1.600 det 18.15 lp 0.0545 psnr 33.28 chg 23.0 oor 1.19
+P9 k1.875 S0.8         gmid 1.187 ghf 1.364 det 15.96 lp 0.0334 psnr 33.61 chg 22.2 oor 1.03
+P9w 0.75,0.5 S0.8      gmid 1.223 ghf 1.375 det 17.20 lp 0.0372 psnr 32.66 chg 24.7 oor 1.46
+P9w 1.0,0.25 S0.8      gmid 1.235 ghf 1.379 det 17.68 lp 0.0392 psnr 32.31 chg 25.8 oor 1.68
+P9w 1.0,0.5 S0.8       gmid 1.240 ghf 1.383 det 17.83 lp 0.0399 psnr 32.18 chg 26.1 oor 1.77
+P9 k1.875 S1.6         gmid 1.263 ghf 1.574 det 24.06 lp 0.0679 psnr 30.12 chg 33.0 oor 1.69
+P9w 0.75,0.5 S1.6      gmid 1.303 ghf 1.563 det 25.02 lp 0.0704 psnr 29.52 chg 35.3 oor 2.21
+P9w 1.0,0.25 S1.6      gmid 1.314 ghf 1.558 det 25.33 lp 0.0714 psnr 29.32 chg 36.3 oor 2.41
+P9w 1.0,0.5 S1.6       gmid 1.320 ghf 1.557 det 25.44 lp 0.0709 psnr 29.23 chg 36.6 oor 2.54
+== bsds_blur
+Input                  gmid 1.000 ghf 1.000 det 23.63 lp 0.1669 psnr 30.79 chg 0.0 oor 0.02
+P8 HQ s0.8             gmid 1.135 ghf 2.199 det 20.82 lp 0.1147 psnr 32.68 chg 11.1 oor 0.04
+P9 k1.875 S0.8         gmid 1.166 ghf 2.207 det 21.14 lp 0.1157 psnr 32.43 chg 12.9 oor 0.08
+P9w 0.75,0.5 S0.8      gmid 1.205 ghf 2.211 det 21.28 lp 0.1172 psnr 32.10 chg 14.8 oor 0.17
+P9w 1.0,0.25 S0.8      gmid 1.228 ghf 2.214 det 21.43 lp 0.1191 psnr 31.86 chg 16.2 oor 0.25
+P8 HQ s1.6             gmid 1.251 ghf 3.367 det 21.45 lp 0.0962 psnr 32.17 chg 20.4 oor 0.22
+P9w 1.0,0.5 S0.8       gmid 1.258 ghf 2.208 det 21.40 lp 0.1199 psnr 31.80 chg 17.3 oor 0.33
+P9 k1.875 S1.6         gmid 1.289 ghf 3.355 det 22.25 lp 0.0990 psnr 31.71 chg 22.2 oor 0.28
+P9w 0.75,0.5 S1.6      gmid 1.338 ghf 3.325 det 22.68 lp 0.1038 psnr 31.34 chg 24.4 oor 0.46
+P9w 1.0,0.25 S1.6      gmid 1.361 ghf 3.309 det 23.02 lp 0.1077 psnr 31.10 chg 25.5 oor 0.57
+P9w 1.0,0.5 S1.6       gmid 1.401 ghf 3.271 det 23.11 lp 0.1105 psnr 30.94 chg 27.0 oor 0.74
+== bsds_upscale
+Input                  gmid 1.000 ghf 1.000 det 24.78 lp 0.1442 psnr 31.09 chg 0.0 oor 0.07
+P8 HQ s0.8             gmid 1.140 ghf 2.198 det 23.45 lp 0.0877 psnr 31.73 chg 12.7 oor 0.31
+P9 k1.875 S0.8         gmid 1.163 ghf 2.204 det 23.53 lp 0.0914 psnr 31.61 chg 14.1 oor 0.41
+P9w 0.75,0.5 S0.8      gmid 1.204 ghf 2.213 det 23.82 lp 0.0980 psnr 31.19 chg 16.7 oor 0.69
+P9w 1.0,0.25 S0.8      gmid 1.226 ghf 2.217 det 24.05 lp 0.1019 psnr 30.89 chg 18.2 oor 0.90
+P8 HQ s1.6             gmid 1.263 ghf 3.345 det 25.38 lp 0.0767 psnr 30.49 chg 23.5 oor 0.89
+P9w 1.0,0.5 S0.8       gmid 1.267 ghf 2.202 det 24.16 lp 0.1055 psnr 30.57 chg 20.1 oor 1.16
+P9 k1.875 S1.6         gmid 1.291 ghf 3.341 det 25.74 lp 0.0839 psnr 30.23 chg 25.0 oor 1.05
+P9w 0.75,0.5 S1.6      gmid 1.339 ghf 3.323 det 26.42 lp 0.0948 psnr 29.69 chg 27.7 oor 1.51
+P9w 1.0,0.25 S1.6      gmid 1.362 ghf 3.311 det 26.77 lp 0.1003 psnr 29.41 chg 29.1 oor 1.77
+P9w 1.0,0.5 S1.6       gmid 1.415 ghf 3.259 det 27.06 lp 0.1077 psnr 29.04 chg 31.5 oor 2.26
+== bsds_noise
+Input                  gmid 1.000 ghf 1.000 det 28.46 lp 0.1987 psnr 28.50 chg 0.0 oor 1.68
+P8 HQ s0.8             gmid 1.103 ghf 1.633 det 27.46 lp 0.1606 psnr 29.18 chg 10.9 oor 1.88
+P8 HQ s1.6             gmid 1.185 ghf 2.262 det 28.54 lp 0.1514 psnr 29.12 chg 20.0 oor 2.13
+P9 k1.875 S0.8         gmid 1.197 ghf 1.672 det 27.40 lp 0.1553 psnr 29.34 chg 14.6 oor 2.29
+P9w 0.75,0.5 S0.8      gmid 1.231 ghf 1.675 det 27.21 lp 0.1549 psnr 29.44 chg 16.5 oor 2.33
+P9w 1.0,0.25 S0.8      gmid 1.246 ghf 1.679 det 27.16 lp 0.1555 psnr 29.45 chg 17.6 oor 2.35
+P9w 1.0,0.5 S0.8       gmid 1.264 ghf 1.676 det 27.07 lp 0.1555 psnr 29.50 chg 18.3 oor 2.38
+P9 k1.875 S1.6         gmid 1.305 ghf 2.263 det 28.58 lp 0.1495 psnr 29.16 chg 23.8 oor 2.79
+P9w 0.75,0.5 S1.6      gmid 1.345 ghf 2.244 det 28.60 lp 0.1523 psnr 29.10 chg 25.8 oor 2.88
+P9w 1.0,0.25 S1.6      gmid 1.360 ghf 2.241 det 28.70 lp 0.1545 psnr 29.02 chg 26.8 oor 2.93
+P9w 1.0,0.5 S1.6       gmid 1.383 ghf 2.219 det 28.65 lp 0.1557 psnr 28.99 chg 27.6 oor 3.01
+== bsds_alias
+Input                  gmid 1.000 ghf 1.000 det 34.84 lp 0.2093 psnr 25.01 chg 0.0 oor 0.77
+P8 HQ s0.8             gmid 1.140 ghf 2.276 det 37.34 lp 0.1738 psnr 24.39 chg 13.8 oor 1.59
+P9 k1.875 S0.8         gmid 1.140 ghf 2.276 det 37.36 lp 0.1739 psnr 24.39 chg 13.9 oor 1.60
+P9w 0.75,0.5 S0.8      gmid 1.181 ghf 2.284 det 37.93 lp 0.1796 psnr 24.22 chg 17.0 oor 2.06
+P9w 1.0,0.25 S0.8      gmid 1.212 ghf 2.351 det 38.46 lp 0.1844 psnr 24.07 chg 20.2 oor 2.58
+P8 HQ s1.6             gmid 1.270 ghf 3.680 det 41.27 lp 0.1720 psnr 23.58 chg 26.3 oor 3.02
+P9 k1.875 S1.6         gmid 1.270 ghf 3.680 det 41.30 lp 0.1724 psnr 23.57 chg 26.5 oor 3.04
+P9w 1.0,0.5 S0.8       gmid 1.280 ghf 2.366 det 39.23 lp 0.1940 psnr 23.78 chg 23.6 oor 3.43
+P9w 0.75,0.5 S1.6      gmid 1.329 ghf 3.720 det 42.27 lp 0.1840 psnr 23.31 chg 30.6 oor 4.10
+P9w 1.0,0.25 S1.6      gmid 1.361 ghf 3.835 det 42.88 lp 0.1905 psnr 23.16 chg 33.5 oor 4.83
+P9w 1.0,0.5 S1.6       gmid 1.452 ghf 3.873 det 44.00 lp 0.2060 psnr 22.75 chg 38.0 oor 6.41

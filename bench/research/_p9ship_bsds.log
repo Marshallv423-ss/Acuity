@@ -1,0 +1,77 @@
+C:\Users\mrytm\AppData\Local\Programs\Python\Python312\Lib\site-packages\torchvision\models\_utils.py:208: UserWarning: The parameter 'pretrained' is deprecated since 0.13 and may be removed in the future, please use 'weights' instead.
+  warnings.warn(
+C:\Users\mrytm\AppData\Local\Programs\Python\Python312\Lib\site-packages\torchvision\models\_utils.py:223: UserWarning: Arguments other than a weight enum or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior is equivalent to passing `weights=AlexNet_Weights.IMAGENET1K_V1`. You can also use `weights=AlexNet_Weights.DEFAULT` to get the most up-to-date weights.
+  warnings.warn(msg)
+bsds_sharp done
+bsds_blur done
+bsds_blur done
+bsds_blur done
+bsds_blur done
+bsds_blur done
+bsds_blur done
+bsds_blur done
+bsds_blur done
+bsds_upscale done
+bsds_upscale done
+bsds_upscale done
+bsds_upscale done
+bsds_upscale done
+bsds_upscale done
+bsds_noise done
+bsds_noise done
+bsds_noise done
+bsds_noise done
+bsds_noise done
+bsds_noise done
+bsds_noise done
+bsds_alias done
+== bsds_sharp
+Input                  gmid 1.000 ghf 1.000 det 0.00 lp 0.0000 psnr 120.00 chg 0.0 oor 0.00
+P8 HQ S0.8             gmid 1.064 ghf 1.331 det 10.14 lp 0.0201 psnr 38.30 chg 12.9 oor 0.64
+P8 Fast S0.8           gmid 1.065 ghf 1.351 det 10.67 lp 0.0212 psnr 37.78 chg 13.5 oor 0.67
+P8 HQ S1.6             gmid 1.104 ghf 1.600 det 18.15 lp 0.0545 psnr 33.28 chg 23.0 oor 1.19
+P8 Fast S1.6           gmid 1.106 ghf 1.632 det 19.10 lp 0.0579 psnr 32.75 chg 24.1 oor 1.08
+Ship Fast S0.8         gmid 1.165 ghf 1.362 det 14.62 lp 0.0287 psnr 34.45 chg 20.0 oor 0.96
+Ship HQ S0.8           gmid 1.166 ghf 1.348 det 14.47 lp 0.0287 psnr 34.47 chg 19.9 oor 0.91
+Ship Fast S1.6         gmid 1.235 ghf 1.573 det 22.49 lp 0.0619 psnr 30.78 chg 30.3 oor 1.47
+Ship HQ S1.6           gmid 1.240 ghf 1.555 det 22.25 lp 0.0619 psnr 30.80 chg 30.2 oor 1.54
+== bsds_blur
+Input                  gmid 1.000 ghf 1.000 det 23.63 lp 0.1669 psnr 30.79 chg 0.0 oor 0.02
+P8 Fast S0.8           gmid 1.127 ghf 2.278 det 20.98 lp 0.1157 psnr 32.51 chg 11.1 oor 0.03
+P8 HQ S0.8             gmid 1.135 ghf 2.199 det 20.82 lp 0.1147 psnr 32.68 chg 11.1 oor 0.04
+Ship Fast S0.8         gmid 1.151 ghf 2.281 det 21.22 lp 0.1166 psnr 32.37 chg 12.3 oor 0.03
+Ship HQ S0.8           gmid 1.160 ghf 2.202 det 21.06 lp 0.1156 psnr 32.50 chg 12.4 oor 0.06
+P8 Fast S1.6           gmid 1.231 ghf 3.522 det 21.86 lp 0.0981 psnr 31.91 chg 20.2 oor 0.10
+P8 HQ S1.6             gmid 1.251 ghf 3.367 det 21.45 lp 0.0962 psnr 32.17 chg 20.4 oor 0.22
+Ship Fast S1.6         gmid 1.261 ghf 3.505 det 22.40 lp 0.0999 psnr 31.64 chg 21.3 oor 0.11
+Ship HQ S1.6           gmid 1.283 ghf 3.349 det 22.03 lp 0.0984 psnr 31.83 chg 21.7 oor 0.25
+== bsds_upscale
+Input                  gmid 1.000 ghf 1.000 det 24.78 lp 0.1442 psnr 31.09 chg 0.0 oor 0.07
+P8 Fast S0.8           gmid 1.127 ghf 2.229 det 23.48 lp 0.0893 psnr 31.73 chg 12.5 oor 0.20
+P8 HQ S0.8             gmid 1.140 ghf 2.198 det 23.45 lp 0.0877 psnr 31.73 chg 12.7 oor 0.31
+Ship Fast S0.8         gmid 1.142 ghf 2.233 det 23.53 lp 0.0923 psnr 31.67 chg 13.3 oor 0.23
+Ship HQ S0.8           gmid 1.157 ghf 2.201 det 23.50 lp 0.0909 psnr 31.65 chg 13.7 oor 0.37
+P8 Fast S1.6           gmid 1.234 ghf 3.417 det 25.40 lp 0.0783 psnr 30.56 chg 22.8 oor 0.50
+Ship Fast S1.6         gmid 1.252 ghf 3.416 det 25.63 lp 0.0833 psnr 30.42 chg 23.6 oor 0.54
+P8 HQ S1.6             gmid 1.263 ghf 3.345 det 25.38 lp 0.0767 psnr 30.49 chg 23.5 oor 0.89
+Ship HQ S1.6           gmid 1.285 ghf 3.337 det 25.63 lp 0.0826 psnr 30.30 chg 24.6 oor 0.99
+== bsds_noise
+Input                  gmid 1.000 ghf 1.000 det 28.46 lp 0.1987 psnr 28.50 chg 0.0 oor 1.68
+P8 Fast S0.8           gmid 1.101 ghf 1.651 det 27.43 lp 0.1621 psnr 29.17 chg 10.9 oor 1.89
+P8 HQ S0.8             gmid 1.103 ghf 1.633 det 27.46 lp 0.1606 psnr 29.18 chg 10.9 oor 1.88
+Ship Fast S0.8         gmid 1.153 ghf 1.617 det 26.92 lp 0.1563 psnr 29.40 chg 12.2 oor 1.92
+Ship HQ S0.8           gmid 1.156 ghf 1.602 det 26.86 lp 0.1550 psnr 29.43 chg 12.2 oor 1.91
+P8 Fast S1.6           gmid 1.181 ghf 2.300 det 28.56 lp 0.1538 psnr 29.08 chg 20.0 oor 2.12
+P8 HQ S1.6             gmid 1.185 ghf 2.262 det 28.54 lp 0.1514 psnr 29.12 chg 20.0 oor 2.13
+Ship Fast S1.6         gmid 1.249 ghf 2.194 det 27.64 lp 0.1471 psnr 29.36 chg 20.7 oor 2.17
+Ship HQ S1.6           gmid 1.258 ghf 2.160 det 27.45 lp 0.1453 psnr 29.44 chg 20.9 oor 2.18
+== bsds_alias
+Input                  gmid 1.000 ghf 1.000 det 34.84 lp 0.2093 psnr 25.01 chg 0.0 oor 0.77
+P8 Fast S0.8           gmid 1.126 ghf 2.353 det 37.22 lp 0.1696 psnr 24.44 chg 13.7 oor 1.32
+Ship Fast S0.8         gmid 1.126 ghf 2.353 det 37.23 lp 0.1697 psnr 24.44 chg 13.8 oor 1.33
+P8 HQ S0.8             gmid 1.140 ghf 2.276 det 37.34 lp 0.1738 psnr 24.39 chg 13.8 oor 1.59
+Ship HQ S0.8           gmid 1.140 ghf 2.276 det 37.36 lp 0.1739 psnr 24.39 chg 13.9 oor 1.59
+P8 Fast S1.6           gmid 1.238 ghf 3.878 det 41.00 lp 0.1639 psnr 23.71 chg 25.7 oor 2.32
+Ship Fast S1.6         gmid 1.238 ghf 3.878 det 41.02 lp 0.1642 psnr 23.70 chg 25.8 oor 2.34
+P8 HQ S1.6             gmid 1.270 ghf 3.680 det 41.27 lp 0.1720 psnr 23.58 chg 26.3 oor 3.02
+Ship HQ S1.6           gmid 1.270 ghf 3.680 det 41.30 lp 0.1724 psnr 23.57 chg 26.5 oor 3.04

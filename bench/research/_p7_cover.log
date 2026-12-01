@@ -1,0 +1,11 @@
+C:\Users\mrytm\AppData\Local\Programs\Python\Python312\Lib\site-packages\torchvision\models\_utils.py:208: UserWarning: The parameter 'pretrained' is deprecated since 0.13 and may be removed in the future, please use 'weights' instead.
+  warnings.warn(
+C:\Users\mrytm\AppData\Local\Programs\Python\Python312\Lib\site-packages\torchvision\models\_utils.py:223: UserWarning: Arguments other than a weight enum or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior is equivalent to passing `weights=AlexNet_Weights.IMAGENET1K_V1`. You can also use `weights=AlexNet_Weights.DEFAULT` to get the most up-to-date weights.
+  warnings.warn(msg)
+Input                           sharp 0.0000  blur 0.1587  upscale 0.1400  noise 0.1831  alias 0.2200
+Acuity Fast 1.0/0.73/0.0/0.0    sharp 0.0246  blur 0.1030  upscale 0.0809  noise 0.1398  alias 0.1725
+Acuity Lite 0.8/0.73/0.0/0.0    sharp 0.0149  blur 0.1152  upscale 0.0946  noise 0.1491  alias 0.1743
+Acuity Lite 0.4/0.73/0.0/0.0    sharp 0.0043  blur 0.1347  upscale 0.1143  noise 0.1630  alias 0.1950
+Acuity Fast 1.5/0.73/0.0/0.0    sharp 0.0430  blur 0.0923  upscale 0.0737  noise 0.1330  alias 0.1647
+Acuity Fast 0.2/0.73/0.0/0.0    sharp 0.0014  blur 0.1446  upscale 0.1242  noise 0.1707  alias 0.2081
+Acuity Fast 0.5/0.73/0.0/0.0    sharp 0.0079  blur 0.1246  upscale 0.1024  noise 0.1555  alias 0.1911

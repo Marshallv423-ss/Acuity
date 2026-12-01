@@ -1,0 +1,13 @@
+input (no sharpening): material_flicker flicker  5.77 LPIPS 0.0778 | static_jitter flicker  4.56 LPIPS 0.0842 | slow_pan flicker  5.09 LPIPS 0.0849 | fast_pan flicker 17.10 LPIPS 0.0828
+preset 0 temporal 0.00 | material 10.00/0.0250 | static_j  6.38/0.0253 | slow_pan  6.53/0.0232 | fast_pan 14.07/0.0226
+preset 0 temporal 0.75 | material  7.58/0.0240 | static_j  5.23/0.0258 | slow_pan  5.31/0.0261 | fast_pan 13.88/0.0225
+preset 2 temporal 0.00 | material 13.30/0.0312 | static_j  8.12/0.0275 | slow_pan  8.20/0.0240 | fast_pan 16.20/0.0235
+preset 2 temporal 0.75 | material  9.37/0.0232 | static_j  6.03/0.0244 | slow_pan  6.15/0.0201 | fast_pan 15.82/0.0222
+preset 4 temporal 0.00 | material 12.24/0.0356 | static_j  7.27/0.0317 | slow_pan  8.52/0.0285 | fast_pan 17.38/0.0278
+preset 4 temporal 0.75 | material  8.52/0.0273 | static_j  5.47/0.0283 | slow_pan  6.43/0.0246 | fast_pan 17.01/0.0265
+preset 1 temporal 0.00 | material 11.68/0.0097 | static_j  7.04/0.0120 | slow_pan  3.74/0.0080 | fast_pan  7.78/0.0078
+preset 1 temporal 0.75 | material  9.18/0.0085 | static_j  5.83/0.0116 | slow_pan  3.62/0.0106 | fast_pan  7.80/0.0080
+preset 3 temporal 0.00 | material 13.23/0.0176 | static_j  7.81/0.0169 | slow_pan  4.84/0.0123 | fast_pan  9.94/0.0121
+preset 3 temporal 0.75 | material 10.02/0.0142 | static_j  6.18/0.0154 | slow_pan  4.16/0.0123 | fast_pan  9.79/0.0117
+preset 5 temporal 0.00 | material 10.36/0.0206 | static_j  6.33/0.0244 | slow_pan  3.89/0.0211 | fast_pan  9.76/0.0203
+preset 5 temporal 0.75 | material  8.09/0.0200 | static_j  5.34/0.0242 | slow_pan  3.87/0.0237 | fast_pan  9.79/0.0206

@@ -1,0 +1,21 @@
+C:\Users\mrytm\AppData\Local\Programs\Python\Python312\Lib\site-packages\torchvision\models\_utils.py:208: UserWarning: The parameter 'pretrained' is deprecated since 0.13 and may be removed in the future, please use 'weights' instead.
+  warnings.warn(
+C:\Users\mrytm\AppData\Local\Programs\Python\Python312\Lib\site-packages\torchvision\models\_utils.py:223: UserWarning: Arguments other than a weight enum or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior is equivalent to passing `weights=AlexNet_Weights.IMAGENET1K_V1`. You can also use `weights=AlexNet_Weights.DEFAULT` to get the most up-to-date weights.
+  warnings.warn(msg)
+== val
+family   method             lpips      psnr detail_rm low_detai texture_d gradient_ chroma_rm out_of_ra frequency frequency
+sharp    input             0.0000  120.0000    0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    0.0000    0.0000
+sharp    Lite compress     0.0170   35.5753   14.1417    2.5871    1.5597   24.3351    1.0735    0.2622    0.1142    0.3530
+sharp    Lite clamp        0.0168   35.6408   14.0082    2.5701    1.5214   24.1127    0.0047    0.2420    0.1129    0.3500
+blur     input             0.1802   29.8338   27.4392    5.8781   -6.5794   46.1403    3.7665    0.0193    0.2844    0.6743
+blur     Lite compress     0.1338   30.7493   25.8066    5.9123   -4.4663   43.3858    3.7727    0.0147    0.2306    0.6266
+blur     Lite clamp        0.1338   30.7508   25.8023    5.9113   -4.4695   43.3789    3.7665    0.0146    0.2307    0.6265
+upscale  input             0.1585   29.8714   29.1315    6.4724   -5.7830   48.4548    3.5379    0.0750    0.1842    0.7164
+upscale  Lite compress     0.1106   30.2223   28.2906    6.6769   -3.6303   47.1327    3.5833    0.1146    0.1702    0.6883
+upscale  Lite clamp        0.1106   30.2278   28.2794    6.6754   -3.6373   47.1146    3.5379    0.1094    0.1698    0.6881
+noise    input             0.2039   27.6988   32.2976   13.6460   -5.2975   54.6348   10.8383    1.4534    0.3053    0.8142
+noise    Lite compress     0.1681   28.2048   31.4114   14.2843   -3.4480   53.3962   10.8298    1.6305    0.2555    0.7880
+noise    Lite clamp        0.1681   28.2041   31.4084   14.2775   -3.4530   53.3918   10.8383    1.6291    0.2558    0.7879
+alias    input             0.2363   24.1801   40.3105    8.6836   -4.2968   69.4495    6.9087    0.8857    0.6896    0.9829
+alias    Lite compress     0.1924   23.6227   42.9465    9.2590   -2.1547   74.1066    7.0166    1.2596    0.7416    1.0522
+alias    Lite clamp        0.1921   23.6295   42.9318    9.2555   -2.1648   74.0710    6.9087    1.2295    0.7404    1.0522

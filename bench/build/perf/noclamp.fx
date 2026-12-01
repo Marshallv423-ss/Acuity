@@ -1,0 +1,461 @@
+/*
+    Acuity | Local detail restoration for ReShade
+    Install after anti-aliasing, upscaling and tone mapping, before optional grain.
+    License: MIT
+*/
+
+#ifndef ACUITY_FAST
+    #define ACUITY_FAST 0 // 1 uses the sparse estimator
+#endif
+#ifndef ACUITY_TEMPORAL
+    #define ACUITY_TEMPORAL 0 // 1 enables two-pass correction history
+#endif
+#ifndef BUFFER_COLOR_SPACE
+    #define BUFFER_COLOR_SPACE 1
+#endif
+
+#define _ACUITY_HISTORY (ACUITY_TEMPORAL && ((__RENDERER__ >= 0xb000 && __RENDERER__ < 0x10000) || __RENDERER__ >= 0x14300))
+#define _ACUITY_EPS 1e-4
+#define _ACUITY_LAST_PIXEL int2(BUFFER_WIDTH - 1, BUFFER_HEIGHT - 1)
+
+uniform int Preset <
+    ui_type = "combo";
+    ui_label = "Preset";
+    ui_items = "Custom\0Mild softness\0Heavy softness\0Upscaled (67-77%)\0Upscaled (50-58%)\0Noisy image\0";
+    ui_tooltip = "Custom uses the sliders below.";
+> = 0;
+
+uniform float Strength <
+    ui_type = "slider";
+    ui_min = 0.0; ui_max = 3.0; ui_step = 0.01;
+    ui_label = "Restoration strength";
+    ui_tooltip = "Scales the correction. Zero returns the source image.";
+> = 0.80;
+
+uniform float Stability <
+    ui_type = "slider";
+    ui_min = 0.0; ui_max = 1.0; ui_step = 0.01;
+    ui_label = "Fine-pattern protection";
+    ui_tooltip = "Reduces gain on pixel-scale curvature, including grain and some aliasing.";
+> = 0.73;
+
+uniform float GrainThreshold <
+    ui_type = "slider";
+    ui_min = 0.0; ui_max = 0.10; ui_step = 0.001;
+    ui_label = "Grain protection";
+    ui_tooltip = "Raise slightly for visible grain or stochastic rendering noise.";
+> = 0.0;
+
+uniform float Overshoot <
+    ui_type = "slider";
+    ui_category = "Advanced";
+    ui_category_closed = true;
+    ui_min = 0.0; ui_max = 0.2; ui_step = 0.005;
+    ui_label = "Extra contrast allowance";
+    ui_tooltip = "Adds to the local range limit, as a fraction of neighborhood contrast.";
+> = 0.0;
+
+uniform float OvershootFloor <
+    ui_type = "slider";
+    ui_category = "Advanced";
+    ui_min = 0.0; ui_max = 0.05; ui_step = 0.001;
+    ui_label = "Extra minimum allowance";
+    ui_tooltip = "Adds an absolute margin to both ends of the local range.";
+> = 0.0;
+
+uniform int DebugView <
+    ui_type = "combo";
+    ui_category = "Advanced";
+    ui_items = "Off\0Correction\0Restoration confidence\0";
+    ui_label = "Debug view";
+> = 0;
+
+#if _ACUITY_HISTORY
+uniform float TemporalStability <
+    ui_type = "slider";
+    ui_min = 0.0; ui_max = 1.0; ui_step = 0.01;
+    ui_label = "Temporal stabilization";
+    ui_tooltip = "Averages recent corrections when the source neighborhood matches.";
+> = 0.65;
+uniform uint AcuityFrame < source = "framecount"; >;
+uniform float AcuityFrameMS < source = "frametime"; >;
+#endif
+
+texture AcuityBackBufferTex : COLOR;
+sampler AcuityBackBuffer
+{
+    Texture = AcuityBackBufferTex;
+    MinFilter = POINT; MagFilter = POINT; MipFilter = POINT;
+    AddressU = CLAMP; AddressV = CLAMP;
+};
+
+void AcuityVS(uint id : SV_VertexID, out float4 pos : SV_Position, out float2 uv : TEXCOORD)
+{
+    uv = float2(id == 2 ? 2.0 : 0.0, id == 1 ? 2.0 : 0.0);
+    pos = float4(uv * float2(2.0, -2.0) + float2(-1.0, 1.0), 0.0, 1.0);
+}
+
+// Fits from benchmark spatial cycle 3. The branches use different confidence supports.
+#if ACUITY_FAST
+    #define _ACUITY_CROSS 2.820149
+    #define _ACUITY_DIAGONAL 0.791350
+    #define _ACUITY_OUTER -0.546891
+    #define _ACUITY_FREQ 0.186700
+    #define _ACUITY_BASE 0.349638
+    #define _ACUITY_RATIO 0.240263
+    #define _ACUITY_TRANSITION 0.396613
+    #define _ACUITY_MARGIN 0.021262
+    #define _ACUITY_PEAK 0.761288
+    #define _ACUITY_GRAIN 0.001248
+#else
+    #define _ACUITY_CROSS 3.070841
+    #define _ACUITY_DIAGONAL 0.654235
+    #define _ACUITY_OUTER -0.555077
+    #define _ACUITY_FREQ 0.159068
+    #define _ACUITY_BASE 0.297029
+    #define _ACUITY_RATIO 0.225806
+    #define _ACUITY_TRANSITION 0.304537
+    #define _ACUITY_MARGIN 0.006757
+    #define _ACUITY_PEAK 1.091284
+    #define _ACUITY_GRAIN 0.0
+#endif
+
+float4 AcuitySettings()
+{
+    float4 settings = float4(Strength, Stability, GrainThreshold, Overshoot);
+    [branch] if (Preset > 0)
+    {
+        settings = Preset == 1 ? float4(0.55, 0.62, 0.0, 0.0) :
+                   Preset == 2 ? float4(1.85, 0.82, 0.0, 0.0) :
+                   Preset == 3 ? float4(0.90, 0.73, 0.0, 0.025) :
+                   Preset == 4 ? float4(1.45, 0.73, 0.0, 0.012) :
+                                 float4(0.80, 0.62, 0.0, 0.0);
+    }
+    return clamp(settings, 0.0, float4(3.0, 1.0, 0.1, 0.2));
+}
+
+float3 AcuityFinite(float3 color)
+{
+#if BUFFER_COLOR_SPACE == 2
+    #if __RENDERER__ >= 0xa000
+        // Test the exponent bits because hardware fast math can fold float predicates.
+        bool3 valid = (asuint(color) & 0x7f800000u) != 0x7f800000u;
+        color = float3(valid.r ? color.r : 0.0, valid.g ? color.g : 0.0, valid.b ? color.b : 0.0);
+    #endif
+    return clamp(color, -65504.0, 65504.0);
+#else
+    return saturate(color);
+#endif
+}
+
+float AcuityLuma(float3 color)
+{
+#if BUFFER_COLOR_SPACE == 2
+    float rootY = sqrt(max(dot(AcuityFinite(color), float3(0.2126, 0.7152, 0.0722)), 0.0));
+    return rootY / (1.0 + rootY);
+#elif BUFFER_COLOR_SPACE == 3 || BUFFER_COLOR_SPACE == 4
+    return dot(saturate(color), float3(0.2627, 0.6780, 0.0593));
+#else
+    return dot(saturate(color), float3(0.2126, 0.7152, 0.0722));
+#endif
+}
+
+#define _ACUITY_SAMPLE(X, Y) AcuityLuma(tex2Dfetch(AcuityBackBuffer, pix + int2(X, Y)).rgb)
+
+// x is the overlap of successive positive or negative slopes. y is their total variation.
+float2 AcuityEvidence(float left, float c, float right)
+{
+    float a = c - left;
+    float b = right - c;
+    return float2(max(0.0, abs(a + b) - abs(a - b)), abs(a) + abs(b));
+}
+
+struct AcuityProbe
+{
+    float center;
+    float4 cross;
+    float contrast;
+    float confidence;
+    float upper;
+    float lower;
+    float delta;
+};
+
+AcuityProbe AcuityAnalyze(int2 pix, float3 color, float4 settings)
+{
+    AcuityProbe probe;
+    float c = AcuityLuma(color);
+    float n = _ACUITY_SAMPLE(0, -1), s = _ACUITY_SAMPLE(0, 1);
+    float w = _ACUITY_SAMPLE(-1, 0), e = _ACUITY_SAMPLE(1, 0);
+    float nw = _ACUITY_SAMPLE(-1, -1), ne = _ACUITY_SAMPLE(1, -1);
+    float sw = _ACUITY_SAMPLE(-1, 1), se = _ACUITY_SAMPLE(1, 1);
+    float nn = _ACUITY_SAMPLE(0, -2), ss = _ACUITY_SAMPLE(0, 2);
+    float ww = _ACUITY_SAMPLE(-2, 0), ee = _ACUITY_SAMPLE(2, 0);
+    probe.center = c;
+    probe.cross = float4(n, s, w, e);
+
+    float2 evidence = AcuityEvidence(nw, n, ne) + AcuityEvidence(w, c, e) + AcuityEvidence(sw, s, se);
+    evidence += AcuityEvidence(nw, w, sw) + AcuityEvidence(n, c, s) + AcuityEvidence(ne, e, se);
+    evidence += AcuityEvidence(ww, w, c) + AcuityEvidence(c, e, ee);
+    evidence += AcuityEvidence(nn, n, c) + AcuityEvidence(c, s, ss);
+#if !ACUITY_FAST
+    float wwn = _ACUITY_SAMPLE(-2, -1), een = _ACUITY_SAMPLE(2, -1);
+    float wws = _ACUITY_SAMPLE(-2, 1), ees = _ACUITY_SAMPLE(2, 1);
+    float nnw = _ACUITY_SAMPLE(-1, -2), ssw = _ACUITY_SAMPLE(-1, 2);
+    float nne = _ACUITY_SAMPLE(1, -2), sse = _ACUITY_SAMPLE(1, 2);
+    evidence += AcuityEvidence(wwn, nw, n) + AcuityEvidence(n, ne, een);
+    evidence += AcuityEvidence(wws, sw, s) + AcuityEvidence(s, se, ees);
+    evidence += AcuityEvidence(nnw, nw, w) + AcuityEvidence(w, sw, ssw);
+    evidence += AcuityEvidence(nne, ne, e) + AcuityEvidence(e, se, sse);
+    float ratio = evidence.x / (evidence.y + 9.0 * _ACUITY_EPS);
+#else
+    float ratio = evidence.x / (evidence.y + _ACUITY_EPS);
+#endif
+    probe.confidence = saturate((ratio - _ACUITY_RATIO) / _ACUITY_TRANSITION);
+
+    float low = min(min(c, min(min(n, s), min(w, e))), min(min(nw, ne), min(sw, se)));
+    float high = max(max(c, max(max(n, s), max(w, e))), max(max(nw, ne), max(sw, se)));
+    probe.contrast = high - low;
+    float near = 0.25 * (((c - w) + (c - e)) + ((c - n) + (c - s)));
+    float diag = 0.25 * (((c - nw) + (c - ne)) + ((c - sw) + (c - se)));
+    float far = 0.25 * (((c - ww) + (c - ee)) + ((c - nn) + (c - ss)));
+    float nyquist = saturate(abs(near) / ((_ACUITY_EPS + probe.contrast) * _ACUITY_FREQ));
+    float gain = settings.x * (1.0 - settings.y * nyquist) * lerp(_ACUITY_BASE, 1.0, probe.confidence);
+    float support = 1.0;
+#if ACUITY_FAST
+    float signal = 0.05 * evidence.x;
+    support = (signal * signal) / (signal * signal + _ACUITY_GRAIN * _ACUITY_GRAIN + 1e-8);
+#endif
+    [branch] if (settings.z > 0.0)
+    {
+        float edge = (abs(e - w) + abs(s - n)) * 0.25;
+        float threshold = settings.z;
+        support *= edge * edge / (edge * edge + threshold * threshold);
+    }
+
+    float detail = _ACUITY_CROSS * near + _ACUITY_DIAGONAL * diag + _ACUITY_OUTER * far;
+    float amount = gain * support * detail;
+    float extra = (_ACUITY_MARGIN + settings.w) * probe.contrast +
+                  _ACUITY_PEAK * probe.confidence * support * abs(far);
+    if (Preset == 0)
+        extra += clamp(OvershootFloor, 0.0, 0.05);
+    probe.upper = (high - c) + extra + _ACUITY_EPS;
+    probe.lower = (c - low) + extra + _ACUITY_EPS;
+    float normalized = amount / (amount >= 0.0 ? probe.upper : probe.lower);
+    normalized *= normalized;
+    probe.delta = amount * rsqrt(sqrt(1.0 + normalized * normalized));
+    return probe;
+}
+
+// Chroma is compressed along its original direction only as needed to fit the gamut.
+float3 AcuitySetLuma(float3 color, float y, float target)
+{
+    float high = max(color.r, max(color.g, color.b));
+    float low = min(color.r, min(color.g, color.b));
+    float white = (1.0 - target) / max(high - y, 1e-7);
+    float black = target / max(y - low, 1e-7);
+    if (black < min(white, 1.0))
+        return saturate(black * (color - low));
+    if (white < 1.0)
+        return saturate(1.0 - white * (high - color));
+    return saturate(color + (target - y));
+}
+
+#if BUFFER_COLOR_SPACE == 3
+float3 AcuityDecode(float3 x)
+{
+    float3 p = pow(saturate(x), 1.0 / 78.84375);
+    return pow(max(p - 0.8359375, 0.0) / max(18.8515625 - 18.6875 * p, 1e-6), 1.0 / 0.1593017578125);
+}
+float3 AcuityEncode(float3 light)
+{
+    float3 p = pow(saturate(light), 0.1593017578125);
+    return pow((0.8359375 + 18.8515625 * p) / (1.0 + 18.6875 * p), 78.84375);
+}
+#elif BUFFER_COLOR_SPACE == 4
+float3 AcuityDecode(float3 x)
+{
+    x = saturate(x);
+    return x <= 0.5 ? x * x / 3.0 : (exp((x - 0.55991073) / 0.17883277) + 0.28466892) / 12.0;
+}
+float3 AcuityEncode(float3 light)
+{
+    light = saturate(light);
+    return light <= 1.0 / 12.0 ? sqrt(3.0 * light) :
+        0.17883277 * log(max(12.0 * light - 0.28466892, 1e-6)) + 0.55991073;
+}
+#endif
+
+float4 AcuityApply(float4 color, float c, float delta, float confidence)
+{
+    if (DebugView > 0)
+    {
+        float value = DebugView == 1 ? saturate(0.5 + 4.0 * delta) : confidence;
+        return float4(value, value, value, color.a);
+    }
+    color.rgb = AcuityFinite(color.rgb);
+    if (abs(delta) < 1e-8)
+        return color;
+#if BUFFER_COLOR_SPACE == 2
+    float target = clamp(c + delta, 0.0, 0.996105);
+    float oldRoot = c / max(1.0 - c, 0.003895);
+    float newRoot = target / (1.0 - target);
+    float shift = (newRoot - oldRoot) * (newRoot + oldRoot);
+    float limit = 0.6 * (oldRoot * oldRoot) + 0.018;
+    shift = clamp(shift, -limit, limit);
+    color.rgb = clamp(color.rgb + shift, -65504.0, 65504.0);
+#elif BUFFER_COLOR_SPACE == 3 || BUFFER_COLOR_SPACE == 4
+    float3 light = AcuityDecode(color.rgb);
+    float y = dot(light, float3(0.2627, 0.6780, 0.0593));
+    float perceptual = AcuityEncode(float3(y, y, y)).x;
+    float code = saturate(perceptual + delta);
+    float target = AcuityDecode(float3(code, code, code)).x;
+    // A single gain preserves linear chromaticity and keeps zero channels at zero.
+    float peak = max(light.r, max(light.g, light.b));
+    float gain = min(clamp(target / max(y, 1e-7), 0.60, 1.60), 1.0 / max(peak, 1e-7));
+    color.rgb = saturate(AcuityEncode(light * gain));
+#else
+    color.rgb = AcuitySetLuma(color.rgb, c, saturate(c + delta));
+#endif
+    return color;
+}
+
+float4 AcuityPS(float4 position : SV_Position, float2 uv : TEXCOORD) : SV_Target
+{
+    int2 pix = int2(position.xy);
+    float4 color = tex2Dfetch(AcuityBackBuffer, pix);
+    AcuityProbe probe = AcuityAnalyze(pix, color.rgb, AcuitySettings());
+    return AcuityApply(color, probe.center, probe.delta, probe.confidence);
+}
+
+#if _ACUITY_HISTORY
+#define _ACUITY_GROUP 8
+#define _ACUITY_GROUPS_X ((BUFFER_WIDTH + _ACUITY_GROUP - 1) / _ACUITY_GROUP)
+#define _ACUITY_GROUPS_Y ((BUFFER_HEIGHT + _ACUITY_GROUP - 1) / _ACUITY_GROUP)
+
+texture AcuityHistory0 { Width = BUFFER_WIDTH; Height = BUFFER_HEIGHT; Format = R32U; };
+texture AcuityHistory1 { Width = BUFFER_WIDTH; Height = BUFFER_HEIGHT; Format = R32U; };
+texture AcuityTileTags { Width = _ACUITY_GROUPS_X; Height = _ACUITY_GROUPS_Y; Format = R32U; };
+storage2D<uint> AcuityHistoryWrite0 { Texture = AcuityHistory0; };
+storage2D<uint> AcuityHistoryWrite1 { Texture = AcuityHistory1; };
+storage2D<uint> AcuityTagWrite { Texture = AcuityTileTags; };
+sampler2D<uint> AcuityHistoryRead0 { Texture = AcuityHistory0; MinFilter = POINT; MagFilter = POINT; MipFilter = POINT; };
+sampler2D<uint> AcuityHistoryRead1 { Texture = AcuityHistory1; MinFilter = POINT; MagFilter = POINT; MipFilter = POINT; };
+
+groupshared uint AcuityPreviousTag;
+
+uint AcuitySettingsTag(float4 settings)
+{
+    uint tag = 283985047u;
+    tag = (tag ^ asuint(settings.x)) * 16777619u;
+    tag = (tag ^ asuint(settings.y)) * 16777619u;
+    tag = (tag ^ asuint(settings.z)) * 16777619u;
+    tag = (tag ^ asuint(settings.w)) * 16777619u;
+    tag = (tag ^ asuint(OvershootFloor)) * 16777619u;
+    tag = (tag ^ asuint(TemporalStability)) * 16777619u;
+    return (tag ^ uint(DebugView)) * 16777619u;
+}
+
+uint AcuityFrameTag(uint frame, uint key)
+{
+    return (frame * 2654435761u) ^ key;
+}
+
+uint AcuityLoadHistory(int2 pix, bool even)
+{
+    pix = clamp(pix, int2(0, 0), _ACUITY_LAST_PIXEL);
+    // Only read the prior texture. All workgroups write the other texture this frame.
+    [branch] if (even)
+        return tex2Dfetch(AcuityHistoryWrite1, pix);
+    return tex2Dfetch(AcuityHistoryWrite0, pix);
+}
+
+float AcuityLoadLuma(int2 pix, bool even)
+{
+    return f16tof32(AcuityLoadHistory(pix, even) & 65535u);
+}
+
+void AcuityCS(uint3 dispatchID : SV_DispatchThreadID, uint3 groupID : SV_GroupID, uint groupIndex : SV_GroupIndex)
+{
+    float4 settings = AcuitySettings();
+    uint key = AcuitySettingsTag(settings);
+    uint tag = AcuityFrameTag(AcuityFrame, key);
+    if (groupIndex == 0)
+    {
+        AcuityPreviousTag = tex2Dfetch(AcuityTagWrite, int2(groupID.xy));
+        tex2Dstore(AcuityTagWrite, int2(groupID.xy), tag);
+    }
+    barrier();
+
+    int2 pix = int2(dispatchID.xy);
+    if (pix.x > _ACUITY_LAST_PIXEL.x || pix.y > _ACUITY_LAST_PIXEL.y)
+        return;
+    AcuityProbe probe = AcuityAnalyze(pix, tex2Dfetch(AcuityBackBuffer, pix).rgb, settings);
+    bool even = (AcuityFrame & 1u) == 0u;
+    float delta = probe.delta;
+    uint expected = AcuityFrameTag(AcuityFrame - 1u, key);
+    [branch] if (TemporalStability > 0.0 && settings.x > 0.0 && DebugView < 2 &&
+                 AcuityPreviousTag != 0u && AcuityPreviousTag == expected)
+    {
+        uint word = AcuityLoadHistory(pix, even);
+        float change = abs(probe.center - f16tof32(word & 65535u));
+        float4 previous = float4(AcuityLoadLuma(pix + int2(0, -1), even), AcuityLoadLuma(pix + int2(0, 1), even),
+                                 AcuityLoadLuma(pix + int2(-1, 0), even), AcuityLoadLuma(pix + int2(1, 0), even));
+        float4 difference = abs(previous - probe.cross);
+        change = max(change, max(max(difference.x, difference.y), max(difference.z, difference.w)));
+        float tolerance = min(0.002 + 0.35 * probe.contrast, 0.07);
+        float match = saturate(1.0 - change / tolerance);
+        float halfLife = 70.77 * saturate(TemporalStability) * match;
+        float weight = exp2(-clamp(AcuityFrameMS, 1.0, 160.0) / max(halfLife, 1e-3));
+        float radius = min(0.0015 + 0.16 * probe.contrast, 0.032);
+        float history = f16tof32(word >> 16u);
+        if (abs(history) <= 1.0)
+            delta = clamp(delta + weight * clamp(history - delta, -radius, radius), -probe.lower, probe.upper);
+    }
+    float value = DebugView == 2 ? probe.confidence : delta;
+    uint state = (f32tof16(value) << 16u) | f32tof16(probe.center);
+    [branch] if (even)
+        tex2Dstore(AcuityHistoryWrite0, pix, state);
+    else
+        tex2Dstore(AcuityHistoryWrite1, pix, state);
+}
+
+float4 AcuityApplyPS(float4 position : SV_Position, float2 uv : TEXCOORD) : SV_Target
+{
+    int2 pix = int2(position.xy);
+    uint state;
+    [branch] if ((AcuityFrame & 1u) == 0u)
+        state = tex2Dfetch(AcuityHistoryRead0, pix);
+    else
+        state = tex2Dfetch(AcuityHistoryRead1, pix);
+    float value = f16tof32(state >> 16u);
+    float4 color = tex2Dfetch(AcuityBackBuffer, pix);
+    return AcuityApply(color, AcuityLuma(color.rgb), value, value);
+}
+#endif
+
+technique Acuity <
+    ui_label = "Acuity Sharpen";
+    ui_tooltip = "Local detail restoration. Place after anti-aliasing and upscaling.";
+>
+{
+#if _ACUITY_HISTORY
+    pass Restore
+    {
+        ComputeShader = AcuityCS<_ACUITY_GROUP, _ACUITY_GROUP>;
+        DispatchSizeX = _ACUITY_GROUPS_X;
+        DispatchSizeY = _ACUITY_GROUPS_Y;
+    }
+    pass Apply
+    {
+        VertexShader = AcuityVS;
+        PixelShader = AcuityApplyPS;
+    }
+#else
+    pass Restore
+    {
+        VertexShader = AcuityVS;
+        PixelShader = AcuityPS;
+    }
+#endif
+}

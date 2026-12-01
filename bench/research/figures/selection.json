@@ -1,0 +1,107 @@
+[
+  {
+    "case": "blur/moderate",
+    "source": "77062",
+    "crop_xy": [
+      96,
+      16
+    ],
+    "panel_settings": {
+      "Acuity HQ": "Acuity HQ 0.8/0.73/0.0/0.0",
+      "Fast": "Acuity Fast 0.8/0.73/0.0/0.0",
+      "Original": "Original Acuity 0.5",
+      "AMD CAS": "AMD CAS 0.0",
+      "RS CAS": "ReShade CAS 0.0/0.5",
+      "RCAS": "RCAS 1.0/True",
+      "NIS": "NIS 0.375",
+      "Luma": "LumaSharpen 0.65/0.035/3/1.0",
+      "Adaptive": "AdaptiveSharpen 0.25"
+    },
+    "comparison": "NIS 0.375",
+    "Acuity_minus_comparison_lpips": 0.007815398275852203
+  },
+  {
+    "case": "upscale/bilinear50",
+    "source": "317043",
+    "crop_xy": [
+      116,
+      176
+    ],
+    "panel_settings": {
+      "Acuity HQ": "Acuity HQ 0.8/0.73/0.0/0.0",
+      "Fast": "Acuity Fast 0.8/0.73/0.0/0.0",
+      "Original": "Original Acuity 0.5",
+      "AMD CAS": "AMD CAS 0.0",
+      "RS CAS": "ReShade CAS 0.0/0.5",
+      "RCAS": "RCAS 1.0/True",
+      "NIS": "NIS 0.375",
+      "Luma": "LumaSharpen 0.65/0.035/3/1.0",
+      "Adaptive": "AdaptiveSharpen 0.25"
+    },
+    "comparison": "NIS 0.375",
+    "Acuity_minus_comparison_lpips": 0.015194281935691833
+  },
+  {
+    "case": "alias/subpixel",
+    "source": "79073",
+    "crop_xy": [
+      32,
+      172
+    ],
+    "panel_settings": {
+      "Acuity HQ": "Acuity HQ 0.8/0.73/0.0/0.0",
+      "Fast": "Acuity Fast 0.8/0.73/0.0/0.0",
+      "Original": "Original Acuity 0.75",
+      "AMD CAS": "AMD CAS 0.0",
+      "RS CAS": "ReShade CAS 0.0/0.5",
+      "RCAS": "RCAS 1.0/True",
+      "NIS": "NIS 0.125",
+      "Luma": "LumaSharpen 0.65/0.035/3/1.0",
+      "Adaptive": "AdaptiveSharpen 0.25"
+    },
+    "comparison": "Original Acuity 0.75",
+    "Acuity_minus_comparison_lpips": 0.05062566697597504
+  },
+  {
+    "case": "noise/luminance",
+    "source": "108004",
+    "crop_xy": [
+      20,
+      136
+    ],
+    "panel_settings": {
+      "Acuity HQ": "Acuity HQ 0.8/0.73/0.0/0.0",
+      "Fast": "Acuity Fast 0.8/0.73/0.0/0.0",
+      "Original": "Original Acuity 0.5",
+      "AMD CAS": "AMD CAS 0.0",
+      "RS CAS": "ReShade CAS 0.0/0.5",
+      "RCAS": "RCAS 1.0/True",
+      "NIS": "NIS 0.25",
+      "Luma": "LumaSharpen 0.65/0.035/3/1.0",
+      "Adaptive": "AdaptiveSharpen 0.25"
+    },
+    "comparison": "NIS 0.25",
+    "Acuity_minus_comparison_lpips": 0.03666800260543823
+  },
+  {
+    "case": "sharp/native",
+    "source": "384089",
+    "crop_xy": [
+      92,
+      172
+    ],
+    "panel_settings": {
+      "Acuity HQ": "Acuity HQ 0.8/0.73/0.0/0.0",
+      "Fast": "Acuity Fast 0.8/0.73/0.0/0.0",
+      "Original": "Original Acuity 0.5",
+      "AMD CAS": "AMD CAS 0.0",
+      "RS CAS": "ReShade CAS 0.0/1.0",
+      "RCAS": "RCAS 1.0/True",
+      "NIS": "NIS 0.125",
+      "Luma": "LumaSharpen 0.65/0.035/3/1.0",
+      "Adaptive": "AdaptiveSharpen 0.25"
+    },
+    "comparison": "ReShade CAS 0.0/1.0",
+    "Acuity_minus_comparison_lpips": -0.0045267436653375626
+  }
+]

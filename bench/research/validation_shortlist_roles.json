@@ -1,0 +1,471 @@
+{
+  "candidate": {
+    "Acuity HQ": {
+      "method": "Acuity HQ",
+      "values": [
+        0.8,
+        0.73,
+        0.0,
+        0.0
+      ],
+      "default": false
+    },
+    "Acuity Fast": {
+      "method": "Acuity Fast",
+      "values": [
+        0.8,
+        0.73,
+        0.0,
+        0.0
+      ],
+      "default": false
+    }
+  },
+  "presets": {
+    "mild": {
+      "method": "Acuity HQ",
+      "values": [
+        0.55,
+        0.62,
+        0.0,
+        0.0
+      ],
+      "default": false
+    },
+    "heavy": {
+      "method": "Acuity HQ",
+      "values": [
+        1.85,
+        0.82,
+        0.0,
+        0.0
+      ],
+      "default": false
+    },
+    "up67": {
+      "method": "Acuity HQ",
+      "values": [
+        0.9,
+        0.73,
+        0.0,
+        0.025
+      ],
+      "default": false
+    },
+    "up50": {
+      "method": "Acuity HQ",
+      "values": [
+        1.45,
+        0.73,
+        0.0,
+        0.012
+      ],
+      "default": false
+    },
+    "noise": {
+      "method": "Acuity HQ",
+      "values": [
+        0.8,
+        0.62,
+        0.0,
+        0.0
+      ],
+      "default": false
+    }
+  },
+  "native": {
+    "Original Acuity": {
+      "default": {
+        "method": "Original Acuity",
+        "values": [
+          1.0
+        ],
+        "default": true
+      },
+      "global": {
+        "method": "Original Acuity",
+        "values": [
+          0.5
+        ],
+        "default": false
+      },
+      "matched": {
+        "method": "Original Acuity",
+        "values": [
+          0.5
+        ],
+        "default": false
+      },
+      "blur": {
+        "method": "Original Acuity",
+        "values": [
+          0.75
+        ],
+        "default": false
+      },
+      "upscale": {
+        "method": "Original Acuity",
+        "values": [
+          1.0
+        ],
+        "default": true
+      },
+      "noise": {
+        "method": "Original Acuity",
+        "values": [
+          0.75
+        ],
+        "default": false
+      },
+      "alias": {
+        "method": "Original Acuity",
+        "values": [
+          0.75
+        ],
+        "default": false
+      }
+    },
+    "AMD CAS": {
+      "default": {
+        "method": "AMD CAS",
+        "values": [
+          0.0
+        ],
+        "default": true
+      },
+      "global": {
+        "method": "AMD CAS",
+        "values": [
+          0.0
+        ],
+        "default": true
+      },
+      "matched": {
+        "method": "AMD CAS",
+        "values": [
+          0.25
+        ],
+        "default": false
+      },
+      "blur": {
+        "method": "AMD CAS",
+        "values": [
+          0.5
+        ],
+        "default": false
+      },
+      "upscale": {
+        "method": "AMD CAS",
+        "values": [
+          0.5
+        ],
+        "default": false
+      },
+      "noise": {
+        "method": "AMD CAS",
+        "values": [
+          0.0
+        ],
+        "default": true
+      },
+      "alias": {
+        "method": "AMD CAS",
+        "values": [
+          0.0
+        ],
+        "default": true
+      }
+    },
+    "ReShade CAS": {
+      "default": {
+        "method": "ReShade CAS",
+        "values": [
+          0.0,
+          1.0
+        ],
+        "default": true
+      },
+      "global": {
+        "method": "ReShade CAS",
+        "values": [
+          0.0,
+          0.5
+        ],
+        "default": false
+      },
+      "matched": {
+        "method": "ReShade CAS",
+        "values": [
+          1.0,
+          0.5
+        ],
+        "default": false
+      },
+      "blur": {
+        "method": "ReShade CAS",
+        "values": [
+          0.5,
+          1.0
+        ],
+        "default": false
+      },
+      "upscale": {
+        "method": "ReShade CAS",
+        "values": [
+          0.5,
+          1.0
+        ],
+        "default": false
+      },
+      "noise": {
+        "method": "ReShade CAS",
+        "values": [
+          0.0,
+          0.25
+        ],
+        "default": false
+      },
+      "alias": {
+        "method": "ReShade CAS",
+        "values": [
+          0.0,
+          0.75
+        ],
+        "default": false
+      }
+    },
+    "RCAS": {
+      "default": {
+        "method": "RCAS",
+        "values": [
+          0.2,
+          false
+        ],
+        "default": true
+      },
+      "global": {
+        "method": "RCAS",
+        "values": [
+          1.0,
+          true
+        ],
+        "default": false
+      },
+      "matched": {
+        "method": "RCAS",
+        "values": [
+          0.2,
+          true
+        ],
+        "default": false
+      },
+      "blur": {
+        "method": "RCAS",
+        "values": [
+          0.1,
+          true
+        ],
+        "default": false
+      },
+      "upscale": {
+        "method": "RCAS",
+        "values": [
+          0.4,
+          false
+        ],
+        "default": false
+      },
+      "noise": {
+        "method": "RCAS",
+        "values": [
+          1.5,
+          true
+        ],
+        "default": false
+      },
+      "alias": {
+        "method": "RCAS",
+        "values": [
+          0.7,
+          true
+        ],
+        "default": false
+      }
+    },
+    "NIS": {
+      "default": {
+        "method": "NIS",
+        "values": [
+          0.5
+        ],
+        "default": true
+      },
+      "global": {
+        "method": "NIS",
+        "values": [
+          0.125
+        ],
+        "default": false
+      },
+      "matched": {
+        "method": "NIS",
+        "values": [
+          0.25
+        ],
+        "default": false
+      },
+      "blur": {
+        "method": "NIS",
+        "values": [
+          0.25
+        ],
+        "default": false
+      },
+      "upscale": {
+        "method": "NIS",
+        "values": [
+          0.375
+        ],
+        "default": false
+      },
+      "noise": {
+        "method": "NIS",
+        "values": [
+          0.25
+        ],
+        "default": false
+      },
+      "alias": {
+        "method": "NIS",
+        "values": [
+          0.25
+        ],
+        "default": false
+      }
+    },
+    "LumaSharpen": {
+      "default": {
+        "method": "LumaSharpen",
+        "values": [
+          0.65,
+          0.035,
+          1,
+          1.0
+        ],
+        "default": true
+      },
+      "global": {
+        "method": "LumaSharpen",
+        "values": [
+          0.65,
+          0.035,
+          3,
+          1.0
+        ],
+        "default": false
+      },
+      "matched": {
+        "method": "LumaSharpen",
+        "values": [
+          2.0,
+          0.02,
+          2,
+          1.0
+        ],
+        "default": false
+      },
+      "blur": {
+        "method": "LumaSharpen",
+        "values": [
+          1.25,
+          0.07,
+          1,
+          1.0
+        ],
+        "default": false
+      },
+      "upscale": {
+        "method": "LumaSharpen",
+        "values": [
+          1.25,
+          0.07,
+          1,
+          1.0
+        ],
+        "default": false
+      },
+      "noise": {
+        "method": "LumaSharpen",
+        "values": [
+          1.25,
+          0.07,
+          2,
+          1.0
+        ],
+        "default": false
+      },
+      "alias": {
+        "method": "LumaSharpen",
+        "values": [
+          0.65,
+          0.02,
+          0,
+          1.0
+        ],
+        "default": false
+      }
+    },
+    "AdaptiveSharpen": {
+      "default": {
+        "method": "AdaptiveSharpen",
+        "values": [
+          1.0
+        ],
+        "default": true
+      },
+      "global": {
+        "method": "AdaptiveSharpen",
+        "values": [
+          0.25
+        ],
+        "default": false
+      },
+      "matched": {
+        "method": "AdaptiveSharpen",
+        "values": [
+          0.45
+        ],
+        "default": false
+      },
+      "blur": {
+        "method": "AdaptiveSharpen",
+        "values": [
+          0.45
+        ],
+        "default": false
+      },
+      "upscale": {
+        "method": "AdaptiveSharpen",
+        "values": [
+          0.45
+        ],
+        "default": false
+      },
+      "noise": {
+        "method": "AdaptiveSharpen",
+        "values": [
+          0.45
+        ],
+        "default": false
+      },
+      "alias": {
+        "method": "AdaptiveSharpen",
+        "values": [
+          0.25
+        ],
+        "default": false
+      }
+    }
+  },
+  "target_texture_gain_db": 2.4340025589224843
+}

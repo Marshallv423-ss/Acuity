@@ -1,0 +1,52 @@
+3840x2160 0.0623 ms  RCAS 0.2/False
+3840x2160 0.0640 ms  Acuity Lite fixed
+3840x2160 0.0751 ms  RCAS 1.0/True
+3840x2160 0.0772 ms  LumaSharpen 0.65/0.035/1/1.0
+3840x2160 0.0776 ms  LumaSharpen 0.65/0.035/3/1.0
+3840x2160 0.0868 ms  AMD CAS 0.0
+3840x2160 0.1015 ms  Original Acuity 1.0
+3840x2160 0.1020 ms  Acuity Lite
+3840x2160 0.1069 ms  Acuity Lite regional
+3840x2160 0.1119 ms  ReShade CAS 0.0/0.5
+3840x2160 0.1120 ms  ReShade CAS 0.0/1.0
+3840x2160 0.1188 ms  NIS 0.125
+3840x2160 0.1194 ms  NIS 0.5
+3840x2160 0.1727 ms  Codex Fast (frozen)
+3840x2160 0.1799 ms  Acuity Fast fixed
+3840x2160 0.2185 ms  Acuity HQ fixed
+3840x2160 0.2328 ms  Codex HQ (frozen)
+3840x2160 0.2343 ms  Acuity Fast
+3840x2160 0.2683 ms  Acuity HQ regional
+3840x2160 0.2696 ms  Acuity HQ
+3840x2160 0.3621 ms  Acuity HQ temporal fixed
+3840x2160 0.3853 ms  Acuity Fast temporal
+3840x2160 0.4081 ms  Acuity HQ temporal
+3840x2160 0.5009 ms  Codex HQ temporal (frozen)
+3840x2160 0.5742 ms  AdaptiveSharpen 0.25
+3840x2160 0.5790 ms  AdaptiveSharpen 1.0
+1920x1080 0.0154 ms  Acuity Lite fixed
+1920x1080 0.0154 ms  RCAS 0.2/False
+1920x1080 0.0184 ms  RCAS 1.0/True
+1920x1080 0.0189 ms  LumaSharpen 0.65/0.035/1/1.0
+1920x1080 0.0190 ms  LumaSharpen 0.65/0.035/3/1.0
+1920x1080 0.0201 ms  AMD CAS 0.0
+1920x1080 0.0251 ms  Original Acuity 1.0
+1920x1080 0.0276 ms  ReShade CAS 0.0/1.0
+1920x1080 0.0291 ms  NIS 0.5
+1920x1080 0.0303 ms  NIS 0.125
+1920x1080 0.0308 ms  ReShade CAS 0.0/0.5
+1920x1080 0.0308 ms  Acuity Lite regional
+1920x1080 0.0355 ms  Acuity Lite
+1920x1080 0.0423 ms  Codex Fast (frozen)
+1920x1080 0.0436 ms  Acuity Fast fixed
+1920x1080 0.0560 ms  Codex HQ (frozen)
+1920x1080 0.0577 ms  Acuity HQ fixed
+1920x1080 0.0646 ms  Acuity Fast
+1920x1080 0.0696 ms  Acuity HQ regional
+1920x1080 0.0744 ms  Acuity HQ temporal fixed
+1920x1080 0.0749 ms  Acuity HQ
+1920x1080 0.0889 ms  Acuity Fast temporal
+1920x1080 0.0933 ms  Acuity HQ temporal
+1920x1080 0.0984 ms  Codex HQ temporal (frozen)
+1920x1080 0.1355 ms  AdaptiveSharpen 0.25
+1920x1080 0.1359 ms  AdaptiveSharpen 1.0

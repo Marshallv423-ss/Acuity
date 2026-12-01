@@ -1,0 +1,283 @@
+{
+ "Original Acuity 1.0": {
+  "dominated_by": [],
+  "closest": "Acuity Fast 1.5/0.73/0.0/0.0",
+  "loses": {
+   "alias": 0.0078
+  }
+ },
+ "Original Acuity 0.5": {
+  "dominated_by": [],
+  "closest": "Acuity Fast 1.0/0.73/0.0/0.0",
+  "loses": {
+   "sharp": 0.0034
+  }
+ },
+ "Original Acuity 0.75": {
+  "dominated_by": [],
+  "closest": "Acuity Fast 1.5/0.73/0.0/0.0",
+  "loses": {
+   "sharp": 0.0049,
+   "alias": 0.0023
+  }
+ },
+ "AMD CAS 0.0": {
+  "dominated_by": [
+   "Acuity Fast 1.0/0.73/0.0/0.0",
+   "Acuity Lite 0.8/0.73/0.0/0.0",
+   "Acuity HQ 0.8/0.73/0.0/0.0",
+   "Acuity Fast 0.8/0.73/0.0/0.0"
+  ],
+  "closest": "Acuity Fast 1.0/0.73/0.0/0.0",
+  "loses": {}
+ },
+ "AMD CAS 0.25": {
+  "dominated_by": [
+   "Acuity Fast 1.0/0.73/0.0/0.0",
+   "Acuity Fast 1.5/0.73/0.0/0.0",
+   "Acuity HQ 0.8/0.73/0.0/0.0",
+   "Acuity Fast 0.8/0.73/0.0/0.0"
+  ],
+  "closest": "Acuity Fast 1.0/0.73/0.0/0.0",
+  "loses": {}
+ },
+ "AMD CAS 0.5": {
+  "dominated_by": [
+   "Acuity Fast 1.0/0.73/0.0/0.0",
+   "Acuity Fast 1.5/0.73/0.0/0.0",
+   "Acuity HQ 0.8/0.73/0.0/0.0"
+  ],
+  "closest": "Acuity Fast 1.0/0.73/0.0/0.0",
+  "loses": {}
+ },
+ "ReShade CAS 0.0/1.0": {
+  "dominated_by": [
+   "Acuity Fast 1.0/0.73/0.0/0.0",
+   "Acuity Lite 0.8/0.73/0.0/0.0",
+   "Acuity HQ 0.8/0.73/0.0/0.0",
+   "Acuity Fast 0.8/0.73/0.0/0.0"
+  ],
+  "closest": "Acuity Fast 1.0/0.73/0.0/0.0",
+  "loses": {}
+ },
+ "ReShade CAS 0.0/0.5": {
+  "dominated_by": [
+   "Acuity Lite 0.4/0.73/0.0/0.0"
+  ],
+  "closest": "Acuity Lite 0.4/0.73/0.0/0.0",
+  "loses": {}
+ },
+ "ReShade CAS 1.0/0.5": {
+  "dominated_by": [
+   "Acuity Fast 1.0/0.73/0.0/0.0",
+   "Acuity Lite 0.8/0.73/0.0/0.0",
+   "Acuity HQ 0.8/0.73/0.0/0.0",
+   "Acuity Fast 0.8/0.73/0.0/0.0"
+  ],
+  "closest": "Acuity Fast 1.0/0.73/0.0/0.0",
+  "loses": {}
+ },
+ "ReShade CAS 0.5/1.0": {
+  "dominated_by": [
+   "Acuity Fast 1.0/0.73/0.0/0.0",
+   "Acuity Fast 1.5/0.73/0.0/0.0",
+   "Acuity HQ 0.8/0.73/0.0/0.0",
+   "Acuity Fast 0.8/0.73/0.0/0.0"
+  ],
+  "closest": "Acuity Fast 1.0/0.73/0.0/0.0",
+  "loses": {}
+ },
+ "ReShade CAS 0.0/0.25": {
+  "dominated_by": [
+   "Acuity Fast 0.2/0.73/0.0/0.0"
+  ],
+  "closest": "Acuity Fast 0.2/0.73/0.0/0.0",
+  "loses": {}
+ },
+ "ReShade CAS 0.0/0.75": {
+  "dominated_by": [
+   "Acuity Lite 0.8/0.73/0.0/0.0",
+   "Acuity Fast 0.5/0.73/0.0/0.0"
+  ],
+  "closest": "Acuity Lite 0.8/0.73/0.0/0.0",
+  "loses": {}
+ },
+ "RCAS 0.2/False": {
+  "dominated_by": [
+   "Acuity Fast 1.0/0.73/0.0/0.0",
+   "Acuity Fast 1.5/0.73/0.0/0.0",
+   "Acuity HQ 0.8/0.73/0.0/0.0"
+  ],
+  "closest": "Acuity Fast 1.0/0.73/0.0/0.0",
+  "loses": {}
+ },
+ "RCAS 1.0/True": {
+  "dominated_by": [
+   "Acuity Fast 0.5/0.73/0.0/0.0"
+  ],
+  "closest": "Acuity Fast 0.5/0.73/0.0/0.0",
+  "loses": {}
+ },
+ "RCAS 0.2/True": {
+  "dominated_by": [
+   "Acuity Fast 1.0/0.73/0.0/0.0",
+   "Acuity HQ 0.8/0.73/0.0/0.0",
+   "Acuity Fast 0.8/0.73/0.0/0.0"
+  ],
+  "closest": "Acuity Fast 1.0/0.73/0.0/0.0",
+  "loses": {}
+ },
+ "RCAS 0.1/True": {
+  "dominated_by": [
+   "Acuity Fast 1.0/0.73/0.0/0.0",
+   "Acuity Fast 1.5/0.73/0.0/0.0",
+   "Acuity HQ 0.8/0.73/0.0/0.0"
+  ],
+  "closest": "Acuity Fast 1.0/0.73/0.0/0.0",
+  "loses": {}
+ },
+ "RCAS 0.4/False": {
+  "dominated_by": [
+   "Acuity Fast 1.0/0.73/0.0/0.0",
+   "Acuity Fast 1.5/0.73/0.0/0.0",
+   "Acuity HQ 0.8/0.73/0.0/0.0",
+   "Acuity Fast 0.8/0.73/0.0/0.0"
+  ],
+  "closest": "Acuity Fast 1.0/0.73/0.0/0.0",
+  "loses": {}
+ },
+ "RCAS 1.5/True": {
+  "dominated_by": [],
+  "closest": "Acuity Lite 0.4/0.73/0.0/0.0",
+  "loses": {
+   "sharp": 0.0004
+  }
+ },
+ "RCAS 0.7/True": {
+  "dominated_by": [
+   "Acuity Fast 0.5/0.73/0.0/0.0"
+  ],
+  "closest": "Acuity Fast 0.5/0.73/0.0/0.0",
+  "loses": {}
+ },
+ "NIS 0.5": {
+  "dominated_by": [
+   "Acuity Fast 1.5/0.73/0.0/0.0"
+  ],
+  "closest": "Acuity Fast 1.5/0.73/0.0/0.0",
+  "loses": {}
+ },
+ "NIS 0.125": {
+  "dominated_by": [
+   "Acuity Lite 0.8/0.73/0.0/0.0",
+   "Acuity Fast 0.5/0.73/0.0/0.0",
+   "Acuity HQ 0.8/0.73/0.0/0.0",
+   "Acuity Fast 0.8/0.73/0.0/0.0"
+  ],
+  "closest": "Acuity Lite 0.8/0.73/0.0/0.0",
+  "loses": {}
+ },
+ "NIS 0.25": {
+  "dominated_by": [
+   "Acuity Fast 1.0/0.73/0.0/0.0",
+   "Acuity Fast 1.5/0.73/0.0/0.0",
+   "Acuity Fast 0.8/0.73/0.0/0.0"
+  ],
+  "closest": "Acuity Fast 1.0/0.73/0.0/0.0",
+  "loses": {}
+ },
+ "NIS 0.375": {
+  "dominated_by": [
+   "Acuity Fast 1.0/0.73/0.0/0.0",
+   "Acuity Fast 1.5/0.73/0.0/0.0"
+  ],
+  "closest": "Acuity Fast 1.0/0.73/0.0/0.0",
+  "loses": {}
+ },
+ "LumaSharpen 0.65/0.035/1/1.0": {
+  "dominated_by": [
+   "Acuity Fast 1.0/0.73/0.0/0.0",
+   "Acuity Lite 0.8/0.73/0.0/0.0",
+   "Acuity HQ 0.8/0.73/0.0/0.0",
+   "Acuity Fast 0.8/0.73/0.0/0.0"
+  ],
+  "closest": "Acuity Fast 1.0/0.73/0.0/0.0",
+  "loses": {}
+ },
+ "LumaSharpen 0.65/0.035/3/1.0": {
+  "dominated_by": [
+   "Acuity Fast 1.0/0.73/0.0/0.0",
+   "Acuity Lite 0.8/0.73/0.0/0.0",
+   "Acuity HQ 0.8/0.73/0.0/0.0",
+   "Acuity Fast 0.8/0.73/0.0/0.0"
+  ],
+  "closest": "Acuity Fast 1.0/0.73/0.0/0.0",
+  "loses": {}
+ },
+ "LumaSharpen 2.0/0.02/2/1.0": {
+  "dominated_by": [
+   "Acuity Fast 1.0/0.73/0.0/0.0",
+   "Acuity Lite 0.8/0.73/0.0/0.0",
+   "Acuity HQ 0.8/0.73/0.0/0.0",
+   "Acuity Fast 0.8/0.73/0.0/0.0"
+  ],
+  "closest": "Acuity Fast 1.0/0.73/0.0/0.0",
+  "loses": {}
+ },
+ "LumaSharpen 1.25/0.07/1/1.0": {
+  "dominated_by": [
+   "Acuity Fast 1.0/0.73/0.0/0.0",
+   "Acuity Fast 1.5/0.73/0.0/0.0"
+  ],
+  "closest": "Acuity Fast 1.0/0.73/0.0/0.0",
+  "loses": {}
+ },
+ "LumaSharpen 1.25/0.07/2/1.0": {
+  "dominated_by": [
+   "Acuity Fast 1.0/0.73/0.0/0.0",
+   "Acuity Fast 1.5/0.73/0.0/0.0",
+   "Acuity HQ 0.8/0.73/0.0/0.0",
+   "Acuity Fast 0.8/0.73/0.0/0.0"
+  ],
+  "closest": "Acuity Fast 1.0/0.73/0.0/0.0",
+  "loses": {}
+ },
+ "LumaSharpen 0.65/0.02/0/1.0": {
+  "dominated_by": [
+   "Acuity Lite 0.8/0.73/0.0/0.0",
+   "Acuity HQ 0.8/0.73/0.0/0.0",
+   "Acuity Fast 0.8/0.73/0.0/0.0"
+  ],
+  "closest": "Acuity Lite 0.8/0.73/0.0/0.0",
+  "loses": {}
+ },
+ "AdaptiveSharpen 1.0": {
+  "dominated_by": [
+   "Acuity Fast 1.0/0.73/0.0/0.0",
+   "Acuity Fast 1.5/0.73/0.0/0.0",
+   "Acuity HQ 0.8/0.73/0.0/0.0"
+  ],
+  "closest": "Acuity Fast 1.0/0.73/0.0/0.0",
+  "loses": {}
+ },
+ "AdaptiveSharpen 0.25": {
+  "dominated_by": [
+   "Acuity Lite 0.8/0.73/0.0/0.0",
+   "Acuity Fast 0.5/0.73/0.0/0.0",
+   "Acuity HQ 0.8/0.73/0.0/0.0",
+   "Acuity Fast 0.8/0.73/0.0/0.0"
+  ],
+  "closest": "Acuity Lite 0.8/0.73/0.0/0.0",
+  "loses": {}
+ },
+ "AdaptiveSharpen 0.45": {
+  "dominated_by": [
+   "Acuity Fast 1.0/0.73/0.0/0.0",
+   "Acuity Lite 0.8/0.73/0.0/0.0",
+   "Acuity HQ 0.8/0.73/0.0/0.0",
+   "Acuity Fast 0.8/0.73/0.0/0.0"
+  ],
+  "closest": "Acuity Fast 1.0/0.73/0.0/0.0",
+  "loses": {}
+ }
+}

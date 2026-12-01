@@ -1,0 +1,113 @@
+[
+ {
+  "method": "Input",
+  "values": []
+ },
+ {
+  "method": "Acuity HQ",
+  "values": [
+   0.8,
+   0.73,
+   0.0,
+   0.0
+  ],
+  "default": true
+ },
+ {
+  "method": "Acuity Fast",
+  "values": [
+   0.8,
+   0.73,
+   0.0,
+   0.0
+  ],
+  "default": true
+ },
+ {
+  "method": "Acuity Lite",
+  "values": [
+   0.8,
+   0.73,
+   0.0,
+   0.0
+  ],
+  "default": true
+ },
+ {
+  "method": "Acuity HQ fixed",
+  "values": [
+   0.8,
+   0.73,
+   0.0,
+   0.0
+  ],
+  "default": true
+ },
+ {
+  "method": "Acuity Fast fixed",
+  "values": [
+   0.8,
+   0.73,
+   0.0,
+   0.0
+  ],
+  "default": true
+ },
+ {
+  "method": "Acuity Lite fixed",
+  "values": [
+   0.8,
+   0.73,
+   0.0,
+   0.0
+  ],
+  "default": true
+ },
+ {
+  "method": "RCAS",
+  "values": [
+   0.2,
+   false
+  ],
+  "default": true
+ },
+ {
+  "method": "RCAS",
+  "values": [
+   1.0,
+   true
+  ]
+ },
+ {
+  "method": "AMD CAS",
+  "values": [
+   0.0
+  ],
+  "default": true
+ },
+ {
+  "method": "ReShade CAS",
+  "values": [
+   0.0,
+   1.0
+  ],
+  "default": true
+ },
+ {
+  "method": "NIS",
+  "values": [
+   0.5
+  ],
+  "default": true
+ },
+ {
+  "method": "LumaSharpen",
+  "values": [
+   0.65,
+   0.035,
+   1,
+   1.0
+  ],
+  "default": true
+ }
+]

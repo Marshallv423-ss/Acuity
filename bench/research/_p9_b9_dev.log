@@ -1,0 +1,132 @@
+C:\Users\mrytm\AppData\Local\Programs\Python\Python312\Lib\site-packages\torchvision\models\_utils.py:208: UserWarning: The parameter 'pretrained' is deprecated since 0.13 and may be removed in the future, please use 'weights' instead.
+  warnings.warn(
+C:\Users\mrytm\AppData\Local\Programs\Python\Python312\Lib\site-packages\torchvision\models\_utils.py:223: UserWarning: Arguments other than a weight enum or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior is equivalent to passing `weights=AlexNet_Weights.IMAGENET1K_V1`. You can also use `weights=AlexNet_Weights.DEFAULT` to get the most up-to-date weights.
+  warnings.warn(msg)
+xess_input_scale done
+xess_input_scale done
+xess_input_scale done
+xess_input_scale done
+xess_input_scale done
+xess_input_scale done
+xess_input_scale done
+xess_input_scale done
+xess_input_scale done
+xess_input_scale done
+xess_input_scale done
+xess_input_scale done
+nppd_spp done
+nppd_spp done
+nppd_spp done
+nppd_spp done
+alsarr_shading_budget done
+alsarr_shading_budget done
+alsarr_shading_budget done
+alsarr_shading_budget done
+== xess_input_scale
+Input                  gmid 1.000 ghf 1.000 det 14.34 lp 0.0693 psnr 34.16 chg 0.0 oor 1.07
+P8 HQ stab0 s0.25      gmid 1.096 ghf 1.452 det 16.27 lp 0.0643 psnr 33.37 chg 7.3 oor 1.68
+P8 HQ s0.8             gmid 1.096 ghf 1.572 det 16.80 lp 0.0668 psnr 33.15 chg 8.7 oor 1.64
+B9 q0.2 a0.5 b0.0      gmid 1.102 ghf 1.167 det 15.08 lp 0.0646 psnr 33.70 chg 6.0 oor 1.38
+B9 q0.2 a0.5 b0.25     gmid 1.122 ghf 1.310 det 15.83 lp 0.0639 psnr 33.35 chg 7.9 oor 1.50
+B9 q0.3 a0.5 b0.0      gmid 1.136 ghf 1.222 det 15.44 lp 0.0642 psnr 33.44 chg 7.9 oor 1.50
+B9 q0.3 a0.5 b0.25     gmid 1.151 ghf 1.354 det 16.17 lp 0.0640 psnr 33.11 chg 9.5 oor 1.60
+Band s1.5 a0.5 k0.0    gmid 1.153 ghf 1.276 det 15.62 lp 0.0648 psnr 33.29 chg 8.8 oor 1.57
+P8 HQ stab0 s0.5       gmid 1.160 ghf 1.786 det 18.50 lp 0.0710 psnr 32.44 chg 12.6 oor 2.30
+B9 q0.4 a0.5 b0.0      gmid 1.162 ghf 1.261 det 15.72 lp 0.0645 psnr 33.22 chg 9.4 oor 1.60
+B9 q0.2 a1.0 b0.0      gmid 1.165 ghf 1.320 det 16.14 lp 0.0647 psnr 33.05 chg 10.0 oor 1.64
+P8 HQ s1.6             gmid 1.167 ghf 2.058 det 20.14 lp 0.0820 psnr 31.85 chg 15.6 oor 2.31
+B9 q0.4 a0.5 b0.25     gmid 1.174 ghf 1.385 det 16.43 lp 0.0645 psnr 32.91 chg 10.8 oor 1.69
+B9 q0.2 a1.0 b0.25     gmid 1.176 ghf 1.436 det 16.84 lp 0.0652 psnr 32.75 chg 11.4 oor 1.73
+P8 HQ stab0 s0.75      gmid 1.202 ghf 2.026 det 20.37 lp 0.0791 psnr 31.72 chg 16.3 oor 2.78
+B9 q0.3 a1.0 b0.0      gmid 1.207 ghf 1.416 det 16.89 lp 0.0658 psnr 32.59 chg 12.6 oor 1.82
+P8 HQ s2.4             gmid 1.213 ghf 2.400 det 22.99 lp 0.0973 psnr 30.87 chg 20.5 oor 2.92
+B9 q0.3 a1.0 b0.25     gmid 1.214 ghf 1.516 det 17.52 lp 0.0666 psnr 32.35 chg 13.7 oor 1.90
+Band s1.5 a1.0 k0.0    gmid 1.226 ghf 1.498 det 17.23 lp 0.0670 psnr 32.35 chg 13.9 oor 1.91
+Band s1.5 a0.5 k1.0    gmid 1.235 ghf 1.395 det 16.53 lp 0.0670 psnr 32.62 chg 11.7 oor 2.63
+B9 q0.2 a2.0 b0.0      gmid 1.237 ghf 1.565 det 18.11 lp 0.0687 psnr 32.03 chg 15.3 oor 2.02
+B9 q0.4 a1.0 b0.0      gmid 1.238 ghf 1.484 det 17.45 lp 0.0675 psnr 32.24 chg 14.6 oor 1.96
+B9 q0.2 a2.0 b0.25     gmid 1.241 ghf 1.645 det 18.65 lp 0.0697 psnr 31.85 chg 16.1 oor 2.08
+B9 q0.4 a1.0 b0.25     gmid 1.242 ghf 1.571 det 18.01 lp 0.0681 psnr 32.04 chg 15.4 oor 2.02
+P8 HQ s3.2             gmid 1.243 ghf 2.627 det 25.09 lp 0.1089 psnr 30.20 chg 23.9 oor 3.40
+P8 HQ s4.0             gmid 1.263 ghf 2.779 det 26.59 lp 0.1173 psnr 29.75 chg 26.3 oor 3.76
+B9 q0.3 a2.0 b0.0      gmid 1.280 ghf 1.698 det 19.26 lp 0.0718 psnr 31.47 chg 18.2 oor 2.24
+B9 q0.3 a2.0 b0.25     gmid 1.281 ghf 1.758 det 19.68 lp 0.0728 psnr 31.34 chg 18.7 oor 2.29
+Band s1.5 a2.0 k0.0    gmid 1.298 ghf 1.794 det 19.72 lp 0.0735 psnr 31.20 chg 19.5 oor 2.35
+B9 q0.4 a2.0 b0.0      gmid 1.309 ghf 1.780 det 20.02 lp 0.0749 psnr 31.08 chg 20.2 oor 2.40
+B9 q0.4 a2.0 b0.25     gmid 1.309 ghf 1.828 det 20.36 lp 0.0756 psnr 31.00 chg 20.6 oor 2.44
+Band s1.5 a4.0 k0.0    gmid 1.353 ghf 2.089 det 22.47 lp 0.0832 psnr 30.16 chg 24.7 oor 2.79
+Band s1.5 a1.0 k1.0    gmid 1.423 ghf 1.746 det 19.89 lp 0.0837 psnr 30.62 chg 21.3 oor 5.03
+Band s1.5 a2.0 k1.0    gmid 1.731 ghf 2.400 det 27.46 lp 0.1302 psnr 27.56 chg 37.7 oor 10.66
+Band s1.5 a4.0 k1.0    gmid 2.219 ghf 3.634 det 42.10 lp 0.2199 psnr 23.86 chg 63.8 oor 22.16
+== nppd_spp
+Input                  gmid 1.000 ghf 1.000 det 23.92 lp 0.1800 psnr 26.82 chg 0.0 oor 3.66
+P8 HQ s0.8             gmid 1.057 ghf 1.329 det 25.21 lp 0.1698 psnr 26.64 chg 8.8 oor 4.14
+P8 HQ stab0 s0.25      gmid 1.060 ghf 1.286 det 24.97 lp 0.1711 psnr 26.68 chg 7.5 oor 4.12
+P8 HQ s1.6             gmid 1.087 ghf 1.579 det 27.23 lp 0.1700 psnr 26.35 chg 15.1 oor 4.56
+P8 HQ stab0 s0.5       gmid 1.087 ghf 1.467 det 26.27 lp 0.1692 psnr 26.49 chg 12.2 oor 4.45
+B9 q0.2 a0.5 b0.0      gmid 1.088 ghf 1.152 det 24.58 lp 0.1747 psnr 26.70 chg 7.0 oor 4.06
+P8 HQ stab0 s0.75      gmid 1.101 ghf 1.593 det 27.42 lp 0.1698 psnr 26.32 chg 15.4 oor 4.69
+B9 q0.2 a0.5 b0.25     gmid 1.102 ghf 1.251 det 25.15 lp 0.1722 psnr 26.62 chg 9.2 oor 4.21
+P8 HQ s2.4             gmid 1.102 ghf 1.755 det 29.08 lp 0.1745 psnr 26.07 chg 19.5 oor 4.91
+P8 HQ s3.2             gmid 1.111 ghf 1.876 det 30.52 lp 0.1798 psnr 25.86 chg 22.4 oor 5.18
+B9 q0.3 a0.5 b0.0      gmid 1.112 ghf 1.190 det 24.87 lp 0.1737 psnr 26.64 chg 9.0 oor 4.19
+P8 HQ s4.0             gmid 1.116 ghf 1.958 det 31.60 lp 0.1845 psnr 25.70 chg 24.5 oor 5.38
+B9 q0.3 a0.5 b0.25     gmid 1.122 ghf 1.275 det 25.42 lp 0.1716 psnr 26.56 chg 10.8 oor 4.31
+Band s1.5 a0.5 k0.0    gmid 1.123 ghf 1.231 det 25.00 lp 0.1736 psnr 26.61 chg 9.9 oor 4.24
+B9 q0.4 a0.5 b0.0      gmid 1.131 ghf 1.214 det 25.09 lp 0.1733 psnr 26.59 chg 10.4 oor 4.28
+B9 q0.2 a1.0 b0.0      gmid 1.132 ghf 1.248 det 25.41 lp 0.1724 psnr 26.55 chg 11.1 oor 4.33
+B9 q0.4 a0.5 b0.25     gmid 1.138 ghf 1.290 det 25.61 lp 0.1715 psnr 26.51 chg 12.0 oor 4.39
+B9 q0.2 a1.0 b0.25     gmid 1.138 ghf 1.319 det 25.93 lp 0.1711 psnr 26.47 chg 12.6 oor 4.44
+B9 q0.3 a1.0 b0.0      gmid 1.159 ghf 1.297 det 25.95 lp 0.1718 psnr 26.44 chg 13.5 oor 4.50
+B9 q0.3 a1.0 b0.25     gmid 1.163 ghf 1.355 det 26.41 lp 0.1710 psnr 26.37 chg 14.6 oor 4.58
+Band s1.5 a1.0 k0.0    gmid 1.171 ghf 1.351 det 26.16 lp 0.1719 psnr 26.38 chg 14.7 oor 4.56
+B9 q0.2 a2.0 b0.0      gmid 1.177 ghf 1.370 det 26.83 lp 0.1716 psnr 26.29 chg 16.0 oor 4.68
+B9 q0.2 a2.0 b0.25     gmid 1.179 ghf 1.414 det 27.21 lp 0.1713 psnr 26.24 chg 16.8 oor 4.75
+B9 q0.4 a1.0 b0.0      gmid 1.179 ghf 1.326 det 26.32 lp 0.1720 psnr 26.35 chg 15.3 oor 4.62
+B9 q0.4 a1.0 b0.25     gmid 1.181 ghf 1.375 det 26.73 lp 0.1713 psnr 26.30 chg 16.1 oor 4.69
+Band s1.5 a0.5 k1.0    gmid 1.194 ghf 1.334 det 25.64 lp 0.1725 psnr 26.43 chg 12.9 oor 5.04
+B9 q0.3 a2.0 b0.25     gmid 1.203 ghf 1.457 det 27.89 lp 0.1720 psnr 26.10 chg 19.1 oor 4.92
+B9 q0.3 a2.0 b0.0      gmid 1.204 ghf 1.424 det 27.58 lp 0.1721 psnr 26.14 chg 18.6 oor 4.87
+Band s1.5 a2.0 k0.0    gmid 1.214 ghf 1.484 det 27.85 lp 0.1724 psnr 26.07 chg 19.7 oor 4.94
+B9 q0.4 a2.0 b0.25     gmid 1.221 ghf 1.480 det 28.29 lp 0.1729 psnr 26.00 chg 20.7 oor 5.03
+B9 q0.4 a2.0 b0.0      gmid 1.222 ghf 1.453 det 28.05 lp 0.1731 psnr 26.03 chg 20.3 oor 5.00
+Band s1.5 a4.0 k0.0    gmid 1.246 ghf 1.607 det 29.70 lp 0.1754 psnr 25.74 chg 24.2 oor 5.29
+Band s1.5 a1.0 k1.0    gmid 1.324 ghf 1.578 det 28.21 lp 0.1762 psnr 25.83 chg 21.9 oor 6.73
+Band s1.5 a2.0 k1.0    gmid 1.515 ghf 1.976 det 33.79 lp 0.1967 psnr 24.61 chg 35.7 oor 10.33
+Band s1.5 a4.0 k1.0    gmid 1.777 ghf 2.612 det 44.06 lp 0.2433 psnr 22.71 chg 55.7 oor 17.18
+== alsarr_shading_budget
+Input                  gmid 1.000 ghf 1.000 det 21.49 lp 0.1366 psnr 29.92 chg 0.0 oor 1.61
+P8 HQ s0.8             gmid 1.010 ghf 1.087 det 22.20 lp 0.1394 psnr 29.71 chg 3.4 oor 1.69
+P8 HQ s4.0             gmid 1.012 ghf 1.233 det 24.49 lp 0.1463 psnr 29.00 chg 10.4 oor 1.86
+P8 HQ s1.6             gmid 1.012 ghf 1.139 det 22.89 lp 0.1418 psnr 29.49 chg 5.9 oor 1.74
+P8 HQ s3.2             gmid 1.012 ghf 1.209 det 24.03 lp 0.1451 psnr 29.13 chg 9.3 oor 1.83
+P8 HQ s2.4             gmid 1.012 ghf 1.179 det 23.50 lp 0.1436 psnr 29.29 chg 7.8 oor 1.79
+P8 HQ stab0 s0.25      gmid 1.013 ghf 1.081 det 22.12 lp 0.1388 psnr 29.73 chg 3.1 oor 1.69
+P8 HQ stab0 s0.5       gmid 1.016 ghf 1.122 det 22.64 lp 0.1402 psnr 29.57 chg 5.1 oor 1.74
+P8 HQ stab0 s0.75      gmid 1.018 ghf 1.152 det 23.08 lp 0.1414 psnr 29.43 chg 6.5 oor 1.77
+B9 q0.2 a0.5 b0.0      gmid 1.045 ghf 1.029 det 21.87 lp 0.1368 psnr 29.76 chg 3.9 oor 1.69
+B9 q0.2 a0.5 b0.25     gmid 1.047 ghf 1.060 det 22.24 lp 0.1373 psnr 29.65 chg 5.1 oor 1.72
+B9 q0.3 a0.5 b0.25     gmid 1.058 ghf 1.059 det 22.34 lp 0.1376 psnr 29.60 chg 5.9 oor 1.74
+B9 q0.3 a0.5 b0.0      gmid 1.058 ghf 1.031 det 21.99 lp 0.1371 psnr 29.70 chg 4.9 oor 1.72
+Band s1.5 a0.5 k0.0    gmid 1.063 ghf 1.048 det 22.08 lp 0.1373 psnr 29.66 chg 5.4 oor 1.73
+B9 q0.2 a1.0 b0.25     gmid 1.067 ghf 1.064 det 22.52 lp 0.1375 psnr 29.52 chg 6.9 oor 1.77
+B9 q0.4 a0.5 b0.25     gmid 1.068 ghf 1.057 det 22.40 lp 0.1380 psnr 29.55 chg 6.5 oor 1.76
+B9 q0.2 a1.0 b0.0      gmid 1.068 ghf 1.040 det 22.20 lp 0.1370 psnr 29.61 chg 6.1 oor 1.75
+B9 q0.4 a0.5 b0.0      gmid 1.069 ghf 1.031 det 22.08 lp 0.1376 psnr 29.64 chg 5.7 oor 1.74
+B9 q0.3 a1.0 b0.25     gmid 1.082 ghf 1.063 det 22.68 lp 0.1380 psnr 29.43 chg 7.9 oor 1.80
+B9 q0.3 a1.0 b0.0      gmid 1.084 ghf 1.042 det 22.40 lp 0.1376 psnr 29.50 chg 7.4 oor 1.79
+Band s1.5 a1.0 k0.0    gmid 1.088 ghf 1.065 det 22.53 lp 0.1379 psnr 29.45 chg 7.9 oor 1.80
+B9 q0.2 a2.0 b0.25     gmid 1.091 ghf 1.070 det 22.98 lp 0.1380 psnr 29.31 chg 9.2 oor 1.84
+B9 q0.2 a2.0 b0.0      gmid 1.093 ghf 1.053 det 22.74 lp 0.1376 psnr 29.37 chg 8.8 oor 1.83
+B9 q0.4 a1.0 b0.25     gmid 1.094 ghf 1.059 det 22.78 lp 0.1387 psnr 29.36 chg 8.7 oor 1.83
+B9 q0.4 a1.0 b0.0      gmid 1.097 ghf 1.040 det 22.54 lp 0.1385 psnr 29.42 chg 8.3 oor 1.82
+B9 q0.3 a2.0 b0.25     gmid 1.108 ghf 1.069 det 23.20 lp 0.1389 psnr 29.19 chg 10.4 oor 1.88
+B9 q0.3 a2.0 b0.0      gmid 1.111 ghf 1.055 det 23.01 lp 0.1387 psnr 29.23 chg 10.2 oor 1.87
+Band s1.5 a2.0 k0.0    gmid 1.114 ghf 1.083 det 23.15 lp 0.1389 psnr 29.18 chg 10.6 oor 1.89
+B9 q0.4 a2.0 b0.25     gmid 1.121 ghf 1.064 det 23.32 lp 0.1399 psnr 29.10 chg 11.3 oor 1.92
+B9 q0.4 a2.0 b0.0      gmid 1.124 ghf 1.051 det 23.17 lp 0.1398 psnr 29.13 chg 11.2 oor 1.91
+Band s1.5 a0.5 k1.0    gmid 1.125 ghf 1.185 det 23.65 lp 0.1431 psnr 29.15 chg 8.5 oor 2.31
+Band s1.5 a4.0 k0.0    gmid 1.136 ghf 1.100 det 23.84 lp 0.1401 psnr 28.89 chg 13.1 oor 1.98
+Band s1.5 a1.0 k1.0    gmid 1.217 ghf 1.340 det 26.10 lp 0.1531 psnr 28.29 chg 14.9 oor 3.19
+Band s1.5 a2.0 k1.0    gmid 1.358 ghf 1.604 det 30.97 lp 0.1784 psnr 26.85 chg 24.9 oor 5.06
+Band s1.5 a4.0 k1.0    gmid 1.554 ghf 2.018 det 39.49 lp 0.2335 psnr 24.90 chg 39.5 oor 8.61

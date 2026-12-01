@@ -1,0 +1,21 @@
+C:\Users\mrytm\AppData\Local\Programs\Python\Python312\Lib\site-packages\torchvision\models\_utils.py:208: UserWarning: The parameter 'pretrained' is deprecated since 0.13 and may be removed in the future, please use 'weights' instead.
+  warnings.warn(
+C:\Users\mrytm\AppData\Local\Programs\Python\Python312\Lib\site-packages\torchvision\models\_utils.py:223: UserWarning: Arguments other than a weight enum or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior is equivalent to passing `weights=AlexNet_Weights.IMAGENET1K_V1`. You can also use `weights=AlexNet_Weights.DEFAULT` to get the most up-to-date weights.
+  warnings.warn(msg)
+== train
+family   method             lpips      psnr detail_rm low_detai texture_d gradient_ chroma_rm out_of_ra frequency frequency
+sharp    HQ peaks x0.75    0.0182   38.1591   10.3240    1.9247    1.6961   17.3941    0.0045    1.2064    0.0989    0.3279
+sharp    HQ peaks x0.5     0.0176   38.3458   10.1222    1.8965    1.6492   17.0596    0.0032    1.0754    0.0965    0.3216
+sharp    HQ peaks x0.25    0.0163   38.7633    9.7117    1.8387    1.5466   16.3815    0.0028    0.7787    0.0903    0.3088
+blur     HQ peaks x0.75    0.1029   33.3418   19.8879    5.1713   -3.9032   33.1795    3.6356    0.0569    0.2063    0.5785
+blur     HQ peaks x0.5     0.1032   33.3093   19.9282    5.1779   -3.9265   33.2483    3.6356    0.0509    0.2069    0.5798
+blur     HQ peaks x0.25    0.1042   33.2096   20.0578    5.1956   -3.9974   33.4714    3.6356    0.0368    0.2090    0.5836
+upscale  HQ peaks x0.75    0.0810   32.1415   22.7872    5.9783   -3.0204   37.5142    3.3456    0.3558    0.1654    0.6695
+upscale  HQ peaks x0.5     0.0814   32.1421   22.7887    5.9795   -3.0403   37.5183    3.3456    0.3418    0.1652    0.6696
+upscale  HQ peaks x0.25    0.0825   32.1431   22.8031    5.9824   -3.1119   37.5481    3.3456    0.2931    0.1642    0.6699
+noise    HQ peaks x0.75    0.1554   29.5037   26.6458   13.5483   -2.4666   45.2814   10.7985    2.3934    0.2576    0.8578
+noise    HQ peaks x0.5     0.1557   29.5012   26.6355   13.5375   -2.4910   45.2588   10.7985    2.3810    0.2583    0.8572
+noise    HQ peaks x0.25    0.1569   29.4811   26.6461   13.5209   -2.5571   45.2653   10.7985    2.3552    0.2607    0.8568
+alias    HQ peaks x0.75    0.1648   25.0667   35.7785    8.4241   -1.9131   61.5897    6.8505    1.7476    0.7158    1.0492
+alias    HQ peaks x0.5     0.1648   25.0702   35.7662    8.4201   -1.9212   61.5682    6.8505    1.7366    0.7155    1.0488
+alias    HQ peaks x0.25    0.1645   25.0880   35.7053    8.4026   -1.9603   61.4593    6.8505    1.6737    0.7134    1.0469

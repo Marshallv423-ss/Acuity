@@ -1,0 +1,66 @@
+C:\Users\mrytm\AppData\Local\Programs\Python\Python312\Lib\site-packages\torchvision\models\_utils.py:208: UserWarning: The parameter 'pretrained' is deprecated since 0.13 and may be removed in the future, please use 'weights' instead.
+  warnings.warn(
+C:\Users\mrytm\AppData\Local\Programs\Python\Python312\Lib\site-packages\torchvision\models\_utils.py:223: UserWarning: Arguments other than a weight enum or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior is equivalent to passing `weights=AlexNet_Weights.IMAGENET1K_V1`. You can also use `weights=AlexNet_Weights.DEFAULT` to get the most up-to-date weights.
+  warnings.warn(msg)
+xess_input_scale done
+xess_input_scale done
+xess_input_scale done
+xess_input_scale done
+xess_input_scale done
+xess_input_scale done
+xess_input_scale done
+xess_input_scale done
+xess_input_scale done
+xess_input_scale done
+xess_input_scale done
+xess_input_scale done
+nppd_spp done
+nppd_spp done
+nppd_spp done
+nppd_spp done
+alsarr_shading_budget done
+alsarr_shading_budget done
+alsarr_shading_budget done
+alsarr_shading_budget done
+== xess_input_scale
+Input                  gmid 1.000 ghf 1.000 det 14.34 lp 0.0693 psnr 34.16 chg 0.0 oor 1.07
+Ad switch s0.8 a0.5    gmid 1.117 ghf 1.420 det 16.18 lp 0.0626 psnr 33.38 chg 7.9 oor 1.68
+Ad switch s0.8 a1.0    gmid 1.159 ghf 1.481 det 16.75 lp 0.0636 psnr 32.93 chg 10.0 oor 1.92
+Ad switch s1.6 a0.5    gmid 1.164 ghf 1.734 det 18.17 lp 0.0685 psnr 32.71 chg 12.6 oor 2.13
+Ad add s0.8 a0.5       gmid 1.185 ghf 1.501 det 16.97 lp 0.0643 psnr 32.95 chg 11.2 oor 2.18
+Ad switch s1.6 a1.0    gmid 1.201 ghf 1.779 det 18.71 lp 0.0697 psnr 32.31 chg 14.1 oor 2.35
+Ad switch s0.8 a2.0    gmid 1.220 ghf 1.581 det 17.83 lp 0.0673 psnr 32.20 chg 13.3 oor 2.32
+Ad add s1.6 a0.5       gmid 1.220 ghf 1.781 det 18.88 lp 0.0702 psnr 32.32 chg 15.0 oor 2.58
+Ad switch s1.6 a2.0    gmid 1.253 ghf 1.852 det 19.67 lp 0.0730 psnr 31.67 chg 16.7 oor 2.71
+Ad add s0.8 a1.0       gmid 1.265 ghf 1.614 det 18.25 lp 0.0685 psnr 32.14 chg 15.4 oor 2.81
+Ad add s1.6 a1.0       gmid 1.286 ghf 1.855 det 19.95 lp 0.0735 psnr 31.65 chg 18.2 oor 3.11
+Ad add s0.8 a2.0       gmid 1.353 ghf 1.778 det 20.23 lp 0.0765 psnr 31.07 chg 20.7 oor 3.58
+Ad add s1.6 a2.0       gmid 1.360 ghf 1.964 det 21.54 lp 0.0800 psnr 30.78 chg 22.3 oor 3.75
+== nppd_spp
+Input                  gmid 1.000 ghf 1.000 det 23.92 lp 0.1800 psnr 26.82 chg 0.0 oor 3.66
+Ad switch s0.8 a0.5    gmid 1.095 ghf 1.198 det 24.76 lp 0.1728 psnr 26.68 chg 7.8 oor 4.17
+Ad switch s1.6 a0.5    gmid 1.104 ghf 1.259 det 25.17 lp 0.1712 psnr 26.62 chg 9.6 oor 4.27
+Ad add s0.8 a0.5       gmid 1.111 ghf 1.220 det 24.97 lp 0.1720 psnr 26.63 chg 9.2 oor 4.27
+Ad add s1.6 a0.5       gmid 1.117 ghf 1.274 det 25.37 lp 0.1709 psnr 26.58 chg 10.7 oor 4.36
+Ad switch s0.8 a1.0    gmid 1.138 ghf 1.273 det 25.46 lp 0.1719 psnr 26.54 chg 11.2 oor 4.45
+Ad switch s1.6 a1.0    gmid 1.144 ghf 1.325 det 25.86 lp 0.1706 psnr 26.48 chg 12.6 oor 4.54
+Ad add s0.8 a1.0       gmid 1.158 ghf 1.306 det 25.84 lp 0.1710 psnr 26.46 chg 13.1 oor 4.60
+Ad add s1.6 a1.0       gmid 1.161 ghf 1.349 det 26.21 lp 0.1703 psnr 26.41 chg 14.2 oor 4.66
+Ad switch s0.8 a2.0    gmid 1.186 ghf 1.375 det 26.67 lp 0.1722 psnr 26.30 chg 15.6 oor 4.82
+Ad switch s1.6 a2.0    gmid 1.189 ghf 1.416 det 27.04 lp 0.1714 psnr 26.25 chg 16.6 oor 4.89
+Ad add s0.8 a2.0       gmid 1.206 ghf 1.417 det 27.27 lp 0.1714 psnr 26.19 chg 17.8 oor 4.99
+Ad add s1.6 a2.0       gmid 1.206 ghf 1.447 det 27.56 lp 0.1713 psnr 26.15 chg 18.5 oor 5.03
+== alsarr_shading_budget
+Input                  gmid 1.000 ghf 1.000 det 21.49 lp 0.1366 psnr 29.92 chg 0.0 oor 1.61
+Ad add s0.8 a0.5       gmid 1.051 ghf 1.042 det 21.94 lp 0.1372 psnr 29.74 chg 4.0 oor 1.72
+Ad switch s0.8 a0.5    gmid 1.051 ghf 1.042 det 21.94 lp 0.1372 psnr 29.74 chg 4.0 oor 1.72
+Ad add s1.6 a0.5       gmid 1.051 ghf 1.042 det 21.94 lp 0.1372 psnr 29.74 chg 4.0 oor 1.72
+Ad switch s1.6 a0.5    gmid 1.051 ghf 1.042 det 21.94 lp 0.1372 psnr 29.74 chg 4.0 oor 1.72
+Ad add s0.8 a1.0       gmid 1.074 ghf 1.054 det 22.29 lp 0.1374 psnr 29.58 chg 6.3 oor 1.79
+Ad switch s0.8 a1.0    gmid 1.074 ghf 1.054 det 22.29 lp 0.1374 psnr 29.58 chg 6.3 oor 1.79
+Ad add s1.6 a1.0       gmid 1.074 ghf 1.054 det 22.29 lp 0.1374 psnr 29.58 chg 6.3 oor 1.79
+Ad switch s1.6 a1.0    gmid 1.074 ghf 1.054 det 22.29 lp 0.1374 psnr 29.58 chg 6.3 oor 1.79
+Ad add s0.8 a2.0       gmid 1.100 ghf 1.068 det 22.85 lp 0.1381 psnr 29.34 chg 9.0 oor 1.87
+Ad switch s0.8 a2.0    gmid 1.100 ghf 1.068 det 22.85 lp 0.1381 psnr 29.34 chg 9.0 oor 1.87
+Ad add s1.6 a2.0       gmid 1.100 ghf 1.068 det 22.85 lp 0.1381 psnr 29.34 chg 9.0 oor 1.87
+Ad switch s1.6 a2.0    gmid 1.100 ghf 1.068 det 22.85 lp 0.1381 psnr 29.34 chg 9.0 oor 1.87

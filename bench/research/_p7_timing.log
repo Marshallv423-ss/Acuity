@@ -1,0 +1,42 @@
+3840x2160 0.0625 ms  RCAS 0.2/False
+3840x2160 0.0645 ms  Acuity Lite fixed
+3840x2160 0.0748 ms  RCAS 1.0/True
+3840x2160 0.0773 ms  LumaSharpen 0.65/0.035/1/1.0
+3840x2160 0.0792 ms  LumaSharpen 0.65/0.035/3/1.0
+3840x2160 0.0818 ms  AMD CAS 0.0
+3840x2160 0.1016 ms  Acuity Lite noise floor
+3840x2160 0.1018 ms  Original Acuity 1.0
+3840x2160 0.1051 ms  Acuity Lite regional
+3840x2160 0.1135 ms  ReShade CAS 0.0/0.5
+3840x2160 0.1140 ms  ReShade CAS 0.0/1.0
+3840x2160 0.1186 ms  NIS 0.125
+3840x2160 0.1218 ms  NIS 0.5
+3840x2160 0.1698 ms  Acuity Fast fixed
+3840x2160 0.2071 ms  Acuity Fast noise floor
+3840x2160 0.2118 ms  Acuity HQ fixed
+3840x2160 0.2165 ms  Acuity Fast regional
+3840x2160 0.2501 ms  Acuity HQ noise floor
+3840x2160 0.2609 ms  Acuity HQ regional
+3840x2160 0.5823 ms  AdaptiveSharpen 0.25
+3840x2160 0.5866 ms  AdaptiveSharpen 1.0
+1920x1080 0.0153 ms  RCAS 0.2/False
+1920x1080 0.0159 ms  Acuity Lite fixed
+1920x1080 0.0183 ms  RCAS 1.0/True
+1920x1080 0.0188 ms  LumaSharpen 0.65/0.035/1/1.0
+1920x1080 0.0190 ms  LumaSharpen 0.65/0.035/3/1.0
+1920x1080 0.0201 ms  AMD CAS 0.0
+1920x1080 0.0250 ms  Original Acuity 1.0
+1920x1080 0.0274 ms  ReShade CAS 0.0/1.0
+1920x1080 0.0274 ms  ReShade CAS 0.0/0.5
+1920x1080 0.0289 ms  NIS 0.125
+1920x1080 0.0289 ms  NIS 0.5
+1920x1080 0.0301 ms  Acuity Lite noise floor
+1920x1080 0.0313 ms  Acuity Lite regional
+1920x1080 0.0404 ms  Acuity Fast fixed
+1920x1080 0.0509 ms  Acuity HQ fixed
+1920x1080 0.0555 ms  Acuity Fast noise floor
+1920x1080 0.0568 ms  Acuity Fast regional
+1920x1080 0.0655 ms  Acuity HQ noise floor
+1920x1080 0.0677 ms  Acuity HQ regional
+1920x1080 0.1384 ms  AdaptiveSharpen 0.25
+1920x1080 0.1390 ms  AdaptiveSharpen 1.0

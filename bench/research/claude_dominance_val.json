@@ -1,0 +1,588 @@
+{
+ "Original Acuity 1.0": {
+  "competitor": {
+   "sharp": 0.06114121749997139,
+   "blur": 0.09969403542927466,
+   "upscale": 0.07832844578661023,
+   "noise": 0.15378318804183178,
+   "alias": 0.15739429369568825
+  },
+  "dominated_by": []
+ },
+ "Original Acuity 0.5": {
+  "competitor": {
+   "sharp": 0.023922849120572208,
+   "blur": 0.11833265842724358,
+   "upscale": 0.09324420758057386,
+   "noise": 0.16134476121515037,
+   "alias": 0.1694658573716879
+  },
+  "dominated_by": []
+ },
+ "Original Acuity 0.75": {
+  "competitor": {
+   "sharp": 0.04311203202232718,
+   "blur": 0.10609957335691433,
+   "upscale": 0.08213445272607109,
+   "noise": 0.15512215862316742,
+   "alias": 0.16003617756068705
+  },
+  "dominated_by": []
+ },
+ "AMD CAS 0.0": {
+  "competitor": {
+   "sharp": 0.03796629225835204,
+   "blur": 0.12306041970441584,
+   "upscale": 0.1033033954910934,
+   "noise": 0.18397391520972764,
+   "alias": 0.19878488555550575
+  },
+  "dominated_by": [
+   "Acuity HQ 0.6",
+   "Acuity HQ 0.8",
+   "Acuity HQ 1.0",
+   "Acuity Fast 0.8",
+   "Acuity Fast 1.0",
+   "Acuity Lite 0.8",
+   "Acuity Lite 1.0",
+   "Acuity Lite 1.2"
+  ]
+ },
+ "AMD CAS 0.25": {
+  "competitor": {
+   "sharp": 0.04976670015603304,
+   "blur": 0.11886270791874268,
+   "upscale": 0.09963501182695231,
+   "noise": 0.18571200306926455,
+   "alias": 0.1985775724053383
+  },
+  "dominated_by": [
+   "Acuity HQ 0.8",
+   "Acuity HQ 1.0",
+   "Acuity HQ 1.2",
+   "Acuity Fast 0.8",
+   "Acuity Fast 1.0",
+   "Acuity Fast 1.2",
+   "Acuity Lite 1.0",
+   "Acuity Lite 1.2",
+   "Acuity Lite 1.5"
+  ]
+ },
+ "AMD CAS 0.5": {
+  "competitor": {
+   "sharp": 0.06835969388484955,
+   "blur": 0.11447022478678263,
+   "upscale": 0.09615196816933651,
+   "noise": 0.19022147237722362,
+   "alias": 0.19921067208051682
+  },
+  "dominated_by": [
+   "Acuity HQ 0.8",
+   "Acuity HQ 1.0",
+   "Acuity HQ 1.2",
+   "Acuity HQ 1.5",
+   "Acuity Fast 1.0",
+   "Acuity Fast 1.2",
+   "Acuity Fast 1.5",
+   "Acuity Lite 1.0",
+   "Acuity Lite 1.2",
+   "Acuity Lite 1.5",
+   "Acuity Lite 1.85",
+   "Acuity Lite 2.2"
+  ]
+ },
+ "ReShade CAS 0.0/1.0": {
+  "competitor": {
+   "sharp": 0.03179366430267692,
+   "blur": 0.1255703446600819,
+   "upscale": 0.10590339759364724,
+   "noise": 0.18620212900319272,
+   "alias": 0.1999554768204689
+  },
+  "dominated_by": [
+   "Acuity HQ 0.6",
+   "Acuity HQ 0.8",
+   "Acuity Fast 0.6",
+   "Acuity Fast 0.8",
+   "Acuity Lite 0.8",
+   "Acuity Lite 1.0"
+  ]
+ },
+ "ReShade CAS 0.0/0.5": {
+  "competitor": {
+   "sharp": 0.009064974694047124,
+   "blur": 0.14239185720507522,
+   "upscale": 0.12159349758488436,
+   "noise": 0.18804109431803223,
+   "alias": 0.20412930101156235
+  },
+  "dominated_by": [
+   "Acuity HQ 0.3",
+   "Acuity HQ 0.4",
+   "Acuity Fast 0.4",
+   "Acuity Lite 0.4",
+   "Acuity Lite 0.5"
+  ]
+ },
+ "ReShade CAS 1.0/0.5": {
+  "competitor": {
+   "sharp": 0.04739338224753738,
+   "blur": 0.12100440140347928,
+   "upscale": 0.10335498761075239,
+   "noise": 0.1942131678440741,
+   "alias": 0.20287576280534267
+  },
+  "dominated_by": [
+   "Acuity HQ 0.8",
+   "Acuity HQ 1.0",
+   "Acuity HQ 1.2",
+   "Acuity Fast 0.8",
+   "Acuity Fast 1.0",
+   "Acuity Fast 1.2",
+   "Acuity Lite 0.8",
+   "Acuity Lite 1.0",
+   "Acuity Lite 1.2",
+   "Acuity Lite 1.5"
+  ]
+ },
+ "ReShade CAS 0.5/1.0": {
+  "competitor": {
+   "sharp": 0.05718900933861733,
+   "blur": 0.11698597818613052,
+   "upscale": 0.09875309186366696,
+   "noise": 0.1914801015917744,
+   "alias": 0.20050086900591851
+  },
+  "dominated_by": [
+   "Acuity HQ 0.8",
+   "Acuity HQ 1.0",
+   "Acuity HQ 1.2",
+   "Acuity Fast 0.8",
+   "Acuity Fast 1.0",
+   "Acuity Fast 1.2",
+   "Acuity Lite 1.0",
+   "Acuity Lite 1.2",
+   "Acuity Lite 1.5"
+  ]
+ },
+ "ReShade CAS 0.0/0.25": {
+  "competitor": {
+   "sharp": 0.0023121615406125782,
+   "blur": 0.1540038357983576,
+   "upscale": 0.13257575140645106,
+   "noise": 0.19151267340140682,
+   "alias": 0.20783763080835344
+  },
+  "dominated_by": [
+   "Acuity HQ 0.2",
+   "Acuity Fast 0.2",
+   "Acuity Lite 0.2"
+  ]
+ },
+ "ReShade CAS 0.0/0.75": {
+  "competitor": {
+   "sharp": 0.01920270381961018,
+   "blur": 0.13301705974372452,
+   "upscale": 0.11281816681536538,
+   "noise": 0.1863482613382595,
+   "alias": 0.20148425064980985
+  },
+  "dominated_by": [
+   "Acuity HQ 0.5",
+   "Acuity HQ 0.6",
+   "Acuity Fast 0.5",
+   "Acuity Fast 0.6",
+   "Acuity Lite 0.6",
+   "Acuity Lite 0.8"
+  ]
+ },
+ "RCAS 0.2/False": {
+  "competitor": {
+   "sharp": 0.11429759729653596,
+   "blur": 0.11503792798612267,
+   "upscale": 0.10005493528830507,
+   "noise": 0.21767987852383935,
+   "alias": 0.20888012908399106
+  },
+  "dominated_by": [
+   "Acuity HQ 0.8",
+   "Acuity HQ 1.0",
+   "Acuity HQ 1.2",
+   "Acuity HQ 1.5",
+   "Acuity HQ 1.85",
+   "Acuity HQ 2.2",
+   "Acuity Fast 0.8",
+   "Acuity Fast 1.0",
+   "Acuity Fast 1.2",
+   "Acuity Fast 1.5",
+   "Acuity Fast 1.85",
+   "Acuity Fast 2.2",
+   "Acuity Lite 1.0",
+   "Acuity Lite 1.2",
+   "Acuity Lite 1.5",
+   "Acuity Lite 1.85",
+   "Acuity Lite 2.2"
+  ]
+ },
+ "RCAS 1.0/True": {
+  "competitor": {
+   "sharp": 0.011751312506385147,
+   "blur": 0.13878876542512444,
+   "upscale": 0.11804639543406666,
+   "noise": 0.18443098917071307,
+   "alias": 0.20299727469682693
+  },
+  "dominated_by": [
+   "Acuity HQ 0.4",
+   "Acuity HQ 0.5",
+   "Acuity Fast 0.4",
+   "Acuity Fast 0.5",
+   "Acuity Lite 0.5",
+   "Acuity Lite 0.6"
+  ]
+ },
+ "RCAS 0.2/True": {
+  "competitor": {
+   "sharp": 0.051687239296734334,
+   "blur": 0.11657436388195493,
+   "upscale": 0.09869352065337202,
+   "noise": 0.18328255883284977,
+   "alias": 0.2004632603377104
+  },
+  "dominated_by": [
+   "Acuity HQ 0.8",
+   "Acuity HQ 1.0",
+   "Acuity HQ 1.2",
+   "Acuity Fast 0.8",
+   "Acuity Fast 1.0",
+   "Acuity Fast 1.2",
+   "Acuity Lite 1.0",
+   "Acuity Lite 1.2",
+   "Acuity Lite 1.5"
+  ]
+ },
+ "RCAS 0.1/True": {
+  "competitor": {
+   "sharp": 0.06398738911375404,
+   "blur": 0.11389276282279752,
+   "upscale": 0.09709863242072364,
+   "noise": 0.18554200298552007,
+   "alias": 0.2018483679741621
+  },
+  "dominated_by": [
+   "Acuity HQ 0.8",
+   "Acuity HQ 1.0",
+   "Acuity HQ 1.2",
+   "Acuity HQ 1.5",
+   "Acuity Fast 1.0",
+   "Acuity Fast 1.2",
+   "Acuity Fast 1.5",
+   "Acuity Lite 1.0",
+   "Acuity Lite 1.2",
+   "Acuity Lite 1.5",
+   "Acuity Lite 1.85"
+  ]
+ },
+ "RCAS 0.4/False": {
+  "competitor": {
+   "sharp": 0.07309759128838778,
+   "blur": 0.11655528219998815,
+   "upscale": 0.0991465595861276,
+   "noise": 0.19935094546526672,
+   "alias": 0.2031193345785141
+  },
+  "dominated_by": [
+   "Acuity HQ 0.8",
+   "Acuity HQ 1.0",
+   "Acuity HQ 1.2",
+   "Acuity HQ 1.5",
+   "Acuity Fast 0.8",
+   "Acuity Fast 1.0",
+   "Acuity Fast 1.2",
+   "Acuity Fast 1.5",
+   "Acuity Fast 1.85",
+   "Acuity Lite 1.0",
+   "Acuity Lite 1.2",
+   "Acuity Lite 1.5",
+   "Acuity Lite 1.85",
+   "Acuity Lite 2.2"
+  ]
+ },
+ "RCAS 1.5/True": {
+  "competitor": {
+   "sharp": 0.005145722144516185,
+   "blur": 0.1475722224218771,
+   "upscale": 0.12637315454582373,
+   "noise": 0.18768696737076557,
+   "alias": 0.2056184157729149
+  },
+  "dominated_by": [
+   "Acuity HQ 0.3",
+   "Acuity Fast 0.3",
+   "Acuity Lite 0.3",
+   "Acuity Lite 0.4"
+  ]
+ },
+ "RCAS 0.7/True": {
+  "competitor": {
+   "sharp": 0.019853555550798773,
+   "blur": 0.13151956319925376,
+   "upscale": 0.1112909512439122,
+   "noise": 0.1825014251417347,
+   "alias": 0.2010695543140173
+  },
+  "dominated_by": [
+   "Acuity HQ 0.5",
+   "Acuity HQ 0.6",
+   "Acuity Fast 0.5",
+   "Acuity Fast 0.6",
+   "Acuity Lite 0.6",
+   "Acuity Lite 0.8"
+  ]
+ },
+ "NIS 0.5": {
+  "competitor": {
+   "sharp": 0.12926088068634273,
+   "blur": 0.10734304254292511,
+   "upscale": 0.08533961951422195,
+   "noise": 0.17072696274678617,
+   "alias": 0.16914703287184238
+  },
+  "dominated_by": [
+   "Acuity Fast 1.2",
+   "Acuity Fast 1.5",
+   "Acuity Lite 1.5",
+   "Acuity Lite 1.85",
+   "Acuity Lite 2.2"
+  ]
+ },
+ "NIS 0.125": {
+  "competitor": {
+   "sharp": 0.017592446692287923,
+   "blur": 0.13918425689917058,
+   "upscale": 0.114958037273027,
+   "noise": 0.17538790146687203,
+   "alias": 0.19016299284994603
+  },
+  "dominated_by": [
+   "Acuity HQ 0.5",
+   "Acuity HQ 0.6",
+   "Acuity Fast 0.4",
+   "Acuity Fast 0.5",
+   "Acuity Fast 0.6",
+   "Acuity Lite 0.5",
+   "Acuity Lite 0.6"
+  ]
+ },
+ "NIS 0.25": {
+  "competitor": {
+   "sharp": 0.05088298786431551,
+   "blur": 0.1214947966276668,
+   "upscale": 0.09624725863492736,
+   "noise": 0.16492989073906628,
+   "alias": 0.17600846588611602
+  },
+  "dominated_by": [
+   "Acuity HQ 1.0",
+   "Acuity HQ 1.2",
+   "Acuity Fast 0.8",
+   "Acuity Fast 1.0",
+   "Acuity Fast 1.2",
+   "Acuity Lite 1.0",
+   "Acuity Lite 1.2",
+   "Acuity Lite 1.5"
+  ]
+ },
+ "NIS 0.375": {
+  "competitor": {
+   "sharp": 0.0895708036608994,
+   "blur": 0.11129169263876974,
+   "upscale": 0.08682611547410488,
+   "noise": 0.16396078149388943,
+   "alias": 0.16887301355600357
+  },
+  "dominated_by": [
+   "Acuity Fast 1.2",
+   "Acuity Fast 1.5",
+   "Acuity Lite 1.2",
+   "Acuity Lite 1.5",
+   "Acuity Lite 1.85",
+   "Acuity Lite 2.2"
+  ]
+ },
+ "LumaSharpen 0.65/0.035/1/1.0": {
+  "competitor": {
+   "sharp": 0.027211375534534454,
+   "blur": 0.1255552189562877,
+   "upscale": 0.10372466136856624,
+   "noise": 0.17675044148096017,
+   "alias": 0.19489206224679947
+  },
+  "dominated_by": [
+   "Acuity HQ 0.6",
+   "Acuity HQ 0.8",
+   "Acuity Fast 0.6",
+   "Acuity Fast 0.8",
+   "Acuity Lite 0.8",
+   "Acuity Lite 1.0"
+  ]
+ },
+ "LumaSharpen 0.65/0.035/3/1.0": {
+  "competitor": {
+   "sharp": 0.026545625273138286,
+   "blur": 0.12644017789789358,
+   "upscale": 0.10442975054029376,
+   "noise": 0.17684728061514243,
+   "alias": 0.19517152532935142
+  },
+  "dominated_by": [
+   "Acuity HQ 0.6",
+   "Acuity HQ 0.8",
+   "Acuity Fast 0.6",
+   "Acuity Fast 0.8",
+   "Acuity Lite 0.8",
+   "Acuity Lite 1.0"
+  ]
+ },
+ "LumaSharpen 2.0/0.02/2/1.0": {
+  "competitor": {
+   "sharp": 0.03574921572580934,
+   "blur": 0.12770180643419735,
+   "upscale": 0.11170283509418369,
+   "noise": 0.19239975647734744,
+   "alias": 0.2067285031080246
+  },
+  "dominated_by": [
+   "Acuity HQ 0.6",
+   "Acuity HQ 0.8",
+   "Acuity HQ 1.0",
+   "Acuity Fast 0.6",
+   "Acuity Fast 0.8",
+   "Acuity Fast 1.0",
+   "Acuity Lite 0.8",
+   "Acuity Lite 1.0",
+   "Acuity Lite 1.2"
+  ]
+ },
+ "LumaSharpen 1.25/0.07/1/1.0": {
+  "competitor": {
+   "sharp": 0.07739356774836778,
+   "blur": 0.10861547879176214,
+   "upscale": 0.08830990583325424,
+   "noise": 0.17562253677419254,
+   "alias": 0.19348445162177086
+  },
+  "dominated_by": [
+   "Acuity HQ 1.0",
+   "Acuity HQ 1.2",
+   "Acuity HQ 1.5",
+   "Acuity HQ 1.85",
+   "Acuity Fast 1.0",
+   "Acuity Fast 1.2",
+   "Acuity Fast 1.5",
+   "Acuity Fast 1.85",
+   "Acuity Lite 1.2",
+   "Acuity Lite 1.5",
+   "Acuity Lite 1.85",
+   "Acuity Lite 2.2"
+  ]
+ },
+ "LumaSharpen 1.25/0.07/2/1.0": {
+  "competitor": {
+   "sharp": 0.053276591934263706,
+   "blur": 0.11762890689133201,
+   "upscale": 0.10045648901723322,
+   "noise": 0.1717855272548539,
+   "alias": 0.20006133392453193
+  },
+  "dominated_by": [
+   "Acuity HQ 0.8",
+   "Acuity HQ 1.0",
+   "Acuity HQ 1.2",
+   "Acuity Fast 0.8",
+   "Acuity Fast 1.0",
+   "Acuity Fast 1.2",
+   "Acuity Lite 1.0",
+   "Acuity Lite 1.2",
+   "Acuity Lite 1.5"
+  ]
+ },
+ "LumaSharpen 0.65/0.02/0/1.0": {
+  "competitor": {
+   "sharp": 0.01917077535763383,
+   "blur": 0.12915735921123997,
+   "upscale": 0.10858165721098582,
+   "noise": 0.18170965311250517,
+   "alias": 0.19625295773148538
+  },
+  "dominated_by": [
+   "Acuity HQ 0.5",
+   "Acuity HQ 0.6",
+   "Acuity Fast 0.6",
+   "Acuity Lite 0.8"
+  ]
+ },
+ "AdaptiveSharpen 1.0": {
+  "competitor": {
+   "sharp": 0.09869797229766845,
+   "blur": 0.11487428690306842,
+   "upscale": 0.1098070920445025,
+   "noise": 0.17935634939266104,
+   "alias": 0.2096233882009983
+  },
+  "dominated_by": [
+   "Acuity HQ 0.8",
+   "Acuity HQ 1.0",
+   "Acuity HQ 1.2",
+   "Acuity HQ 1.5",
+   "Acuity HQ 1.85",
+   "Acuity HQ 2.2",
+   "Acuity Fast 0.8",
+   "Acuity Fast 1.0",
+   "Acuity Fast 1.2",
+   "Acuity Fast 1.5",
+   "Acuity Fast 1.85",
+   "Acuity Fast 2.2",
+   "Acuity Lite 1.0",
+   "Acuity Lite 1.2",
+   "Acuity Lite 1.5",
+   "Acuity Lite 1.85",
+   "Acuity Lite 2.2"
+  ]
+ },
+ "AdaptiveSharpen 0.25": {
+  "competitor": {
+   "sharp": 0.020343553996644913,
+   "blur": 0.13172992314794102,
+   "upscale": 0.11551681109704078,
+   "noise": 0.17314342156584778,
+   "alias": 0.2012421414256096
+  },
+  "dominated_by": [
+   "Acuity HQ 0.5",
+   "Acuity HQ 0.6",
+   "Acuity Fast 0.5",
+   "Acuity Fast 0.6",
+   "Acuity Lite 0.6",
+   "Acuity Lite 0.8"
+  ]
+ },
+ "AdaptiveSharpen 0.45": {
+  "competitor": {
+   "sharp": 0.042602341063320635,
+   "blur": 0.1209277145069791,
+   "upscale": 0.10822907346300781,
+   "noise": 0.16906273349055223,
+   "alias": 0.20022001937031747
+  },
+  "dominated_by": [
+   "Acuity HQ 0.8",
+   "Acuity HQ 1.0",
+   "Acuity Fast 0.8",
+   "Acuity Fast 1.0",
+   "Acuity Lite 0.8",
+   "Acuity Lite 1.0",
+   "Acuity Lite 1.2"
+  ]
+ }
+}

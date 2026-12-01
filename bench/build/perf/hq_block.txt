@@ -1,0 +1,36 @@
+    float c = AcuityLuma(color);
+    float3 rn = _ACUITY_FETCH(0, -1), rs = _ACUITY_FETCH(0, 1), rw = _ACUITY_FETCH(-1, 0), re = _ACUITY_FETCH(1, 0);
+    float3 rnw = _ACUITY_FETCH(-1, -1), rne = _ACUITY_FETCH(1, -1), rsw = _ACUITY_FETCH(-1, 1), rse = _ACUITY_FETCH(1, 1);
+    float3 rnn = _ACUITY_FETCH(0, -2), rss = _ACUITY_FETCH(0, 2), rww = _ACUITY_FETCH(-2, 0), ree = _ACUITY_FETCH(2, 0);
+    float n = AcuityLuma(rn), s = AcuityLuma(rs), w = AcuityLuma(rw), e = AcuityLuma(re);
+    float nw = AcuityLuma(rnw), ne = AcuityLuma(rne), sw = AcuityLuma(rsw), se = AcuityLuma(rse);
+    float nn = AcuityLuma(rnn), ss = AcuityLuma(rss), ww = AcuityLuma(rww), ee = AcuityLuma(ree);
+    probe.center = c;
+    probe.cross = float4(n, s, w, e);
+
+#if ACUITY_FAST
+    float2 evidence = AcuityEvidence(nw, n, ne) + AcuityEvidence(w, c, e) + AcuityEvidence(sw, s, se);
+    evidence += AcuityEvidence(nw, w, sw) + AcuityEvidence(n, c, s) + AcuityEvidence(ne, e, se);
+    evidence += AcuityEvidence(ww, w, c) + AcuityEvidence(c, e, ee);
+    evidence += AcuityEvidence(nn, n, c) + AcuityEvidence(c, s, ss);
+    float ratio = evidence.x / (evidence.y + _ACUITY_EPS);
+#else
+    // The slope-overlap cue is a ratio, so it is computed on a cheaper channel than luma:
+    // green for SDR and HDR10 code values (validated equivalent), perceptual luma for scRGB.
+    float qc = AcuityCue(color), qn = AcuityCue(rn), qs = AcuityCue(rs), qw = AcuityCue(rw), qe = AcuityCue(re);
+    float qnw = AcuityCue(rnw), qne = AcuityCue(rne), qsw = AcuityCue(rsw), qse = AcuityCue(rse);
+    float qnn = AcuityCue(rnn), qss = AcuityCue(rss), qww = AcuityCue(rww), qee = AcuityCue(ree);
+    float qwwn = AcuityCue(_ACUITY_FETCH(-2, -1)), qeen = AcuityCue(_ACUITY_FETCH(2, -1));
+    float qwws = AcuityCue(_ACUITY_FETCH(-2, 1)), qees = AcuityCue(_ACUITY_FETCH(2, 1));
+    float qnnw = AcuityCue(_ACUITY_FETCH(-1, -2)), qssw = AcuityCue(_ACUITY_FETCH(-1, 2));
+    float qnne = AcuityCue(_ACUITY_FETCH(1, -2)), qsse = AcuityCue(_ACUITY_FETCH(1, 2));
+    float2 evidence = AcuityOverlap(qnw, qn, qne) + AcuityOverlap(qw, qc, qe) + AcuityOverlap(qsw, qs, qse);
+    evidence += AcuityOverlap(qnw, qw, qsw) + AcuityOverlap(qn, qc, qs) + AcuityOverlap(qne, qe, qse);
+    evidence += AcuityOverlap(qww, qw, qc) + AcuityOverlap(qc, qe, qee);
+    evidence += AcuityOverlap(qnn, qn, qc) + AcuityOverlap(qc, qs, qss);
+    evidence += AcuityOverlap(qwwn, qnw, qn) + AcuityOverlap(qn, qne, qeen);
+    evidence += AcuityOverlap(qwws, qsw, qs) + AcuityOverlap(qs, qse, qees);
+    evidence += AcuityOverlap(qnnw, qnw, qw) + AcuityOverlap(qw, qsw, qssw);
+    evidence += AcuityOverlap(qnne, qne, qe) + AcuityOverlap(qe, qse, qsse);
+    float ratio = 2.0 * evidence.x / (evidence.y + 9.0 * _ACUITY_EPS);
+#endif

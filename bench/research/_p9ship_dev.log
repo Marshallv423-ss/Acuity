@@ -1,0 +1,54 @@
+C:\Users\mrytm\AppData\Local\Programs\Python\Python312\Lib\site-packages\torchvision\models\_utils.py:208: UserWarning: The parameter 'pretrained' is deprecated since 0.13 and may be removed in the future, please use 'weights' instead.
+  warnings.warn(
+C:\Users\mrytm\AppData\Local\Programs\Python\Python312\Lib\site-packages\torchvision\models\_utils.py:223: UserWarning: Arguments other than a weight enum or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior is equivalent to passing `weights=AlexNet_Weights.IMAGENET1K_V1`. You can also use `weights=AlexNet_Weights.DEFAULT` to get the most up-to-date weights.
+  warnings.warn(msg)
+xess_input_scale done
+xess_input_scale done
+xess_input_scale done
+xess_input_scale done
+xess_input_scale done
+xess_input_scale done
+xess_input_scale done
+xess_input_scale done
+xess_input_scale done
+xess_input_scale done
+xess_input_scale done
+xess_input_scale done
+nppd_spp done
+nppd_spp done
+nppd_spp done
+nppd_spp done
+alsarr_shading_budget done
+alsarr_shading_budget done
+alsarr_shading_budget done
+alsarr_shading_budget done
+== xess_input_scale
+Input                  gmid 1.000 ghf 1.000 det 14.34 lp 0.0693 psnr 34.16 chg 0.0 oor 1.07
+P8 Fast S0.8           gmid 1.084 ghf 1.568 det 16.69 lp 0.0673 psnr 33.16 chg 8.5 oor 1.47
+P8 HQ S0.8             gmid 1.096 ghf 1.572 det 16.80 lp 0.0668 psnr 33.15 chg 8.7 oor 1.64
+P8 Fast S1.6           gmid 1.147 ghf 2.062 det 20.00 lp 0.0834 psnr 31.88 chg 15.4 oor 1.96
+Ship Fast S0.8         gmid 1.164 ghf 1.531 det 17.04 lp 0.0656 psnr 32.70 chg 10.7 oor 1.77
+P8 HQ S1.6             gmid 1.167 ghf 2.058 det 20.14 lp 0.0820 psnr 31.85 chg 15.6 oor 2.31
+Ship HQ S0.8           gmid 1.182 ghf 1.532 det 17.18 lp 0.0658 psnr 32.63 chg 11.1 oor 2.00
+Ship Fast S1.6         gmid 1.246 ghf 1.926 det 20.09 lp 0.0761 psnr 31.42 chg 17.3 oor 2.35
+Ship HQ S1.6           gmid 1.278 ghf 1.909 det 20.25 lp 0.0764 psnr 31.32 chg 18.0 oor 2.81
+== nppd_spp
+Input                  gmid 1.000 ghf 1.000 det 23.92 lp 0.1800 psnr 26.82 chg 0.0 oor 3.66
+P8 HQ S0.8             gmid 1.057 ghf 1.329 det 25.21 lp 0.1698 psnr 26.64 chg 8.8 oor 4.14
+P8 Fast S0.8           gmid 1.060 ghf 1.369 det 25.35 lp 0.1703 psnr 26.62 chg 9.4 oor 4.14
+P8 HQ S1.6             gmid 1.087 ghf 1.579 det 27.23 lp 0.1700 psnr 26.35 chg 15.1 oor 4.56
+P8 Fast S1.6           gmid 1.095 ghf 1.649 det 27.65 lp 0.1726 psnr 26.27 chg 16.4 oor 4.61
+Ship HQ S0.8           gmid 1.157 ghf 1.329 det 25.97 lp 0.1714 psnr 26.45 chg 13.2 oor 4.53
+Ship Fast S0.8         gmid 1.160 ghf 1.358 det 26.09 lp 0.1719 psnr 26.43 chg 13.5 oor 4.57
+Ship HQ S1.6           gmid 1.205 ghf 1.473 det 27.75 lp 0.1719 psnr 26.13 chg 18.6 oor 4.96
+Ship Fast S1.6         gmid 1.209 ghf 1.514 det 27.99 lp 0.1727 psnr 26.09 chg 19.1 oor 5.02
+== alsarr_shading_budget
+Input                  gmid 1.000 ghf 1.000 det 21.49 lp 0.1366 psnr 29.92 chg 0.0 oor 1.61
+P8 HQ S0.8             gmid 1.010 ghf 1.087 det 22.20 lp 0.1394 psnr 29.71 chg 3.4 oor 1.69
+P8 HQ S1.6             gmid 1.012 ghf 1.139 det 22.89 lp 0.1418 psnr 29.49 chg 5.9 oor 1.74
+P8 Fast S0.8           gmid 1.014 ghf 1.076 det 22.13 lp 0.1386 psnr 29.70 chg 3.6 oor 1.69
+P8 Fast S1.6           gmid 1.020 ghf 1.125 det 22.82 lp 0.1411 psnr 29.46 chg 6.2 oor 1.73
+Ship HQ S0.8           gmid 1.089 ghf 1.062 det 22.59 lp 0.1377 psnr 29.45 chg 7.8 oor 1.83
+Ship Fast S0.8         gmid 1.103 ghf 1.096 det 22.90 lp 0.1395 psnr 29.36 chg 8.2 oor 1.97
+Ship HQ S1.6           gmid 1.115 ghf 1.077 det 23.26 lp 0.1387 psnr 29.17 chg 10.6 oor 1.93
+Ship Fast S1.6         gmid 1.130 ghf 1.113 det 23.60 lp 0.1407 psnr 29.07 chg 11.1 oor 2.08

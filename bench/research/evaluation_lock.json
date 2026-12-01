@@ -1,0 +1,44 @@
+{
+  "protocol": "Frozen before extracting or decoding BSDS500 test images and before evaluating CGVQD clips",
+  "bsds500": {
+    "split": "test",
+    "distinct_sources": 48,
+    "source_order": "deterministic hash selection from the official 200-image test split",
+    "variants_per_source": 23,
+    "crop_pixels": 256,
+    "excluded_border_pixels": 8,
+    "metrics": "full, including LPIPS and DISTS"
+  },
+  "motion": {
+    "split": "test",
+    "sources_per_sequence": 3,
+    "fps": [
+      30,
+      60,
+      120
+    ],
+    "crop_pixels": 160,
+    "all_11_scenarios": true
+  },
+  "external": {
+    "dataset": "Intel CGVQD v0.1.0",
+    "selection": "all XeSS input-scale pairs and low/middle tested levels for temporal denoising and adaptive shading",
+    "sample_positions": [
+      0.14,
+      0.33,
+      0.61,
+      0.84
+    ],
+    "crop_pixels": 384
+  },
+  "sha256": {
+    "reference/AcuityCandidate.fx": "84e78d863a93f29aaf35b8c5cfcb1ecb247ede5ba812ea7cba81292b67a5ed99",
+    "research/validation_shortlist.json": "3f332cc5114a34a4e5e55a84f13809d7b70681df02f1db7840c17618d7003d51",
+    "research/validation_shortlist_roles.json": "809ebcf3cef33324bc5141a66b7126334575837487c6986a5ad8f6d3723def37",
+    "restoration_data.py": "3916d3de24a633793dac35142ac6d29ba8bfff3df62c180a007e9295dcab0b54",
+    "restoration_metrics.py": "3f25e90c338a1f38123fd95095f89a80b0e9f084c84508ced289e9ab3ec01245",
+    "benchmark_spatial.py": "a57e11ab8f6b6aa41c7cf3ad865af32d1e45cf46faf73f93b76590e5169813e9",
+    "benchmark_motion.py": "b50f729c4f1e866d6dc06836a2c7a8b8fc690a4e08782fa01fafe752d2ff3de1",
+    "benchmark_rendered.py": "7271a492665a805751a2324e40a05ef07370666d1c9c315014d4e11c48c657ac"
+  }
+}

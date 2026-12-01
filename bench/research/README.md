@@ -1,0 +1,392 @@
+# Acuity research log
+
+## Baseline audit
+
+The original workspace has no top-level Git repository. [AcuityOriginal.fx](../reference/AcuityOriginal.fx) is a byte-for-byte copy of the starting shader. Its SHA-256 is `2357085fb39e0ba3b6f6efe80de99fef19354b186d8cee68d55f079cb63392a5`. It includes both spatial kernels and the three-pass correction history. The older [shader mirror](../shader_ref.py), experiments, montages, and tables are retained. Their Kodak and Urban100 subsets count as development evidence for this investigation.
+
+Running the old `final_eval.run` functions reproduced the stored mean LPIPS, SSIM, flicker, noise gain, edge width, and overshoot exactly at the stored precision for all listed settings. [Reproduction output](historical_reproduction.json)
+
+The historical CAS mirror filtered code-value sRGB. The ReShade effect requests a linear sRGB texture view and an sRGB write. The AMD SDK default uses a green-controlled lobe and low-precision approximations. SweetFX's CAS uses per-channel weights and diagonal samples. Both now have separate native runs. AdaptiveSharpen's RG16F intermediate is rounded by D3D11. NIS runs the vendor's tiled compute shader with `NVSharpenUpdateConfig`. RCAS runs the SDK with and without its compile-time denoiser. LumaSharpen uses its original ReShade effect, with the four native sampling patterns available to the sweep.
+
+On four historical Kodak blur inputs, the interior GPU–mirror mean absolute RGB difference in units of one SDR code was 0.000008 for original Acuity, 0.00034 for LumaSharpen and 0.013 for AdaptiveSharpen before rounding. RCAS differed by 0.15 code before rounding, with rare differences up to 12.5 codes. NIS's mean difference was 0.006 codes before rounding and exactly zero after rounding on this sample. The new comparisons use shader output directly. [AMD CAS](https://github.com/GPUOpen-Effects/FidelityFX-CAS/tree/9fabcc9a2c45f958aff55ddfda337e74ef894b7f), [AMD FSR1](https://github.com/GPUOpen-Effects/FidelityFX-FSR/tree/a21ffb8f6c13233ba336352bdff293894c706575), [NVIDIA NIS](https://github.com/NVIDIAGameWorks/NVIDIAImageScaling/tree/35e13ba316c98eeecf16f37eae70ce88019911f6), [SweetFX](https://github.com/CeeJayDK/SweetFX/tree/93ddf39b357f5da534ed6d34ba4ec8cc7dcfa361/Shaders/SweetFX), [AdaptiveSharpen](https://github.com/crosire/reshade-shaders/blob/bcb5ba54199f4455026dd8ba66dc1b74461d3152/Shaders/AdaptiveSharpen.fx)
+
+The first native validation pass covered 23 degradations over 12 BSDS validation originals. The original default scored 0.0830 LPIPS on the blur family and 0.0631 on sharp originals. LumaSharpen scored 0.1084 and 0.0236 respectively. On those same images, the original default increased blur-family gradient RMSE from the best tested default's 33.54 to 38.43 in thousandths of code-value luma. Perceptual and pixel-aligned metrics can disagree about the benefit of a stronger response. [Per-image output](validation_baselines.json), [distributions and confidence intervals](validation_baselines_summary.json)
+
+## Spatial experiments
+
+Cycle 1 fitted seven models using 40 BSDS training originals and 16 validation originals. The loss used LPIPS, code-space RGB error and luma-gradient error with stronger emphasis on sharp-input preservation. Every model converged to weak sharpening. The fixed kernel restored slightly more than the center-based two-scale, direction-weighted, and gamut-preserving candidates under this loss. Peak expansion and conditional shrinkage did little at these learned gains. The lowest aggregate validation risk belonged to unchanged input, so this weighting was unsuitable as the primary selection criterion. [Cycle 1](spatial_cycle1.json)
+
+Cycle 2 used 64 training originals, 20 validation originals and a stronger perceptual term. It added gradient overlap as a blur cue. For neighboring signed differences `a` and `b`, `max(0, |a+b| - |a-b|)` measures how much a monotone transition is distributed across both differences. Isolated steps and sign reversals have zero overlap. Normalizing accumulated overlap by total variation makes it contrast-independent. The trial compared sparse 9- and 13-tap supports with the full 3×3 pool of central differences, which touches 21 input pixels. The pooled version is named `overlap25` in the experiment data after its 5×5 bounding square.
+
+| Validation setting | Sharp LPIPS | Blur LPIPS | Upscale LPIPS | Noise LPIPS | Alias LPIPS |
+|---|---|---|---|---|---|
+| Original 0.65 | 0.0354 | 0.0933 | 0.0815 | 0.1251 | 0.1628 |
+| Fixed 13-tap fit | 0.0338 | 0.0937 | 0.0816 | 0.1257 | 0.1651 |
+| Sparse overlap, 13 taps | 0.0324 | 0.0910 | 0.0779 | 0.1202 | 0.1697 |
+| Sparse overlap, 9 taps | 0.0261 | 0.0947 | 0.0890 | 0.1256 | 0.1704 |
+| Pooled overlap, 21 taps | 0.0318 | 0.0907 | 0.0740 | 0.1158 | 0.1748 |
+
+The overlap models merit further testing. The pooled estimator helped upscaling and noise, and the original was stronger on the aliased category. Conditional shrinkage learned a negligible response in Cycle 2. The original remains the production file at this checkpoint. [Cycle 2](spatial_cycle2.json)
+
+## Data and resumption
+
+BSDS500's official train and validation sets contain 200 and 100 originals. Their subsets are selected by deterministic hash before degradation. The 200-image test split is reserved for evaluation after the architecture, settings and baseline selection have been frozen. The archived data is used for research and is outside the shader deliverable. The benchmark also has Intel's Dock demonstration pair reserved for external rendering validation. It contains one 1024×1024, 30 FPS rendered scene in paired compressed clips. It represents a single renderer and scene. [BSDS500 source and terms](https://www2.eecs.berkeley.edu/Research/Projects/CS/vision/grouping/resources.html), [CGVQM+D demo](https://github.com/IntelLabs/cgvqm/tree/c4f1222c978e2c853609cf38d240920cfb92d15e/media)
+
+Run these commands from the `bench` directory. The local environment has Windows, Python 3.12, CUDA PyTorch, D3D11 GPU access, MSVC and the ReShade FX compiler. Optional metric dependencies are installed in `ext/metrics`.
+
+```powershell
+python -m pip install --target ext/metrics --no-deps dists-pytorch==0.1 pytorch-msssim==1.0.0
+python prepare_restoration_data.py --split train val --dock
+cmd /d /c gpu\build.bat
+python benchmark_spatial.py --split val --count 12 --output research/validation_baselines.json
+python benchmark_spatial.py --split train --count 12 --core --no-dists --sweep --output research/training_native_sweep.json
+python fit_spatial.py --steps 480 --train-count 64 --val-count 20 --sharp-weight 0.18 --perceptual-weight 0.64 --models fixed13 scale13 peaks13 shrink13 overlap13 overlap9 overlap25 --output research/spatial_cycle2.json
+```
+
+## Final ablations and freeze
+
+Cycle 3 fitted 80 training originals and evaluated 20 validation originals. Each row uses its own fit and the same validation cases.
+
+| Validation model | Sharp LPIPS ↓ | Blur ↓ | Upscale ↓ | Noise ↓ | Alias ↓ |
+|---|---:|---:|---:|---:|---:|
+| Sparse overlap, 13 texels | 0.0335 | 0.0905 | 0.0763 | 0.1184 | 0.1691 |
+| Sparse with extra bands | 0.0329 | 0.0921 | 0.0779 | 0.1196 | 0.1693 |
+| Pooled overlap, 21 texels | 0.0337 | 0.0899 | 0.0727 | 0.1145 | 0.1749 |
+| Pooled with extra bands | 0.0346 | 0.0897 | 0.0743 | 0.1157 | 0.1759 |
+| Pooled with signed peak allowance | 0.0337 | 0.0898 | 0.0727 | 0.1145 | 0.1749 |
+| Pooled with signal-strength division removed | 0.0337 | 0.0899 | 0.0728 | 0.1146 | 0.1750 |
+
+The divisions and filter terms were retained only where the validation groups justified them. HQ uses the lighter pooled model and Fast uses the separately fitted sparse model. At the selected 0.80 strength and 0.73 fine-pattern protection, Acuity HQ scored 0.7162 on the native composite validation loss versus 0.7318 for the training-selected original. The original retained an advantage on aliased input. [Cycle 3](spatial_cycle3.json) · [Native validation](validation_selected.json) · [Frozen operating points](validation_shortlist_roles.json)
+
+The optional temporal path was selected after trials with different rejection and retention strategies on known motion and change boundaries. It uses neighborhood rejection, frame-time weighting and state tags for frame and settings changes. [Original temporal study](temporal_cycle1.json) · [Candidate temporal study](temporal_cycle2.json)
+
+ReShade generated 128 compilation artifacts without diagnostics. D3D11 passed 112 spatial cases and five two-pass sequences with matched numerical reference output. In a targeted SDR check, all 48,180 alpha code values were equal. Float representations differed by at most 5.96e−8. The confidence debug view agreed within one FP16 quantization step at the top of its range. [Compilation checks](candidate_compile.json) · [GPU validation](candidate_gpu_validation.json)
+
+The evaluation lock was written before opening held-out inputs. Two Windows harness repairs changed progress output to ASCII and corrected the CGVQD archive member path. The shader, selected settings, split, variants and metric calculations kept their frozen definitions. [Evaluation lock](evaluation_lock.json) · [Reproduction instructions](REPRODUCE.md)
+
+## Claude continuation (after the Codex freeze)
+
+The review reproduced Codex's validation composite (HQ 0.7162) and probe values (4.64% overshoot, 7.19% undershoot) exactly with a torch harness ([exp_spatial.py](../exp_spatial.py)), and its 4K timings (HQ 0.229 ms, original 0.101 ms) with [perf_probe.py](../perf_probe.py). All tuning below used the BSDS validation split only. The test split was evaluated once, after the changes were frozen. Codex's [frozen candidate](../reference/AcuityCandidate.fx) remains selectable in the benchmarks as `Codex HQ` and `Codex Fast` for paired comparisons.
+
+### Kept
+
+- **Two-sided peak gate.** Nearly all HQ/Fast halo came from the confidence-weighted soft-peak allowance `peak · confidence · |F|`. Pixels on the plateau next to a sharp edge tie with the 3x3 maximum, so a one-sided extremum test (tried first) barely helped (4.36% / 6.41%). The allowance now opens only where the centre rises above, or dips below, both neighbours along an axis or diagonal, which thin lines and dots do and edge shoulders never do: `saturate(max_dir(c - max(pair)) / (0.3 · contrast))`. Validation: HQ overshoot/undershoot 4.64/7.19% -> 0.65/0.65%, ringing 0.51 -> 0.02, halo width 0.35 -> 0 px, edge width unchanged (1.72 px), composite 0.7162 -> 0.7151 (gate alone). Fast 5.33/7.15% -> 1.31/1.31%, composite 0.7204 -> 0.7195.
+- **Green-channel slope cue for HQ.** The overlap ratio is scale-free, so it does not need luma. Computing it on green code values (perceptual luma for scRGB) removes 8 dot products: validation composite 0.7151 -> 0.7156, every family within 0.0005 LPIPS. The overlap term is evaluated as `min(|a|,|b|)` for same-signed slopes, which equals half of Codex's `max(0, |a+b|-|a-b|)` exactly.
+- **Shared-memory compute pass for temporal mode.** The 18 HQ triplets are exactly the horizontal and vertical triplets centred on the nine texels of the 3x3 block, so a 16x16 workgroup can load its 20x20 neighbourhood once, form luma, cue and both triplet terms once per texel, and box-sum them. The result matches the pixel path within FP rounding. HQ temporal at 4K: 0.487 -> 0.374 ms.
+- **Lite tier (`ACUITY_FAST=2`).** A 5-texel Laplacian with the original Nyquist protection and a smooth range limit, additive luma shift in SDR. Shared sliders map to its own scale (strength x 0.9375, protection + 0.17). On validation the 9-texel original kernel scored 0.7322 to 0.7336 and the 5-texel version 0.7349 to 0.7351, at a lower cost. Additive SDR apply was both faster (0.081 -> 0.073 ms) and no worse on the composite than the gamut-preserving apply.
+
+### Measured and rejected
+
+| Idea | Result |
+|---|---|
+| Spatial mode through the shared-memory compute pass | 0.266 ms vs 0.219 ms pixel path at 4K. The ALU saving is real but the extra R32U state write and read in the apply pass more than doubles memory traffic. Kept only for temporal mode, which needs the state anyway (`ACUITY_COMPUTE=1` forces it for testing). |
+| `min16float` evidence | 0.273 ms vs 0.218 ms (conversion overhead on this driver). |
+| Precomputed shared neighbour differences | No change; the compiler already shares them. |
+| Unclamped integer coordinates | 0.003 ms saving, not worth wrong borders. |
+| In-gamut early exit in `AcuitySetLuma` | No measurable gain; reverted. |
+| Evidence on the 3x3 only (6 triplets) | Validation composite 0.7283 vs 0.7156. |
+| No evidence (fixed confidence) | 0.762 to 0.787. The slope evidence is what makes HQ good. |
+| Sparse (Fast) triplets with HQ fit | 0.7194. |
+| Capping pixel-scale gain at strength 1; edge-directed (tangential-suppressed) kernel; mid-band extra strength; softer limiter knees | Each traded restoration for stability at the same slope; none reduced flicker or jaggedness at matched edge crispness. |
+
+### Cost breakdown (HQ pixel path, 4K, RTX 5070)
+
+HQ is ALU-bound: 389 DXBC instructions vs 157 for the original. Removing the slope evidence saves 0.097 ms, and replacing the 21 luma dot products with green saves 0.05 ms. The gamut-preserving apply costs about 0.013 ms.
+
+Results: [RESULTS_CLAUDE.md](RESULTS_CLAUDE.md).
+
+### Late performance work
+
+- **Settings resolved in the vertex shader.** Preset selection and clamping were evaluated for every pixel. `AcuityVS` now resolves them once and passes them as `nointerpolation` `TEXCOORD1/2` inputs. At 4K: Lite 0.074 -> 0.066 ms, HQ -2%, Fast -4%. The compute path still resolves them per thread.
+- **Lite grain gate as a coherent `[branch]`:** 0.066 -> 0.062 ms, tying RCAS without its denoiser. A branchless gate was slower for HQ and Fast, so they keep their `[branch]`.
+- **Harness fixes this required.** The runner now compiles the effect's own vertex shader (`GPURUN_EFFECT_VS=F__AcuityVS`) and binds the constant buffer to the vertex stage too. `native_baselines.compile_fx` forwards `TEXCOORD1/2` when a pixel shader reads them. Before the constant-buffer fix, an intermediate timing run saw zeroed settings in the vertex shader; that run was discarded and every timing was repeated.
+
+## Phase 3 (Claude)
+
+Diagnostics of HQ's remaining weaknesses and oracle least-squares experiments are recorded in [RESEARCH_PHASE3.md](RESEARCH_PHASE3.md). Optimal restoration varies more than 10× with degradation severity; local 5×5 cues cannot identify the severity, but a frame-global filter choice can. **Implemented (2026-11-30b): regional strength (`ACUITY_ADAPTIVE=1`).** Strength is multiplied by m = clamp(1 + 4(R − 0.45), 0.5, 2.0), where R is the TV-weighted slope-overlap ratio of a 64 px cell (two small passes, bilinear between cells). See [METHOD.md](METHOD.md#regional-strength-acuity_adaptive1-default) and [RESEARCH_PHASE3.md §5](RESEARCH_PHASE3.md).
+
+Measured and rejected along the way:
+- Predicting the per-image least-squares band gains from frame statistics: they are only weakly predictive, because content and degradation are confounded.
+- Exponential and steeper mappings: they overshoot upscale and alias.
+- A frame-global estimate: a HUD breaks it.
+- Stride-4 sparse sampling: it aliases with periodic content.
+
+Status and next steps: [STATUS.md](STATUS.md).
+
+## Phase 4 (Claude): severity cues, noise floor, held-out test
+
+Details: [RESEARCH_PHASE3.md §6](RESEARCH_PHASE3.md). **Shipped P5 (`86c3f70d`):**
+- a 3×3 median of the cell ratio
+- a per-cell noise floor (min over blocks of the 2×2 checker energy) added to the grain threshold
+- a third stats pass
+
+On BSDS test, HQ composite went 0.711 (fixed) → 0.683, and sharp-image detail_rmse 12.3 → 7.2. The costs were noise LPIPS +0.007 and mild cases worse than fixed. See [STATUS.md](STATUS.md).
+
+Measured and rejected:
+
+| Idea | Result |
+|---|---|
+| TV^k-weighted cell ratio (k = 3, 4) | Better severity AUC (sharp vs TAA 0.87 → 0.94), but HUD stress LPIPS 0.099–0.116 vs 0.084 |
+| Frame-level pooling of R | Fails the HUD test |
+| Exponential or steeper m mapping | Worse detail_rmse on upscale and alias |
+| Per-image constant m | Still loses on TAA: the confound is between images, not within them |
+| Relaxing Nyquist protection or removing the slope evidence for texture | RCAS/CAS's texture "gain" is over-amplification; detail and low-detail RMSE got worse |
+| Native atlas batches for regional modes | Statistics mixed across tiles (error up to 0.079); replaced by `native_baselines.stack()` |
+| Scale-relative cue D = R1 − R2 for the strength mapping (fitted on train) | Image AUC sharp vs TAA 0.96 (R 0.83), but the fitted m(R, D) is only −0.8% val loss vs P5 and mild blur is still worse than fixed (RESEARCH_PHASE3 §6g) |
+| Wider regional median (5×5, 7×7, 9×9 cells instead of 3×3) | Val mild blur 0.0194 → 0.0188/0.0185/0.0185 and TAA 0.0277 → 0.0271; frame-global (0.0168) is better but fails the HUD test. Gain too small for the cost (`_wide.py`) |
+| Cap m > 1 unless D = R1 − R2 indicates blur: m = min(P5, max(1, 1 + 29(D − 0.161))), fitted on train | Train loss 0.6113 → 0.6090; val 0.6317 → 0.6321 (no gain), mild blur 0.352 → 0.348 (fixed 0.304). `_cap.py` |
+
+## Phase 5 (Claude): absolute strength (P6)
+
+In Dawnwalker (DLSS + frame generation), the user saw no difference on vs off at Strength 3. On that output P5's m was 0.5 in every cell, so Strength 3 acted as 1.5. The CGVQD sweep shows that m ≈ 0.5 is the most faithful to native rendering, but the user asked for visible sharpening. **P6** makes `ACUITY_ADAPTIVE=1` the noise floor only, with Strength applied as set (two passes). P5 stays available as `ACUITY_ADAPTIVE=2`, and the Strength maximum is now 4. Selected on val and indep only; the BSDS test set was already spent on P5.
+
+| Idea | Result |
+|---|---|
+| Relative m (m divided by its frame mean, clamped 0.5–2), so Strength is the frame average | Val no better than the noise floor alone (sharp LPIPS 0.0239 vs 0.0219; other families within 0.001). Rejected for complexity (`_p6eval.py`, `claude_p6_val.json`) |
+| Mode 1 cell pass with 16 `tex2DgatherR` over an R32F block-mean texture instead of 64 fetches | Kept (simpler, exact), but saves under 0.002 ms. The stats overhead (+0.04 ms at 4K, +0.014 at 1080p) is mostly the block pass and the per-pixel lookup |
+| Relative m^0.5 | Sharp LPIPS 0.0227 vs 0.0219; other families within 0.0004 (`claude_p6b_val.json`) |
+
+## Phase 6 (Claude): colour audit (P7)
+
+On the held-out results, HQ and Fast raised chroma error (R−Y, B−Y) above the input and above AMD CAS on upscale and alias. A pure luma shift cannot change that metric, so all of it came from `AcuitySetLuma` compressing chroma when the target luma left the RGB cube. **P7** limits the shift to the cube instead (`AcuityShift`, every SDR tier):
+
+| Val (BSDS), HQ | LPIPS compress → clamp | detail_rmse | chroma_rmse |
+|---|---|---|---|
+| sharp | 0.0219 → 0.0203 | 11.83 → 11.44 | 5.56 → 0.005 |
+| upscale | 0.1003 → 0.1001 | 27.63 → 27.56 | 5.21 → 3.54 (input 3.54) |
+| alias | 0.2022 → 0.2010 | 42.90 → 42.82 | 8.99 → 6.91 (input 6.91) |
+
+Every family on val (all tiers) and on indep (Kodak/Urban100, all tiers) was equal or better on LPIPS. Sources: `claude_gamut_val.json`, `claude_gamut2_{val,indep}.json`. Lite used per-channel saturation before; it now uses the same limited shift (val sharp chroma 1.07 → 0.005).
+
+## Phase 7 (Claude): hypothesis round on P7 (all mirror experiments: train to select, val + indep to confirm)
+
+Measured motion on val for P7, 60 FPS, 11 scenarios (`claude_val_motion_{p7,mode2,fixed}.json`):
+
+| Method | MC error | Flicker | LPIPS |
+|---|---:|---:|---:|
+| Input | 11.39 | 14.34 | 0.093 |
+| P7 HQ spatial / temporal | 12.83 / 12.28 | 15.03 / 14.46 | 0.046 / 0.046 |
+| Mode 2 HQ spatial / temporal | 12.91 / 12.27 | 14.99 / 14.32 | 0.044 / 0.045 |
+| Fixed HQ spatial | 13.10 | 15.28 | 0.045 |
+| AMD CAS / RCAS | 14.28 / 14.75 | 16.58 / 17.01 | 0.052 / 0.049 |
+| Original Acuity spatial / temporal | 14.72 / 13.64 | 17.23 / 16.05 | 0.043 / 0.042 |
+
+Every Acuity mode beats every competitor and the original on stability. The original has the best per-frame motion LPIPS (stronger sharpening). That is the stability trade, not hidden.
+
+| Hypothesis | Test | Result |
+|---|---|---|
+| **H1** Grain support (central-difference gradient) is zero at ridge/dot centres, so thin lines are suppressed under a grain threshold; add the Laplacian: E² = g² + (β·lap)² | β ∈ {0, 0.5, 1, 2}, HQ and Lite, train (`_h1.py`, `claude_h1_train.json`) | Acts as a gain increase. Blur LPIPS −0.001; sharp +0.0012 LPIPS and +0.35 detail; noise low-detail +0.5. No net gain. **Rejected** |
+| **H2** Min over 64 block means is biased low (~0.35–0.4× for white noise) and noisy; pool 2×2 or 4×4 blocks before the minimum | Each estimator at its best κ (`_h2.py`, `claude_h2_train.json`) | All lie on the same trade-off curve as κ alone (e.g. pooled 2×2 at κ 0.5 ≈ shipping at κ 1, within ±0.0003 LPIPS per family). The bias is a stable scale that κ absorbs. **Rejected** (no benefit for the complexity) |
+| **H3** Directional bias of the kernels | Rotated gratings, 5 frequencies × 7 angles × 2 contrasts × 2 blurs, vs RCAS/CAS (`_h3.py`, `claude_h3_isotropy.json`) | Max/min over angle ≤ 1.09 for f ≤ 0.22 c/px in every tier, like RCAS/CAS. The larger ratios at f ≥ 0.30 are present in the 8-bit input. **No redesign needed.** It also quantified the HF gap: at contrast 0.036, σ 0.78, f 0.30, HQ restores 0.29–0.37 of the true amplitude vs RCAS 0.40–0.45 and CAS 0.47–0.57 |
+| **H4** Fine-pattern protection operating point after P6/P7 | Protection 0.45–0.85, HQ and Lite, train (`_h4.py`) | 0.73 is still the balance point. Lowering it recovers genuine blur detail (HQ 0.45: blur LPIPS 0.1027 → 0.0913, detail 19.87 → 19.51), but sharp detail goes 10.4 → 16.0. The protection is the local already-sharp detector |
+| **H5** Relax protection only in regions measured as soft: × clamp(1 − γ(m − 1)), Strength absolute | γ ∈ {0, 0.3, 0.6, 1}, train; γ ∈ {0.3, 0.6}, val (3 tiers) and indep (`_h5.py`, `claude_h5_*.json`) | Beats global protection at equal blur gain (sharp detail 10.54 vs 13.23 on train). On val/indep HQ γ 0.6: blur LPIPS −0.008 and detail −0.35/−0.49; upscale LPIPS −0.006 but detail +0.06/+0.15; alias LPIPS +0.002 and detail +0.7/+0.5. A perceptual-for-fidelity trade on upscale and alias, plus the third pass. **Rejected under the fidelity-first criterion** |
+
+**Conclusion of the round.** The remaining high-frequency gap vs CAS/RCAS lies on one trade-off curve. Near-Nyquist detail in blurred content and aliasing / already-sharp texture are not separable by any local (H1, H4) or regional (H5, phase 4 §6g) single-frame cue tested. That is the information limit of blind single-frame restoration. A temporal cue (aliasing changes under sub-pixel motion, real texture moves coherently) is the remaining untested discriminator. It needs motion correspondence that the generic ReShade path does not provide.
+
+### H6: temporal predictability as the aliasing discriminator (oracle)
+
+**Hypothesis.** Detail below Nyquist is predictable from the previous frame under sub-pixel motion; aliasing and noise are not. Relaxing fine-pattern protection where HF is predictable should then recover genuine HF without amplifying aliasing.
+
+**Setup.** Oracle with the true motion from `temporal_data` (`warp_previous`):
+- c = E_cur² / (E_cur² + 4·E_res²), where E is the local HF energy and the residual is current minus the previous frame warped bicubically.
+- Protection is scaled by 1 − γc.
+- Files: `_h6.py`, `claude_h6_oracle.json`; controls in `_h6b.py`, `claude_h6_controls.json`.
+
+**Result.** It is falsified, even with oracle motion.
+- On blurred sequences the cue is no better than a uniform relaxation with the same mean (HQ detail error): pan 11.87 vs 12.00; foliage 28.21 vs 28.06; thin geometry 23.92 vs 23.81.
+- With already-sharp input it is worse than uniform: pan 19.65 vs 18.46, against 11.46 for unrelaxed P7.
+- The apparent gain is H4's severity effect. Real sharp detail is predictable too, so the cue cannot say whether more correction is needed.
+- No practical motion estimator can beat its own oracle, so the temporal route is closed for this decision.
+- The HF trade-off is governed by blur severity, which single frames estimate only ambiguously (phase 4 §6g). Users who know their content is soft can lower Fine-pattern protection.
+
+### P7 held-out test and equivalent-strength comparison with the original
+
+**BSDS test** (48 × 23, frozen SHA in `claude_test_p7_frozen_sha.txt`, second use of the split after P5, no tuning afterwards; `claude_test_p7_spatial.json`, `claude_test_p7_summary.json`):
+- Composite: HQ 0.698, Fast 0.704, Lite 0.728. Fixed P7: 0.699 / 0.707 / 0.731.
+- Competitors: LumaSharpen 0.762, RCAS + denoise 0.772, original Acuity 0.778, ReShade CAS 0.797, AMD CAS 0.805, RCAS 0.959, NIS 0.989.
+- Chroma_rmse added by Acuity: 0 in every family (output = input). Competitors add up to +9 (RCAS) and +5.8 (CAS on sharp).
+
+**vs the original at default settings.** Detail error is much better: blur 23.7 vs 26.3, upscale 26.9 vs 29.4, alias 41.7 vs 45.6, sharp 11.0 vs 24.5. The original has better LPIPS (blur 0.093 vs 0.109) because it sharpens harder; its texture_db sits closer to 0 while its detail error is higher.
+
+**Equivalent strength** (val, `_h7.py`, `claude_h7_val.json`). P7 HQ at Strength 1.6 changes sharp images less than the original (detail 20.5 vs 25.2).
+
+| LPIPS / detail | blur | upscale | noise | alias |
+|---|---|---|---|---|
+| P7 HQ 1.6 | 0.105 / 24.7 | 0.086 / 29.2 | 0.145 / 31.5 | 0.196 / 46.8 |
+| Original | 0.110 / 26.9 | 0.088 / 30.2 | 0.156 / 32.7 | **0.178** / 46.8 |
+| P7 Lite 1.6 | 0.114 / 27.7 | 0.095 / 30.7 | 0.157 / 32.9 | 0.179 / 47.0 |
+
+P7 HQ dominates the original in sharp, blur, upscale and noise on both metrics. The remaining exception is HQ on aliasing (LPIPS); Lite matches the original there. Hence the existing guidance: Lite for heavily aliased content.
+
+### H8: HQ alias-family LPIPS gap (val, `_h8.py`, `claude_h8_val.json`)
+
+| HQ variant | sharp detail | blur LPIPS / detail | upscale detail | noise detail | alias LPIPS / detail |
+|---|---:|---|---:|---:|---|
+| shipping (peak allowance 1.09) | 11.44 | 0.1263 / 24.24 | 27.56 | 30.86 | 0.2010 / 42.82 |
+| peak allowance 0 | 10.16 | 0.1320 / 25.04 | 27.84 | 31.11 | 0.1962 / 42.43 |
+| peak allowance 0.55 | 11.10 | 0.1268 / 24.31 | 27.57 | 30.85 | 0.2010 / 42.81 |
+| Lite | 14.01 | 0.1338 / 25.80 | 28.28 | 31.41 | 0.1921 / 42.93 |
+
+**Findings.**
+- The allowance explains about half of the gap to Lite (0.005 of 0.009 LPIPS).
+- Removing it loses genuine thin-line and peak recovery on blur, upscale and noise (detail +0.8 / +0.3 / +0.25).
+- HQ's alias **fidelity** already equals or beats Lite and the original (detail 42.82 vs 42.93 here; 46.8 vs 46.8 at equal strength). The gap is perceptual only.
+
+**Kept** under the fidelity-first criterion. Guidance stays: Lite for heavily aliased content.
+
+**Convergence.** Eight hypotheses were tested this round:
+- H1, H2, H5 and H6 were rejected.
+- H3 needed no change.
+- H4 and H8 explained the remaining gaps as trade-offs.
+- P7's colour fix was the only change that dominated.
+
+Every remaining limitation traces to one of three causes:
+- the unknown blur severity in a single frame (sharp vs soft, mild cases, near-Nyquist HF);
+- the perception–distortion trade-off (original and CAS LPIPS at default strength);
+- the pass/lookup cost of the noise floor (+0.037 ms at 4K).
+
+### P7 held-out confirmation (test split, evaluation only)
+
+- **Competitor dominance** (`_dom7.py` val search → minimal cover run once on test; `claude_test_cover_p7.json`, `claude_dominance_test_p7.json`). 28 of 29 competitor settings (CAS, RCAS, NIS, LumaSharpen, AdaptiveSharpen) are dominated on test in all five families' LPIPS. The exception, RCAS 1.5 + denoise (near-zero sharpening), is missed by Lite 0.4 only on sharp-image change, by 0.0004. The earlier paired CI for this pair included 0.
+- **Original Acuity.** Not LPIPS-dominated: the alias family blocks it (Fast 1.5 vs original 1.0: +0.0078 alias only). On detail error, P7 HQ 1.2 beats the original in every family on val (`claude_h7_val.json`).
+- **Motion, test** (`claude_test_motion_p7.json`, 11 scenarios, 60 FPS):
+  - MC error: HQ spatial 17.03, temporal 16.45, Fast 16.55. P5 is 17.02 / 16.35; fixed P7 17.45 / 16.81. Competitors: LumaSharpen 18.21, RCAS 18.55, AMD CAS 18.97, NIS 19.50, original 19.13 / 17.69.
+  - Flicker is best of all methods.
+  - LPIPS: 0.043 vs original 0.041.
+- **P7 vs P5 on the identical test protocol:**
+  - P5 composite 0.683 vs P7 0.698. The difference is sharp-image change: P5 0.012 / 7.2 vs P7 0.017 / 11.0 (its strength cut, rejected by the user in-game).
+  - Detail error: P7 ties on blur (23.72 vs 23.73) and is better on upscale (26.92 vs 27.28), alias (41.68 vs 42.61) and noise LPIPS (0.142 vs 0.148).
+  - Mode 2 keeps P5 + the colour fix.
+- **Not verified:** D3D12 timing. The harness times D3D11 only; the in-game ReShade statistics overlay is the way to check. In-game visual verdict pending.
+
+### Original Acuity on the independent set; H9 (peak-softness gate); in-game D3D12 timing
+
+**Equal-strength comparison on Kodak + Urban100** (`_h7i.py` → `claude_h7_indep.json`). Values are LPIPS / detail RMSE / out-of-range overshoot vs truth.
+
+| Family | Original 1.0 | HQ 1.2 | HQ 1.6 |
+|---|---|---|---|
+| sharp | 0.0381 / 24.05 / 0.90 | 0.0177 / 16.42 / 1.80 | 0.0263 / 20.31 / 2.23 |
+| blur | 0.1009 / 29.93 / 0.087 | 0.1095 / 28.72 / 0.103 | 0.0988 / 28.53 / 0.168 |
+| upscale | 0.0742 / 35.26 / 1.16 | 0.0778 / 34.47 / 1.65 | 0.0767 / 35.68 / 2.18 |
+| noise | 0.1431 / 33.67 / 3.03 | 0.1326 / 31.70 / 2.25 | 0.1322 / 32.73 / 2.50 |
+| alias | 0.1060 / 50.61 / 0.60 | 0.0998 / 49.42 / 0.60 | 0.1072 / 51.72 / 1.07 |
+
+- HQ 1.2 beats the original on LPIPS and detail for sharp, noise and alias (unlike val, alias LPIPS favours HQ here).
+- HQ 1.6 beats it on blur.
+- Upscale: the original keeps the LPIPS lead (0.0742). HQ 1.2 has lower detail error but higher LPIPS.
+- **Regression found:** HQ overshoots the truth's 3×3 range more than the original on sharp, blur and upscale at comparable LPIPS (sharp 1.80 vs 0.90; HQ 0.8: 1.28).
+  - The H8 ablation attributes this to the soft-peak allowance (val sharp out-of-range 1.40 → 0.15 without it).
+  - Acuity's chroma error is 0.003 vs the original's 1.50 (sharp).
+
+**H9: gate the peak allowance by peak softness** (`_h9.py`, `_h9b.py`, train only).
+- The cue is ρ = |x2+y2| / (|x1|+|y1|) from the existing taps: a resolved 1-px peak gives 0.25, a smooth (blurred) peak gives 1, bilinear 2× gives 0.5. The allowance is multiplied by clamp((ρ−ρ0)/τ).
+- It halves sharp overshoot (1.27 → 0.64 at ρ0 0.4).
+- Matched against a uniformly scaled allowance at equal blur cost, it is no better:
+  - soft(0.3, 0.2) vs peaks ×0.5: sharp 0.0174/10.06/1.02 vs 0.0176/10.12/1.08; upscale 0.0815 vs 0.0814;
+  - soft(0.35, 0.3) vs ×0.25: 0.0164/9.72/0.79 vs 0.0163/9.71/0.78; upscale out-of-range 0.34 vs 0.29.
+- **Rejected:** ρ does not separate resolved from unresolved peaks in natural images beyond what the allowance level already trades.
+- Peak overshoot on sharp input therefore sits on the same blind sharp-vs-soft frontier as strength. The allowance level (1.09, fitted on the composite) is a trade-off, not a discrimination failure.
+- Toggle `candidate_ref.PEAK_SOFT`, default None.
+
+**In-game D3D12 (user-measured).** Dawnwalker, 2560×1440, HQ mode 1:
+- Blocks 0.016, Cells 0.005, Restore 0.110 ms;
+- technique total 0.170 ms GPU.
+
+A noise-floor cost ablation (`_cost.py`) ran while the game was running and its times were about 2.2× inflated, so it is discarded (`_invalid_cost_noisefloor_game_running.json`). It needs a rerun with the game closed. The in-game per-pass numbers already show the stats passes cost 0.021 ms of 0.131 at 1440p.
+
+### H10: is the original's advantage reachable? (indep, analysis only; `_h10.py` → `claude_h10_indep.json`)
+
+Grid: HQ strength {0.8…2.5} × peak allowance {×1, ×0} × extra contrast allowance {0, 0.025}, checked for three-way dominance (LPIPS, detail, out-of-range) over Original 1.0 per family.
+- **Sharp:** dominated by every peak-off HQ setting (out-of-range 0.22–0.36 vs 0.90).
+- **Noise and alias:** dominated by many settings.
+- **Upscale:** s1.6, no peaks, margin 0.025 gives 0.0745 / 34.97 / 1.08 vs the original's 0.0742 / 35.26 / 1.16. LPIPS is within 0.0003; detail and overshoot are better.
+- **Blur:** s1.8 with no peaks interpolates to a three-way tie.
+- **Conclusion:** the original's remaining edges are operating points. HQ's overshoot comes from the soft-peak allowance, which buys blur detail (28.5 vs ~30 RMSE) at the cost of overshoot on already-sharp peaks.
+
+### H11 → P8: gate the soft-peak allowance by regional softness
+
+The allowance is multiplied by clamp((m − m0)/τ), where m is mode 2's regional multiplier (0.5 sharp … 2 soft); Strength is unchanged.
+- **Train** (`_h11.py`, `claude_h11_train.json`): at equal blur cost it beats uniform allowance scaling (H9b).
+  - (0.5, 0.5) vs ×0.5: sharp 0.0157 / 9.48 / 0.44 vs 0.0176 / 10.12 / 1.08; upscale equal.
+  - Noise LPIPS is 0.0016 worse (detail equal, overshoot lower).
+- **Selected on val:** (0.5, 0.5), i.e. saturate(2m − 1). Smallest blur and noise cost of the grid.
+
+| (LPIPS / detail / out-of-range) | P7 HQ | P8 HQ |
+|---|---|---|
+| val sharp | 0.0203 / 11.44 / 1.40 | 0.0172 / 10.44 / 0.53 |
+| val blur | 0.1263 / 24.24 / 0.06 | 0.1270 / 24.39 / 0.04 |
+| val upscale | 0.1001 / 27.56 / 0.34 | 0.1004 / 27.57 / 0.33 |
+| val noise | 0.1606 / 30.86 / 1.68 | 0.1631 / 30.86 / 1.63 |
+| val alias | 0.2010 / 42.82 / 1.77 | unchanged |
+| indep sharp | 0.0096 / 11.85 / 1.28 | 0.0079 / 10.78 / 0.37 |
+| indep blur / upscale / noise / alias LPIPS | 0.1265 / 0.0851 / 0.1376 / 0.0944 | 0.1269 / 0.0852 / 0.1387 / 0.0950 |
+
+Fast with the same gate on val: sharp 0.0205 → 0.0189, out-of-range 1.20 → 0.70.
+
+**Shader (P8):**
+- `_ACUITY_REGIONAL` is now on for HQ/Fast in mode 1 (three passes); Lite keeps two.
+- `AcuityRegional` returns the gate; only mode 2 scales Strength.
+- Pipeline:
+  - parity 168 + 5 + mode 2 + fixed;
+  - negative control: the mirror without the gate fails at 0.039;
+  - compile 3828 rows, 0 errors;
+  - 1276 D3DCompile entries, 0 warnings.
+
+**Side effects:**
+- **Blurred-grating probe at 0.26 cycles/px (horizontal):** HQ recovery 0.54 → 0.437 of truth, about the blurred input (0.444).
+  - The grating reads as sharp (m = 0.5), so the gate closes.
+  - Natural images show this only weakly: val blur texture −4.27 → −4.33 dB, high band 0.585 → 0.588.
+- **No change:** edges, ringing and halos.
+- **Noise gain:** 1.033 → 1.031.
+- **Motion (val):** MC 12.83 → 12.77, temporal 12.28 → 12.23, flicker 15.03 → 14.97; LPIPS 0.0455 → 0.0458.
+- **CGVQD:** XeSS 0.0670 → 0.0668, ALSARR 0.1401 → 0.1400, NPPD 0.1610.
+- **Why accepted:** a large fidelity gain on already-sharp content (the user's main use, game output) against a small HF-texture loss in blurred content. That loss is the known single-frame ambiguity between fine texture and sharp or aliased detail (H3, H6).
+
+**P8 BSDS test** (third use of the split, frozen SHA in `claude_test_p8_frozen_sha.txt`, no tuning afterwards; `claude_test_p8_summary.json`). LPIPS / detail, P7 → P8:
+
+| Tier | Composite | Sharp | Blur | Upscale | Noise | Alias |
+|---|---|---|---|---|---|---|
+| HQ | 0.6977 → 0.6950 | 0.0170 → 0.0142 / 10.98 → 9.98 | 0.1086 → 0.1092 / 23.72 → 23.90 | 0.0857 → 0.0860 / 26.92 → 26.94 | 0.1423 → 0.1446 / 29.84 → 29.88 | unchanged |
+| Fast | 0.7045 → 0.7031 | 0.0174 → 0.0160 / 11.41 → 10.89 | | | | |
+
+Lite and fixed modes are bit-identical.
+
+### H12: is the grating regression fundamental? (`_h12.py` → `claude_h12_grating.json`)
+
+A Gaussian blur maps a sinusoid to the same sinusoid at lower amplitude, so the blurred probe grating equals a *sharp* grating of the blurred contrast. Built directly, the two inputs differ by at most 2 code values at 0.26 cycles/px (max input difference: 1, 0, 1, 2, 3, 5 code values for 0.05, 0.10, 0.18, 0.26, 0.36, 0.46). On those inputs, HQ amplitude:
+
+| Version | Blurred grating vs its truth | Sharp low-contrast grating vs itself |
+|---|---|---|
+| P7, at 0.26 | 0.54 | 1.218 (22% overshoot) |
+| P8, at 0.26 | 0.437 | 1.000 |
+| Both, at 0.18 | 0.773 | 1.181 |
+
+- No blind single-frame method can restore the first without overshooting the second. The P8 "regression" is the same decision as its overshoot reduction, seen on the other input.
+- The original's upscale-LPIPS lead is likewise a perception–distortion trade-off. It comes with detail error above the unprocessed input (indep 35.26 vs 34.47), and HQ reaches within 0.0003 LPIPS of it at lower detail error and overshoot (H10).
+
+## Phase 9 (Claude): restoration intensity on real renders (P9)
+
+Trigger: in-game the user needed Strength 4 to see P8. Goal: clearly perceptible, natural sharpening at normal settings, judged at matched intensity, real-game fidelity first.
+
+**Audit (dev only).**
+- XeSS audit reproduced exactly: P8 HQ LPIPS 0.06837 → 0.06680, PSNR 34.289 → 33.202, detail 14.020 → 16.540; 12/12 clips lose PSNR.
+- Gain budget (`_p9_budget.py`): Nyquist protection keeps 0.29–0.35 of the raw correction, confidence 0.3–0.8, support ≈ 0.95, limiter 0.30–0.98. About 21% of the raw correction reaches XeSS frames; texture gets ~27% of edge gain.
+- Spectral oracle (`_p9_spectral.py`, alignment ≤ 0.05 px except Park/2.3, Park/3, Street/3): reference/input amplitude 1.2–1.3 at 0.2–0.36 c/px, coherence 0.45–0.72 there and 0.1–0.4 above. The Wiener gain is ≤ 1 on average and up to 1.10 at 0.16–0.32 for Street/Park; Mushroom/1.5 is over-sharp. P8's transfer peaks at 1.4–1.5 near Nyquist.
+- Matched-intensity metric: g_mid = √(P_out/P_in) in 0.10–0.30 c/px; g_hf (0.40–0.50) as the noise/alias proxy. P8 saturates at g_mid 1.263 at Strength 4 with g_hf 2.78.
+
+**Hypotheses (dev + BSDS val; `_p9_pareto.py`, `p9_proto.py`).**
+- H13 band term, Y − blur, strict 3×3 range limit, P8 noise-floor support. Shader form B9 (5×5 separable, q = 0.2). XeSS at g ≈ 1.10: B9 detail 15.08 / LPIPS 0.0646 / oor 1.38 vs P8 S0.8 16.80 / 0.0668 / 1.64; at g ≈ 1.24 B9 18.11 / 0.0687 vs P8 S4 26.59 / 0.117. BSDS sharp: far better than P8. **BSDS Gaussian blur and upscale: P8 better** (blur at g ≈ 1.25: LPIPS 0.096 vs ≈ 0.12).
+- H14 additive hybrid (P8 + band): intermediate. Rejected.
+- H15 switch by the existing softness gate w = saturate(2m − 1): P8 on soft regions (blur/upscale/alias BSDS match P8), band on sharp-reading regions (real upscaler output). **Selected.** Pixel-term leakage makes it slightly worse than pure B9 on val (k1.25: 23.31 / 0.0780 vs 22.62 / 0.0761).
+- Later-opening switch (m0 0.75 / 1.0): more XeSS intensity, but loses P8's blur/upscale/alias behaviour (BSDS blur LPIPS 0.1172–0.1199 vs 0.1157). Rejected.
+- Noise threshold: probes showed flat-noise gain 1.128 with the band at 1·nf. 3·nf gives 1.033 (P8 1.031), XeSS g 1.193 → 1.182, BSDS noise detail 27.40 → 26.86. **Selected (nfm = 3).** `grain` variants were identical (Grain protection defaults to 0).
+- Gain K = 1.875 (default S = 0.8 → band gain 1.5); K = 2.5 added overshoot for little intensity.
+- Fast with the same term behaves like HQ (dev XeSS S0.8: g 1.164, 17.04 / 0.0656).
+
+**Checks before freezing.** Probes: edges/halo/ringing identical to P8; grating 0.26 c/px 0.437 → 0.463. Motion (val, mirrors): MC 12.88 vs 12.82 at default; S1.6 14.62 vs P8 S2.4 16.38. Val at g ≈ 1.21: P9 24.25 / 0.0814 / oor 4.59, better than P8 S2.4 (31.74 / 0.1209 / 5.67) and every competitor on LPIPS and overshoot (USM σ1 a0.5 23.87 / 0.0842 / 5.67).
+
+**Implementation (P9, `532d6059…`).** See METHOD.md "Band term (P9)". A first version with 12 point taps cost +0.051 (HQ) / +0.071 (Fast) ms at 4K; 4 bilinear quadrant fetches cut this to +0.037 / +0.043. Pipeline: parity passes (negative control fails at 0.081), compile 3828/0, warnings 0.
+
+**Test (run once, `claude_p9_test.json`).** At matched g, P9 beats P8 by a wide margin on XeSS Bridge, FRUC and path-traced spp, and beats CAS, RCAS, NIS, LumaSharpen, AdaptiveSharpen and the original everywhere. Plain USM σ1 is slightly better on LPIPS/detail on XeSS (0.0390 vs 0.0406) and FRUC (0.0431 vs 0.0505) with more overshoot (oor 2.66–2.86 vs 1.98–2.06). On path-traced noise P9 is best by far (LPIPS 0.165 vs ≥ 0.18 for all others at higher g). All sharpeners worsen LPIPS vs the near-native inputs.
+
+**Limits.** Already-sharp photos are now sharpened (intended). BSDS upscale LPIPS +0.003 at default. Lite and mode 0 are unchanged (no softness map). Mode 2 and the temporal path are validated by parity only. The BSDS test split is spent; a fresh natural-photo test set needs a download.

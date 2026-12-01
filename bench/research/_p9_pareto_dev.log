@@ -1,0 +1,135 @@
+C:\Users\mrytm\AppData\Local\Programs\Python\Python312\Lib\site-packages\torchvision\models\_utils.py:208: UserWarning: The parameter 'pretrained' is deprecated since 0.13 and may be removed in the future, please use 'weights' instead.
+  warnings.warn(
+C:\Users\mrytm\AppData\Local\Programs\Python\Python312\Lib\site-packages\torchvision\models\_utils.py:223: UserWarning: Arguments other than a weight enum or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior is equivalent to passing `weights=AlexNet_Weights.IMAGENET1K_V1`. You can also use `weights=AlexNet_Weights.DEFAULT` to get the most up-to-date weights.
+  warnings.warn(msg)
+xess_input_scale done
+xess_input_scale done
+xess_input_scale done
+xess_input_scale done
+xess_input_scale done
+xess_input_scale done
+xess_input_scale done
+xess_input_scale done
+xess_input_scale done
+xess_input_scale done
+xess_input_scale done
+xess_input_scale done
+nppd_spp done
+nppd_spp done
+nppd_spp done
+nppd_spp done
+alsarr_shading_budget done
+alsarr_shading_budget done
+alsarr_shading_budget done
+alsarr_shading_budget done
+== xess_input_scale
+Input                  gmid 1.000 ghf 1.000 det 14.34 lp 0.0693 psnr 34.16 chg 0.0
+LumaSharpen 0.35       gmid 1.082 ghf 1.314 det 15.52 lp 0.0636 psnr 33.64 chg 5.1
+P8 Lite s0.8           gmid 1.092 ghf 1.523 det 16.78 lp 0.0672 psnr 33.03 chg 9.4
+RCAS 1.0               gmid 1.094 ghf 1.419 det 16.36 lp 0.0669 psnr 33.06 chg 7.4
+P8 HQ stab0 s0.25      gmid 1.096 ghf 1.452 det 16.27 lp 0.0643 psnr 33.37 chg 7.3
+P8 HQ s0.8             gmid 1.096 ghf 1.572 det 16.80 lp 0.0668 psnr 33.15 chg 8.7
+USM1.0 a0.25           gmid 1.097 ghf 1.237 det 15.28 lp 0.0633 psnr 33.65 chg 5.0
+Original 0.5           gmid 1.105 ghf 1.566 det 16.75 lp 0.0679 psnr 33.02 chg 9.5
+LumaSharpen 0.65       gmid 1.144 ghf 1.533 det 16.65 lp 0.0666 psnr 33.06 chg 8.6
+USM1.5 a0.25           gmid 1.156 ghf 1.243 det 15.43 lp 0.0640 psnr 33.38 chg 7.1
+P8 HQ stab0 s0.5       gmid 1.160 ghf 1.786 det 18.50 lp 0.0710 psnr 32.44 chg 12.6
+NIS 0.25               gmid 1.164 ghf 1.827 det 18.77 lp 0.0784 psnr 32.22 chg 13.5
+AMD CAS 0.25           gmid 1.166 ghf 1.703 det 18.20 lp 0.0788 psnr 32.00 chg 11.7
+P8 HQ s1.6             gmid 1.167 ghf 2.058 det 20.14 lp 0.0820 psnr 31.85 chg 15.6
+P8 Lite s2.0           gmid 1.172 ghf 2.087 det 21.26 lp 0.0848 psnr 31.30 chg 18.3
+RCAS 0.5               gmid 1.175 ghf 1.777 det 19.04 lp 0.0840 psnr 31.73 chg 13.5
+Original 1.0           gmid 1.176 ghf 2.050 det 20.21 lp 0.0841 psnr 31.64 chg 16.6
+USM1.0 a0.5            gmid 1.194 ghf 1.472 det 16.73 lp 0.0663 psnr 32.73 chg 9.9
+P8 HQ stab0 s0.75      gmid 1.202 ghf 2.026 det 20.37 lp 0.0791 psnr 31.72 chg 16.3
+AMD CAS 0.5            gmid 1.205 ghf 1.868 det 19.50 lp 0.0897 psnr 31.37 chg 14.4
+P8 Lite s4.0           gmid 1.208 ghf 2.393 det 24.24 lp 0.1001 psnr 30.35 chg 23.1
+P8 HQ s2.4             gmid 1.213 ghf 2.400 det 22.99 lp 0.0973 psnr 30.87 chg 20.5
+LumaSharpen 1.25       gmid 1.230 ghf 1.816 det 18.49 lp 0.0821 psnr 32.06 chg 13.4
+Original 2.0           gmid 1.240 ghf 2.570 det 24.83 lp 0.1087 psnr 30.13 chg 24.1
+P8 HQ s3.2             gmid 1.243 ghf 2.627 det 25.09 lp 0.1089 psnr 30.20 chg 23.9
+P8 HQ s4.0             gmid 1.263 ghf 2.779 det 26.59 lp 0.1173 psnr 29.75 chg 26.3
+AdaptiveSharpen 0.5    gmid 1.269 ghf 1.559 det 17.78 lp 0.0711 psnr 32.00 chg 14.5
+USM1.5 a0.5            gmid 1.310 ghf 1.482 det 17.23 lp 0.0713 psnr 31.99 chg 14.1
+NIS 0.5                gmid 1.340 ghf 2.722 det 26.30 lp 0.1189 psnr 29.58 chg 26.5
+USM1.0 a1.0            gmid 1.385 ghf 1.930 det 20.57 lp 0.0888 psnr 30.67 chg 19.5
+AMD CAS 1.0            gmid 1.396 ghf 2.685 det 26.96 lp 0.1635 psnr 28.46 chg 27.5
+AdaptiveSharpen 1.0    gmid 1.433 ghf 1.930 det 21.52 lp 0.0914 psnr 30.17 chg 23.5
+RCAS 0.0               gmid 1.449 ghf 3.013 det 30.85 lp 0.1820 psnr 27.68 chg 33.4
+USM1.5 a1.0            gmid 1.609 ghf 1.945 det 22.00 lp 0.1023 psnr 29.21 chg 27.7
+NIS 1.0                gmid 1.628 ghf 4.114 det 39.56 lp 0.1868 psnr 26.27 chg 46.3
+AdaptiveSharpen 2.0    gmid 1.673 ghf 2.463 det 27.85 lp 0.1317 psnr 27.78 chg 36.5
+== nppd_spp
+Input                  gmid 1.000 ghf 1.000 det 23.92 lp 0.1800 psnr 26.82 chg 0.0
+RCAS 1.0               gmid 1.048 ghf 1.193 det 24.96 lp 0.1693 psnr 26.66 chg 6.0
+P8 HQ s0.8             gmid 1.057 ghf 1.329 det 25.21 lp 0.1698 psnr 26.64 chg 8.8
+P8 HQ stab0 s0.25      gmid 1.060 ghf 1.286 det 24.97 lp 0.1711 psnr 26.68 chg 7.5
+P8 Lite s0.8           gmid 1.075 ghf 1.367 det 25.70 lp 0.1701 psnr 26.55 chg 11.0
+LumaSharpen 0.35       gmid 1.078 ghf 1.275 det 24.81 lp 0.1728 psnr 26.68 chg 6.5
+Original 0.5           gmid 1.084 ghf 1.402 det 25.56 lp 0.1699 psnr 26.56 chg 10.9
+RCAS 0.5               gmid 1.085 ghf 1.350 det 26.35 lp 0.1696 psnr 26.41 chg 10.6
+P8 HQ s1.6             gmid 1.087 ghf 1.579 det 27.23 lp 0.1700 psnr 26.35 chg 15.1
+P8 HQ stab0 s0.5       gmid 1.087 ghf 1.467 det 26.27 lp 0.1692 psnr 26.49 chg 12.2
+USM1.0 a0.25           gmid 1.097 ghf 1.232 det 24.68 lp 0.1740 psnr 26.68 chg 6.7
+P8 HQ stab0 s0.75      gmid 1.101 ghf 1.593 det 27.42 lp 0.1698 psnr 26.32 chg 15.4
+P8 HQ s2.4             gmid 1.102 ghf 1.755 det 29.08 lp 0.1745 psnr 26.07 chg 19.5
+P8 HQ s3.2             gmid 1.111 ghf 1.876 det 30.52 lp 0.1798 psnr 25.86 chg 22.4
+P8 HQ s4.0             gmid 1.116 ghf 1.958 det 31.60 lp 0.1845 psnr 25.70 chg 24.5
+AMD CAS 0.25           gmid 1.117 ghf 1.432 det 26.56 lp 0.1688 psnr 26.30 chg 11.7
+LumaSharpen 0.65       gmid 1.118 ghf 1.388 det 25.65 lp 0.1708 psnr 26.54 chg 9.9
+P8 Lite s2.0           gmid 1.125 ghf 1.669 det 29.12 lp 0.1745 psnr 26.03 chg 19.8
+Original 1.0           gmid 1.128 ghf 1.676 det 28.12 lp 0.1723 psnr 26.16 chg 18.1
+NIS 0.25               gmid 1.141 ghf 1.627 det 27.59 lp 0.1805 psnr 26.22 chg 16.0
+AMD CAS 0.5            gmid 1.141 ghf 1.524 det 27.49 lp 0.1709 psnr 26.12 chg 14.1
+P8 Lite s4.0           gmid 1.144 ghf 1.813 det 31.27 lp 0.1836 psnr 25.71 chg 24.1
+USM1.5 a0.25           gmid 1.152 ghf 1.239 det 24.85 lp 0.1746 psnr 26.59 chg 9.1
+LumaSharpen 1.25       gmid 1.159 ghf 1.497 det 27.02 lp 0.1723 psnr 26.29 chg 14.0
+Original 2.0           gmid 1.161 ghf 1.936 det 31.58 lp 0.1837 psnr 25.64 chg 25.0
+AdaptiveSharpen 0.5    gmid 1.185 ghf 1.366 det 26.04 lp 0.1753 psnr 26.22 chg 13.7
+USM1.0 a0.5            gmid 1.189 ghf 1.449 det 26.10 lp 0.1725 psnr 26.37 chg 12.9
+RCAS 0.0               gmid 1.192 ghf 1.862 det 32.77 lp 0.2015 psnr 25.33 chg 24.4
+AMD CAS 1.0            gmid 1.245 ghf 1.945 det 32.96 lp 0.1954 psnr 25.09 chg 25.4
+NIS 0.5                gmid 1.269 ghf 2.191 det 33.80 lp 0.2070 psnr 25.18 chg 29.1
+AdaptiveSharpen 1.0    gmid 1.276 ghf 1.537 det 28.20 lp 0.1861 psnr 25.60 chg 20.7
+USM1.5 a0.5            gmid 1.292 ghf 1.458 det 26.61 lp 0.1751 psnr 26.09 chg 17.6
+USM1.0 a1.0            gmid 1.360 ghf 1.841 det 30.05 lp 0.1821 psnr 25.51 chg 24.4
+AdaptiveSharpen 2.0    gmid 1.400 ghf 1.770 det 31.92 lp 0.2110 psnr 24.60 chg 30.2
+NIS 1.0                gmid 1.502 ghf 3.161 det 46.56 lp 0.2636 psnr 23.21 chg 50.4
+USM1.5 a1.0            gmid 1.542 ghf 1.849 det 31.40 lp 0.1892 psnr 24.78 chg 32.8
+== alsarr_shading_budget
+Input                  gmid 1.000 ghf 1.000 det 21.49 lp 0.1366 psnr 29.92 chg 0.0
+P8 HQ s0.8             gmid 1.010 ghf 1.087 det 22.20 lp 0.1394 psnr 29.71 chg 3.4
+P8 HQ s4.0             gmid 1.012 ghf 1.233 det 24.49 lp 0.1463 psnr 29.00 chg 10.4
+P8 HQ s1.6             gmid 1.012 ghf 1.139 det 22.89 lp 0.1418 psnr 29.49 chg 5.9
+P8 HQ s3.2             gmid 1.012 ghf 1.209 det 24.03 lp 0.1451 psnr 29.13 chg 9.3
+P8 HQ s2.4             gmid 1.012 ghf 1.179 det 23.50 lp 0.1436 psnr 29.29 chg 7.8
+P8 HQ stab0 s0.25      gmid 1.013 ghf 1.081 det 22.12 lp 0.1388 psnr 29.73 chg 3.1
+P8 HQ stab0 s0.5       gmid 1.016 ghf 1.122 det 22.64 lp 0.1402 psnr 29.57 chg 5.1
+P8 HQ stab0 s0.75      gmid 1.018 ghf 1.152 det 23.08 lp 0.1414 psnr 29.43 chg 6.5
+P8 Lite s0.8           gmid 1.034 ghf 1.121 det 22.73 lp 0.1396 psnr 29.54 chg 5.8
+Original 0.5           gmid 1.036 ghf 1.155 det 22.94 lp 0.1417 psnr 29.48 chg 6.0
+RCAS 1.0               gmid 1.038 ghf 1.141 det 23.14 lp 0.1462 psnr 29.48 chg 5.2
+Original 1.0           gmid 1.048 ghf 1.228 det 24.12 lp 0.1444 psnr 29.11 chg 9.6
+P8 Lite s2.0           gmid 1.049 ghf 1.186 det 23.98 lp 0.1425 psnr 29.12 chg 9.7
+P8 Lite s4.0           gmid 1.054 ghf 1.217 det 24.70 lp 0.1448 psnr 28.89 chg 11.6
+Original 2.0           gmid 1.056 ghf 1.299 det 25.59 lp 0.1478 psnr 28.69 chg 13.1
+RCAS 0.5               gmid 1.066 ghf 1.252 det 24.77 lp 0.1600 psnr 29.05 chg 9.0
+LumaSharpen 0.35       gmid 1.075 ghf 1.246 det 23.68 lp 0.1481 psnr 29.33 chg 6.3
+AMD CAS 0.25           gmid 1.094 ghf 1.352 det 25.60 lp 0.1597 psnr 28.84 chg 10.8
+USM1.0 a0.25           gmid 1.099 ghf 1.215 det 23.50 lp 0.1460 psnr 29.35 chg 6.4
+LumaSharpen 0.65       gmid 1.104 ghf 1.336 det 24.99 lp 0.1569 psnr 28.99 chg 9.0
+AMD CAS 0.5            gmid 1.112 ghf 1.420 det 26.65 lp 0.1678 psnr 28.56 chg 12.9
+NIS 0.25               gmid 1.112 ghf 1.361 det 25.82 lp 0.1543 psnr 28.54 chg 12.3
+AdaptiveSharpen 0.5    gmid 1.121 ghf 1.273 det 24.70 lp 0.1521 psnr 28.97 chg 9.6
+LumaSharpen 1.25       gmid 1.128 ghf 1.418 det 26.53 lp 0.1724 psnr 28.59 chg 12.1
+RCAS 0.0               gmid 1.147 ghf 1.587 det 30.85 lp 0.2218 psnr 27.53 chg 20.2
+USM1.5 a0.25           gmid 1.154 ghf 1.217 det 23.71 lp 0.1467 psnr 29.20 chg 8.0
+AdaptiveSharpen 1.0    gmid 1.176 ghf 1.385 det 26.75 lp 0.1644 psnr 28.34 chg 14.3
+AMD CAS 1.0            gmid 1.186 ghf 1.708 det 31.72 lp 0.2166 psnr 27.25 chg 21.8
+USM1.0 a0.5            gmid 1.195 ghf 1.416 det 26.03 lp 0.1581 psnr 28.59 chg 12.4
+NIS 0.5                gmid 1.205 ghf 1.657 det 30.66 lp 0.1814 psnr 27.24 chg 21.4
+AdaptiveSharpen 2.0    gmid 1.249 ghf 1.523 det 29.75 lp 0.1844 psnr 27.47 chg 20.4
+USM1.5 a0.5            gmid 1.300 ghf 1.418 det 26.52 lp 0.1609 psnr 28.23 chg 15.6
+USM1.0 a1.0            gmid 1.376 ghf 1.782 det 31.71 lp 0.1889 psnr 27.01 chg 23.5
+NIS 1.0                gmid 1.396 ghf 2.217 det 40.29 lp 0.2302 psnr 25.17 chg 37.0
+USM1.5 a1.0            gmid 1.567 ghf 1.771 det 32.69 lp 0.1955 psnr 26.30 chg 29.3

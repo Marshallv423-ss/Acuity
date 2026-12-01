@@ -1,0 +1,198 @@
+
+===== stats R1 deg2
+--- val: residual energy / input (lower is better)
+variant                     oracle    pred  pooled   pred gains (mean)
+sharp/native                 0.000   0.622  50.749   [-0.01, 0.03, 0.0] oracle [0.0, 0.0, 0.0]
+blur/mild                    0.011   0.651   0.496   [0.04, 0.06, -0.01] oracle [0.69, -0.06, -0.06]
+blur/moderate                0.061   0.650   0.621   [0.13, 0.2, 0.01] oracle [5.15, -0.75, -0.8]
+blur/severe                  0.328   0.744   0.843   [0.22, 0.47, 0.08] oracle [15.06, 0.72, -3.65]
+blur/box                     0.627   0.859   0.852   [0.17, 0.3, 0.04] oracle [-1.01, -1.22, 1.8]
+blur/anisotropic             0.913   0.944   0.925   [0.11, 0.16, 0.0] oracle [-0.59, 0.37, 0.25]
+blur/mixed                   0.524   0.835   0.625   [0.05, 0.08, -0.01] oracle [0.05, 0.26, 0.19]
+blur/linear                  0.234   0.703   0.675   [0.13, 0.2, 0.01] oracle [4.46, -0.54, -0.73]
+blur/taa                     0.117   0.673   0.643   [0.07, 0.09, -0.01] oracle [1.56, -0.11, -0.35]
+mean sharp                   0.000   0.622  50.749
+mean blur                    0.352   0.757   0.710
+mean upscale                 0.738   0.861   0.929
+mean noise                   0.587   0.921   0.779
+mean alias                   0.908   1.110   1.195
+--- indep: residual energy / input (lower is better)
+variant                     oracle    pred  pooled   pred gains (mean)
+sharp/native                 0.000   0.369  63.039   [-0.04, 0.02, 0.01] oracle [0.0, 0.0, 0.0]
+blur/gauss0.6                0.020   0.687   0.546   [0.09, 0.12, -0.0] oracle [2.53, -0.4, -0.32]
+blur/gauss0.9                0.211   0.700   0.768   [0.18, 0.34, 0.05] oracle [10.87, -1.31, -1.95]
+blur/gauss1.4                0.473   0.794   0.896   [0.25, 0.61, 0.13] oracle [9.54, 8.74, -5.73]
+blur/disc1.0                 0.359   0.720   0.629   [0.12, 0.17, 0.01] oracle [0.83, 0.97, -0.49]
+blur/disc1.5                 0.660   0.830   0.812   [0.17, 0.3, 0.04] oracle [-4.38, 2.3, 0.7]
+blur/motion3                 0.709   0.863   0.839   [0.1, 0.14, 0.0] oracle [0.4, 0.27, 0.09]
+blur/taa8                    0.023   0.691   0.539   [0.08, 0.11, -0.0] oracle [2.37, -0.4, -0.3]
+mean sharp                   0.000   0.369  63.039
+mean blur                    0.351   0.755   0.718
+mean upscale                 0.858   0.924   1.004
+mean noise                   0.690   0.940   0.828
+mean alias                   0.944   1.035   1.128
+
+===== stats R1+R2 deg2
+--- val: residual energy / input (lower is better)
+variant                     oracle    pred  pooled   pred gains (mean)
+sharp/native                 0.000   0.941  50.749   [-0.02, 0.03, 0.01] oracle [0.0, 0.0, 0.0]
+blur/mild                    0.011   0.652   0.496   [0.07, 0.05, -0.02] oracle [0.69, -0.06, -0.06]
+blur/moderate                0.061   0.597   0.621   [0.4, 0.17, -0.06] oracle [5.15, -0.75, -0.8]
+blur/severe                  0.328   0.758   0.843   [0.64, 0.26, 0.04] oracle [15.06, 0.72, -3.65]
+blur/box                     0.627   0.872   0.852   [0.48, 0.22, -0.03] oracle [-1.01, -1.22, 1.8]
+blur/anisotropic             0.913   0.946   0.925   [0.27, 0.12, -0.03] oracle [-0.59, 0.37, 0.25]
+blur/mixed                   0.524   0.874   0.625   [-0.03, 0.06, 0.04] oracle [0.05, 0.26, 0.19]
+blur/linear                  0.234   0.657   0.675   [0.4, 0.17, -0.06] oracle [4.46, -0.54, -0.73]
+blur/taa                     0.117   0.556   0.643   [0.25, 0.08, -0.06] oracle [1.56, -0.11, -0.35]
+mean sharp                   0.000   0.941  50.749
+mean blur                    0.352   0.739   0.710
+mean upscale                 0.738   0.833   0.929
+mean noise                   0.587   0.879   0.779
+mean alias                   0.908   1.161   1.195
+--- indep: residual energy / input (lower is better)
+variant                     oracle    pred  pooled   pred gains (mean)
+sharp/native                 0.000   1.975  63.039   [-0.15, 0.06, 0.06] oracle [0.0, 0.0, 0.0]
+blur/gauss0.6                0.020   0.672   0.546   [0.16, 0.1, -0.02] oracle [2.53, -0.4, -0.32]
+blur/gauss0.9                0.211   0.686   0.768   [0.55, 0.24, -0.03] oracle [10.87, -1.31, -1.95]
+blur/gauss1.4                0.473   0.817   0.896   [0.6, 0.17, 0.2] oracle [9.54, 8.74, -5.73]
+blur/disc1.0                 0.359   0.691   0.629   [0.31, 0.15, -0.05] oracle [0.83, 0.97, -0.49]
+blur/disc1.5                 0.660   0.844   0.812   [0.54, 0.24, -0.05] oracle [-4.38, 2.3, 0.7]
+blur/motion3                 0.709   0.864   0.839   [0.16, 0.1, -0.0] oracle [0.4, 0.27, 0.09]
+blur/taa8                    0.023   0.677   0.539   [0.15, 0.09, -0.02] oracle [2.37, -0.4, -0.3]
+mean sharp                   0.000   1.975  63.039
+mean blur                    0.351   0.750   0.718
+mean upscale                 0.858   0.929   1.004
+mean noise                   0.690   0.925   0.828
+mean alias                   0.944   1.038   1.128
+
+===== stats R1+logN/F deg2
+--- val: residual energy / input (lower is better)
+variant                     oracle    pred  pooled   pred gains (mean)
+sharp/native                 0.000   1.413  50.749   [-0.04, 0.03, 0.01] oracle [0.0, 0.0, 0.0]
+blur/mild                    0.011   0.630   0.496   [0.1, 0.05, -0.03] oracle [0.69, -0.06, -0.06]
+blur/moderate                0.061   0.534   0.621   [0.61, 0.15, -0.09] oracle [5.15, -0.75, -0.8]
+blur/severe                  0.328   0.718   0.843   [1.35, 0.25, -0.13] oracle [15.06, 0.72, -3.65]
+blur/box                     0.627   0.879   0.852   [0.87, 0.18, -0.1] oracle [-1.01, -1.22, 1.8]
+blur/anisotropic             0.913   0.951   0.925   [0.32, 0.09, -0.04] oracle [-0.59, 0.37, 0.25]
+blur/mixed                   0.524   0.955   0.625   [-0.07, 0.04, 0.03] oracle [0.05, 0.26, 0.19]
+blur/linear                  0.234   0.608   0.675   [0.6, 0.15, -0.09] oracle [4.46, -0.54, -0.73]
+blur/taa                     0.117   0.513   0.643   [0.29, 0.09, -0.06] oracle [1.56, -0.11, -0.35]
+mean sharp                   0.000   1.413  50.749
+mean blur                    0.352   0.723   0.710
+mean upscale                 0.738   0.842   0.929
+mean noise                   0.587   0.859   0.779
+mean alias                   0.908   1.213   1.195
+--- indep: residual energy / input (lower is better)
+variant                     oracle    pred  pooled   pred gains (mean)
+sharp/native                 0.000   3.135  63.039   [-0.15, 0.04, 0.05] oracle [0.0, 0.0, 0.0]
+blur/gauss0.6                0.020   0.634   0.546   [0.27, 0.08, -0.05] oracle [2.53, -0.4, -0.32]
+blur/gauss0.9                0.211   0.637   0.768   [1.0, 0.21, -0.11] oracle [10.87, -1.31, -1.95]
+blur/gauss1.4                0.473   0.795   0.896   [1.67, 0.28, -0.13] oracle [9.54, 8.74, -5.73]
+blur/disc1.0                 0.359   0.662   0.629   [0.49, 0.12, -0.07] oracle [0.83, 0.97, -0.49]
+blur/disc1.5                 0.660   0.851   0.812   [0.87, 0.18, -0.1] oracle [-4.38, 2.3, 0.7]
+blur/motion3                 0.709   0.872   0.839   [0.23, 0.07, -0.03] oracle [0.4, 0.27, 0.09]
+blur/taa8                    0.023   0.640   0.539   [0.24, 0.08, -0.05] oracle [2.37, -0.4, -0.3]
+mean sharp                   0.000   3.135  63.039
+mean blur                    0.351   0.727   0.718
+mean upscale                 0.858   0.932   1.004
+mean noise                   0.690   0.933   0.828
+mean alias                   0.944   1.027   1.128
+
+===== stats R1+R2+logN/F+lognoise deg2
+--- val: residual energy / input (lower is better)
+variant                     oracle    pred  pooled   pred gains (mean)
+sharp/native                 0.000   1.164  50.749   [0.01, 0.01, -0.0] oracle [0.0, 0.0, 0.0]
+blur/mild                    0.011   0.623   0.496   [0.13, 0.04, -0.03] oracle [0.69, -0.06, -0.06]
+blur/moderate                0.061   0.537   0.621   [0.57, 0.18, -0.09] oracle [5.15, -0.75, -0.8]
+blur/severe                  0.328   0.699   0.843   [1.35, 0.22, -0.06] oracle [15.06, 0.72, -3.65]
+blur/box                     0.627   0.872   0.852   [0.82, 0.2, -0.08] oracle [-1.01, -1.22, 1.8]
+blur/anisotropic             0.913   0.955   0.925   [0.37, 0.08, -0.07] oracle [-0.59, 0.37, 0.25]
+blur/mixed                   0.524   0.991   0.625   [0.01, -0.0, 0.01] oracle [0.05, 0.26, 0.19]
+blur/linear                  0.234   0.613   0.675   [0.56, 0.17, -0.09] oracle [4.46, -0.54, -0.73]
+blur/taa                     0.117   0.537   0.643   [0.3, 0.08, -0.07] oracle [1.56, -0.11, -0.35]
+mean sharp                   0.000   1.164  50.749
+mean blur                    0.352   0.728   0.710
+mean upscale                 0.738   0.839   0.929
+mean noise                   0.587   0.762   0.779
+mean alias                   0.908   1.170   1.195
+--- indep: residual energy / input (lower is better)
+variant                     oracle    pred  pooled   pred gains (mean)
+sharp/native                 0.000   3.862  63.039   [-0.11, -0.0, 0.04] oracle [0.0, 0.0, 0.0]
+blur/gauss0.6                0.020   0.615   0.546   [0.29, 0.08, -0.05] oracle [2.53, -0.4, -0.32]
+blur/gauss0.9                0.211   0.624   0.768   [0.95, 0.23, -0.09] oracle [10.87, -1.31, -1.95]
+blur/gauss1.4                0.473   0.765   0.896   [1.89, 0.07, 0.02] oracle [9.54, 8.74, -5.73]
+blur/disc1.0                 0.359   0.652   0.629   [0.47, 0.14, -0.08] oracle [0.83, 0.97, -0.49]
+blur/disc1.5                 0.660   0.850   0.812   [0.82, 0.21, -0.1] oracle [-4.38, 2.3, 0.7]
+blur/motion3                 0.709   0.876   0.839   [0.28, 0.06, -0.04] oracle [0.4, 0.27, 0.09]
+blur/taa8                    0.023   0.621   0.539   [0.27, 0.08, -0.05] oracle [2.37, -0.4, -0.3]
+mean sharp                   0.000   3.862  63.039
+mean blur                    0.351   0.715   0.718
+mean upscale                 0.858   0.928   1.004
+mean noise                   0.690   0.880   0.828
+mean alias                   0.944   1.033   1.128
+
+===== stats R1+R2+logN/F+logD/F+lognoise+logN2 deg2
+--- val: residual energy / input (lower is better)
+variant                     oracle    pred  pooled   pred gains (mean)
+sharp/native                 0.000   1.757  50.749   [0.01, -0.0, -0.0] oracle [0.0, 0.0, 0.0]
+blur/mild                    0.011   0.554   0.496   [0.17, 0.02, -0.03] oracle [0.69, -0.06, -0.06]
+blur/moderate                0.061   0.436   0.621   [1.03, 0.06, -0.13] oracle [5.15, -0.75, -0.8]
+blur/severe                  0.328   0.658   0.843   [2.15, 0.05, -0.13] oracle [15.06, 0.72, -3.65]
+blur/box                     0.627   0.880   0.852   [1.4, 0.07, -0.11] oracle [-1.01, -1.22, 1.8]
+blur/anisotropic             0.913   0.963   0.925   [0.28, 0.08, -0.04] oracle [-0.59, 0.37, 0.25]
+blur/mixed                   0.524   0.983   0.625   [-0.02, 0.0, 0.02] oracle [0.05, 0.26, 0.19]
+blur/linear                  0.234   0.519   0.675   [1.02, 0.07, -0.13] oracle [4.46, -0.54, -0.73]
+blur/taa                     0.117   0.466   0.643   [0.44, 0.04, -0.09] oracle [1.56, -0.11, -0.35]
+mean sharp                   0.000   1.757  50.749
+mean blur                    0.352   0.682   0.710
+mean upscale                 0.738   0.818   0.929
+mean noise                   0.587   0.754   0.779
+mean alias                   0.908   1.147   1.195
+--- indep: residual energy / input (lower is better)
+variant                     oracle    pred  pooled   pred gains (mean)
+sharp/native                 0.000   6.759  63.039   [0.02, -0.04, 0.01] oracle [0.0, 0.0, 0.0]
+blur/gauss0.6                0.020   0.516   0.546   [0.44, 0.02, -0.03] oracle [2.53, -0.4, -0.32]
+blur/gauss0.9                0.211   0.573   0.768   [1.65, 0.03, -0.14] oracle [10.87, -1.31, -1.95]
+blur/gauss1.4                0.473   0.755   0.896   [2.51, -0.05, -0.03] oracle [9.54, 8.74, -5.73]
+blur/disc1.0                 0.359   0.564   0.629   [0.82, 0.05, -0.07] oracle [0.83, 0.97, -0.49]
+blur/disc1.5                 0.660   0.868   0.812   [1.4, 0.07, -0.15] oracle [-4.38, 2.3, 0.7]
+blur/motion3                 0.709   0.914   0.839   [0.16, 0.05, 0.01] oracle [0.4, 0.27, 0.09]
+blur/taa8                    0.023   0.523   0.539   [0.4, 0.02, -0.03] oracle [2.37, -0.4, -0.3]
+mean sharp                   0.000   6.759  63.039
+mean blur                    0.351   0.673   0.718
+mean upscale                 0.858   0.928   1.004
+mean noise                   0.690   0.854   0.828
+mean alias                   0.944   1.061   1.128
+
+===== stats R1+R2+logN/F+logD/F+lognoise+logN2 deg1
+--- val: residual energy / input (lower is better)
+variant                     oracle    pred  pooled   pred gains (mean)
+sharp/native                 0.000   3.942  50.749   [-0.01, 0.01, 0.0] oracle [0.0, 0.0, 0.0]
+blur/mild                    0.011   0.485   0.496   [0.04, 0.08, 0.01] oracle [0.69, -0.06, -0.06]
+blur/moderate                0.061   0.650   0.621   [0.13, 0.2, 0.02] oracle [5.15, -0.75, -0.8]
+blur/severe                  0.328   0.814   0.843   [0.04, 0.34, 0.09] oracle [15.06, 0.72, -3.65]
+blur/box                     0.627   0.880   0.852   [0.08, 0.25, 0.05] oracle [-1.01, -1.22, 1.8]
+blur/anisotropic             0.913   0.948   0.925   [0.06, 0.14, 0.01] oracle [-0.59, 0.37, 0.25]
+blur/mixed                   0.524   0.899   0.625   [-0.05, 0.06, 0.03] oracle [0.05, 0.26, 0.19]
+blur/linear                  0.234   0.698   0.675   [0.13, 0.19, 0.01] oracle [4.46, -0.54, -0.73]
+blur/taa                     0.117   0.547   0.643   [0.13, 0.11, -0.01] oracle [1.56, -0.11, -0.35]
+mean sharp                   0.000   3.942  50.749
+mean blur                    0.352   0.740   0.710
+mean upscale                 0.738   0.846   0.929
+mean noise                   0.587   0.809   0.779
+mean alias                   0.908   1.099   1.195
+--- indep: residual energy / input (lower is better)
+variant                     oracle    pred  pooled   pred gains (mean)
+sharp/native                 0.000  10.640  63.039   [-0.11, -0.03, 0.03] oracle [0.0, 0.0, 0.0]
+blur/gauss0.6                0.020   0.643   0.546   [0.05, 0.13, 0.02] oracle [2.53, -0.4, -0.32]
+blur/gauss0.9                0.211   0.766   0.768   [0.09, 0.25, 0.05] oracle [10.87, -1.31, -1.95]
+blur/gauss1.4                0.473   0.860   0.896   [-0.08, 0.4, 0.16] oracle [9.54, 8.74, -5.73]
+blur/disc1.0                 0.359   0.703   0.629   [0.1, 0.16, 0.02] oracle [0.83, 0.97, -0.49]
+blur/disc1.5                 0.660   0.862   0.812   [0.11, 0.23, 0.03] oracle [-4.38, 2.3, 0.7]
+blur/motion3                 0.709   0.886   0.839   [0.01, 0.13, 0.03] oracle [0.4, 0.27, 0.09]
+blur/taa8                    0.023   0.637   0.539   [0.05, 0.12, 0.02] oracle [2.37, -0.4, -0.3]
+mean sharp                   0.000  10.640  63.039
+mean blur                    0.351   0.765   0.718
+mean upscale                 0.858   0.928   1.004
+mean noise                   0.690   0.858   0.828
+mean alias                   0.944   1.035   1.128

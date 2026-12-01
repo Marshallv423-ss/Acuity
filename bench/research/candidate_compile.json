@@ -1,0 +1,1282 @@
+[
+  {
+    "target": "D3D10",
+    "entry": "F__AcuityVS",
+    "fast": 0,
+    "temporal_requested": 0,
+    "space": 1,
+    "exit_code": 0,
+    "size": 656,
+    "diagnostics": ""
+  },
+  {
+    "target": "D3D10",
+    "entry": "F__AcuityPS",
+    "fast": 0,
+    "temporal_requested": 0,
+    "space": 1,
+    "exit_code": 0,
+    "size": 12840,
+    "diagnostics": ""
+  },
+  {
+    "target": "D3D10",
+    "entry": "F__AcuityVS",
+    "fast": 0,
+    "temporal_requested": 0,
+    "space": 2,
+    "exit_code": 0,
+    "size": 656,
+    "diagnostics": ""
+  },
+  {
+    "target": "D3D10",
+    "entry": "F__AcuityPS",
+    "fast": 0,
+    "temporal_requested": 0,
+    "space": 2,
+    "exit_code": 0,
+    "size": 18428,
+    "diagnostics": ""
+  },
+  {
+    "target": "D3D10",
+    "entry": "F__AcuityVS",
+    "fast": 0,
+    "temporal_requested": 0,
+    "space": 3,
+    "exit_code": 0,
+    "size": 656,
+    "diagnostics": ""
+  },
+  {
+    "target": "D3D10",
+    "entry": "F__AcuityPS",
+    "fast": 0,
+    "temporal_requested": 0,
+    "space": 3,
+    "exit_code": 0,
+    "size": 13676,
+    "diagnostics": ""
+  },
+  {
+    "target": "D3D10",
+    "entry": "F__AcuityVS",
+    "fast": 0,
+    "temporal_requested": 0,
+    "space": 4,
+    "exit_code": 0,
+    "size": 656,
+    "diagnostics": ""
+  },
+  {
+    "target": "D3D10",
+    "entry": "F__AcuityPS",
+    "fast": 0,
+    "temporal_requested": 0,
+    "space": 4,
+    "exit_code": 0,
+    "size": 13636,
+    "diagnostics": ""
+  },
+  {
+    "target": "D3D10",
+    "entry": "F__AcuityVS",
+    "fast": 0,
+    "temporal_requested": 1,
+    "space": 1,
+    "exit_code": 0,
+    "size": 656,
+    "diagnostics": ""
+  },
+  {
+    "target": "D3D10",
+    "entry": "F__AcuityPS",
+    "fast": 0,
+    "temporal_requested": 1,
+    "space": 1,
+    "exit_code": 0,
+    "size": 12840,
+    "diagnostics": ""
+  },
+  {
+    "target": "D3D10",
+    "entry": "F__AcuityVS",
+    "fast": 0,
+    "temporal_requested": 1,
+    "space": 2,
+    "exit_code": 0,
+    "size": 656,
+    "diagnostics": ""
+  },
+  {
+    "target": "D3D10",
+    "entry": "F__AcuityPS",
+    "fast": 0,
+    "temporal_requested": 1,
+    "space": 2,
+    "exit_code": 0,
+    "size": 18428,
+    "diagnostics": ""
+  },
+  {
+    "target": "D3D10",
+    "entry": "F__AcuityVS",
+    "fast": 0,
+    "temporal_requested": 1,
+    "space": 3,
+    "exit_code": 0,
+    "size": 656,
+    "diagnostics": ""
+  },
+  {
+    "target": "D3D10",
+    "entry": "F__AcuityPS",
+    "fast": 0,
+    "temporal_requested": 1,
+    "space": 3,
+    "exit_code": 0,
+    "size": 13676,
+    "diagnostics": ""
+  },
+  {
+    "target": "D3D10",
+    "entry": "F__AcuityVS",
+    "fast": 0,
+    "temporal_requested": 1,
+    "space": 4,
+    "exit_code": 0,
+    "size": 656,
+    "diagnostics": ""
+  },
+  {
+    "target": "D3D10",
+    "entry": "F__AcuityPS",
+    "fast": 0,
+    "temporal_requested": 1,
+    "space": 4,
+    "exit_code": 0,
+    "size": 13636,
+    "diagnostics": ""
+  },
+  {
+    "target": "D3D10",
+    "entry": "F__AcuityVS",
+    "fast": 1,
+    "temporal_requested": 0,
+    "space": 1,
+    "exit_code": 0,
+    "size": 656,
+    "diagnostics": ""
+  },
+  {
+    "target": "D3D10",
+    "entry": "F__AcuityPS",
+    "fast": 1,
+    "temporal_requested": 0,
+    "space": 1,
+    "exit_code": 0,
+    "size": 9700,
+    "diagnostics": ""
+  },
+  {
+    "target": "D3D10",
+    "entry": "F__AcuityVS",
+    "fast": 1,
+    "temporal_requested": 0,
+    "space": 2,
+    "exit_code": 0,
+    "size": 656,
+    "diagnostics": ""
+  },
+  {
+    "target": "D3D10",
+    "entry": "F__AcuityPS",
+    "fast": 1,
+    "temporal_requested": 0,
+    "space": 2,
+    "exit_code": 0,
+    "size": 13020,
+    "diagnostics": ""
+  },
+  {
+    "target": "D3D10",
+    "entry": "F__AcuityVS",
+    "fast": 1,
+    "temporal_requested": 0,
+    "space": 3,
+    "exit_code": 0,
+    "size": 656,
+    "diagnostics": ""
+  },
+  {
+    "target": "D3D10",
+    "entry": "F__AcuityPS",
+    "fast": 1,
+    "temporal_requested": 0,
+    "space": 3,
+    "exit_code": 0,
+    "size": 10504,
+    "diagnostics": ""
+  },
+  {
+    "target": "D3D10",
+    "entry": "F__AcuityVS",
+    "fast": 1,
+    "temporal_requested": 0,
+    "space": 4,
+    "exit_code": 0,
+    "size": 656,
+    "diagnostics": ""
+  },
+  {
+    "target": "D3D10",
+    "entry": "F__AcuityPS",
+    "fast": 1,
+    "temporal_requested": 0,
+    "space": 4,
+    "exit_code": 0,
+    "size": 10480,
+    "diagnostics": ""
+  },
+  {
+    "target": "D3D10",
+    "entry": "F__AcuityVS",
+    "fast": 1,
+    "temporal_requested": 1,
+    "space": 1,
+    "exit_code": 0,
+    "size": 656,
+    "diagnostics": ""
+  },
+  {
+    "target": "D3D10",
+    "entry": "F__AcuityPS",
+    "fast": 1,
+    "temporal_requested": 1,
+    "space": 1,
+    "exit_code": 0,
+    "size": 9700,
+    "diagnostics": ""
+  },
+  {
+    "target": "D3D10",
+    "entry": "F__AcuityVS",
+    "fast": 1,
+    "temporal_requested": 1,
+    "space": 2,
+    "exit_code": 0,
+    "size": 656,
+    "diagnostics": ""
+  },
+  {
+    "target": "D3D10",
+    "entry": "F__AcuityPS",
+    "fast": 1,
+    "temporal_requested": 1,
+    "space": 2,
+    "exit_code": 0,
+    "size": 13020,
+    "diagnostics": ""
+  },
+  {
+    "target": "D3D10",
+    "entry": "F__AcuityVS",
+    "fast": 1,
+    "temporal_requested": 1,
+    "space": 3,
+    "exit_code": 0,
+    "size": 656,
+    "diagnostics": ""
+  },
+  {
+    "target": "D3D10",
+    "entry": "F__AcuityPS",
+    "fast": 1,
+    "temporal_requested": 1,
+    "space": 3,
+    "exit_code": 0,
+    "size": 10504,
+    "diagnostics": ""
+  },
+  {
+    "target": "D3D10",
+    "entry": "F__AcuityVS",
+    "fast": 1,
+    "temporal_requested": 1,
+    "space": 4,
+    "exit_code": 0,
+    "size": 656,
+    "diagnostics": ""
+  },
+  {
+    "target": "D3D10",
+    "entry": "F__AcuityPS",
+    "fast": 1,
+    "temporal_requested": 1,
+    "space": 4,
+    "exit_code": 0,
+    "size": 10480,
+    "diagnostics": ""
+  },
+  {
+    "target": "D3D11/12",
+    "entry": "F__AcuityVS",
+    "fast": 0,
+    "temporal_requested": 0,
+    "space": 1,
+    "exit_code": 0,
+    "size": 724,
+    "diagnostics": ""
+  },
+  {
+    "target": "D3D11/12",
+    "entry": "F__AcuityPS",
+    "fast": 0,
+    "temporal_requested": 0,
+    "space": 1,
+    "exit_code": 0,
+    "size": 13240,
+    "diagnostics": ""
+  },
+  {
+    "target": "D3D11/12",
+    "entry": "F__AcuityVS",
+    "fast": 0,
+    "temporal_requested": 0,
+    "space": 2,
+    "exit_code": 0,
+    "size": 724,
+    "diagnostics": ""
+  },
+  {
+    "target": "D3D11/12",
+    "entry": "F__AcuityPS",
+    "fast": 0,
+    "temporal_requested": 0,
+    "space": 2,
+    "exit_code": 0,
+    "size": 18828,
+    "diagnostics": ""
+  },
+  {
+    "target": "D3D11/12",
+    "entry": "F__AcuityVS",
+    "fast": 0,
+    "temporal_requested": 0,
+    "space": 3,
+    "exit_code": 0,
+    "size": 724,
+    "diagnostics": ""
+  },
+  {
+    "target": "D3D11/12",
+    "entry": "F__AcuityPS",
+    "fast": 0,
+    "temporal_requested": 0,
+    "space": 3,
+    "exit_code": 0,
+    "size": 14076,
+    "diagnostics": ""
+  },
+  {
+    "target": "D3D11/12",
+    "entry": "F__AcuityVS",
+    "fast": 0,
+    "temporal_requested": 0,
+    "space": 4,
+    "exit_code": 0,
+    "size": 724,
+    "diagnostics": ""
+  },
+  {
+    "target": "D3D11/12",
+    "entry": "F__AcuityPS",
+    "fast": 0,
+    "temporal_requested": 0,
+    "space": 4,
+    "exit_code": 0,
+    "size": 14036,
+    "diagnostics": ""
+  },
+  {
+    "target": "D3D11/12",
+    "entry": "F__AcuityVS",
+    "fast": 0,
+    "temporal_requested": 1,
+    "space": 1,
+    "exit_code": 0,
+    "size": 724,
+    "diagnostics": ""
+  },
+  {
+    "target": "D3D11/12",
+    "entry": "F__AcuityApplyPS",
+    "fast": 0,
+    "temporal_requested": 1,
+    "space": 1,
+    "exit_code": 0,
+    "size": 2816,
+    "diagnostics": ""
+  },
+  {
+    "target": "D3D11/12",
+    "entry": "E__AcuityCS_8_8_1",
+    "fast": 0,
+    "temporal_requested": 1,
+    "space": 1,
+    "exit_code": 0,
+    "size": 15252,
+    "diagnostics": ""
+  },
+  {
+    "target": "D3D11/12",
+    "entry": "F__AcuityVS",
+    "fast": 0,
+    "temporal_requested": 1,
+    "space": 2,
+    "exit_code": 0,
+    "size": 724,
+    "diagnostics": ""
+  },
+  {
+    "target": "D3D11/12",
+    "entry": "F__AcuityApplyPS",
+    "fast": 0,
+    "temporal_requested": 1,
+    "space": 2,
+    "exit_code": 0,
+    "size": 2904,
+    "diagnostics": ""
+  },
+  {
+    "target": "D3D11/12",
+    "entry": "E__AcuityCS_8_8_1",
+    "fast": 0,
+    "temporal_requested": 1,
+    "space": 2,
+    "exit_code": 0,
+    "size": 20964,
+    "diagnostics": ""
+  },
+  {
+    "target": "D3D11/12",
+    "entry": "F__AcuityVS",
+    "fast": 0,
+    "temporal_requested": 1,
+    "space": 3,
+    "exit_code": 0,
+    "size": 724,
+    "diagnostics": ""
+  },
+  {
+    "target": "D3D11/12",
+    "entry": "F__AcuityApplyPS",
+    "fast": 0,
+    "temporal_requested": 1,
+    "space": 3,
+    "exit_code": 0,
+    "size": 3580,
+    "diagnostics": ""
+  },
+  {
+    "target": "D3D11/12",
+    "entry": "E__AcuityCS_8_8_1",
+    "fast": 0,
+    "temporal_requested": 1,
+    "space": 3,
+    "exit_code": 0,
+    "size": 15252,
+    "diagnostics": ""
+  },
+  {
+    "target": "D3D11/12",
+    "entry": "F__AcuityVS",
+    "fast": 0,
+    "temporal_requested": 1,
+    "space": 4,
+    "exit_code": 0,
+    "size": 724,
+    "diagnostics": ""
+  },
+  {
+    "target": "D3D11/12",
+    "entry": "F__AcuityApplyPS",
+    "fast": 0,
+    "temporal_requested": 1,
+    "space": 4,
+    "exit_code": 0,
+    "size": 3524,
+    "diagnostics": ""
+  },
+  {
+    "target": "D3D11/12",
+    "entry": "E__AcuityCS_8_8_1",
+    "fast": 0,
+    "temporal_requested": 1,
+    "space": 4,
+    "exit_code": 0,
+    "size": 15252,
+    "diagnostics": ""
+  },
+  {
+    "target": "D3D11/12",
+    "entry": "F__AcuityVS",
+    "fast": 1,
+    "temporal_requested": 0,
+    "space": 1,
+    "exit_code": 0,
+    "size": 724,
+    "diagnostics": ""
+  },
+  {
+    "target": "D3D11/12",
+    "entry": "F__AcuityPS",
+    "fast": 1,
+    "temporal_requested": 0,
+    "space": 1,
+    "exit_code": 0,
+    "size": 10036,
+    "diagnostics": ""
+  },
+  {
+    "target": "D3D11/12",
+    "entry": "F__AcuityVS",
+    "fast": 1,
+    "temporal_requested": 0,
+    "space": 2,
+    "exit_code": 0,
+    "size": 724,
+    "diagnostics": ""
+  },
+  {
+    "target": "D3D11/12",
+    "entry": "F__AcuityPS",
+    "fast": 1,
+    "temporal_requested": 0,
+    "space": 2,
+    "exit_code": 0,
+    "size": 13356,
+    "diagnostics": ""
+  },
+  {
+    "target": "D3D11/12",
+    "entry": "F__AcuityVS",
+    "fast": 1,
+    "temporal_requested": 0,
+    "space": 3,
+    "exit_code": 0,
+    "size": 724,
+    "diagnostics": ""
+  },
+  {
+    "target": "D3D11/12",
+    "entry": "F__AcuityPS",
+    "fast": 1,
+    "temporal_requested": 0,
+    "space": 3,
+    "exit_code": 0,
+    "size": 10840,
+    "diagnostics": ""
+  },
+  {
+    "target": "D3D11/12",
+    "entry": "F__AcuityVS",
+    "fast": 1,
+    "temporal_requested": 0,
+    "space": 4,
+    "exit_code": 0,
+    "size": 724,
+    "diagnostics": ""
+  },
+  {
+    "target": "D3D11/12",
+    "entry": "F__AcuityPS",
+    "fast": 1,
+    "temporal_requested": 0,
+    "space": 4,
+    "exit_code": 0,
+    "size": 10816,
+    "diagnostics": ""
+  },
+  {
+    "target": "D3D11/12",
+    "entry": "F__AcuityVS",
+    "fast": 1,
+    "temporal_requested": 1,
+    "space": 1,
+    "exit_code": 0,
+    "size": 724,
+    "diagnostics": ""
+  },
+  {
+    "target": "D3D11/12",
+    "entry": "F__AcuityApplyPS",
+    "fast": 1,
+    "temporal_requested": 1,
+    "space": 1,
+    "exit_code": 0,
+    "size": 2816,
+    "diagnostics": ""
+  },
+  {
+    "target": "D3D11/12",
+    "entry": "E__AcuityCS_8_8_1",
+    "fast": 1,
+    "temporal_requested": 1,
+    "space": 1,
+    "exit_code": 0,
+    "size": 11992,
+    "diagnostics": ""
+  },
+  {
+    "target": "D3D11/12",
+    "entry": "F__AcuityVS",
+    "fast": 1,
+    "temporal_requested": 1,
+    "space": 2,
+    "exit_code": 0,
+    "size": 724,
+    "diagnostics": ""
+  },
+  {
+    "target": "D3D11/12",
+    "entry": "F__AcuityApplyPS",
+    "fast": 1,
+    "temporal_requested": 1,
+    "space": 2,
+    "exit_code": 0,
+    "size": 2904,
+    "diagnostics": ""
+  },
+  {
+    "target": "D3D11/12",
+    "entry": "E__AcuityCS_8_8_1",
+    "fast": 1,
+    "temporal_requested": 1,
+    "space": 2,
+    "exit_code": 0,
+    "size": 15528,
+    "diagnostics": ""
+  },
+  {
+    "target": "D3D11/12",
+    "entry": "F__AcuityVS",
+    "fast": 1,
+    "temporal_requested": 1,
+    "space": 3,
+    "exit_code": 0,
+    "size": 724,
+    "diagnostics": ""
+  },
+  {
+    "target": "D3D11/12",
+    "entry": "F__AcuityApplyPS",
+    "fast": 1,
+    "temporal_requested": 1,
+    "space": 3,
+    "exit_code": 0,
+    "size": 3580,
+    "diagnostics": ""
+  },
+  {
+    "target": "D3D11/12",
+    "entry": "E__AcuityCS_8_8_1",
+    "fast": 1,
+    "temporal_requested": 1,
+    "space": 3,
+    "exit_code": 0,
+    "size": 11992,
+    "diagnostics": ""
+  },
+  {
+    "target": "D3D11/12",
+    "entry": "F__AcuityVS",
+    "fast": 1,
+    "temporal_requested": 1,
+    "space": 4,
+    "exit_code": 0,
+    "size": 724,
+    "diagnostics": ""
+  },
+  {
+    "target": "D3D11/12",
+    "entry": "F__AcuityApplyPS",
+    "fast": 1,
+    "temporal_requested": 1,
+    "space": 4,
+    "exit_code": 0,
+    "size": 3524,
+    "diagnostics": ""
+  },
+  {
+    "target": "D3D11/12",
+    "entry": "E__AcuityCS_8_8_1",
+    "fast": 1,
+    "temporal_requested": 1,
+    "space": 4,
+    "exit_code": 0,
+    "size": 11992,
+    "diagnostics": ""
+  },
+  {
+    "target": "OpenGL 4.6",
+    "entry": null,
+    "fast": 0,
+    "temporal_requested": 0,
+    "space": 1,
+    "exit_code": 0,
+    "size": 18596,
+    "diagnostics": ""
+  },
+  {
+    "target": "OpenGL 4.6",
+    "entry": null,
+    "fast": 0,
+    "temporal_requested": 0,
+    "space": 2,
+    "exit_code": 0,
+    "size": 19921,
+    "diagnostics": ""
+  },
+  {
+    "target": "OpenGL 4.6",
+    "entry": null,
+    "fast": 0,
+    "temporal_requested": 0,
+    "space": 3,
+    "exit_code": 0,
+    "size": 20702,
+    "diagnostics": ""
+  },
+  {
+    "target": "OpenGL 4.6",
+    "entry": null,
+    "fast": 0,
+    "temporal_requested": 0,
+    "space": 4,
+    "exit_code": 0,
+    "size": 20826,
+    "diagnostics": ""
+  },
+  {
+    "target": "OpenGL 4.6",
+    "entry": null,
+    "fast": 0,
+    "temporal_requested": 1,
+    "space": 1,
+    "exit_code": 0,
+    "size": 26432,
+    "diagnostics": ""
+  },
+  {
+    "target": "OpenGL 4.6",
+    "entry": null,
+    "fast": 0,
+    "temporal_requested": 1,
+    "space": 2,
+    "exit_code": 0,
+    "size": 27806,
+    "diagnostics": ""
+  },
+  {
+    "target": "OpenGL 4.6",
+    "entry": null,
+    "fast": 0,
+    "temporal_requested": 1,
+    "space": 3,
+    "exit_code": 0,
+    "size": 28601,
+    "diagnostics": ""
+  },
+  {
+    "target": "OpenGL 4.6",
+    "entry": null,
+    "fast": 0,
+    "temporal_requested": 1,
+    "space": 4,
+    "exit_code": 0,
+    "size": 28727,
+    "diagnostics": ""
+  },
+  {
+    "target": "OpenGL 4.6",
+    "entry": null,
+    "fast": 1,
+    "temporal_requested": 0,
+    "space": 1,
+    "exit_code": 0,
+    "size": 15705,
+    "diagnostics": ""
+  },
+  {
+    "target": "OpenGL 4.6",
+    "entry": null,
+    "fast": 1,
+    "temporal_requested": 0,
+    "space": 2,
+    "exit_code": 0,
+    "size": 17030,
+    "diagnostics": ""
+  },
+  {
+    "target": "OpenGL 4.6",
+    "entry": null,
+    "fast": 1,
+    "temporal_requested": 0,
+    "space": 3,
+    "exit_code": 0,
+    "size": 17811,
+    "diagnostics": ""
+  },
+  {
+    "target": "OpenGL 4.6",
+    "entry": null,
+    "fast": 1,
+    "temporal_requested": 0,
+    "space": 4,
+    "exit_code": 0,
+    "size": 17935,
+    "diagnostics": ""
+  },
+  {
+    "target": "OpenGL 4.6",
+    "entry": null,
+    "fast": 1,
+    "temporal_requested": 1,
+    "space": 1,
+    "exit_code": 0,
+    "size": 23541,
+    "diagnostics": ""
+  },
+  {
+    "target": "OpenGL 4.6",
+    "entry": null,
+    "fast": 1,
+    "temporal_requested": 1,
+    "space": 2,
+    "exit_code": 0,
+    "size": 24868,
+    "diagnostics": ""
+  },
+  {
+    "target": "OpenGL 4.6",
+    "entry": null,
+    "fast": 1,
+    "temporal_requested": 1,
+    "space": 3,
+    "exit_code": 0,
+    "size": 25647,
+    "diagnostics": ""
+  },
+  {
+    "target": "OpenGL 4.6",
+    "entry": null,
+    "fast": 1,
+    "temporal_requested": 1,
+    "space": 4,
+    "exit_code": 0,
+    "size": 25771,
+    "diagnostics": ""
+  },
+  {
+    "target": "Vulkan",
+    "entry": "E__AcuityVS",
+    "fast": 0,
+    "temporal_requested": 0,
+    "space": 1,
+    "exit_code": 0,
+    "size": 21700,
+    "diagnostics": ""
+  },
+  {
+    "target": "Vulkan",
+    "entry": "E__AcuityPS",
+    "fast": 0,
+    "temporal_requested": 0,
+    "space": 1,
+    "exit_code": 0,
+    "size": 21624,
+    "diagnostics": ""
+  },
+  {
+    "target": "Vulkan",
+    "entry": "E__AcuityVS",
+    "fast": 0,
+    "temporal_requested": 0,
+    "space": 2,
+    "exit_code": 0,
+    "size": 23140,
+    "diagnostics": ""
+  },
+  {
+    "target": "Vulkan",
+    "entry": "E__AcuityPS",
+    "fast": 0,
+    "temporal_requested": 0,
+    "space": 2,
+    "exit_code": 0,
+    "size": 23064,
+    "diagnostics": ""
+  },
+  {
+    "target": "Vulkan",
+    "entry": "E__AcuityVS",
+    "fast": 0,
+    "temporal_requested": 0,
+    "space": 3,
+    "exit_code": 0,
+    "size": 23676,
+    "diagnostics": ""
+  },
+  {
+    "target": "Vulkan",
+    "entry": "E__AcuityPS",
+    "fast": 0,
+    "temporal_requested": 0,
+    "space": 3,
+    "exit_code": 0,
+    "size": 23600,
+    "diagnostics": ""
+  },
+  {
+    "target": "Vulkan",
+    "entry": "E__AcuityVS",
+    "fast": 0,
+    "temporal_requested": 0,
+    "space": 4,
+    "exit_code": 0,
+    "size": 23736,
+    "diagnostics": ""
+  },
+  {
+    "target": "Vulkan",
+    "entry": "E__AcuityPS",
+    "fast": 0,
+    "temporal_requested": 0,
+    "space": 4,
+    "exit_code": 0,
+    "size": 23660,
+    "diagnostics": ""
+  },
+  {
+    "target": "Vulkan",
+    "entry": "E__AcuityVS",
+    "fast": 0,
+    "temporal_requested": 1,
+    "space": 1,
+    "exit_code": 0,
+    "size": 30688,
+    "diagnostics": ""
+  },
+  {
+    "target": "Vulkan",
+    "entry": "E__AcuityApplyPS",
+    "fast": 0,
+    "temporal_requested": 1,
+    "space": 1,
+    "exit_code": 0,
+    "size": 30620,
+    "diagnostics": ""
+  },
+  {
+    "target": "Vulkan",
+    "entry": "E__AcuityCS_8_8_1",
+    "fast": 0,
+    "temporal_requested": 1,
+    "space": 1,
+    "exit_code": 0,
+    "size": 30672,
+    "diagnostics": ""
+  },
+  {
+    "target": "Vulkan",
+    "entry": "E__AcuityVS",
+    "fast": 0,
+    "temporal_requested": 1,
+    "space": 2,
+    "exit_code": 0,
+    "size": 32096,
+    "diagnostics": ""
+  },
+  {
+    "target": "Vulkan",
+    "entry": "E__AcuityApplyPS",
+    "fast": 0,
+    "temporal_requested": 1,
+    "space": 2,
+    "exit_code": 0,
+    "size": 32028,
+    "diagnostics": ""
+  },
+  {
+    "target": "Vulkan",
+    "entry": "E__AcuityCS_8_8_1",
+    "fast": 0,
+    "temporal_requested": 1,
+    "space": 2,
+    "exit_code": 0,
+    "size": 32080,
+    "diagnostics": ""
+  },
+  {
+    "target": "Vulkan",
+    "entry": "E__AcuityVS",
+    "fast": 0,
+    "temporal_requested": 1,
+    "space": 3,
+    "exit_code": 0,
+    "size": 32664,
+    "diagnostics": ""
+  },
+  {
+    "target": "Vulkan",
+    "entry": "E__AcuityApplyPS",
+    "fast": 0,
+    "temporal_requested": 1,
+    "space": 3,
+    "exit_code": 0,
+    "size": 32596,
+    "diagnostics": ""
+  },
+  {
+    "target": "Vulkan",
+    "entry": "E__AcuityCS_8_8_1",
+    "fast": 0,
+    "temporal_requested": 1,
+    "space": 3,
+    "exit_code": 0,
+    "size": 32648,
+    "diagnostics": ""
+  },
+  {
+    "target": "Vulkan",
+    "entry": "E__AcuityVS",
+    "fast": 0,
+    "temporal_requested": 1,
+    "space": 4,
+    "exit_code": 0,
+    "size": 32724,
+    "diagnostics": ""
+  },
+  {
+    "target": "Vulkan",
+    "entry": "E__AcuityApplyPS",
+    "fast": 0,
+    "temporal_requested": 1,
+    "space": 4,
+    "exit_code": 0,
+    "size": 32656,
+    "diagnostics": ""
+  },
+  {
+    "target": "Vulkan",
+    "entry": "E__AcuityCS_8_8_1",
+    "fast": 0,
+    "temporal_requested": 1,
+    "space": 4,
+    "exit_code": 0,
+    "size": 32708,
+    "diagnostics": ""
+  },
+  {
+    "target": "Vulkan",
+    "entry": "E__AcuityVS",
+    "fast": 1,
+    "temporal_requested": 0,
+    "space": 1,
+    "exit_code": 0,
+    "size": 18424,
+    "diagnostics": ""
+  },
+  {
+    "target": "Vulkan",
+    "entry": "E__AcuityPS",
+    "fast": 1,
+    "temporal_requested": 0,
+    "space": 1,
+    "exit_code": 0,
+    "size": 18348,
+    "diagnostics": ""
+  },
+  {
+    "target": "Vulkan",
+    "entry": "E__AcuityVS",
+    "fast": 1,
+    "temporal_requested": 0,
+    "space": 2,
+    "exit_code": 0,
+    "size": 19864,
+    "diagnostics": ""
+  },
+  {
+    "target": "Vulkan",
+    "entry": "E__AcuityPS",
+    "fast": 1,
+    "temporal_requested": 0,
+    "space": 2,
+    "exit_code": 0,
+    "size": 19788,
+    "diagnostics": ""
+  },
+  {
+    "target": "Vulkan",
+    "entry": "E__AcuityVS",
+    "fast": 1,
+    "temporal_requested": 0,
+    "space": 3,
+    "exit_code": 0,
+    "size": 20400,
+    "diagnostics": ""
+  },
+  {
+    "target": "Vulkan",
+    "entry": "E__AcuityPS",
+    "fast": 1,
+    "temporal_requested": 0,
+    "space": 3,
+    "exit_code": 0,
+    "size": 20324,
+    "diagnostics": ""
+  },
+  {
+    "target": "Vulkan",
+    "entry": "E__AcuityVS",
+    "fast": 1,
+    "temporal_requested": 0,
+    "space": 4,
+    "exit_code": 0,
+    "size": 20460,
+    "diagnostics": ""
+  },
+  {
+    "target": "Vulkan",
+    "entry": "E__AcuityPS",
+    "fast": 1,
+    "temporal_requested": 0,
+    "space": 4,
+    "exit_code": 0,
+    "size": 20384,
+    "diagnostics": ""
+  },
+  {
+    "target": "Vulkan",
+    "entry": "E__AcuityVS",
+    "fast": 1,
+    "temporal_requested": 1,
+    "space": 1,
+    "exit_code": 0,
+    "size": 27412,
+    "diagnostics": ""
+  },
+  {
+    "target": "Vulkan",
+    "entry": "E__AcuityApplyPS",
+    "fast": 1,
+    "temporal_requested": 1,
+    "space": 1,
+    "exit_code": 0,
+    "size": 27344,
+    "diagnostics": ""
+  },
+  {
+    "target": "Vulkan",
+    "entry": "E__AcuityCS_8_8_1",
+    "fast": 1,
+    "temporal_requested": 1,
+    "space": 1,
+    "exit_code": 0,
+    "size": 27396,
+    "diagnostics": ""
+  },
+  {
+    "target": "Vulkan",
+    "entry": "E__AcuityVS",
+    "fast": 1,
+    "temporal_requested": 1,
+    "space": 2,
+    "exit_code": 0,
+    "size": 28820,
+    "diagnostics": ""
+  },
+  {
+    "target": "Vulkan",
+    "entry": "E__AcuityApplyPS",
+    "fast": 1,
+    "temporal_requested": 1,
+    "space": 2,
+    "exit_code": 0,
+    "size": 28752,
+    "diagnostics": ""
+  },
+  {
+    "target": "Vulkan",
+    "entry": "E__AcuityCS_8_8_1",
+    "fast": 1,
+    "temporal_requested": 1,
+    "space": 2,
+    "exit_code": 0,
+    "size": 28804,
+    "diagnostics": ""
+  },
+  {
+    "target": "Vulkan",
+    "entry": "E__AcuityVS",
+    "fast": 1,
+    "temporal_requested": 1,
+    "space": 3,
+    "exit_code": 0,
+    "size": 29388,
+    "diagnostics": ""
+  },
+  {
+    "target": "Vulkan",
+    "entry": "E__AcuityApplyPS",
+    "fast": 1,
+    "temporal_requested": 1,
+    "space": 3,
+    "exit_code": 0,
+    "size": 29320,
+    "diagnostics": ""
+  },
+  {
+    "target": "Vulkan",
+    "entry": "E__AcuityCS_8_8_1",
+    "fast": 1,
+    "temporal_requested": 1,
+    "space": 3,
+    "exit_code": 0,
+    "size": 29372,
+    "diagnostics": ""
+  },
+  {
+    "target": "Vulkan",
+    "entry": "E__AcuityVS",
+    "fast": 1,
+    "temporal_requested": 1,
+    "space": 4,
+    "exit_code": 0,
+    "size": 29448,
+    "diagnostics": ""
+  },
+  {
+    "target": "Vulkan",
+    "entry": "E__AcuityApplyPS",
+    "fast": 1,
+    "temporal_requested": 1,
+    "space": 4,
+    "exit_code": 0,
+    "size": 29380,
+    "diagnostics": ""
+  },
+  {
+    "target": "Vulkan",
+    "entry": "E__AcuityCS_8_8_1",
+    "fast": 1,
+    "temporal_requested": 1,
+    "space": 4,
+    "exit_code": 0,
+    "size": 29432,
+    "diagnostics": ""
+  }
+]

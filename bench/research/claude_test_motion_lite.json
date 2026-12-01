@@ -1,0 +1,101 @@
+{
+  "jitter/60": {
+    "flicker": 14.136073503481304,
+    "motion_compensated": 14.13607070951358,
+    "correction_rms": 12.98916153050151,
+    "gradient_rmse": 40.29858063744462,
+    "lpips": 0.04704856649041176,
+    "trails": null,
+    "recovery": null
+  },
+  "render_noise/60": {
+    "flicker": 34.133481104736745,
+    "motion_compensated": 34.13345308407493,
+    "correction_rms": 20.2014454989368,
+    "gradient_rmse": 57.31074787352396,
+    "lpips": 0.10843060314655303,
+    "trails": null,
+    "recovery": null
+  },
+  "pan_slow/60": {
+    "flicker": 17.724231857320536,
+    "motion_compensated": 16.32050611078739,
+    "correction_rms": 13.896348994743771,
+    "gradient_rmse": 39.671625780022666,
+    "lpips": 0.04047688543796539,
+    "trails": null,
+    "recovery": null
+  },
+  "pan_fast/60": {
+    "flicker": 31.59377238024836,
+    "motion_compensated": 18.73769230492737,
+    "correction_rms": 15.352465118944863,
+    "gradient_rmse": 42.11396626804186,
+    "lpips": 0.03790523409843445,
+    "trails": null,
+    "recovery": null
+  },
+  "foliage/60": {
+    "flicker": 20.511117034956165,
+    "motion_compensated": 14.719797136343043,
+    "correction_rms": 11.521950644836185,
+    "gradient_rmse": 44.277931199125625,
+    "lpips": 0.03558244593441486,
+    "trails": null,
+    "recovery": null
+  },
+  "thin_geometry/60": {
+    "flicker": 18.039724344144698,
+    "motion_compensated": 14.463149780488532,
+    "correction_rms": 12.57822641482989,
+    "gradient_rmse": 42.247578663670495,
+    "lpips": 0.04401152953505516,
+    "trails": null,
+    "recovery": null
+  },
+  "specular_shadow/60": {
+    "flicker": 15.39813148100739,
+    "motion_compensated": 13.567907128321087,
+    "correction_rms": 12.785953127697868,
+    "gradient_rmse": 29.5695173351661,
+    "lpips": 0.02194284237921238,
+    "trails": null,
+    "recovery": null
+  },
+  "disocclusion/60": {
+    "flicker": 18.976162795139395,
+    "motion_compensated": 15.272241936105749,
+    "correction_rms": 12.717371187978014,
+    "gradient_rmse": 37.89885034379752,
+    "lpips": 0.054544898122549056,
+    "trails": 0.0,
+    "recovery": 0.0
+  },
+  "cut/60": {
+    "flicker": 14.913619617405145,
+    "motion_compensated": 14.209080318158323,
+    "correction_rms": 13.058176096365486,
+    "gradient_rmse": 40.204568239657775,
+    "lpips": 0.04870544075965881,
+    "trails": 0.0,
+    "recovery": 0.0
+  },
+  "exposure/60": {
+    "flicker": 15.09953958346792,
+    "motion_compensated": 15.099536951469338,
+    "correction_rms": 13.873114123499374,
+    "gradient_rmse": 42.57711492802786,
+    "lpips": 0.04665694162249565,
+    "trails": 0.0,
+    "recovery": 0.0
+  },
+  "settings/60": {
+    "flicker": 13.800963637945445,
+    "motion_compensated": 13.800961937269438,
+    "correction_rms": 9.892019712840503,
+    "gradient_rmse": 41.62180504721144,
+    "lpips": 0.06360857635736465,
+    "trails": 0.0,
+    "recovery": 0.0
+  }
+}

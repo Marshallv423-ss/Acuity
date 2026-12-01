@@ -1,0 +1,31 @@
+C:\Users\mrytm\AppData\Local\Programs\Python\Python312\Lib\site-packages\torchvision\models\_utils.py:208: UserWarning: The parameter 'pretrained' is deprecated since 0.13 and may be removed in the future, please use 'weights' instead.
+  warnings.warn(
+C:\Users\mrytm\AppData\Local\Programs\Python\Python312\Lib\site-packages\torchvision\models\_utils.py:223: UserWarning: Arguments other than a weight enum or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior is equivalent to passing `weights=AlexNet_Weights.IMAGENET1K_V1`. You can also use `weights=AlexNet_Weights.DEFAULT` to get the most up-to-date weights.
+  warnings.warn(msg)
+== indep
+family   method             lpips      psnr detail_rm low_detai texture_d gradient_ chroma_rm out_of_ra frequency frequency
+sharp    HQ                0.0096   37.4266   11.8530    1.7217    1.4947   20.1071    0.0024    1.2798    0.0831    0.2774
+sharp    HQ reg0.5,0.5     0.0079   38.3866   10.7771    1.6154    1.2667   18.2935    0.0022    0.3727    0.0699    0.2518
+sharp    HQ reg0.75,0.5    0.0077   38.4926   10.6508    1.6044    1.2343   18.0750    0.0022    0.2392    0.0676    0.2490
+sharp    Fast              0.0106   37.0870   12.2030    1.6449    1.5391   20.5958    0.0045    1.2119    0.0869    0.2840
+sharp    Fast reg0.5,0.5    0.0098   37.4978   11.6985    1.5898    1.4292   19.6912    0.0037    0.7765    0.0811    0.2725
+blur     HQ                0.1265   29.9463   29.6758    6.2172   -5.8390   49.8187   10.3288    0.0855    0.2123    0.6638
+blur     HQ reg0.5,0.5     0.1269   29.9196   29.7299    6.2255   -5.8576   49.9079   10.3288    0.0853    0.2133    0.6648
+blur     HQ reg0.75,0.5    0.1278   29.8527   29.8550    6.2405   -5.9034   50.1162   10.3288    0.0842    0.2164    0.6676
+blur     Fast              0.1271   29.8101   29.8277    6.2585   -5.8778   50.0987   10.3288    0.0819    0.2217    0.6665
+blur     Fast reg0.5,0.5    0.1273   29.7981   29.8510    6.2627   -5.8863   50.1393   10.3288    0.0817    0.2222    0.6670
+upscale  HQ                0.0851   28.5262   33.6977    7.1201   -3.3077   55.8820    9.6741    1.1458    0.2272    0.7710
+upscale  HQ reg0.5,0.5     0.0852   28.5360   33.6780    7.1152   -3.3448   55.8481    9.6741    1.0922    0.2262    0.7703
+upscale  HQ reg0.75,0.5    0.0852   28.5674   33.6073    7.1044   -3.4381   55.7321    9.6741    0.9495    0.2241    0.7681
+upscale  Fast              0.0847   28.5922   33.4768    7.0629   -3.4381   55.5426    9.6741    0.8793    0.2261    0.7638
+upscale  Fast reg0.5,0.5    0.0847   28.5973   33.4640    7.0610   -3.4579   55.5222    9.6741    0.8524    0.2257    0.7635
+noise    HQ                0.1376   28.7640   31.1946   13.3234   -3.5041   52.7727   14.7913    2.0130    0.2570    0.7349
+noise    HQ reg0.5,0.5     0.1387   28.7067   31.2610   13.2847   -3.6213   52.8813   14.7913    1.9538    0.2613    0.7355
+noise    HQ reg0.75,0.5    0.1396   28.6760   31.3006   13.2715   -3.6765   52.9501   14.7913    1.9341    0.2642    0.7361
+noise    Fast              0.1384   28.7372   31.1548   13.2673   -3.5534   52.7124   14.7913    1.9629    0.2611    0.7329
+noise    Fast reg0.5,0.5    0.1388   28.7101   31.1871   13.2386   -3.6087   52.7701   14.7913    1.9315    0.2630    0.7332
+alias    HQ                0.0944   23.8138   46.9997    8.6053   -1.9267   79.1014   16.1249    0.2339    0.5853    1.0593
+alias    HQ reg0.5,0.5     0.0950   23.8292   46.9005    8.5853   -1.9867   78.9449   16.1249    0.2119    0.5844    1.0573
+alias    HQ reg0.75,0.5    0.0961   23.8587   46.6831    8.5532   -2.1143   78.6028   16.1249    0.1660    0.5825    1.0520
+alias    Fast              0.0953   23.8412   46.6968    8.4856   -2.0990   78.6104   16.1249    0.1427    0.5839    1.0522
+alias    Fast reg0.5,0.5    0.0955   23.8461   46.6643    8.4786   -2.1207   78.5571   16.1249    0.1370    0.5836    1.0515

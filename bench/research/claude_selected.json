@@ -1,0 +1,56 @@
+[
+ {
+  "method": "Input",
+  "values": []
+ },
+ {
+  "method": "Acuity HQ",
+  "values": [
+   0.8,
+   0.73,
+   0.0,
+   0.0
+  ],
+  "default": true
+ },
+ {
+  "method": "Acuity Fast",
+  "values": [
+   0.8,
+   0.73,
+   0.0,
+   0.0
+  ],
+  "default": true
+ },
+ {
+  "method": "Acuity Lite",
+  "values": [
+   0.8,
+   0.73,
+   0.0,
+   0.0
+  ],
+  "default": true
+ },
+ {
+  "method": "Codex HQ",
+  "values": [
+   0.8,
+   0.73,
+   0.0,
+   0.0
+  ],
+  "default": true
+ },
+ {
+  "method": "Codex Fast",
+  "values": [
+   0.8,
+   0.73,
+   0.0,
+   0.0
+  ],
+  "default": true
+ }
+]

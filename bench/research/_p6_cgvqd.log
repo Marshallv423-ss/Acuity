@@ -1,0 +1,24 @@
+C:\Users\mrytm\AppData\Local\Programs\Python\Python312\Lib\site-packages\torchvision\models\_utils.py:208: UserWarning: The parameter 'pretrained' is deprecated since 0.13 and may be removed in the future, please use 'weights' instead.
+  warnings.warn(
+C:\Users\mrytm\AppData\Local\Programs\Python\Python312\Lib\site-packages\torchvision\models\_utils.py:223: UserWarning: Arguments other than a weight enum or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior is equivalent to passing `weights=AlexNet_Weights.IMAGENET1K_V1`. You can also use `weights=AlexNet_Weights.DEFAULT` to get the most up-to-date weights.
+  warnings.warn(msg)
+xess_input_scale/Mushroom/1.5 Input 0.0251 Acuity-HQ 0.0340 Acuity-Lite 0.0316
+xess_input_scale/Mushroom/2 Input 0.0318 Acuity-HQ 0.0394 Acuity-Lite 0.0374
+xess_input_scale/Mushroom/2.3 Input 0.0327 Acuity-HQ 0.0386 Acuity-Lite 0.0371
+xess_input_scale/Mushroom/3 Input 0.0358 Acuity-HQ 0.0408 Acuity-Lite 0.0393
+xess_input_scale/Park/1.5 Input 0.0549 Acuity-HQ 0.0549 Acuity-Lite 0.0533
+xess_input_scale/Park/2 Input 0.0975 Acuity-HQ 0.0913 Acuity-Lite 0.0900
+xess_input_scale/Park/2.3 Input 0.0977 Acuity-HQ 0.0954 Acuity-Lite 0.0929
+xess_input_scale/Park/3 Input 0.1214 Acuity-HQ 0.1265 Acuity-Lite 0.1214
+xess_input_scale/Street/1.5 Input 0.0578 Acuity-HQ 0.0451 Acuity-Lite 0.0489
+xess_input_scale/Street/2 Input 0.0887 Acuity-HQ 0.0680 Acuity-Lite 0.0734
+xess_input_scale/Street/2.3 Input 0.0837 Acuity-HQ 0.0740 Acuity-Lite 0.0776
+xess_input_scale/Street/3 Input 0.0933 Acuity-HQ 0.0996 Acuity-Lite 0.1002
+nppd_spp/Bistro/2spp Input 0.1146 Acuity-HQ 0.1079 Acuity-Lite 0.1081
+nppd_spp/Bistro/4spp Input 0.0982 Acuity-HQ 0.0959 Acuity-Lite 0.0956
+nppd_spp/ZeroDay/2spp Input 0.2494 Acuity-HQ 0.2333 Acuity-Lite 0.2329
+nppd_spp/ZeroDay/4spp Input 0.2221 Acuity-HQ 0.2076 Acuity-Lite 0.2074
+alsarr_shading_budget/House/6.25% Input 0.2765 Acuity-HQ 0.2783 Acuity-Lite 0.2770
+alsarr_shading_budget/House/25% Input 0.1207 Acuity-HQ 0.1264 Acuity-Lite 0.1266
+alsarr_shading_budget/Market/6.25% Input 0.1188 Acuity-HQ 0.1191 Acuity-Lite 0.1186
+alsarr_shading_budget/Market/25% Input 0.0323 Acuity-HQ 0.0375 Acuity-Lite 0.0390

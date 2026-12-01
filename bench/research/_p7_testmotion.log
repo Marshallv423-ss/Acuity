@@ -1,0 +1,15 @@
+C:\Users\mrytm\AppData\Local\Programs\Python\Python312\Lib\site-packages\torchvision\models\_utils.py:208: UserWarning: The parameter 'pretrained' is deprecated since 0.13 and may be removed in the future, please use 'weights' instead.
+  warnings.warn(
+C:\Users\mrytm\AppData\Local\Programs\Python\Python312\Lib\site-packages\torchvision\models\_utils.py:223: UserWarning: Arguments other than a weight enum or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior is equivalent to passing `weights=AlexNet_Weights.IMAGENET1K_V1`. You can also use `weights=AlexNet_Weights.DEFAULT` to get the most up-to-date weights.
+  warnings.warn(msg)
+jitter/60 MC error 15.331 -> 14.334
+render_noise/60 MC error 33.756 -> 32.998
+pan_slow/60 MC error 16.266 -> 15.834
+pan_fast/60 MC error 18.225 -> 18.238
+foliage/60 MC error 14.625 -> 14.023
+thin_geometry/60 MC error 14.666 -> 14.217
+specular_shadow/60 MC error 13.073 -> 12.780
+disocclusion/60 MC error 14.999 -> 14.746
+cut/60 MC error 15.443 -> 14.448
+exposure/60 MC error 16.346 -> 15.380
+settings/60 MC error 14.585 -> 13.954

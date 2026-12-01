@@ -1,0 +1,297 @@
+{
+ "AMD CAS 0.0": [
+  "Acuity Fast 0.8",
+  "Acuity Fast 1.0",
+  "Acuity HQ 0.6",
+  "Acuity HQ 0.8",
+  "Acuity HQ 1.0",
+  "Acuity Lite 0.8",
+  "Acuity Lite 1.0",
+  "Acuity Lite 1.2"
+ ],
+ "AMD CAS 0.25": [
+  "Acuity Fast 0.8",
+  "Acuity Fast 1.0",
+  "Acuity Fast 1.2",
+  "Acuity HQ 0.8",
+  "Acuity HQ 1.0",
+  "Acuity HQ 1.2",
+  "Acuity Lite 1.0",
+  "Acuity Lite 1.2",
+  "Acuity Lite 1.5"
+ ],
+ "AMD CAS 0.5": [
+  "Acuity Fast 1.0",
+  "Acuity Fast 1.2",
+  "Acuity Fast 1.5",
+  "Acuity HQ 0.8",
+  "Acuity HQ 1.0",
+  "Acuity HQ 1.2",
+  "Acuity HQ 1.5",
+  "Acuity Lite 1.0",
+  "Acuity Lite 1.2",
+  "Acuity Lite 1.5",
+  "Acuity Lite 1.85",
+  "Acuity Lite 2.2"
+ ],
+ "ReShade CAS 0.0/1.0": [
+  "Acuity Fast 0.6",
+  "Acuity Fast 0.8",
+  "Acuity HQ 0.6",
+  "Acuity HQ 0.8",
+  "Acuity Lite 0.8",
+  "Acuity Lite 1.0"
+ ],
+ "ReShade CAS 0.0/0.5": [
+  "Acuity Fast 0.4",
+  "Acuity HQ 0.3",
+  "Acuity HQ 0.4",
+  "Acuity Lite 0.4",
+  "Acuity Lite 0.5"
+ ],
+ "ReShade CAS 1.0/0.5": [
+  "Acuity Fast 0.8",
+  "Acuity Fast 1.0",
+  "Acuity Fast 1.2",
+  "Acuity HQ 0.8",
+  "Acuity HQ 1.0",
+  "Acuity HQ 1.2",
+  "Acuity Lite 0.8",
+  "Acuity Lite 1.0",
+  "Acuity Lite 1.2",
+  "Acuity Lite 1.5"
+ ],
+ "ReShade CAS 0.5/1.0": [
+  "Acuity Fast 0.8",
+  "Acuity Fast 1.0",
+  "Acuity Fast 1.2",
+  "Acuity HQ 0.8",
+  "Acuity HQ 1.0",
+  "Acuity HQ 1.2",
+  "Acuity Lite 1.0",
+  "Acuity Lite 1.2",
+  "Acuity Lite 1.5"
+ ],
+ "ReShade CAS 0.0/0.25": [
+  "Acuity Fast 0.2",
+  "Acuity HQ 0.2",
+  "Acuity Lite 0.2"
+ ],
+ "ReShade CAS 0.0/0.75": [
+  "Acuity Fast 0.5",
+  "Acuity Fast 0.6",
+  "Acuity HQ 0.5",
+  "Acuity HQ 0.6",
+  "Acuity Lite 0.6",
+  "Acuity Lite 0.8"
+ ],
+ "RCAS 0.2/False": [
+  "Acuity Fast 0.8",
+  "Acuity Fast 1.0",
+  "Acuity Fast 1.2",
+  "Acuity Fast 1.5",
+  "Acuity Fast 1.85",
+  "Acuity Fast 2.2",
+  "Acuity HQ 0.8",
+  "Acuity HQ 1.0",
+  "Acuity HQ 1.2",
+  "Acuity HQ 1.5",
+  "Acuity HQ 1.85",
+  "Acuity HQ 2.2",
+  "Acuity Lite 1.0",
+  "Acuity Lite 1.2",
+  "Acuity Lite 1.5",
+  "Acuity Lite 1.85",
+  "Acuity Lite 2.2"
+ ],
+ "RCAS 1.0/True": [
+  "Acuity Fast 0.4",
+  "Acuity Fast 0.5",
+  "Acuity HQ 0.4",
+  "Acuity HQ 0.5",
+  "Acuity Lite 0.5",
+  "Acuity Lite 0.6"
+ ],
+ "RCAS 0.2/True": [
+  "Acuity Fast 0.8",
+  "Acuity Fast 1.0",
+  "Acuity Fast 1.2",
+  "Acuity HQ 0.8",
+  "Acuity HQ 1.0",
+  "Acuity HQ 1.2",
+  "Acuity Lite 1.0",
+  "Acuity Lite 1.2",
+  "Acuity Lite 1.5"
+ ],
+ "RCAS 0.1/True": [
+  "Acuity Fast 1.0",
+  "Acuity Fast 1.2",
+  "Acuity Fast 1.5",
+  "Acuity HQ 0.8",
+  "Acuity HQ 1.0",
+  "Acuity HQ 1.2",
+  "Acuity HQ 1.5",
+  "Acuity Lite 1.0",
+  "Acuity Lite 1.2",
+  "Acuity Lite 1.5",
+  "Acuity Lite 1.85"
+ ],
+ "RCAS 0.4/False": [
+  "Acuity Fast 0.8",
+  "Acuity Fast 1.0",
+  "Acuity Fast 1.2",
+  "Acuity Fast 1.5",
+  "Acuity Fast 1.85",
+  "Acuity HQ 0.8",
+  "Acuity HQ 1.0",
+  "Acuity HQ 1.2",
+  "Acuity HQ 1.5",
+  "Acuity Lite 1.0",
+  "Acuity Lite 1.2",
+  "Acuity Lite 1.5",
+  "Acuity Lite 1.85",
+  "Acuity Lite 2.2"
+ ],
+ "RCAS 1.5/True": [
+  "Acuity Fast 0.3",
+  "Acuity HQ 0.3",
+  "Acuity Lite 0.3",
+  "Acuity Lite 0.4"
+ ],
+ "RCAS 0.7/True": [
+  "Acuity Fast 0.5",
+  "Acuity Fast 0.6",
+  "Acuity HQ 0.5",
+  "Acuity HQ 0.6",
+  "Acuity Lite 0.6",
+  "Acuity Lite 0.8"
+ ],
+ "NIS 0.5": [
+  "Acuity Fast 1.2",
+  "Acuity Fast 1.5",
+  "Acuity Lite 1.5",
+  "Acuity Lite 1.85",
+  "Acuity Lite 2.2"
+ ],
+ "NIS 0.125": [
+  "Acuity Fast 0.4",
+  "Acuity Fast 0.5",
+  "Acuity Fast 0.6",
+  "Acuity HQ 0.5",
+  "Acuity HQ 0.6",
+  "Acuity Lite 0.5",
+  "Acuity Lite 0.6"
+ ],
+ "NIS 0.25": [
+  "Acuity Fast 0.8",
+  "Acuity Fast 1.0",
+  "Acuity Fast 1.2",
+  "Acuity HQ 1.0",
+  "Acuity HQ 1.2",
+  "Acuity Lite 1.0",
+  "Acuity Lite 1.2",
+  "Acuity Lite 1.5"
+ ],
+ "NIS 0.375": [
+  "Acuity Fast 1.2",
+  "Acuity Fast 1.5",
+  "Acuity Lite 1.2",
+  "Acuity Lite 1.5",
+  "Acuity Lite 1.85",
+  "Acuity Lite 2.2"
+ ],
+ "LumaSharpen 0.65/0.035/1/1.0": [
+  "Acuity Fast 0.6",
+  "Acuity Fast 0.8",
+  "Acuity HQ 0.6",
+  "Acuity HQ 0.8",
+  "Acuity Lite 0.8",
+  "Acuity Lite 1.0"
+ ],
+ "LumaSharpen 0.65/0.035/3/1.0": [
+  "Acuity Fast 0.6",
+  "Acuity Fast 0.8",
+  "Acuity HQ 0.6",
+  "Acuity HQ 0.8",
+  "Acuity Lite 0.8",
+  "Acuity Lite 1.0"
+ ],
+ "LumaSharpen 2.0/0.02/2/1.0": [
+  "Acuity Fast 0.6",
+  "Acuity Fast 0.8",
+  "Acuity Fast 1.0",
+  "Acuity HQ 0.6",
+  "Acuity HQ 0.8",
+  "Acuity HQ 1.0",
+  "Acuity Lite 0.8",
+  "Acuity Lite 1.0",
+  "Acuity Lite 1.2"
+ ],
+ "LumaSharpen 1.25/0.07/1/1.0": [
+  "Acuity Fast 1.0",
+  "Acuity Fast 1.2",
+  "Acuity Fast 1.5",
+  "Acuity Fast 1.85",
+  "Acuity HQ 1.0",
+  "Acuity HQ 1.2",
+  "Acuity HQ 1.5",
+  "Acuity HQ 1.85",
+  "Acuity Lite 1.2",
+  "Acuity Lite 1.5",
+  "Acuity Lite 1.85",
+  "Acuity Lite 2.2"
+ ],
+ "LumaSharpen 1.25/0.07/2/1.0": [
+  "Acuity Fast 0.8",
+  "Acuity Fast 1.0",
+  "Acuity Fast 1.2",
+  "Acuity HQ 0.8",
+  "Acuity HQ 1.0",
+  "Acuity HQ 1.2",
+  "Acuity Lite 1.0",
+  "Acuity Lite 1.2",
+  "Acuity Lite 1.5"
+ ],
+ "LumaSharpen 0.65/0.02/0/1.0": [
+  "Acuity Fast 0.6",
+  "Acuity HQ 0.5",
+  "Acuity HQ 0.6",
+  "Acuity Lite 0.8"
+ ],
+ "AdaptiveSharpen 1.0": [
+  "Acuity Fast 0.8",
+  "Acuity Fast 1.0",
+  "Acuity Fast 1.2",
+  "Acuity Fast 1.5",
+  "Acuity Fast 1.85",
+  "Acuity Fast 2.2",
+  "Acuity HQ 0.8",
+  "Acuity HQ 1.0",
+  "Acuity HQ 1.2",
+  "Acuity HQ 1.5",
+  "Acuity HQ 1.85",
+  "Acuity HQ 2.2",
+  "Acuity Lite 1.0",
+  "Acuity Lite 1.2",
+  "Acuity Lite 1.5",
+  "Acuity Lite 1.85",
+  "Acuity Lite 2.2"
+ ],
+ "AdaptiveSharpen 0.25": [
+  "Acuity Fast 0.5",
+  "Acuity Fast 0.6",
+  "Acuity HQ 0.5",
+  "Acuity HQ 0.6",
+  "Acuity Lite 0.6",
+  "Acuity Lite 0.8"
+ ],
+ "AdaptiveSharpen 0.45": [
+  "Acuity Fast 0.8",
+  "Acuity Fast 1.0",
+  "Acuity HQ 0.8",
+  "Acuity HQ 1.0",
+  "Acuity Lite 0.8",
+  "Acuity Lite 1.0",
+  "Acuity Lite 1.2"
+ ]
+}

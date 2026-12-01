@@ -1,0 +1,46 @@
+[
+ {
+  "method": "Input",
+  "values": []
+ },
+ {
+  "method": "Acuity Lite",
+  "values": [
+   0.5,
+   0.73,
+   0.0,
+   0.0
+  ],
+  "default": false
+ },
+ {
+  "method": "Acuity Lite",
+  "values": [
+   0.6,
+   0.73,
+   0.0,
+   0.0
+  ],
+  "default": false
+ },
+ {
+  "method": "Acuity HQ",
+  "values": [
+   0.4,
+   0.73,
+   0.0,
+   0.0
+  ],
+  "default": false
+ },
+ {
+  "method": "Acuity HQ",
+  "values": [
+   0.5,
+   0.73,
+   0.0,
+   0.0
+  ],
+  "default": false
+ }
+]

@@ -1,0 +1,105 @@
+# Benchmark datasets, installed metrics, and pinned upstream checkouts.
+# See bench/research/REPRODUCE.md for setup and source revisions.
+/bench/ext/
+
+# Downloaded archives and split archive parts.
+*.zip
+*.zip.[0-9][0-9][0-9]
+*.7z
+*.rar
+*.tar
+*.tar.*
+*.tgz
+*.whl
+
+# ReShade compiler outputs. Keep the build inputs and performance experiments.
+/bench/build/*
+!/bench/build/build_fxc.bat
+!/bench/build/version.h
+!/bench/build/perf/
+/bench/build/perf/*
+!/bench/build/perf/*.py
+!/bench/build/perf/*.fx
+!/bench/build/perf/*.md
+!/bench/build/perf/hq_block.txt
+
+# Generated GPU validation wrappers, disassembly, and pixel buffers.
+/bench/gpu/acuity_cs[0-9]_*.hlsl
+/bench/gpu/acuity_sm3_*.hlsl
+/bench/gpu/core_*x*_f*.hlsl
+/bench/gpu/reshade_sm*_*.hlsl
+/bench/gpu/rs_*x*_f*.hlsl
+/bench/gpu/*.asm
+/bench/gpu/*.f32
+/bench/research/native/
+/bench/research/reproduced/
+
+# Keep the documented in-game input and comparison crop.
+/bench/research/ingame/*
+!/bench/research/ingame/off1.png
+!/bench/research/ingame/crop_compare.png
+
+# Native build products and compiled shaders.
+/build/
+/dist/
+*.exe
+*.dll
+*.lib
+*.obj
+*.exp
+*.ilk
+*.pdb
+*.idb
+*.o
+*.a
+*.so
+*.so.*
+*.dylib
+*.cso
+*.dxbc
+*.dxil
+*.spv
+
+# Python bytecode, environments, and tool caches.
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+.venv/
+venv/
+/env/
+/bench/env/
+.cache/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+.tox/
+.nox/
+.coverage
+.coverage.*
+htmlcov/
+
+# Local configuration, editor and OS files, and scratch output.
+.env
+.env.*
+!.env.example
+!.env.sample
+!.env.template
+.vs/
+.vscode/
+.idea/
+*.suo
+*.user
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+desktop.ini
+*.bak
+*.tmp
+*.temp
+*.dmp
+*.log
+!/bench/research/**/*.log

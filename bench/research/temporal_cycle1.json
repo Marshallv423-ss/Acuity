@@ -1,0 +1,2747 @@
+{
+  "model": "original",
+  "split": "train",
+  "sources": 3,
+  "size": 128,
+  "cases": {
+    "jitter/30": {
+      "input": {
+        "flicker": 10.996080892668529,
+        "motion_compensated": 10.996081061999906,
+        "correction_rms": 0.0,
+        "gradient_rmse": 39.56554897806861,
+        "lpips": null,
+        "trails": null,
+        "recovery": null
+      },
+      "spatial": {
+        "flicker": 13.517362150278958,
+        "motion_compensated": 13.517362234944647,
+        "correction_rms": 16.56684749680939,
+        "gradient_rmse": 35.006406632336706,
+        "lpips": null,
+        "trails": null,
+        "recovery": null
+      },
+      "legacy": {
+        "flicker": 11.810339563949542,
+        "motion_compensated": 11.810339140621098,
+        "correction_rms": 10.305753341300388,
+        "gradient_rmse": 33.468646082011134,
+        "lpips": null,
+        "trails": null,
+        "recovery": null
+      },
+      "cross": {
+        "flicker": 12.498960830271244,
+        "motion_compensated": 12.498960406942802,
+        "correction_rms": 14.498438991732339,
+        "gradient_rmse": 34.55773605541749,
+        "lpips": null,
+        "trails": null,
+        "recovery": null
+      },
+      "descriptor": {
+        "flicker": 12.439603536305102,
+        "motion_compensated": 12.439603536305102,
+        "correction_rms": 13.690198781017877,
+        "gradient_rmse": 34.518589350310236,
+        "lpips": null,
+        "trails": null,
+        "recovery": null
+      },
+      "descriptor-gradient": {
+        "flicker": 12.4529582363638,
+        "motion_compensated": 12.4529582363638,
+        "correction_rms": 13.765086424121964,
+        "gradient_rmse": 34.47676991874521,
+        "lpips": null,
+        "trails": null,
+        "recovery": null
+      },
+      "descriptor-short": {
+        "flicker": 12.752716429531574,
+        "motion_compensated": 12.752716598862952,
+        "correction_rms": 14.856203517363593,
+        "gradient_rmse": 34.688349135897376,
+        "lpips": null,
+        "trails": null,
+        "recovery": null
+      },
+      "descriptor-long": {
+        "flicker": 12.214799496260556,
+        "motion_compensated": 12.214799665591933,
+        "correction_rms": 12.57861821359097,
+        "gradient_rmse": 34.39966148950837,
+        "lpips": null,
+        "trails": null,
+        "recovery": null
+      },
+      "descriptor-tight": {
+        "flicker": 12.786749115383083,
+        "motion_compensated": 12.786749115383083,
+        "correction_rms": 14.441490714377235,
+        "gradient_rmse": 34.68341752886772,
+        "lpips": null,
+        "trails": null,
+        "recovery": null
+      }
+    },
+    "render_noise/30": {
+      "input": {
+        "flicker": 28.07592482052066,
+        "motion_compensated": 28.07592549784617,
+        "correction_rms": 0.0,
+        "gradient_rmse": 50.053147768432446,
+        "lpips": null,
+        "trails": null,
+        "recovery": null
+      },
+      "spatial": {
+        "flicker": 39.11829807541587,
+        "motion_compensated": 39.118297736753114,
+        "correction_rms": 29.567505737323735,
+        "gradient_rmse": 59.21042913740332,
+        "lpips": null,
+        "trails": null,
+        "recovery": null
+      },
+      "legacy": {
+        "flicker": 37.2696691616015,
+        "motion_compensated": 37.26966848427599,
+        "correction_rms": 24.094795656894544,
+        "gradient_rmse": 56.61066723140803,
+        "lpips": null,
+        "trails": null,
+        "recovery": null
+      },
+      "cross": {
+        "flicker": 38.65189816464078,
+        "motion_compensated": 38.65189816464078,
+        "correction_rms": 28.68498857107121,
+        "gradient_rmse": 58.8181736794385,
+        "lpips": null,
+        "trails": null,
+        "recovery": null
+      },
+      "descriptor": {
+        "flicker": 37.16941245577552,
+        "motion_compensated": 37.16941279443827,
+        "correction_rms": 26.523869718494566,
+        "gradient_rmse": 57.743776928294785,
+        "lpips": null,
+        "trails": null,
+        "recovery": null
+      },
+      "descriptor-gradient": {
+        "flicker": 37.586674094200134,
+        "motion_compensated": 37.58667375553738,
+        "correction_rms": 26.99658562194343,
+        "gradient_rmse": 57.96335061842745,
+        "lpips": null,
+        "trails": null,
+        "recovery": null
+      },
+      "descriptor-short": {
+        "flicker": 37.96405887061899,
+        "motion_compensated": 37.96405853195624,
+        "correction_rms": 27.85112489967316,
+        "gradient_rmse": 58.41374058615077,
+        "lpips": null,
+        "trails": null,
+        "recovery": null
+      },
+      "descriptor-long": {
+        "flicker": 36.37630390849981,
+        "motion_compensated": 36.37630424716256,
+        "correction_rms": 25.14869980257278,
+        "gradient_rmse": 57.01011419296265,
+        "lpips": null,
+        "trails": null,
+        "recovery": null
+      },
+      "descriptor-tight": {
+        "flicker": 37.99225322224877,
+        "motion_compensated": 37.99225322224877,
+        "correction_rms": 27.671750381702257,
+        "gradient_rmse": 58.38661403818564,
+        "lpips": null,
+        "trails": null,
+        "recovery": null
+      }
+    },
+    "pan_slow/30": {
+      "input": {
+        "flicker": 19.99287391928109,
+        "motion_compensated": 13.605556704781272,
+        "correction_rms": 0.0,
+        "gradient_rmse": 36.82210533456369,
+        "lpips": null,
+        "trails": null,
+        "recovery": null
+      },
+      "spatial": {
+        "flicker": 21.931209855458953,
+        "motion_compensated": 17.096812836825848,
+        "correction_rms": 18.153291755232544,
+        "gradient_rmse": 34.10867872563276,
+        "lpips": null,
+        "trails": null,
+        "recovery": null
+      },
+      "legacy": {
+        "flicker": 21.571331403472207,
+        "motion_compensated": 16.879666511985388,
+        "correction_rms": 17.192863698098527,
+        "gradient_rmse": 33.812880854715,
+        "lpips": null,
+        "trails": null,
+        "recovery": null
+      },
+      "cross": {
+        "flicker": 21.69578844173388,
+        "motion_compensated": 16.911332156847823,
+        "correction_rms": 17.856190577853162,
+        "gradient_rmse": 34.02358124201948,
+        "lpips": null,
+        "trails": null,
+        "recovery": null
+      },
+      "descriptor": {
+        "flicker": 21.427181126041845,
+        "motion_compensated": 16.690346497026358,
+        "correction_rms": 17.503048105487423,
+        "gradient_rmse": 33.98194942962039,
+        "lpips": null,
+        "trails": null,
+        "recovery": null
+      },
+      "descriptor-gradient": {
+        "flicker": 21.481630477038298,
+        "motion_compensated": 16.722280616787348,
+        "correction_rms": 17.591228810302038,
+        "gradient_rmse": 33.99718485095284,
+        "lpips": null,
+        "trails": null,
+        "recovery": null
+      },
+      "descriptor-short": {
+        "flicker": 21.62232995033264,
+        "motion_compensated": 16.856524077328768,
+        "correction_rms": 17.778548040698542,
+        "gradient_rmse": 33.996301957152106,
+        "lpips": null,
+        "trails": null,
+        "recovery": null
+      },
+      "descriptor-long": {
+        "flicker": 21.254930645227432,
+        "motion_compensated": 16.540186310356315,
+        "correction_rms": 17.236103160897084,
+        "gradient_rmse": 34.04021127657457,
+        "lpips": null,
+        "trails": null,
+        "recovery": null
+      },
+      "descriptor-tight": {
+        "flicker": 21.6456741433252,
+        "motion_compensated": 16.875518062575296,
+        "correction_rms": 17.77329473856155,
+        "gradient_rmse": 34.03884003108198,
+        "lpips": null,
+        "trails": null,
+        "recovery": null
+      }
+    },
+    "pan_fast/30": {
+      "input": {
+        "flicker": 32.10436247966506,
+        "motion_compensated": 13.491900976408612,
+        "correction_rms": 0.0,
+        "gradient_rmse": 36.190273409540005,
+        "lpips": null,
+        "trails": null,
+        "recovery": null
+      },
+      "spatial": {
+        "flicker": 26.461319997906685,
+        "motion_compensated": 16.696894202720035,
+        "correction_rms": 17.633784944490063,
+        "gradient_rmse": 33.41653231870044,
+        "lpips": null,
+        "trails": null,
+        "recovery": null
+      },
+      "legacy": {
+        "flicker": 26.442539793523874,
+        "motion_compensated": 16.67667239565741,
+        "correction_rms": 17.575628276120764,
+        "gradient_rmse": 33.38237293064594,
+        "lpips": null,
+        "trails": null,
+        "recovery": null
+      },
+      "cross": {
+        "flicker": 26.45724148235538,
+        "motion_compensated": 16.689668494192038,
+        "correction_rms": 17.626736340478164,
+        "gradient_rmse": 33.41522863642736,
+        "lpips": null,
+        "trails": null,
+        "recovery": null
+      },
+      "descriptor": {
+        "flicker": 26.388145644556392,
+        "motion_compensated": 16.541308300061658,
+        "correction_rms": 17.359151509580144,
+        "gradient_rmse": 33.3389975130558,
+        "lpips": null,
+        "trails": null,
+        "recovery": null
+      },
+      "descriptor-gradient": {
+        "flicker": 26.442963121966883,
+        "motion_compensated": 16.653871756385673,
+        "correction_rms": 17.57995786015883,
+        "gradient_rmse": 33.405283296650104,
+        "lpips": null,
+        "trails": null,
+        "recovery": null
+      },
+      "descriptor-short": {
+        "flicker": 26.393862441182137,
+        "motion_compensated": 16.602198762649838,
+        "correction_rms": 17.465408178276633,
+        "gradient_rmse": 33.3512510088357,
+        "lpips": null,
+        "trails": null,
+        "recovery": null
+      },
+      "descriptor-long": {
+        "flicker": 26.417471637780015,
+        "motion_compensated": 16.49444634941491,
+        "correction_rms": 17.27266733415617,
+        "gradient_rmse": 33.35714509541338,
+        "lpips": null,
+        "trails": null,
+        "recovery": null
+      },
+      "descriptor-tight": {
+        "flicker": 26.393262161449954,
+        "motion_compensated": 16.609287228096616,
+        "correction_rms": 17.454326105107583,
+        "gradient_rmse": 33.3413803441958,
+        "lpips": null,
+        "trails": null,
+        "recovery": null
+      }
+    },
+    "foliage/30": {
+      "input": {
+        "flicker": 18.85545245287093,
+        "motion_compensated": 14.159016480500048,
+        "correction_rms": 0.0,
+        "gradient_rmse": 35.77139702710238,
+        "lpips": null,
+        "trails": null,
+        "recovery": null
+      },
+      "spatial": {
+        "flicker": 22.308363325216554,
+        "motion_compensated": 18.0989828130061,
+        "correction_rms": 20.313409307378283,
+        "gradient_rmse": 36.31978752938184,
+        "lpips": null,
+        "trails": null,
+        "recovery": null
+      },
+      "legacy": {
+        "flicker": 21.461106159470297,
+        "motion_compensated": 17.396308227696203,
+        "correction_rms": 18.26561273049865,
+        "gradient_rmse": 35.45988994565877,
+        "lpips": null,
+        "trails": null,
+        "recovery": null
+      },
+      "cross": {
+        "flicker": 21.868185394189574,
+        "motion_compensated": 17.708618109199133,
+        "correction_rms": 19.744471982350827,
+        "gradient_rmse": 36.07600825754079,
+        "lpips": null,
+        "trails": null,
+        "recovery": null
+      },
+      "descriptor": {
+        "flicker": 21.45380950109525,
+        "motion_compensated": 17.441505312242292,
+        "correction_rms": 19.267475461046967,
+        "gradient_rmse": 35.85140576416796,
+        "lpips": null,
+        "trails": null,
+        "recovery": null
+      },
+      "descriptor-gradient": {
+        "flicker": 21.537523039362647,
+        "motion_compensated": 17.471560615707528,
+        "correction_rms": 19.34767199585532,
+        "gradient_rmse": 35.89375181631608,
+        "lpips": null,
+        "trails": null,
+        "recovery": null
+      },
+      "descriptor-short": {
+        "flicker": 21.777339787645772,
+        "motion_compensated": 17.689341340552676,
+        "correction_rms": 19.690735262437766,
+        "gradient_rmse": 36.01294654336843,
+        "lpips": null,
+        "trails": null,
+        "recovery": null
+      },
+      "descriptor-long": {
+        "flicker": 21.180542185902596,
+        "motion_compensated": 17.243654805828225,
+        "correction_rms": 18.86796777160223,
+        "gradient_rmse": 35.75805811719461,
+        "lpips": null,
+        "trails": null,
+        "recovery": null
+      },
+      "descriptor-tight": {
+        "flicker": 21.794003349813547,
+        "motion_compensated": 17.704603939571165,
+        "correction_rms": 19.62284331908762,
+        "gradient_rmse": 36.02537546645511,
+        "lpips": null,
+        "trails": null,
+        "recovery": null
+      }
+    },
+    "thin_geometry/30": {
+      "input": {
+        "flicker": 19.994647665457293,
+        "motion_compensated": 12.444407340477813,
+        "correction_rms": 0.0,
+        "gradient_rmse": 41.248564015735276,
+        "lpips": null,
+        "trails": null,
+        "recovery": null
+      },
+      "spatial": {
+        "flicker": 23.236900906671178,
+        "motion_compensated": 16.129982996393334,
+        "correction_rms": 17.96515872042183,
+        "gradient_rmse": 40.59187424453822,
+        "lpips": null,
+        "trails": null,
+        "recovery": null
+      },
+      "legacy": {
+        "flicker": 22.55854620174928,
+        "motion_compensated": 15.736851248551499,
+        "correction_rms": 16.69557745667261,
+        "gradient_rmse": 39.95205665176565,
+        "lpips": null,
+        "trails": null,
+        "recovery": null
+      },
+      "cross": {
+        "flicker": 22.85702137107199,
+        "motion_compensated": 15.852974812415512,
+        "correction_rms": 17.507547405117958,
+        "gradient_rmse": 40.3949570926753,
+        "lpips": null,
+        "trails": null,
+        "recovery": null
+      },
+      "descriptor": {
+        "flicker": 22.43122204460881,
+        "motion_compensated": 15.575851059772752,
+        "correction_rms": 17.041144481712312,
+        "gradient_rmse": 40.232836184176534,
+        "lpips": null,
+        "trails": null,
+        "recovery": null
+      },
+      "descriptor-gradient": {
+        "flicker": 22.523820400238037,
+        "motion_compensated": 15.624295666136526,
+        "correction_rms": 17.14930504772885,
+        "gradient_rmse": 40.250787342136555,
+        "lpips": null,
+        "trails": null,
+        "recovery": null
+      },
+      "descriptor-short": {
+        "flicker": 22.738861766728487,
+        "motion_compensated": 15.769798139279539,
+        "correction_rms": 17.396216754385367,
+        "gradient_rmse": 40.357719429514624,
+        "lpips": null,
+        "trails": null,
+        "recovery": null
+      },
+      "descriptor-long": {
+        "flicker": 22.171250290491365,
+        "motion_compensated": 15.414913100275127,
+        "correction_rms": 16.728847939720637,
+        "gradient_rmse": 40.175697681578725,
+        "lpips": null,
+        "trails": null,
+        "recovery": null
+      },
+      "descriptor-tight": {
+        "flicker": 22.75713939558376,
+        "motion_compensated": 15.788346698338335,
+        "correction_rms": 17.386051502151133,
+        "gradient_rmse": 40.37642986937003,
+        "lpips": null,
+        "trails": null,
+        "recovery": null
+      }
+    },
+    "specular_shadow/30": {
+      "input": {
+        "flicker": 17.187952402640473,
+        "motion_compensated": 11.24510850588029,
+        "correction_rms": 0.0,
+        "gradient_rmse": 27.531861412254248,
+        "lpips": null,
+        "trails": null,
+        "recovery": null
+      },
+      "spatial": {
+        "flicker": 19.359123300422322,
+        "motion_compensated": 14.80092429979281,
+        "correction_rms": 16.60530163289854,
+        "gradient_rmse": 28.255588121034883,
+        "lpips": null,
+        "trails": null,
+        "recovery": null
+      },
+      "legacy": {
+        "flicker": 19.118122925812546,
+        "motion_compensated": 14.716997657987205,
+        "correction_rms": 16.117996715964804,
+        "gradient_rmse": 27.91933546012098,
+        "lpips": null,
+        "trails": null,
+        "recovery": null
+      },
+      "cross": {
+        "flicker": 19.221452149477873,
+        "motion_compensated": 14.724721708758311,
+        "correction_rms": 16.459252752088165,
+        "gradient_rmse": 28.17365053025159,
+        "lpips": null,
+        "trails": null,
+        "recovery": null
+      },
+      "descriptor": {
+        "flicker": 18.84746246717193,
+        "motion_compensated": 14.473395506766709,
+        "correction_rms": 16.103382155192147,
+        "gradient_rmse": 27.969502759250727,
+        "lpips": null,
+        "trails": null,
+        "recovery": null
+      },
+      "descriptor-gradient": {
+        "flicker": 18.955129537392747,
+        "motion_compensated": 14.537473886527799,
+        "correction_rms": 16.21073447407963,
+        "gradient_rmse": 28.035437349568713,
+        "lpips": null,
+        "trails": null,
+        "recovery": null
+      },
+      "descriptor-short": {
+        "flicker": 19.046505489809945,
+        "motion_compensated": 14.604872854595834,
+        "correction_rms": 16.312508974238728,
+        "gradient_rmse": 28.068257495760918,
+        "lpips": null,
+        "trails": null,
+        "recovery": null
+      },
+      "descriptor-long": {
+        "flicker": 18.659389662471686,
+        "motion_compensated": 14.340048825198954,
+        "correction_rms": 15.889037228654809,
+        "gradient_rmse": 27.908068658276036,
+        "lpips": null,
+        "trails": null,
+        "recovery": null
+      },
+      "descriptor-tight": {
+        "flicker": 19.063107076693665,
+        "motion_compensated": 14.620336703956127,
+        "correction_rms": 16.32278430102676,
+        "gradient_rmse": 28.0827327885411,
+        "lpips": null,
+        "trails": null,
+        "recovery": null
+      }
+    },
+    "disocclusion/30": {
+      "input": {
+        "flicker": 25.47930705953728,
+        "motion_compensated": 13.998311012983322,
+        "correction_rms": 0.0,
+        "gradient_rmse": 38.014692677692935,
+        "lpips": null,
+        "trails": 21.9186529178511,
+        "recovery": 18.500873260200024
+      },
+      "spatial": {
+        "flicker": 25.06123178384521,
+        "motion_compensated": 16.957660544325005,
+        "correction_rms": 17.40329806291725,
+        "gradient_rmse": 34.87391566688364,
+        "lpips": null,
+        "trails": 0.0,
+        "recovery": 0.0
+      },
+      "legacy": {
+        "flicker": 24.904741143638436,
+        "motion_compensated": 16.90547489984469,
+        "correction_rms": 16.922955056304293,
+        "gradient_rmse": 34.70081869851459,
+        "lpips": null,
+        "trails": 0.743346128729172,
+        "recovery": 0.8815572982712183
+      },
+      "cross": {
+        "flicker": 24.954388087446038,
+        "motion_compensated": 16.888563944534823,
+        "correction_rms": 17.28092088385259,
+        "gradient_rmse": 34.83709252693436,
+        "lpips": null,
+        "trails": 0.3580670282562179,
+        "recovery": 0.3379489578946959
+      },
+      "descriptor": {
+        "flicker": 24.778137999502096,
+        "motion_compensated": 16.7138088833202,
+        "correction_rms": 16.958755887510584,
+        "gradient_rmse": 34.80244631117041,
+        "lpips": null,
+        "trails": 1.3034522999078035,
+        "recovery": 1.3050060428213328
+      },
+      "descriptor-gradient": {
+        "flicker": 24.816982956095174,
+        "motion_compensated": 16.75413963808255,
+        "correction_rms": 17.075225845322706,
+        "gradient_rmse": 34.81814062053507,
+        "lpips": null,
+        "trails": 0.8795610972976481,
+        "recovery": 0.902355249854736
+      },
+      "descriptor-short": {
+        "flicker": 24.876095354557037,
+        "motion_compensated": 16.810997389256954,
+        "correction_rms": 17.142367001688573,
+        "gradient_rmse": 34.79723598469388,
+        "lpips": null,
+        "trails": 0.7401104190979492,
+        "recovery": 0.7100011775037274
+      },
+      "descriptor-long": {
+        "flicker": 24.71263859082352,
+        "motion_compensated": 16.62567901340398,
+        "correction_rms": 16.780752600195026,
+        "gradient_rmse": 34.86894579096274,
+        "lpips": null,
+        "trails": 1.90836273197254,
+        "recovery": 1.9279434345662594
+      },
+      "descriptor-tight": {
+        "flicker": 24.883203039115127,
+        "motion_compensated": 16.824023628776725,
+        "correction_rms": 17.151864909581874,
+        "gradient_rmse": 34.81362455270507,
+        "lpips": null,
+        "trails": 0.8167625346686691,
+        "recovery": 0.8100503851892427
+      }
+    },
+    "cut/30": {
+      "input": {
+        "flicker": 13.26037079773166,
+        "motion_compensated": 11.196386301890016,
+        "correction_rms": 0.0,
+        "gradient_rmse": 39.57399285652421,
+        "lpips": null,
+        "trails": 15.208872966468334,
+        "recovery": 15.1944225654006
+      },
+      "spatial": {
+        "flicker": 14.930648559873754,
+        "motion_compensated": 13.738624844700098,
+        "correction_rms": 16.80984163351359,
+        "gradient_rmse": 34.97904606840827,
+        "lpips": null,
+        "trails": 0.0,
+        "recovery": 0.0
+      },
+      "legacy": {
+        "flicker": 13.37893053211949,
+        "motion_compensated": 12.081298232078552,
+        "correction_rms": 11.163153700428493,
+        "gradient_rmse": 33.65185484290123,
+        "lpips": null,
+        "trails": 0.01399360644427361,
+        "recovery": 2.013454446569085
+      },
+      "cross": {
+        "flicker": 14.018253507939251,
+        "motion_compensated": 12.758891936391592,
+        "correction_rms": 14.874961519470174,
+        "gradient_rmse": 34.57735580476847,
+        "lpips": null,
+        "trails": 0.0059695607887988444,
+        "recovery": 1.0352880926802754
+      },
+      "descriptor": {
+        "flicker": 13.959647875956513,
+        "motion_compensated": 12.692404398694634,
+        "correction_rms": 14.09165283414603,
+        "gradient_rmse": 34.52298824082721,
+        "lpips": null,
+        "trails": 0.288999464828521,
+        "recovery": 1.8372450722381473
+      },
+      "descriptor-gradient": {
+        "flicker": 13.97526039826599,
+        "motion_compensated": 12.707072542980313,
+        "correction_rms": 14.211778687563227,
+        "gradient_rmse": 34.50929779898036,
+        "lpips": null,
+        "trails": 0.0447351012553554,
+        "recovery": 1.6923847142606974
+      },
+      "descriptor-short": {
+        "flicker": 14.241248623213984,
+        "motion_compensated": 12.99561271443963,
+        "correction_rms": 15.176655470577149,
+        "gradient_rmse": 34.68049690127373,
+        "lpips": null,
+        "trails": 0.1618652604520321,
+        "recovery": 1.048412173986435
+      },
+      "descriptor-long": {
+        "flicker": 13.75213891945102,
+        "motion_compensated": 12.465651612728834,
+        "correction_rms": 13.083552034797314,
+        "gradient_rmse": 34.42297198555686,
+        "lpips": null,
+        "trails": 0.43009757064282894,
+        "recovery": 2.6649250648915768
+      },
+      "descriptor-tight": {
+        "flicker": 14.272892466661604,
+        "motion_compensated": 13.028553174808621,
+        "correction_rms": 14.800179127951663,
+        "gradient_rmse": 34.6755056895993,
+        "lpips": null,
+        "trails": 0.2070917107630521,
+        "recovery": 1.234886352904141
+      }
+    },
+    "exposure/30": {
+      "input": {
+        "flicker": 11.931166941808028,
+        "motion_compensated": 11.931167365136472,
+        "correction_rms": 0.0,
+        "gradient_rmse": 43.30219159072096,
+        "lpips": null,
+        "trails": 17.060671001672745,
+        "recovery": 17.002373933792114
+      },
+      "spatial": {
+        "flicker": 14.564864168112928,
+        "motion_compensated": 14.564863829450173,
+        "correction_rms": 17.937224084792422,
+        "gradient_rmse": 37.92491656812754,
+        "lpips": null,
+        "trails": 0.0,
+        "recovery": 0.0
+      },
+      "legacy": {
+        "flicker": 12.898146725175055,
+        "motion_compensated": 12.898146682842212,
+        "correction_rms": 12.163573593150163,
+        "gradient_rmse": 36.43426603891633,
+        "lpips": null,
+        "trails": 0.2074654184980318,
+        "recovery": 2.4096572306007147
+      },
+      "cross": {
+        "flicker": 13.621326027946038,
+        "motion_compensated": 13.62132585861466,
+        "correction_rms": 16.14324929652028,
+        "gradient_rmse": 37.547338415275924,
+        "lpips": null,
+        "trails": 0.0096333906185464,
+        "recovery": 1.1489269090816379
+      },
+      "descriptor": {
+        "flicker": 13.534028464081613,
+        "motion_compensated": 13.534028294750236,
+        "correction_rms": 15.441020215802357,
+        "gradient_rmse": 37.515826523303986,
+        "lpips": null,
+        "trails": 0.02465498801029753,
+        "recovery": 1.9845501519739628
+      },
+      "descriptor-gradient": {
+        "flicker": 13.550783126530321,
+        "motion_compensated": 13.550783211196011,
+        "correction_rms": 15.512259636219685,
+        "gradient_rmse": 37.475626238367774,
+        "lpips": null,
+        "trails": 0.02444657002342865,
+        "recovery": 1.8430287018418312
+      },
+      "descriptor-short": {
+        "flicker": 13.83841164748777,
+        "motion_compensated": 13.83841164748777,
+        "correction_rms": 16.435942257927397,
+        "gradient_rmse": 37.65546056357297,
+        "lpips": null,
+        "trails": 0.012647908079088666,
+        "recovery": 1.1439429363235831
+      },
+      "descriptor-long": {
+        "flicker": 13.31193144009872,
+        "motion_compensated": 13.311931524764407,
+        "correction_rms": 14.529049228604121,
+        "gradient_rmse": 37.42676025087183,
+        "lpips": null,
+        "trails": 0.040309336327482015,
+        "recovery": 2.844764618203044
+      },
+      "descriptor-tight": {
+        "flicker": 13.86389538476413,
+        "motion_compensated": 13.863895638761194,
+        "correction_rms": 16.088611287570885,
+        "gradient_rmse": 37.66081854701042,
+        "lpips": null,
+        "trails": 0.02360538019274827,
+        "recovery": 1.3696362730115652
+      }
+    },
+    "settings/30": {
+      "input": {
+        "flicker": 10.996080892668529,
+        "motion_compensated": 10.996081061999906,
+        "correction_rms": 0.0,
+        "gradient_rmse": 39.56554897806861,
+        "lpips": null,
+        "trails": 6.34822528809309,
+        "recovery": 6.287276279181242
+      },
+      "spatial": {
+        "flicker": 12.850306123833764,
+        "motion_compensated": 12.850306039168077,
+        "correction_rms": 12.472560125320953,
+        "gradient_rmse": 34.56880795684728,
+        "lpips": null,
+        "trails": 0.0,
+        "recovery": 0.0
+      },
+      "legacy": {
+        "flicker": 11.5485175258734,
+        "motion_compensated": 11.548517356542023,
+        "correction_rms": 7.466112050618328,
+        "gradient_rmse": 33.565740355036475,
+        "lpips": null,
+        "trails": 3.3080324064940214,
+        "recovery": 1.25154631678015
+      },
+      "cross": {
+        "flicker": 12.13898543607105,
+        "motion_compensated": 12.13898535140536,
+        "correction_rms": 10.842463571191425,
+        "gradient_rmse": 34.3101793392138,
+        "lpips": null,
+        "trails": 0.0016376568510168,
+        "recovery": 0.5542591097764671
+      },
+      "descriptor": {
+        "flicker": 12.128891127014702,
+        "motion_compensated": 12.128891254013235,
+        "correction_rms": 10.274942588537147,
+        "gradient_rmse": 34.30166163227775,
+        "lpips": null,
+        "trails": 0.0016376568510168,
+        "recovery": 0.998490140773356
+      },
+      "descriptor-gradient": {
+        "flicker": 12.132441921328956,
+        "motion_compensated": 12.132441667331891,
+        "correction_rms": 10.323598127805168,
+        "gradient_rmse": 34.27811170166189,
+        "lpips": null,
+        "trails": 0.0016376568510168,
+        "recovery": 0.9246431873179972
+      },
+      "descriptor-short": {
+        "flicker": 12.34704971482808,
+        "motion_compensated": 12.347049884159457,
+        "correction_rms": 11.147953839273498,
+        "gradient_rmse": 34.38762338324027,
+        "lpips": null,
+        "trails": 0.0016376568510168,
+        "recovery": 0.5667443037964404
+      },
+      "descriptor-long": {
+        "flicker": 11.959330390461467,
+        "motion_compensated": 11.959330644458532,
+        "correction_rms": 9.480344415489927,
+        "gradient_rmse": 34.25804356282408,
+        "lpips": null,
+        "trails": 0.0016376568510168,
+        "recovery": 1.434696139767766
+      },
+      "descriptor-tight": {
+        "flicker": 12.333169113844633,
+        "motion_compensated": 12.333169071511788,
+        "correction_rms": 10.770910050514122,
+        "gradient_rmse": 34.38742831349373,
+        "lpips": null,
+        "trails": 0.0016376568510168,
+        "recovery": 0.8168311906047165
+      }
+    },
+    "jitter/60": {
+      "input": {
+        "flicker": 11.199104133993387,
+        "motion_compensated": 11.199104255470244,
+        "correction_rms": 0.0,
+        "gradient_rmse": 39.52255310571712,
+        "lpips": null,
+        "trails": null,
+        "recovery": null
+      },
+      "spatial": {
+        "flicker": 13.756035503161991,
+        "motion_compensated": 13.756035665131133,
+        "correction_rms": 16.870320241109695,
+        "gradient_rmse": 35.01328761162965,
+        "lpips": null,
+        "trails": null,
+        "recovery": null
+      },
+      "legacy": {
+        "flicker": 12.043904209428508,
+        "motion_compensated": 12.043903905736363,
+        "correction_rms": 10.671847189341547,
+        "gradient_rmse": 33.43424176716286,
+        "lpips": null,
+        "trails": null,
+        "recovery": null
+      },
+      "cross": {
+        "flicker": 12.292320536368567,
+        "motion_compensated": 12.292320536368567,
+        "correction_rms": 13.586450057565175,
+        "gradient_rmse": 34.33456952157228,
+        "lpips": null,
+        "trails": null,
+        "recovery": null
+      },
+      "descriptor": {
+        "flicker": 12.394374195972215,
+        "motion_compensated": 12.394373993510785,
+        "correction_rms": 12.566849621705678,
+        "gradient_rmse": 34.354626241585486,
+        "lpips": null,
+        "trails": null,
+        "recovery": null
+      },
+      "descriptor-gradient": {
+        "flicker": 12.385101523250341,
+        "motion_compensated": 12.38510172571177,
+        "correction_rms": 12.634564900651297,
+        "gradient_rmse": 34.284643666899726,
+        "lpips": null,
+        "trails": null,
+        "recovery": null
+      },
+      "descriptor-short": {
+        "flicker": 12.584971324743137,
+        "motion_compensated": 12.584971527204566,
+        "correction_rms": 13.609836150056006,
+        "gradient_rmse": 34.46425343661205,
+        "lpips": null,
+        "trails": null,
+        "recovery": null
+      },
+      "descriptor-long": {
+        "flicker": 12.264975569332423,
+        "motion_compensated": 12.264975630070852,
+        "correction_rms": 11.724714531145008,
+        "gradient_rmse": 34.31495319566001,
+        "lpips": null,
+        "trails": null,
+        "recovery": null
+      },
+      "descriptor-tight": {
+        "flicker": 12.814849270912616,
+        "motion_compensated": 12.814849007712757,
+        "correction_rms": 13.526979436582765,
+        "gradient_rmse": 34.5441776773204,
+        "lpips": null,
+        "trails": null,
+        "recovery": null
+      }
+    },
+    "render_noise/60": {
+      "input": {
+        "flicker": 28.214035960643187,
+        "motion_compensated": 28.214036284581475,
+        "correction_rms": 0.0,
+        "gradient_rmse": 50.027200223311134,
+        "lpips": null,
+        "trails": null,
+        "recovery": null
+      },
+      "spatial": {
+        "flicker": 39.19405279600102,
+        "motion_compensated": 39.19405231009359,
+        "correction_rms": 29.56453084615107,
+        "gradient_rmse": 59.110510284486026,
+        "lpips": null,
+        "trails": null,
+        "recovery": null
+      },
+      "legacy": {
+        "flicker": 37.35138702651729,
+        "motion_compensated": 37.35138637864071,
+        "correction_rms": 24.12776929245864,
+        "gradient_rmse": 56.544633339280665,
+        "lpips": null,
+        "trails": null,
+        "recovery": null
+      },
+      "cross": {
+        "flicker": 38.257271213376,
+        "motion_compensated": 38.257271861252576,
+        "correction_rms": 27.796537762070336,
+        "gradient_rmse": 58.29641627876655,
+        "lpips": null,
+        "trails": null,
+        "recovery": null
+      },
+      "descriptor": {
+        "flicker": 36.10898100811502,
+        "motion_compensated": 36.108980522207595,
+        "correction_rms": 24.581481897553175,
+        "gradient_rmse": 56.612320244312286,
+        "lpips": null,
+        "trails": null,
+        "recovery": null
+      },
+      "descriptor-gradient": {
+        "flicker": 36.58477038792942,
+        "motion_compensated": 36.584770549898565,
+        "correction_rms": 25.127425605999804,
+        "gradient_rmse": 56.875340316606604,
+        "lpips": null,
+        "trails": null,
+        "recovery": null
+      },
+      "descriptor-short": {
+        "flicker": 36.90310065513072,
+        "motion_compensated": 36.903100493161574,
+        "correction_rms": 25.95793287940062,
+        "gradient_rmse": 57.356151225774184,
+        "lpips": null,
+        "trails": null,
+        "recovery": null
+      },
+      "descriptor-long": {
+        "flicker": 35.43254862660947,
+        "motion_compensated": 35.432548788578615,
+        "correction_rms": 23.413624060975863,
+        "gradient_rmse": 55.95478334504625,
+        "lpips": null,
+        "trails": null,
+        "recovery": null
+      },
+      "descriptor-tight": {
+        "flicker": 37.42523102656655,
+        "motion_compensated": 37.425231998381406,
+        "correction_rms": 26.389478085515346,
+        "gradient_rmse": 57.69480052201644,
+        "lpips": null,
+        "trails": null,
+        "recovery": null
+      }
+    },
+    "pan_slow/60": {
+      "input": {
+        "flicker": 14.144421838547872,
+        "motion_compensated": 12.699916979055041,
+        "correction_rms": 0.0,
+        "gradient_rmse": 36.819099246159844,
+        "lpips": null,
+        "trails": null,
+        "recovery": null
+      },
+      "spatial": {
+        "flicker": 18.070043955484163,
+        "motion_compensated": 16.327600197299667,
+        "correction_rms": 17.848206361870385,
+        "gradient_rmse": 33.94761430504529,
+        "lpips": null,
+        "trails": null,
+        "recovery": null
+      },
+      "legacy": {
+        "flicker": 16.86787601236416,
+        "motion_compensated": 15.285013284048308,
+        "correction_rms": 15.349047988217958,
+        "gradient_rmse": 32.83606858357139,
+        "lpips": null,
+        "trails": null,
+        "recovery": null
+      },
+      "cross": {
+        "flicker": 16.98073428934035,
+        "motion_compensated": 15.394790948409101,
+        "correction_rms": 16.40551800423331,
+        "gradient_rmse": 33.487802047444426,
+        "lpips": null,
+        "trails": null,
+        "recovery": null
+      },
+      "descriptor": {
+        "flicker": 16.674135001781195,
+        "motion_compensated": 15.217437246895354,
+        "correction_rms": 15.806588714424956,
+        "gradient_rmse": 33.48335591347321,
+        "lpips": null,
+        "trails": null,
+        "recovery": null
+      },
+      "descriptor-gradient": {
+        "flicker": 16.710627581114355,
+        "motion_compensated": 15.22141383231982,
+        "correction_rms": 15.874057844407918,
+        "gradient_rmse": 33.446189016103745,
+        "lpips": null,
+        "trails": null,
+        "recovery": null
+      },
+      "descriptor-short": {
+        "flicker": 16.97347689743923,
+        "motion_compensated": 15.454434708732625,
+        "correction_rms": 16.295276332092758,
+        "gradient_rmse": 33.502263543398485,
+        "lpips": null,
+        "trails": null,
+        "recovery": null
+      },
+      "descriptor-long": {
+        "flicker": 16.451047652441524,
+        "motion_compensated": 15.034813150439573,
+        "correction_rms": 15.420433089870679,
+        "gradient_rmse": 33.547879561134,
+        "lpips": null,
+        "trails": null,
+        "recovery": null
+      },
+      "descriptor-tight": {
+        "flicker": 17.205391160171963,
+        "motion_compensated": 15.648201836839966,
+        "correction_rms": 16.442414742205493,
+        "gradient_rmse": 33.60311225380587,
+        "lpips": null,
+        "trails": null,
+        "recovery": null
+      }
+    },
+    "pan_fast/60": {
+      "input": {
+        "flicker": 32.00878324392049,
+        "motion_compensated": 13.819408603012562,
+        "correction_rms": 0.0,
+        "gradient_rmse": 36.1673703984074,
+        "lpips": null,
+        "trails": null,
+        "recovery": null
+      },
+      "spatial": {
+        "flicker": 26.112205956293188,
+        "motion_compensated": 16.660441523012906,
+        "correction_rms": 17.678462413070367,
+        "gradient_rmse": 33.426093909403555,
+        "lpips": null,
+        "trails": null,
+        "recovery": null
+      },
+      "legacy": {
+        "flicker": 26.105543517548107,
+        "motion_compensated": 16.668652629722718,
+        "correction_rms": 17.544103229282456,
+        "gradient_rmse": 33.3829406324936,
+        "lpips": null,
+        "trails": null,
+        "recovery": null
+      },
+      "cross": {
+        "flicker": 26.109084567945935,
+        "motion_compensated": 16.654571801747966,
+        "correction_rms": 17.59669745839042,
+        "gradient_rmse": 33.42321749938571,
+        "lpips": null,
+        "trails": null,
+        "recovery": null
+      },
+      "descriptor": {
+        "flicker": 26.195128812738087,
+        "motion_compensated": 16.523363473622695,
+        "correction_rms": 17.31986877008918,
+        "gradient_rmse": 33.489768595799156,
+        "lpips": null,
+        "trails": null,
+        "recovery": null
+      },
+      "descriptor-gradient": {
+        "flicker": 26.141154296372246,
+        "motion_compensated": 16.58115880158932,
+        "correction_rms": 17.49902462827447,
+        "gradient_rmse": 33.47355524158996,
+        "lpips": null,
+        "trails": null,
+        "recovery": null
+      },
+      "descriptor-short": {
+        "flicker": 26.115999354616456,
+        "motion_compensated": 16.542126019687757,
+        "correction_rms": 17.396967580207278,
+        "gradient_rmse": 33.4194840296455,
+        "lpips": null,
+        "trails": null,
+        "recovery": null
+      },
+      "descriptor-long": {
+        "flicker": 26.293047258387443,
+        "motion_compensated": 16.517608547988146,
+        "correction_rms": 17.270854715126315,
+        "gradient_rmse": 33.581215888261795,
+        "lpips": null,
+        "trails": null,
+        "recovery": null
+      },
+      "descriptor-tight": {
+        "flicker": 26.101386417513307,
+        "motion_compensated": 16.563428889798082,
+        "correction_rms": 17.452301202921827,
+        "gradient_rmse": 33.407161579183914,
+        "lpips": null,
+        "trails": null,
+        "recovery": null
+      }
+    },
+    "foliage/60": {
+      "input": {
+        "flicker": 14.910447573208291,
+        "motion_compensated": 12.708417625854844,
+        "correction_rms": 0.0,
+        "gradient_rmse": 35.824418715808704,
+        "lpips": null,
+        "trails": null,
+        "recovery": null
+      },
+      "spatial": {
+        "flicker": 19.41243320217599,
+        "motion_compensated": 16.67315448107927,
+        "correction_rms": 19.08398286337758,
+        "gradient_rmse": 36.45251027267912,
+        "lpips": null,
+        "trails": null,
+        "recovery": null
+      },
+      "legacy": {
+        "flicker": 17.844065456934597,
+        "motion_compensated": 15.162421228445094,
+        "correction_rms": 15.148559016648782,
+        "gradient_rmse": 34.69149711663308,
+        "lpips": null,
+        "trails": null,
+        "recovery": null
+      },
+      "cross": {
+        "flicker": 18.126644477572132,
+        "motion_compensated": 15.529451729810756,
+        "correction_rms": 17.32690394660614,
+        "gradient_rmse": 35.70440128121687,
+        "lpips": null,
+        "trails": null,
+        "recovery": null
+      },
+      "descriptor": {
+        "flicker": 17.60411270610664,
+        "motion_compensated": 15.308213096273983,
+        "correction_rms": 16.612178726831438,
+        "gradient_rmse": 35.45561424739983,
+        "lpips": null,
+        "trails": null,
+        "recovery": null
+      },
+      "descriptor-gradient": {
+        "flicker": 17.659009474775065,
+        "motion_compensated": 15.308559426794881,
+        "correction_rms": 16.667440762453317,
+        "gradient_rmse": 35.43000814059506,
+        "lpips": null,
+        "trails": null,
+        "recovery": null
+      },
+      "descriptor-short": {
+        "flicker": 17.988312948981058,
+        "motion_compensated": 15.575743928227736,
+        "correction_rms": 17.180008881556372,
+        "gradient_rmse": 35.6397627974334,
+        "lpips": null,
+        "trails": null,
+        "recovery": null
+      },
+      "descriptor-long": {
+        "flicker": 17.31862062993257,
+        "motion_compensated": 15.1143585048292,
+        "correction_rms": 16.159136022910104,
+        "gradient_rmse": 35.37077310940494,
+        "lpips": null,
+        "trails": null,
+        "recovery": null
+      },
+      "descriptor-tight": {
+        "flicker": 18.25211731636006,
+        "motion_compensated": 15.773710106378017,
+        "correction_rms": 17.25608786493997,
+        "gradient_rmse": 35.741412202301234,
+        "lpips": null,
+        "trails": null,
+        "recovery": null
+      }
+    },
+    "thin_geometry/60": {
+      "input": {
+        "flicker": 14.70971694621055,
+        "motion_compensated": 12.050425633788109,
+        "correction_rms": 0.0,
+        "gradient_rmse": 41.218489084554754,
+        "lpips": null,
+        "trails": null,
+        "recovery": null
+      },
+      "spatial": {
+        "flicker": 19.53472026988216,
+        "motion_compensated": 15.793770713650662,
+        "correction_rms": 17.88711038503612,
+        "gradient_rmse": 40.77574659300887,
+        "lpips": null,
+        "trails": null,
+        "recovery": null
+      },
+      "legacy": {
+        "flicker": 18.1420662075929,
+        "motion_compensated": 14.743523469761662,
+        "correction_rms": 15.232663584000157,
+        "gradient_rmse": 39.372402040854745,
+        "lpips": null,
+        "trails": null,
+        "recovery": null
+      },
+      "cross": {
+        "flicker": 18.345261842984222,
+        "motion_compensated": 14.888630653529063,
+        "correction_rms": 16.370824393054402,
+        "gradient_rmse": 40.08983966449033,
+        "lpips": null,
+        "trails": null,
+        "recovery": null
+      },
+      "descriptor": {
+        "flicker": 17.799196278919343,
+        "motion_compensated": 14.580265699845294,
+        "correction_rms": 15.592840426012696,
+        "gradient_rmse": 39.92895166511121,
+        "lpips": null,
+        "trails": null,
+        "recovery": null
+      },
+      "descriptor-gradient": {
+        "flicker": 17.855755053460598,
+        "motion_compensated": 14.5932218140882,
+        "correction_rms": 15.669501051952858,
+        "gradient_rmse": 39.89569130151168,
+        "lpips": null,
+        "trails": null,
+        "recovery": null
+      },
+      "descriptor-short": {
+        "flicker": 18.17588556719863,
+        "motion_compensated": 14.819584948861081,
+        "correction_rms": 16.113646962359347,
+        "gradient_rmse": 40.0660143274328,
+        "lpips": null,
+        "trails": null,
+        "recovery": null
+      },
+      "descriptor-long": {
+        "flicker": 17.508463974556197,
+        "motion_compensated": 14.395664000640744,
+        "correction_rms": 15.17997142102117,
+        "gradient_rmse": 39.8921398041041,
+        "lpips": null,
+        "trails": null,
+        "recovery": null
+      },
+      "descriptor-tight": {
+        "flicker": 18.446695990860462,
+        "motion_compensated": 15.005636717314305,
+        "correction_rms": 16.259519693083913,
+        "gradient_rmse": 40.199439972639084,
+        "lpips": null,
+        "trails": null,
+        "recovery": null
+      }
+    },
+    "specular_shadow/60": {
+      "input": {
+        "flicker": 12.764253046201622,
+        "motion_compensated": 10.794704820474852,
+        "correction_rms": 0.0,
+        "gradient_rmse": 27.27972027724204,
+        "lpips": null,
+        "trails": null,
+        "recovery": null
+      },
+      "spatial": {
+        "flicker": 16.889943376831386,
+        "motion_compensated": 14.53896717208883,
+        "correction_rms": 16.85659634234561,
+        "gradient_rmse": 27.939656911336858,
+        "lpips": null,
+        "trails": null,
+        "recovery": null
+      },
+      "legacy": {
+        "flicker": 16.0348163107815,
+        "motion_compensated": 13.83175279783166,
+        "correction_rms": 15.005027263765449,
+        "gradient_rmse": 26.92534312929796,
+        "lpips": null,
+        "trails": null,
+        "recovery": null
+      },
+      "cross": {
+        "flicker": 16.093795754663322,
+        "motion_compensated": 13.877401087919008,
+        "correction_rms": 15.802301850718573,
+        "gradient_rmse": 27.481081288145937,
+        "lpips": null,
+        "trails": null,
+        "recovery": null
+      },
+      "descriptor": {
+        "flicker": 15.538386271699615,
+        "motion_compensated": 13.489781271504318,
+        "correction_rms": 15.043139163477921,
+        "gradient_rmse": 27.182014982985415,
+        "lpips": null,
+        "trails": null,
+        "recovery": null
+      },
+      "descriptor-gradient": {
+        "flicker": 15.617583635384621,
+        "motion_compensated": 13.525803775891013,
+        "correction_rms": 15.145928053244921,
+        "gradient_rmse": 27.196890229116317,
+        "lpips": null,
+        "trails": null,
+        "recovery": null
+      },
+      "descriptor-short": {
+        "flicker": 15.8477117428961,
+        "motion_compensated": 13.731916151616884,
+        "correction_rms": 15.501888703647833,
+        "gradient_rmse": 27.319864491405696,
+        "lpips": null,
+        "trails": null,
+        "recovery": null
+      },
+      "descriptor-long": {
+        "flicker": 15.29457776442818,
+        "motion_compensated": 13.298110469527867,
+        "correction_rms": 14.657305066905112,
+        "gradient_rmse": 27.117606495385584,
+        "lpips": null,
+        "trails": null,
+        "recovery": null
+      },
+      "descriptor-tight": {
+        "flicker": 16.06182543479878,
+        "motion_compensated": 13.90714437255393,
+        "correction_rms": 15.689752105600999,
+        "gradient_rmse": 27.44079421719779,
+        "lpips": null,
+        "trails": null,
+        "recovery": null
+      }
+    },
+    "disocclusion/60": {
+      "input": {
+        "flicker": 17.8736903016334,
+        "motion_compensated": 12.837975002501322,
+        "correction_rms": 0.0,
+        "gradient_rmse": 37.82904358661693,
+        "lpips": null,
+        "trails": 24.390981816079307,
+        "recovery": 17.329283989965916
+      },
+      "spatial": {
+        "flicker": 20.174316171070803,
+        "motion_compensated": 16.144233391336773,
+        "correction_rms": 17.260249575810988,
+        "gradient_rmse": 34.596954350886136,
+        "lpips": null,
+        "trails": 0.0,
+        "recovery": 0.0
+      },
+      "legacy": {
+        "flicker": 19.336452829125136,
+        "motion_compensated": 15.452786996636702,
+        "correction_rms": 15.441841164565709,
+        "gradient_rmse": 33.824073231738545,
+        "lpips": null,
+        "trails": 1.7187916180220149,
+        "recovery": 0.6372381070501764
+      },
+      "cross": {
+        "flicker": 19.431370755900506,
+        "motion_compensated": 15.528341917240102,
+        "correction_rms": 16.286131143433735,
+        "gradient_rmse": 34.29943865732007,
+        "lpips": null,
+        "trails": 1.7525729180425,
+        "recovery": 0.5242627766247924
+      },
+      "descriptor": {
+        "flicker": 19.147295909731284,
+        "motion_compensated": 15.301184931203075,
+        "correction_rms": 15.693146392149995,
+        "gradient_rmse": 34.32504192966482,
+        "lpips": null,
+        "trails": 3.4512380117793446,
+        "recovery": 1.6474784642923623
+      },
+      "descriptor-gradient": {
+        "flicker": 19.18228703510502,
+        "motion_compensated": 15.325347407032615,
+        "correction_rms": 15.792970350390625,
+        "gradient_rmse": 34.29134198181007,
+        "lpips": null,
+        "trails": 3.0757088224282083,
+        "recovery": 1.3125223922543228
+      },
+      "descriptor-short": {
+        "flicker": 19.359392478414204,
+        "motion_compensated": 15.487921748148358,
+        "correction_rms": 16.069409165316266,
+        "gradient_rmse": 34.292888868114225,
+        "lpips": null,
+        "trails": 2.443809209027044,
+        "recovery": 1.1635935489638625
+      },
+      "descriptor-long": {
+        "flicker": 18.99815245491007,
+        "motion_compensated": 15.16089167283929,
+        "correction_rms": 15.395681839654511,
+        "gradient_rmse": 34.42766792748285,
+        "lpips": null,
+        "trails": 4.385889345861,
+        "recovery": 2.088153650137511
+      },
+      "descriptor-tight": {
+        "flicker": 19.539807599199854,
+        "motion_compensated": 15.642715213091478,
+        "correction_rms": 16.198030257127847,
+        "gradient_rmse": 34.36242748537789,
+        "lpips": null,
+        "trails": 2.1098464621109483,
+        "recovery": 1.0726928515148095
+      }
+    },
+    "cut/60": {
+      "input": {
+        "flicker": 12.270592821195073,
+        "motion_compensated": 11.272327656942336,
+        "correction_rms": 0.0,
+        "gradient_rmse": 39.549094179402225,
+        "lpips": null,
+        "trails": 15.253644436597824,
+        "recovery": 15.287012793123722
+      },
+      "spatial": {
+        "flicker": 14.424038807982983,
+        "motion_compensated": 13.833195775408637,
+        "correction_rms": 16.934963546861493,
+        "gradient_rmse": 35.037453245857485,
+        "lpips": null,
+        "trails": 0.0,
+        "recovery": 0.0
+      },
+      "legacy": {
+        "flicker": 12.763690729827985,
+        "motion_compensated": 12.124053922227837,
+        "correction_rms": 10.784455298497875,
+        "gradient_rmse": 33.543674194294475,
+        "lpips": null,
+        "trails": 0.01285536836803658,
+        "recovery": 2.63621867634356
+      },
+      "cross": {
+        "flicker": 13.010284559720237,
+        "motion_compensated": 12.369602770459922,
+        "correction_rms": 13.563480170450648,
+        "gradient_rmse": 34.388132798282996,
+        "lpips": null,
+        "trails": 0.00712390965418308,
+        "recovery": 2.9336295556277037
+      },
+      "descriptor": {
+        "flicker": 13.096041531990403,
+        "motion_compensated": 12.455137107859958,
+        "correction_rms": 12.576347657094216,
+        "gradient_rmse": 34.39901121284651,
+        "lpips": null,
+        "trails": 0.4907548427581787,
+        "recovery": 3.2979054376482964
+      },
+      "descriptor-gradient": {
+        "flicker": 13.087251405839039,
+        "motion_compensated": 12.445361078293486,
+        "correction_rms": 12.648482938493425,
+        "gradient_rmse": 34.34867176996625,
+        "lpips": null,
+        "trails": 0.09413788211531937,
+        "recovery": 3.2146575395017862
+      },
+      "descriptor-short": {
+        "flicker": 13.288554067359023,
+        "motion_compensated": 12.656605484980075,
+        "correction_rms": 13.63054778183101,
+        "gradient_rmse": 34.49235564988592,
+        "lpips": null,
+        "trails": 0.34423789475113153,
+        "recovery": 2.5432799011468887
+      },
+      "descriptor-long": {
+        "flicker": 12.963722176525904,
+        "motion_compensated": 12.315543262626637,
+        "correction_rms": 11.742633861808175,
+        "gradient_rmse": 34.37064515183801,
+        "lpips": null,
+        "trails": 0.6253920728340745,
+        "recovery": 3.879696363583207
+      },
+      "descriptor-tight": {
+        "flicker": 13.508426491171122,
+        "motion_compensated": 12.88217494518242,
+        "correction_rms": 13.539448028766301,
+        "gradient_rmse": 34.573097834768504,
+        "lpips": null,
+        "trails": 0.3570555418264121,
+        "recovery": 2.7618741150945425
+      }
+    },
+    "exposure/60": {
+      "input": {
+        "flicker": 12.002900465513052,
+        "motion_compensated": 12.002900607236054,
+        "correction_rms": 0.0,
+        "gradient_rmse": 43.06153774909351,
+        "lpips": null,
+        "trails": 17.115086317062378,
+        "recovery": 17.06036925315857
+      },
+      "spatial": {
+        "flicker": 14.66843157844699,
+        "motion_compensated": 14.668431780908419,
+        "correction_rms": 18.12716349342779,
+        "gradient_rmse": 37.74759740285251,
+        "lpips": null,
+        "trails": 0.0,
+        "recovery": 0.0
+      },
+      "legacy": {
+        "flicker": 12.90732709205021,
+        "motion_compensated": 12.90732688958878,
+        "correction_rms": 11.824164903302766,
+        "gradient_rmse": 36.164279055336245,
+        "lpips": null,
+        "trails": 0.21106787608005106,
+        "recovery": 2.6463589165359735
+      },
+      "cross": {
+        "flicker": 13.218764519399922,
+        "motion_compensated": 13.218764519399922,
+        "correction_rms": 15.056392852666022,
+        "gradient_rmse": 37.15402892102366,
+        "lpips": null,
+        "trails": 0.02061246232187841,
+        "recovery": 2.9034423641860485
+      },
+      "descriptor": {
+        "flicker": 13.290329978031957,
+        "motion_compensated": 13.2903301400011,
+        "correction_rms": 14.058380367610795,
+        "gradient_rmse": 37.175409819768824,
+        "lpips": null,
+        "trails": 0.050661652494454756,
+        "recovery": 3.1758365221321583
+      },
+      "descriptor-gradient": {
+        "flicker": 13.28265535361741,
+        "motion_compensated": 13.282655434601981,
+        "correction_rms": 14.130942486413094,
+        "gradient_rmse": 37.101867406264596,
+        "lpips": null,
+        "trails": 0.050661656132433563,
+        "recovery": 3.1581874936819077
+      },
+      "descriptor-short": {
+        "flicker": 13.485414765613234,
+        "motion_compensated": 13.48541480610552,
+        "correction_rms": 15.034328054475964,
+        "gradient_rmse": 37.25795545007872,
+        "lpips": null,
+        "trails": 0.032194217055803165,
+        "recovery": 2.4931940715759993
+      },
+      "descriptor-long": {
+        "flicker": 13.1584743199789,
+        "motion_compensated": 13.158474421209615,
+        "correction_rms": 13.28272607902278,
+        "gradient_rmse": 37.153829213069834,
+        "lpips": null,
+        "trails": 0.0700821474310942,
+        "recovery": 3.684556344524026
+      },
+      "descriptor-tight": {
+        "flicker": 13.725289973713782,
+        "motion_compensated": 13.725289973713782,
+        "correction_rms": 14.95970885360476,
+        "gradient_rmse": 37.34464279335478,
+        "lpips": null,
+        "trails": 0.04783298209076747,
+        "recovery": 2.677203854545951
+      }
+    },
+    "settings/60": {
+      "input": {
+        "flicker": 11.199104133993387,
+        "motion_compensated": 11.199104255470244,
+        "correction_rms": 0.0,
+        "gradient_rmse": 39.52255310571712,
+        "lpips": null,
+        "trails": 6.377007346600294,
+        "recovery": 6.3452995382249355
+      },
+      "spatial": {
+        "flicker": 13.007454047708407,
+        "motion_compensated": 13.007454128692979,
+        "correction_rms": 12.89077291023211,
+        "gradient_rmse": 34.62884324076383,
+        "lpips": null,
+        "trails": 0.0,
+        "recovery": 0.0
+      },
+      "legacy": {
+        "flicker": 11.809636514795864,
+        "motion_compensated": 11.809636312334433,
+        "correction_rms": 8.093877951040245,
+        "gradient_rmse": 33.64113483415998,
+        "lpips": null,
+        "trails": 3.2677229028195143,
+        "recovery": 1.993335783481598
+      },
+      "cross": {
+        "flicker": 12.000138284233602,
+        "motion_compensated": 12.000138446202744,
+        "correction_rms": 10.389375417823752,
+        "gradient_rmse": 34.24213850951713,
+        "lpips": null,
+        "trails": 0.0011613338983806898,
+        "recovery": 1.2705381959676743
+      },
+      "descriptor": {
+        "flicker": 12.090086977442969,
+        "motion_compensated": 12.09008677498154,
+        "correction_rms": 9.60586555866695,
+        "gradient_rmse": 34.270936623215675,
+        "lpips": null,
+        "trails": 0.0011613338983806898,
+        "recovery": 1.384602626785636
+      },
+      "descriptor-gradient": {
+        "flicker": 12.08163623738548,
+        "motion_compensated": 12.081636277877767,
+        "correction_rms": 9.657626505004634,
+        "gradient_rmse": 34.224959333305776,
+        "lpips": null,
+        "trails": 0.0011613338983806898,
+        "recovery": 1.3748889323323965
+      },
+      "descriptor-short": {
+        "flicker": 12.233447182275679,
+        "motion_compensated": 12.233447060798822,
+        "correction_rms": 10.390155835126688,
+        "gradient_rmse": 34.31490703445414,
+        "lpips": null,
+        "trails": 0.0011613338983806898,
+        "recovery": 1.1026429710909724
+      },
+      "descriptor-long": {
+        "flicker": 11.981677122252142,
+        "motion_compensated": 11.981677304467429,
+        "correction_rms": 8.972978513877804,
+        "gradient_rmse": 34.26546052746151,
+        "lpips": null,
+        "trails": 0.0011613338983806898,
+        "recovery": 1.5993184642866254
+      },
+      "descriptor-tight": {
+        "flicker": 12.332692134963429,
+        "motion_compensated": 12.332691993240429,
+        "correction_rms": 10.26075362240965,
+        "gradient_rmse": 34.36994674089162,
+        "lpips": null,
+        "trails": 0.0011613338983806898,
+        "recovery": 1.3374186819419265
+      }
+    },
+    "jitter/120": {
+      "input": {
+        "flicker": 11.314158803446496,
+        "motion_compensated": 11.314158813354183,
+        "correction_rms": 0.0,
+        "gradient_rmse": 39.57259290395899,
+        "lpips": null,
+        "trails": null,
+        "recovery": null
+      },
+      "spatial": {
+        "flicker": 13.888706829636655,
+        "motion_compensated": 13.888706750375158,
+        "correction_rms": 17.016943390312576,
+        "gradient_rmse": 35.11164273987425,
+        "lpips": null,
+        "trails": null,
+        "recovery": null
+      },
+      "legacy": {
+        "flicker": 12.190455521278558,
+        "motion_compensated": 12.190455442017063,
+        "correction_rms": 10.955813228076911,
+        "gradient_rmse": 33.546510489380104,
+        "lpips": null,
+        "trails": null,
+        "recovery": null
+      },
+      "cross": {
+        "flicker": 12.166926231076742,
+        "motion_compensated": 12.166926092369126,
+        "correction_rms": 12.751911704435196,
+        "gradient_rmse": 34.32016570041788,
+        "lpips": null,
+        "trails": null,
+        "recovery": null
+      },
+      "descriptor": {
+        "flicker": 12.37643319875636,
+        "motion_compensated": 12.376433307740916,
+        "correction_rms": 11.635905013923916,
+        "gradient_rmse": 34.40925324375325,
+        "lpips": null,
+        "trails": null,
+        "recovery": null
+      },
+      "descriptor-gradient": {
+        "flicker": 12.360176913678012,
+        "motion_compensated": 12.360176784878082,
+        "correction_rms": 11.694731383856896,
+        "gradient_rmse": 34.32355801317286,
+        "lpips": null,
+        "trails": null,
+        "recovery": null
+      },
+      "descriptor-short": {
+        "flicker": 12.487812631545548,
+        "motion_compensated": 12.487812690991671,
+        "correction_rms": 12.405398289081498,
+        "gradient_rmse": 34.43320032129896,
+        "lpips": null,
+        "trails": null,
+        "recovery": null
+      },
+      "descriptor-long": {
+        "flicker": 12.299686501872666,
+        "motion_compensated": 12.299686561318788,
+        "correction_rms": 11.058721678652525,
+        "gradient_rmse": 34.4302358224671,
+        "lpips": null,
+        "trails": null,
+        "recovery": null
+      },
+      "descriptor-tight": {
+        "flicker": 12.826363229133348,
+        "motion_compensated": 12.826363139964165,
+        "correction_rms": 12.672303243583007,
+        "gradient_rmse": 34.56022396208124,
+        "lpips": null,
+        "trails": null,
+        "recovery": null
+      }
+    },
+    "render_noise/120": {
+      "input": {
+        "flicker": 28.288438797314118,
+        "motion_compensated": 28.288438836944863,
+        "correction_rms": 0.0,
+        "gradient_rmse": 50.05219523259934,
+        "lpips": null,
+        "trails": null,
+        "recovery": null
+      },
+      "spatial": {
+        "flicker": 39.270686580145615,
+        "motion_compensated": 39.270686342361124,
+        "correction_rms": 29.630490335142813,
+        "gradient_rmse": 59.17622252030576,
+        "lpips": null,
+        "trails": null,
+        "recovery": null
+      },
+      "legacy": {
+        "flicker": 37.430232034084646,
+        "motion_compensated": 37.43023155851567,
+        "correction_rms": 24.19905776167214,
+        "gradient_rmse": 56.62059292514274,
+        "lpips": null,
+        "trails": null,
+        "recovery": null
+      },
+      "cross": {
+        "flicker": 37.86854897724821,
+        "motion_compensated": 37.868548501679236,
+        "correction_rms": 27.000141669199483,
+        "gradient_rmse": 57.9497957641774,
+        "lpips": null,
+        "trails": null,
+        "recovery": null
+      },
+      "descriptor": {
+        "flicker": 35.25667780257286,
+        "motion_compensated": 35.25667756478837,
+        "correction_rms": 23.037570533756725,
+        "gradient_rmse": 55.77131907673592,
+        "lpips": null,
+        "trails": null,
+        "recovery": null
+      },
+      "descriptor-gradient": {
+        "flicker": 35.725063148965226,
+        "motion_compensated": 35.72506338674972,
+        "correction_rms": 23.574296343375178,
+        "gradient_rmse": 56.039507243227455,
+        "lpips": null,
+        "trails": null,
+        "recovery": null
+      },
+      "descriptor-short": {
+        "flicker": 35.89256202920954,
+        "motion_compensated": 35.89256218773254,
+        "correction_rms": 24.13154016007566,
+        "gradient_rmse": 56.39534602139859,
+        "lpips": null,
+        "trails": null,
+        "recovery": null
+      },
+      "descriptor-long": {
+        "flicker": 34.75662796421254,
+        "motion_compensated": 34.75662780568955,
+        "correction_rms": 22.20399068617676,
+        "gradient_rmse": 55.284348019260044,
+        "lpips": null,
+        "trails": null,
+        "recovery": null
+      },
+      "descriptor-tight": {
+        "flicker": 36.97201213304033,
+        "motion_compensated": 36.97201229156332,
+        "correction_rms": 25.314327312053994,
+        "gradient_rmse": 57.211636862856274,
+        "lpips": null,
+        "trails": null,
+        "recovery": null
+      }
+    },
+    "pan_slow/120": {
+      "input": {
+        "flicker": 12.27151388500599,
+        "motion_compensated": 11.960008994061896,
+        "correction_rms": 0.0,
+        "gradient_rmse": 36.986664254614645,
+        "lpips": null,
+        "trails": null,
+        "recovery": null
+      },
+      "spatial": {
+        "flicker": 16.033071073445868,
+        "motion_compensated": 15.365065491579948,
+        "correction_rms": 17.414204681857044,
+        "gradient_rmse": 34.18009149584364,
+        "lpips": null,
+        "trails": null,
+        "recovery": null
+      },
+      "legacy": {
+        "flicker": 14.298147620989921,
+        "motion_compensated": 13.794001231485225,
+        "correction_rms": 12.994682593391424,
+        "gradient_rmse": 32.48641917363126,
+        "lpips": null,
+        "trails": null,
+        "recovery": null
+      },
+      "cross": {
+        "flicker": 14.242852285028771,
+        "motion_compensated": 13.79933543106977,
+        "correction_rms": 14.66367087521514,
+        "gradient_rmse": 33.465296664136524,
+        "lpips": null,
+        "trails": null,
+        "recovery": null
+      },
+      "descriptor": {
+        "flicker": 14.138995174397813,
+        "motion_compensated": 13.785067271996052,
+        "correction_rms": 13.80891152212416,
+        "gradient_rmse": 33.55999921072036,
+        "lpips": null,
+        "trails": null,
+        "recovery": null
+      },
+      "descriptor-gradient": {
+        "flicker": 14.140881518734263,
+        "motion_compensated": 13.77385525785862,
+        "correction_rms": 13.847561232012506,
+        "gradient_rmse": 33.47711047118015,
+        "lpips": null,
+        "trails": null,
+        "recovery": null
+      },
+      "descriptor-short": {
+        "flicker": 14.332564408950349,
+        "motion_compensated": 13.951907211795767,
+        "correction_rms": 14.309596234944873,
+        "gradient_rmse": 33.52348391521484,
+        "lpips": null,
+        "trails": null,
+        "recovery": null
+      },
+      "descriptor-long": {
+        "flicker": 13.994591290804934,
+        "motion_compensated": 13.657490068927725,
+        "correction_rms": 13.433772662598669,
+        "gradient_rmse": 33.6556688268134,
+        "lpips": null,
+        "trails": null,
+        "recovery": null
+      },
+      "descriptor-tight": {
+        "flicker": 14.729434346899072,
+        "motion_compensated": 14.299310129532154,
+        "correction_rms": 14.714624122396256,
+        "gradient_rmse": 33.66328280498373,
+        "lpips": null,
+        "trails": null,
+        "recovery": null
+      }
+    },
+    "pan_fast/120": {
+      "input": {
+        "flicker": 23.15035066071977,
+        "motion_compensated": 13.644023927206055,
+        "correction_rms": 0.0,
+        "gradient_rmse": 36.350117164089326,
+        "lpips": null,
+        "trails": null,
+        "recovery": null
+      },
+      "spatial": {
+        "flicker": 23.590787730001388,
+        "motion_compensated": 16.974167759589694,
+        "correction_rms": 17.7728344571613,
+        "gradient_rmse": 33.63662672803757,
+        "lpips": null,
+        "trails": null,
+        "recovery": null
+      },
+      "legacy": {
+        "flicker": 23.47902533538798,
+        "motion_compensated": 16.957295186659124,
+        "correction_rms": 17.502177730947178,
+        "gradient_rmse": 33.49472534783343,
+        "lpips": null,
+        "trails": null,
+        "recovery": null
+      },
+      "cross": {
+        "flicker": 23.389774711525188,
+        "motion_compensated": 16.834094010769054,
+        "correction_rms": 17.56670816546163,
+        "gradient_rmse": 33.651588643167884,
+        "lpips": null,
+        "trails": null,
+        "recovery": null
+      },
+      "descriptor": {
+        "flicker": 23.09384985648571,
+        "motion_compensated": 16.458121623764647,
+        "correction_rms": 17.04584130384002,
+        "gradient_rmse": 33.76658783948168,
+        "lpips": null,
+        "trails": null,
+        "recovery": null
+      },
+      "descriptor-gradient": {
+        "flicker": 23.144524306692976,
+        "motion_compensated": 16.506427264911064,
+        "correction_rms": 17.201978238498224,
+        "gradient_rmse": 33.760300540226574,
+        "lpips": null,
+        "trails": null,
+        "recovery": null
+      },
+      "descriptor-short": {
+        "flicker": 23.149644084116247,
+        "motion_compensated": 16.54540537361135,
+        "correction_rms": 17.159991171711713,
+        "gradient_rmse": 33.65576715069882,
+        "lpips": null,
+        "trails": null,
+        "recovery": null
+      },
+      "descriptor-long": {
+        "flicker": 23.061960341131435,
+        "motion_compensated": 16.39801117175437,
+        "correction_rms": 16.967198091927468,
+        "gradient_rmse": 33.88201944688533,
+        "lpips": null,
+        "trails": null,
+        "recovery": null
+      },
+      "descriptor-tight": {
+        "flicker": 23.292325912637914,
+        "motion_compensated": 16.711825148222296,
+        "correction_rms": 17.393964023113703,
+        "gradient_rmse": 33.65451196565273,
+        "lpips": null,
+        "trails": null,
+        "recovery": null
+      }
+    },
+    "foliage/120": {
+      "input": {
+        "flicker": 12.972035861395774,
+        "motion_compensated": 11.829626607768079,
+        "correction_rms": 0.0,
+        "gradient_rmse": 35.863907968110226,
+        "lpips": null,
+        "trails": null,
+        "recovery": null
+      },
+      "spatial": {
+        "flicker": 17.47158597758476,
+        "motion_compensated": 15.505565290755413,
+        "correction_rms": 18.554276687291555,
+        "gradient_rmse": 36.51524874124121,
+        "lpips": null,
+        "trails": null,
+        "recovery": null
+      },
+      "legacy": {
+        "flicker": 15.519857981262055,
+        "motion_compensated": 13.594670290563334,
+        "correction_rms": 12.623556944570614,
+        "gradient_rmse": 34.35811348893541,
+        "lpips": null,
+        "trails": null,
+        "recovery": null
+      },
+      "cross": {
+        "flicker": 15.442264999480958,
+        "motion_compensated": 13.752522937794948,
+        "correction_rms": 15.406410785970536,
+        "gradient_rmse": 35.29496205613968,
+        "lpips": null,
+        "trails": null,
+        "recovery": null
+      },
+      "descriptor": {
+        "flicker": 15.03663393173446,
+        "motion_compensated": 13.71097367534295,
+        "correction_rms": 14.441254187196401,
+        "gradient_rmse": 35.10822470676392,
+        "lpips": null,
+        "trails": null,
+        "recovery": null
+      },
+      "descriptor-gradient": {
+        "flicker": 15.061998303900374,
+        "motion_compensated": 13.700100672530366,
+        "correction_rms": 14.480253832258608,
+        "gradient_rmse": 35.03834428463845,
+        "lpips": null,
+        "trails": null,
+        "recovery": null
+      },
+      "descriptor-short": {
+        "flicker": 15.304338028456302,
+        "motion_compensated": 13.878283407935436,
+        "correction_rms": 14.985572808107323,
+        "gradient_rmse": 35.23475224984453,
+        "lpips": null,
+        "trails": null,
+        "recovery": null
+      },
+      "descriptor-long": {
+        "flicker": 14.845276053281541,
+        "motion_compensated": 13.587017840844519,
+        "correction_rms": 14.043039320611772,
+        "gradient_rmse": 35.06547161080736,
+        "lpips": null,
+        "trails": null,
+        "recovery": null
+      },
+      "descriptor-tight": {
+        "flicker": 15.818579518731605,
+        "motion_compensated": 14.227720651220768,
+        "correction_rms": 15.242464291391613,
+        "gradient_rmse": 35.45108005562995,
+        "lpips": null,
+        "trails": null,
+        "recovery": null
+      }
+    },
+    "thin_geometry/120": {
+      "input": {
+        "flicker": 12.837967835366726,
+        "motion_compensated": 11.228729019615244,
+        "correction_rms": 0.0,
+        "gradient_rmse": 41.25101864337921,
+        "lpips": null,
+        "trails": null,
+        "recovery": null
+      },
+      "spatial": {
+        "flicker": 17.62906331172649,
+        "motion_compensated": 14.63566522331948,
+        "correction_rms": 17.178648418625933,
+        "gradient_rmse": 40.81528554571436,
+        "lpips": null,
+        "trails": null,
+        "recovery": null
+      },
+      "legacy": {
+        "flicker": 15.744368446634171,
+        "motion_compensated": 13.145631436813385,
+        "correction_rms": 12.711775358211693,
+        "gradient_rmse": 38.839278703040264,
+        "lpips": null,
+        "trails": null,
+        "recovery": null
+      },
+      "cross": {
+        "flicker": 15.62918474937373,
+        "motion_compensated": 13.133684411010844,
+        "correction_rms": 14.296642464877802,
+        "gradient_rmse": 39.65208726994535,
+        "lpips": null,
+        "trails": null,
+        "recovery": null
+      },
+      "descriptor": {
+        "flicker": 15.146907280258675,
+        "motion_compensated": 12.909154982325878,
+        "correction_rms": 13.191103645709992,
+        "gradient_rmse": 39.5271785240224,
+        "lpips": null,
+        "trails": null,
+        "recovery": null
+      },
+      "descriptor-gradient": {
+        "flicker": 15.170688483309238,
+        "motion_compensated": 12.907055484012087,
+        "correction_rms": 13.23694045149382,
+        "gradient_rmse": 39.45754175173475,
+        "lpips": null,
+        "trails": null,
+        "recovery": null
+      },
+      "descriptor-short": {
+        "flicker": 15.433459998445308,
+        "motion_compensated": 13.081183934465368,
+        "correction_rms": 13.730560867207386,
+        "gradient_rmse": 39.622518927493,
+        "lpips": null,
+        "trails": null,
+        "recovery": null
+      },
+      "descriptor-long": {
+        "flicker": 14.938815259077447,
+        "motion_compensated": 12.786482639135198,
+        "correction_rms": 12.79016645397072,
+        "gradient_rmse": 39.523047573388894,
+        "lpips": null,
+        "trails": null,
+        "recovery": null
+      },
+      "descriptor-tight": {
+        "flicker": 15.964202939512882,
+        "motion_compensated": 13.430653139948845,
+        "correction_rms": 14.145002472196646,
+        "gradient_rmse": 39.85302205732528,
+        "lpips": null,
+        "trails": null,
+        "recovery": null
+      }
+    },
+    "specular_shadow/120": {
+      "input": {
+        "flicker": 10.525381420441764,
+        "motion_compensated": 9.912814469413554,
+        "correction_rms": 0.0,
+        "gradient_rmse": 27.457401235686973,
+        "lpips": null,
+        "trails": null,
+        "recovery": null
+      },
+      "spatial": {
+        "flicker": 14.618114053093372,
+        "motion_compensated": 13.572456434052041,
+        "correction_rms": 15.806961995547992,
+        "gradient_rmse": 28.133715086794915,
+        "lpips": null,
+        "trails": null,
+        "recovery": null
+      },
+      "legacy": {
+        "flicker": 13.12052196961768,
+        "motion_compensated": 12.23038848331,
+        "correction_rms": 12.240087127554183,
+        "gradient_rmse": 26.30778362459325,
+        "lpips": null,
+        "trails": null,
+        "recovery": null
+      },
+      "cross": {
+        "flicker": 12.873065816436677,
+        "motion_compensated": 12.051170880093853,
+        "correction_rms": 13.13504829049217,
+        "gradient_rmse": 26.995681503668745,
+        "lpips": null,
+        "trails": null,
+        "recovery": null
+      },
+      "descriptor": {
+        "flicker": 12.466743093063222,
+        "motion_compensated": 11.762318607578253,
+        "correction_rms": 12.191449522113924,
+        "gradient_rmse": 26.72814129990466,
+        "lpips": null,
+        "trails": null,
+        "recovery": null
+      },
+      "descriptor-gradient": {
+        "flicker": 12.489275551064217,
+        "motion_compensated": 11.772663500952595,
+        "correction_rms": 12.231351535254525,
+        "gradient_rmse": 26.672513640307365,
+        "lpips": null,
+        "trails": null,
+        "recovery": null
+      },
+      "descriptor-short": {
+        "flicker": 12.72897426276765,
+        "motion_compensated": 11.988981755727783,
+        "correction_rms": 12.725827855001416,
+        "gradient_rmse": 26.877270892579507,
+        "lpips": null,
+        "trails": null,
+        "recovery": null
+      },
+      "descriptor-long": {
+        "flicker": 12.276989823960243,
+        "motion_compensated": 11.595866018708081,
+        "correction_rms": 11.783705226032694,
+        "gradient_rmse": 26.659985607925883,
+        "lpips": null,
+        "trails": null,
+        "recovery": null
+      },
+      "descriptor-tight": {
+        "flicker": 13.162349489458064,
+        "motion_compensated": 12.364123650687807,
+        "correction_rms": 13.23489109144401,
+        "gradient_rmse": 27.095431818607004,
+        "lpips": null,
+        "trails": null,
+        "recovery": null
+      }
+    },
+    "disocclusion/120": {
+      "input": {
+        "flicker": 13.723891921975511,
+        "motion_compensated": 11.759404776657515,
+        "correction_rms": 0.0,
+        "gradient_rmse": 37.934309149042086,
+        "lpips": null,
+        "trails": 24.583614252983256,
+        "recovery": 24.129222673566446
+      },
+      "spatial": {
+        "flicker": 17.128574463756795,
+        "motion_compensated": 15.138250815265991,
+        "correction_rms": 16.834327570746563,
+        "gradient_rmse": 34.80908456952014,
+        "lpips": null,
+        "trails": 0.0,
+        "recovery": 0.0
+      },
+      "legacy": {
+        "flicker": 15.697913085843654,
+        "motion_compensated": 13.899895144586868,
+        "correction_rms": 13.298392868717071,
+        "gradient_rmse": 33.45795685147986,
+        "lpips": null,
+        "trails": 3.3451614757761994,
+        "recovery": 1.2982014564129158
+      },
+      "cross": {
+        "flicker": 15.614760762199442,
+        "motion_compensated": 13.878045544186806,
+        "correction_rms": 14.647319294263816,
+        "gradient_rmse": 34.28658736037447,
+        "lpips": null,
+        "trails": 4.994465384949395,
+        "recovery": 2.010576640832764
+      },
+      "descriptor": {
+        "flicker": 15.393924027522827,
+        "motion_compensated": 13.711906533609046,
+        "correction_rms": 13.737434342018071,
+        "gradient_rmse": 34.41645529993037,
+        "lpips": null,
+        "trails": 7.045651974275391,
+        "recovery": 4.404638792671587
+      },
+      "descriptor-gradient": {
+        "flicker": 15.406944194531187,
+        "motion_compensated": 13.714275144516154,
+        "correction_rms": 13.814773935135351,
+        "gradient_rmse": 34.33723331607403,
+        "lpips": null,
+        "trails": 6.892518071021805,
+        "recovery": 4.1851453829819905
+      },
+      "descriptor-short": {
+        "flicker": 15.575194176524244,
+        "motion_compensated": 13.869375842524336,
+        "correction_rms": 14.17115618985591,
+        "gradient_rmse": 34.32864557079812,
+        "lpips": null,
+        "trails": 5.663306714887631,
+        "recovery": 3.519299703285746
+      },
+      "descriptor-long": {
+        "flicker": 15.263597421506619,
+        "motion_compensated": 13.593471054225526,
+        "correction_rms": 13.415406184556547,
+        "gradient_rmse": 34.54824810490963,
+        "lpips": null,
+        "trails": 8.206549605869867,
+        "recovery": 5.1712608015488675
+      },
+      "descriptor-tight": {
+        "flicker": 15.950379714845344,
+        "motion_compensated": 14.192123441620076,
+        "correction_rms": 14.565872388911425,
+        "gradient_rmse": 34.431137303088576,
+        "lpips": null,
+        "trails": 4.383542238080755,
+        "recovery": 2.598263859829825
+      }
+    },
+    "cut/120": {
+      "input": {
+        "flicker": 11.851254484041574,
+        "motion_compensated": 11.371831156556373,
+        "correction_rms": 0.0,
+        "gradient_rmse": 39.60508322145076,
+        "lpips": null,
+        "trails": 15.286422334611416,
+        "recovery": 15.249175950884819
+      },
+      "spatial": {
+        "flicker": 14.233026851681952,
+        "motion_compensated": 13.957169554803682,
+        "correction_rms": 17.085878664861973,
+        "gradient_rmse": 35.14413448407295,
+        "lpips": null,
+        "trails": 0.0,
+        "recovery": 0.0
+      },
+      "legacy": {
+        "flicker": 12.557860374688468,
+        "motion_compensated": 12.255649790977655,
+        "correction_rms": 11.08307972707363,
+        "gradient_rmse": 33.62255923925562,
+        "lpips": null,
+        "trails": 0.014685854694107547,
+        "recovery": 2.6548064779490232
+      },
+      "cross": {
+        "flicker": 12.534565609344776,
+        "motion_compensated": 12.22777590358063,
+        "correction_rms": 12.763225539851826,
+        "gradient_rmse": 34.359674068524484,
+        "lpips": null,
+        "trails": 0.013539567589759827,
+        "recovery": 3.7298956885933876
+      },
+      "descriptor": {
+        "flicker": 12.71848097205796,
+        "motion_compensated": 12.41240922726043,
+        "correction_rms": 11.675592288245177,
+        "gradient_rmse": 34.44211038344718,
+        "lpips": null,
+        "trails": 0.6837034597992897,
+        "recovery": 4.09843260422349
+      },
+      "descriptor-gradient": {
+        "flicker": 12.700961050676538,
+        "motion_compensated": 12.393883429467678,
+        "correction_rms": 11.743561883496083,
+        "gradient_rmse": 34.364922764770526,
+        "lpips": null,
+        "trails": 0.1570344902575016,
+        "recovery": 3.9777294732630253
+      },
+      "descriptor-short": {
+        "flicker": 12.830159240501358,
+        "motion_compensated": 12.527661954822099,
+        "correction_rms": 12.430591258877232,
+        "gradient_rmse": 34.458105511804845,
+        "lpips": null,
+        "trails": 0.5568819469772279,
+        "recovery": 3.5758649464696646
+      },
+      "descriptor-long": {
+        "flicker": 12.642443487222524,
+        "motion_compensated": 12.332965306046864,
+        "correction_rms": 11.11851393089372,
+        "gradient_rmse": 34.468921099571475,
+        "lpips": null,
+        "trails": 0.7903086370788515,
+        "recovery": 4.470077343285084
+      },
+      "descriptor-tight": {
+        "flicker": 13.162645065483261,
+        "motion_compensated": 12.864887289216984,
+        "correction_rms": 12.703541663880978,
+        "gradient_rmse": 34.58547841836798,
+        "lpips": null,
+        "trails": 0.49956730799749494,
+        "recovery": 3.453252138569951
+      }
+    },
+    "exposure/120": {
+      "input": {
+        "flicker": 12.11924829143793,
+        "motion_compensated": 12.119248449960923,
+        "correction_rms": 0.0,
+        "gradient_rmse": 43.0446576247824,
+        "lpips": null,
+        "trails": 17.109736800193787,
+        "recovery": 17.031950876116753
+      },
+      "spatial": {
+        "flicker": 14.80047981393464,
+        "motion_compensated": 14.800479754488519,
+        "correction_rms": 18.225972302314375,
+        "gradient_rmse": 37.80152957807196,
+        "lpips": null,
+        "trails": 0.0,
+        "recovery": 0.0
+      },
+      "legacy": {
+        "flicker": 13.03438840315063,
+        "motion_compensated": 13.034388313981447,
+        "correction_rms": 11.955739317349241,
+        "gradient_rmse": 36.20366058609587,
+        "lpips": null,
+        "trails": 0.2258952590636909,
+        "recovery": 2.689996501430869
+      },
+      "cross": {
+        "flicker": 13.070595232730216,
+        "motion_compensated": 13.07059502466879,
+        "correction_rms": 14.19576062080535,
+        "gradient_rmse": 37.09455409107056,
+        "lpips": null,
+        "trails": 0.03417567859287374,
+        "recovery": 3.6836869549006224
+      },
+      "descriptor": {
+        "flicker": 13.268347027057663,
+        "motion_compensated": 13.26834703696535,
+        "correction_rms": 13.060730973322572,
+        "gradient_rmse": 37.19311183754434,
+        "lpips": null,
+        "trails": 0.07790599920554087,
+        "recovery": 3.902874421328306
+      },
+      "descriptor-gradient": {
+        "flicker": 13.248820501835421,
+        "motion_compensated": 13.248820482020049,
+        "correction_rms": 13.124868225318487,
+        "gradient_rmse": 37.097636293223566,
+        "lpips": null,
+        "trails": 0.07769757939968258,
+        "recovery": 3.889951854944229
+      },
+      "descriptor-short": {
+        "flicker": 13.373074874757453,
+        "motion_compensated": 13.373074963926635,
+        "correction_rms": 13.786645803262077,
+        "gradient_rmse": 37.19984692461947,
+        "lpips": null,
+        "trails": 0.05621508535114117,
+        "recovery": 3.444806206971407
+      },
+      "descriptor-long": {
+        "flicker": 13.1972046529359,
+        "motion_compensated": 13.197204672751274,
+        "correction_rms": 12.521050702856604,
+        "gradient_rmse": 37.22788754137272,
+        "lpips": null,
+        "trails": 0.09629903070162982,
+        "recovery": 4.218133632093668
+      },
+      "descriptor-tight": {
+        "flicker": 13.734908645695194,
+        "motion_compensated": 13.73490849707989,
+        "correction_rms": 14.042336774395984,
+        "gradient_rmse": 37.32798220787911,
+        "lpips": null,
+        "trails": 0.07300068682525307,
+        "recovery": 3.3288218546658754
+      }
+    },
+    "settings/120": {
+      "input": {
+        "flicker": 11.314158803446496,
+        "motion_compensated": 11.314158813354183,
+        "correction_rms": 0.0,
+        "gradient_rmse": 39.57259290395899,
+        "lpips": null,
+        "trails": 6.367423105984926,
+        "recovery": 6.302106194198132
+      },
+      "spatial": {
+        "flicker": 13.103630681066438,
+        "motion_compensated": 13.10363070088181,
+        "correction_rms": 12.947183893139483,
+        "gradient_rmse": 34.72948454796,
+        "lpips": null,
+        "trails": 0.0,
+        "recovery": 0.0
+      },
+      "legacy": {
+        "flicker": 11.943192201408934,
+        "motion_compensated": 11.9431919239937,
+        "correction_rms": 8.274579380759354,
+        "gradient_rmse": 33.780827999432034,
+        "lpips": null,
+        "trails": 3.3350770827382803,
+        "recovery": 2.0509257446974516
+      },
+      "cross": {
+        "flicker": 11.89926341968648,
+        "motion_compensated": 11.899263300794237,
+        "correction_rms": 9.669889492354843,
+        "gradient_rmse": 34.2911700619028,
+        "lpips": null,
+        "trails": 0.0019356496068212437,
+        "recovery": 1.600458286702633
+      },
+      "descriptor": {
+        "flicker": 12.061757025645768,
+        "motion_compensated": 12.061756946384273,
+        "correction_rms": 8.797003679394747,
+        "gradient_rmse": 34.37860746015894,
+        "lpips": null,
+        "trails": 0.0019356496068212437,
+        "recovery": 1.690166536718607
+      },
+      "descriptor-gradient": {
+        "flicker": 12.048376397170285,
+        "motion_compensated": 12.048376535877903,
+        "correction_rms": 8.843255916303619,
+        "gradient_rmse": 34.31853200209902,
+        "lpips": null,
+        "trails": 0.0019356496068212437,
+        "recovery": 1.686176867224276
+      },
+      "descriptor-short": {
+        "flicker": 12.151875741224973,
+        "motion_compensated": 12.151875731317286,
+        "correction_rms": 9.381038063522544,
+        "gradient_rmse": 34.365635999339695,
+        "lpips": null,
+        "trails": 0.0019356496068212437,
+        "recovery": 1.5002842992544174
+      },
+      "descriptor-long": {
+        "flicker": 11.99613307463996,
+        "motion_compensated": 11.996133084547646,
+        "correction_rms": 8.360726713869415,
+        "gradient_rmse": 34.41810389941043,
+        "lpips": null,
+        "trails": 0.0019356496068212437,
+        "recovery": 1.8292111344635487
+      },
+      "descriptor-tight": {
+        "flicker": 12.318823734258718,
+        "motion_compensated": 12.318823734258718,
+        "correction_rms": 9.509654130906295,
+        "gradient_rmse": 34.463374221578555,
+        "lpips": null,
+        "trails": 0.0019356496068212437,
+        "recovery": 1.6463249921798706
+      }
+    }
+  }
+}

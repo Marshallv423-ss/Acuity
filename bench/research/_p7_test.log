@@ -1,0 +1,18 @@
+C:\Users\mrytm\AppData\Local\Programs\Python\Python312\Lib\site-packages\torchvision\models\_utils.py:208: UserWarning: The parameter 'pretrained' is deprecated since 0.13 and may be removed in the future, please use 'weights' instead.
+  warnings.warn(
+C:\Users\mrytm\AppData\Local\Programs\Python\Python312\Lib\site-packages\torchvision\models\_utils.py:223: UserWarning: Arguments other than a weight enum or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior is equivalent to passing `weights=AlexNet_Weights.IMAGENET1K_V1`. You can also use `weights=AlexNet_Weights.DEFAULT` to get the most up-to-date weights.
+  warnings.warn(msg)
+Input                           sharp 0.0000  blur 0.1587  upscale 0.1400  noise 0.1831  alias 0.2200
+Acuity HQ 0.8/0.73/0.0/0.0      sharp 0.0170  blur 0.1086  upscale 0.0857  noise 0.1423  alias 0.1835
+Acuity Fast 0.8/0.73/0.0/0.0    sharp 0.0174  blur 0.1101  upscale 0.0874  noise 0.1447  alias 0.1785
+Acuity Lite 0.8/0.73/0.0/0.0    sharp 0.0149  blur 0.1152  upscale 0.0946  noise 0.1491  alias 0.1743
+Acuity HQ fixed 0.8/0.73/0.0/0.0 sharp 0.0190  blur 0.1074  upscale 0.0844  noise 0.1412  alias 0.1835
+Acuity Fast fixed 0.8/0.73/0.0/0.0 sharp 0.0192  blur 0.1091  upscale 0.0864  noise 0.1450  alias 0.1784
+Acuity Lite fixed 0.8/0.73/0.0/0.0 sharp 0.0158  blur 0.1147  upscale 0.0941  noise 0.1498  alias 0.1740
+RCAS 0.2/False                  sharp 0.0919  blur 0.1096  upscale 0.0965  noise 0.2025  alias 0.2118
+RCAS 1.0/True                   sharp 0.0087  blur 0.1340  upscale 0.1166  noise 0.1733  alias 0.2112
+AMD CAS 0.0                     sharp 0.0339  blur 0.1181  upscale 0.1011  noise 0.1736  alias 0.2067
+ReShade CAS 0.0/1.0             sharp 0.0270  blur 0.1211  upscale 0.1042  noise 0.1747  alias 0.2081
+NIS 0.5                         sharp 0.1278  blur 0.1022  upscale 0.0830  noise 0.1540  alias 0.1725
+LumaSharpen 0.65/0.035/1/1.0    sharp 0.0256  blur 0.1195  upscale 0.1006  noise 0.1632  alias 0.2027
+Original Acuity 1.0             sharp 0.0541  blur 0.0934  upscale 0.0738  noise 0.1388  alias 0.1569

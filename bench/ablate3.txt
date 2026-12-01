@@ -1,0 +1,8 @@
+tau_gate                       meanLP 0.0752 | 0.0244 0.1198 0.0633 0.1380 0.0664 0.0391 | flick 15.56 noise 1.22 edge w 0.78 os  0.9% haloS 0.45
+    {'A': 2.9664, 'B': 1.2338, 'Fr': -0.2507, 'qc': 0.9024, 'q0': 0.2182, 'ov_rel': 0.015, 'tau': 0.0143}
+oracle blur0.6        lp 0.0196 S=1.0 ov=0.25
+oracle blur0.9        lp 0.0662 S=3.0 ov=0.25
+oracle up67_bilin     lp 0.0484 S=1.5 ov=0.25
+oracle up50_bicub     lp 0.0976 S=3.0 ov=0.1
+oracle blur0.7_noise  lp 0.0679 S=1.0 ov=0.015
+oracle sharp_src      lp 0.0150 S=0.5 ov=0.015

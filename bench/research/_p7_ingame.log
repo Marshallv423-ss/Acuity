@@ -1,0 +1,5 @@
+m map: mean 1.00 p10 1.00 p50 1.00 p90 1.00
+noise floor (8-bit) median 0.09
+user adaptive  mean|d| 1.051 p90 2.46 p99 12.24 frac>2 0.1246
+user fixed     mean|d| 1.107 p90 2.59 p99 12.35 frac>2 0.1328
+default 0.8    mean|d| 0.384 p90 0.88 p99 4.71 frac>2 0.0340
