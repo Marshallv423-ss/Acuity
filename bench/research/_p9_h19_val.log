@@ -1,0 +1,22 @@
+C:\Users\mrytm\AppData\Local\Programs\Python\Python312\Lib\site-packages\torchvision\models\_utils.py:208: UserWarning: The parameter 'pretrained' is deprecated since 0.13 and may be removed in the future, please use 'weights' instead.
+  warnings.warn(
+C:\Users\mrytm\AppData\Local\Programs\Python\Python312\Lib\site-packages\torchvision\models\_utils.py:223: UserWarning: Arguments other than a weight enum or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior is equivalent to passing `weights=AlexNet_Weights.IMAGENET1K_V1`. You can also use `weights=AlexNet_Weights.DEFAULT` to get the most up-to-date weights.
+  warnings.warn(msg)
+xess_synthetic done
+xess_synthetic done
+xess_synthetic done
+xess_synthetic done
+xess_synthetic done
+xess_synthetic done
+== xess_synthetic
+Input                  gmid 1.000 ghf 1.000 det 18.64 lp 0.0653 psnr 29.22 chg 0.0 oor 2.25
+H19 r1.0 k2.5 S0.8     gmid 1.156 ghf 1.330 det 22.12 lp 0.0728 psnr 28.21 chg 12.5 oor 3.71
+H19 r1.0 k3.0 S0.8     gmid 1.173 ghf 1.352 det 22.54 lp 0.0746 psnr 28.08 chg 13.8 oor 3.89
+H19 r0.5 k1.875 S0.8   gmid 1.178 ghf 1.404 det 23.05 lp 0.0764 psnr 27.99 chg 14.2 oor 4.11
+H19 r0.5 k2.5 S0.8     gmid 1.207 ghf 1.452 det 23.90 lp 0.0801 psnr 27.75 chg 16.5 oor 4.46
+Ship HQ S0.8           gmid 1.209 ghf 1.484 det 24.25 lp 0.0814 psnr 27.69 chg 16.9 oor 4.59
+H19 r1.0 k2.5 S1.6     gmid 1.259 ghf 1.640 det 26.24 lp 0.0897 psnr 27.15 chg 21.7 oor 5.09
+H19 r0.5 k1.875 S1.6   gmid 1.275 ghf 1.716 det 27.30 lp 0.0941 psnr 26.93 chg 23.3 oor 5.54
+H19 r1.0 k3.0 S1.6     gmid 1.280 ghf 1.681 det 26.99 lp 0.0930 psnr 26.96 chg 23.4 oor 5.36
+Ship HQ S1.6           gmid 1.300 ghf 1.799 det 28.66 lp 0.1001 psnr 26.63 chg 25.8 oor 6.05
+H19 r0.5 k2.5 S1.6     gmid 1.305 ghf 1.780 det 28.49 lp 0.0994 psnr 26.64 chg 25.8 oor 5.98

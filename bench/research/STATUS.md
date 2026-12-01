@@ -1,10 +1,74 @@
 # Acuity: current status and handoff
 
-Last updated 2026-12-01 (Claude, phase 9: P9 band term; matched-intensity real-render evaluation). Update this file whenever the shader, the baselines or the priorities change.
+Last updated 2026-12-01 (Claude, phase 9: P11 = band term in Lite; P10 = band term with Fine-pattern protection; weakness register). Update this file whenever the shader, the baselines or the priorities change.
 
 ## Shipping shader state
 
-- `E:\sharpening\Acuity.fx` SHA-256 **`532d605975790c2eb75292db7da66b2d35319cf94263e953c0ed0dabb4a9f0ec`**. **"P9"** = P8 + a band term in HQ/Fast regional modes (research log, phase 9; [METHOD.md](METHOD.md#band-term-p9)).
+- `E:\sharpening\Acuity\Acuity.fx` SHA-256 **`5d5b799b9b2c3ac19dfe96cf03d25b199332a0667a9ca9eacfaa86d92dfe4fbd`**. **"P11"** = P10 + the band term in Lite (H17, W6). With `ACUITY_ADAPTIVE` ≥ 1 every tier now runs the three statistics passes. Lite blends its 5-tap term toward K·S·(1 − P′·ν_lite)·(Y − blur₅ₓ₅) where the region reads sharp (K = 4, P′ = Lite protection, 3× noise-floor support, same range limit). HQ and Fast are unchanged from P10. Mirror `candidate_ref.py` `51059a55…` (adds the H21/H22/H23 research toggles `LIMIT_POOL`, `GATE_OPEN`, `BAND_SIGMA`, shipping defaults; output identical to `b466bb18…`). Baselines: `bench/baselines/AcuityP10.fx` (rebuilt from the working tree, SHA verified `0c0ae012…`), `candidate_ref_p10.py` (`9158207a…`).
+  - **Validation:** parity 188 cases (spatial, regional, fixed, two-pass), all within allowance (max SDR 5.7e-4; scRGB 0.018 is the bilinear-m allowance). Compile 3924 rows, 0 errors; 1308 D3DCompile entries, 0 warnings. Harness: `candidate_gpu.py`, `compile_matrix.py`, `warning_check.py` now expect the Scale pass for Lite.
+  - **Timing** ([claude_timing_p11_modes.json](claude_timing_p11_modes.json), median of 9, P10 in the same session): Lite default 4K 0.170 ms (P10 0.098), 1080p 0.046 (0.030). Mode 2 the same; fixed 0.064 unchanged. HQ 0.293 and Fast 0.258 unchanged. A cheaper 4-fetch kernel (H17c, 0.143 ms) was 1–2% worse on detail RMSE on every real-render family, so it was not shipped.
+  - **Selection** (Lite default vs P10 Lite; [claude_p11_h17c_dev.json](claude_p11_h17c_dev.json) and the `_val`/`_bsds_val` files):
+    - dev XeSS: g 1.133, detail 16.41, LPIPS 0.0654 vs 1.092 / 16.78 / 0.0672.
+    - val: 1.145 / 22.51 / 0.0743 vs 1.094 / 23.40 / 0.0771 (P10 Lite at S2.0: 1.172 / 30.45 / 0.1088).
+    - BSDS: sharp better, soft families equal (the gate passes P10 Lite through), TAA worse (0.0360 vs 0.0269).
+  - **Real-render test (third use of this split; first for Lite; [claude_p11_test.json](claude_p11_test.json)).** Lite default vs P10 Lite default (g / detail / LPIPS / oor):
+    - XeSS: 1.118 / 12.62 / 0.0365 / 1.55 vs 1.088 / 13.18 / 0.0371 / 1.52.
+    - spp: 1.078 / 28.86 / 0.1563 / 10.85 vs 1.038 / 31.24 / 0.1689 / 11.23. The best of all sharpeners on spp.
+    - FRUC: 1.135 / 12.59 / 0.0422 / 1.24 vs 1.095 / 12.82 / 0.0430 / 1.21.
+    - USM σ1 and LumaSharpen 0.65 are about equal or better on XeSS/FRUC at matched g (W4).
+  - **Indep** ([claude_p11_indep.json](claude_p11_indep.json)): sharp better (LPIPS 0.0112 at g 1.124 vs 0.0116 at 1.065); noise better (0.1417 vs 0.1427 at higher g). Worse: TAA8 0.0391 vs 0.0329, upscale +0.003 to 0.004, blur +0.002, alias +0.001 (W3).
+  - **Fresh real-render split, run once on frozen P11** (`p9_data.py` `fresh`: the 14 CGVQD clips no earlier phase evaluated; [claude_p11_fresh.json](claude_p11_fresh.json)). g / detail / LPIPS / oor:
+    - Path-traced NPPD 8 spp (2 clips): HQ default 1.155 / 23.55 / 0.1501 / 2.82. P8 cannot pass g 1.104 (Strength 4: 29.67 / 0.1643). At similar g: LumaSharpen 1.25 1.154 / 24.91 / 0.1519; USM σ1 a0.5 1.190 / 23.97 / 0.1513; CAS 0.5 1.138 / 25.62 / 0.1495.
+    - ALSARR shading budget (4): HQ default 1.115 / 18.29 / 0.0834 / 0.91, Lite default 1.093 / 17.94 / 0.0827. P8 maxes at g 1.024 (Strength 4: 21.54 / 0.1000). Competitors at g 1.09–1.10: USM a0.25 18.62 / 0.0872, CAS 0.25 21.21 / 0.1044. Best of all methods.
+    - Matched P8 across all three families: P8 HQ was run at Strength 0.8/1.6/2.4/3.2/4 and with protection 0. On NPPD and ALSARR, no P8 setting reaches P11's default g, and at P8's highest g P11 has lower error (NPPD P8 s4 1.104 / 29.67 / 0.1643 vs P11 Lite 1.119 / 23.20 / 0.1503). On splats P11 = P8 at every Strength (identical rows).
+    - **Gaussian splatting (8; new weakness W15):** these read as soft, so the gate keeps the pixel-scale term and P11 = P8: HQ default 1.138 / 13.29 / 0.1079, high-band gain 2.19. At matched g, USM a0.5 (1.183 / 11.94 / 0.0960), LumaSharpen 0.65 (1.137 / 11.71 / 0.0958) and CAS 0.25 (1.148 / 12.35 / 0.0985) are better.
+  - **Probes** ([claude_p11_probes.json](claude_p11_probes.json)): flat-noise gain 1.008 / 1.023 / 1.067 at S 0.8 / 1.6 / 4 (P10 Lite 1.043 / 1.092 / 1.198). Edge and texture probes unchanged.
+  - **Motion of P10** (val, 60 FPS, GPU path; [claude_val_motion_p10.json](claude_val_motion_p10.json), [mode 2](claude_val_motion_p10_mode2.json)): MC error default 12.73, temporal 12.20, mode 2 12.87 / 12.24 (P8 12.77 / 12.23). No regression (W7). HQ is unchanged in P11.
+  - **Installed in Dawnwalker 2026-12-01 with the user's OK** (replaced an unreleased P9 dev build `b170061e…`, backed up in `E:\sharpening\installed_backups\`). User preset: HQ, `ACUITY_TEMPORAL=1`, Preset 4 (effective Strength 1.45; the file was restored after capture).
+  - **DLSS vs native, Dawnwalker 1440p (user captures 2026-12-01; `dlss_data.py`; [claude_p11_dlss_test.json](claude_p11_dlss_test.json), `_pooled`).** 6 scenes, DLSS Balanced (input) vs DLAA (reference), frame generation off; 35 of 48 512² tiles pass the FH6 alignment rule; run once on frozen P11. DLAA has only 0–6% more mid-band and 9–26% more high-band amplitude than DLSS Balanced, so there is little to recover and every sharpener moves away from native (input LPIPS 0.0589, detail 7.84). At matched g:
+    - g 1.10: P11 0.0628 / 8.62 vs P8 0.0857 / 11.34 (P8 needs S2.4–3.2; its maximum at S4 is g 1.12, LPIPS 0.1002). P11 S0.8: g 1.181, 0.0696 / 9.59, high-band 1.20.
+    - g 1.15 / 1.20: P11 0.0670 / 9.22 and 0.0720 / 9.89 vs USM σ1 0.0696 / 9.19 and 0.0757 / 9.70; P11 has lower LPIPS, high-band gain (1.23 vs 1.41) and overshoot (oor 3.70 vs 4.25), USM slightly lower detail RMSE (W4). LumaSharpen 0.65 (g 1.19) 0.0823, CAS 0.25 (1.20) 0.0905, NIS 0.25 (1.17) 0.0898, RCAS 0.5 (1.23) 0.0978.
+  - **In-game at 1440p** ([claude_p11_ingame_1440p.json](claude_p11_ingame_1440p.json)): the user's preset (Preset 4) gives scene mid-band gain 1.27–1.29 on DLSS Balanced and 1.25–1.28 on DLAA, high-band 1.33–1.36, p99 change ≈ 12 codes.
+    - **H23, Gaussian band kernel (rejected; `claude_p11_h23_{dev,val,fh6_dev}.json`).** USM-like 5×5 separable Gaussian high-pass (σ 0.8/1.0/1.2, same 25 taps) instead of the [0.1, 0.1, 0.6, 0.1, 0.1] kernel. At matched g 1.20 every σ is worse than ship, more so for smaller σ (more near-Nyquist gain): dev XeSS LPIPS 0.0681–0.0738 vs 0.0670, val 0.0795–0.0882 vs 0.0779, FH6 dev 0.1464–0.1516 vs 0.1449, with higher high-band gain. The shipping kernel's low Nyquist response is right; W4 is not a kernel-shape gap.
+  - **FH6, fresh independent real-render data (FSR 4.1.1 vs native TAA; `fh6_data.py`; [test](claude_p11_fh6_test.json), [dev](claude_p11_fh6_dev.json), pooled `_pooled.json`).** Downloaded with the user's OK (Hugging Face Botya/FH6-Temporal-Upscaling-Benchmark, CC BY-NC 4.0, 701 MB, `bench/ext/fh6`, not redistributed). Forza Horizon 6, 480×480 crops; reference aligned by our own phase correlation, frames with shift > 1 px or low-pass RMSE > 6 codes rejected (rule fixed before any method ran), 8 frames per clip. Splits: dev Clips 01–03, test Clips 05/06/08 (Clip 04 "Failed" excluded). The test split was run once on frozen P11. Results (test, pooled; g / LPIPS / detail / high-band gain / oor):
+    - Input 1.000 / 0.1457 / 14.10 / 1.00 / 2.92. **P11 HQ S0.4 1.128 / 0.1420 / 14.59 / 1.20; S0.8 1.214 / 0.1451 / 15.34 / 1.46 / 3.44**; Lite S0.8 1.162 / 0.1434 / 15.03.
+    - **P8 HQ S4 (its maximum) 1.212 / 0.1919 / 20.75 / 2.87 / 3.97.** At g 1.20: P11 0.1445 / 15.22 vs P8 0.1827 / 19.81, USM σ1 0.1493 / 16.07 (oor 4.00). AdaptiveSharpen 0.5 1.244 / 0.1486 / 16.10; LumaSharpen 1.25 1.231 / 0.1636; CAS 0.5, RCAS 0.5, NIS 0.25 (g 1.15–1.17) 0.152–0.163.
+    - P11 is the only sharpener here that lowers LPIPS below the input at visible intensity, and it beats every competitor and P8 at matched g on LPIPS, detail error, high-band gain and overshoot. Dev clips agree (g 1.20: P11 0.1449 / 15.68, USM 0.1494 / 16.49). Caveats: the reference is native TAA, not a supersampled ground truth, and residual local misalignment (low-pass RMSE 3–5 codes) adds the same noise to every method.
+  - **In-game (Dawnwalker, D3D12, DLSS, HQ, `ACUITY_TEMPORAL=1`; [claude_p11_ingame.json](claude_p11_ingame.json), `_p11_ingame.py`).** 12 exact before/after pairs from ReShade `SaveBeforeShot` (cutscenes, dark: mean luma 0.10; swap chain 1280×720 in this session). Mean per setting, after vs before (g_mid / g_hf / change RMS ×1000 / p99 |Δ| codes / overshoot px ≥ 2 codes):
+    - Custom S0.80 (3 pairs): 1.198 / 1.159 / 2.8 / 2.3 / 0.000.
+    - Preset 4 (S1.45, 4 pairs): 1.343 / 1.372 / 4.7 / 4.5 / 0.001.
+    - Custom S1.63 (3 pairs): 1.307 / 1.314 / 8.3 / 7.6 / 0.001.
+    - Custom S4.00 (2 pairs): 1.442 / 1.874 / 9.1 / 9.9 / 0.006.
+    - Spectral gain is larger than offline (real-render test g 1.12 at S0.8), but these frames are dark, so absolute changes are small. At 2× zoom ([crop](ingame/p11/crops_before_after.png)) S0.8 is subtle, S1.45–1.63 visibly crisper, S4 crunchy with dark edge outlines (ear rim, pair 12). Not yet judged by the user; gameplay (not cutscene) frames, foliage shimmer and HUD not captured.
+    - **Gameplay (2 frames with HUD, town and rooftop at night; [claude_p11_gameplay.json](claude_p11_gameplay.json), `_p11_gameplay.py`, [crops](ingame/p11/gameplay_crops.png)).** In-game S4 pairs match the mirror (corr 0.994–0.995). Offline at the same settings, scene mid-band gain / high-band gain:
+      - P11 S0.8 1.13–1.19 / 1.20–1.23; Preset 4 1.19–1.27 / 1.33–1.40; S4 1.23–1.33 / 1.52–1.63.
+      - P8 S0.8 1.04 / 1.25–1.26; Preset 4 1.06–1.07 / 1.44–1.45; **S4 1.07–1.08 / 1.78–1.81**.
+      - **P11 at the default S0.8 exceeds P8 at Strength 4 in mid-band gain, with much lower high-band (noise/alias) gain.** HUD change RMS: P11 S0.8 4.9–5.0 codes vs P8 S4 7.8–8.2. Visually (2× crops): P11 S0.8 crisper roof tiles and foliage; P8 S4 jaggy, dotted edges with less texture gain; HUD text clean in all.
+      - **User verdict (2026-12-01, playing at Preset 4):** "the sharpening is clearly visible and no foliage shimmer in motion." Not covered: 1440p output (the game ran at 1280×720).
+    - **The offline mirror reproduces the game** ([claude_p11_ingame_repro.json](claude_p11_ingame_repro.json)): SDR spatial path on the Before PNG vs the in-game change, correlation 0.98–0.99 and norm ratio 0.98–0.99 at S1.63/S4 (0.89–0.94 at S0.8, where the temporal history matters more). The HDR10 interpretation fits worse, so the game's 10-bit buffer is SDR-coded. Captured game frames can now serve as offline test inputs (no reference, so artifact/intensity measures only).
+    - **The gate sends the game to the band term** ([claude_p11_ingame_gate.json](claude_p11_ingame_gate.json)): mean softness weight w 0.13; 10 of 12 frames have 76–93% of pixels at w = 0. The S4 ear outline is band-term output.
+    - **H21, pooled limiter (rejected; [dev](claude_p11_h21_dev.json), [val](claude_p11_h21_val.json)).** On the game frames 67–78% of active pixels sit at ≥ 90% of the range limit at S4 (39–50% at S1.63, ~30% at S0.8), so the limiter acts like a toggle filter. Sharing its attenuation over a 3×3/5×5 neighbourhood (max or RMS) keeps the correction locally linear but removes most of the gain (frame g 1.36 → 1.04 at S4), and at matched g it is no better: val XeSS g 1.20 LPIPS 0.0791–0.0837 vs ship 0.0784; dev XeSS 0.0681–0.0701 vs 0.0670. The per-pixel clipping is not the fidelity problem; S4's look is its intensity (g ≈ 1.4, past the spectral oracle's recoverable gain), and USM at that intensity is worse (val g 1.25: 0.0926 vs 0.0861).
+    - **H22, later-opening or no softness switch in HQ (rejected; `claude_p11_h22_{dev,val,bsds_val}.json`).** At matched g 1.20, band everywhere vs ship: real renders equal or better (val XeSS LPIPS 0.0770 vs 0.0779, detail 22.01 vs 23.27, high-band gain 1.23 vs 1.39; dev XeSS 0.0673 vs 0.0670, detail 15.92 vs 17.37; NPPD/ALSARR equal), but BSDS soft families much worse (blur 0.1505 vs 0.1200, TAA 0.0457 vs 0.0326, upscale 0.1242 vs 0.0861, alias 0.1977 vs 0.1703; sharp better 0.0270 vs 0.0399). m0 = 0.75 keeps the real gain with smaller losses (blur 0.1279, upscale 0.0971, TAA 0.0383). The switch stays: the real-render gain is small because real frames already read sharp, and the synthetic losses are large. FH6 dev (`claude_p11_h22_fh6_dev_pooled.json`) agrees: at g 1.20 band everywhere 0.1444 / 15.47 vs ship 0.1449 / 15.68. **Trade-off settled:** across CGVQD dev/val and FH6 the switch costs ≤ 0.001 LPIPS on temporal-upscaler output and saves 0.03–0.04 on blurred and spatially upscaled content (which plain resolution scaling also produces in games), so it stays.
+- Previous: P10 `0c0ae012427bfc49cc8bad9f1b858bddb7eff096ba23685721038f05cc6b0d91`. **"P10"** = P9 with the band gain K·S·(1 − Stability·Nyquist), K = 4 (H19). The band term now shares the pixel term's fine-pattern protection, so the Fine-pattern protection slider works everywhere (W1). Mirror `candidate_ref.py` `9158207a…` (`BAND = (4.0, 3.0, 0.2)`). Baselines: `bench/baselines/AcuityP9.fx`, `candidate_ref_p9.py`.
+  - **Validation:** parity 168 + mode 2 + fixed + 5 temporal (SDR 5.7e-4, scRGB 0.018, within the bilinear-m allowance); negative control (P9 mirror) fails. Compile 3828/0; 1276 D3DCompile entries, 0 warnings.
+  - **Timing** ([claude_timing_p10_modes.json](claude_timing_p10_modes.json)): same as P9. 4K default HQ 0.293 (P9 0.293, P8 0.255), Fast 0.259 (P9 0.255, P8 0.212). 1080p HQ 0.077, Fast 0.067.
+  - **Selection** (dev XeSS / val xess_synthetic, HQ default vs P9 at near-equal g):
+    - dev: g 1.179, detail 16.79, LPIPS 0.0652, oor 1.85, high-band gain 1.46 vs 1.182 / 17.18 / 0.0658 / 2.00 / 1.53;
+    - val: 1.204 / 23.39 / 0.0784 / 4.23 vs 1.209 / 24.25 / 0.0814 / 4.59. Also better than USM σ1 a0.5 (1.205 / 23.87 / 0.0842 / 5.67).
+  - **Real-render test (second use of this split, once for P10; [claude_p10_test.json](claude_p10_test.json)):** better than P9 on all three families at about equal g.
+    - XeSS: 12.72 / 0.0394 / 1.92 vs 13.17 / 0.0406 / 2.06.
+    - spp: 30.45 / 0.1616 / 11.24 vs 31.62 / 0.1653 / 11.53.
+    - FRUC: 13.02 / 0.0492 / 1.81 vs 13.60 / 0.0505 / 1.98.
+    - Plain USM σ1 a0.5 still leads on XeSS and FRUC at matched g (W4).
+  - **Probes** ([claude_p9_h19_probes.json](claude_p9_h19_probes.json)):
+    - Noise gain at protection 0 / 0.73 / 1: 1.070 / 1.020 / 1.004 (P9 constant 1.033).
+    - Sharp grating 0.26 c/px at protection 1: 1.029 (P9 1.071).
+    - Edges identical.
+  - **BSDS val:** sharp better (LPIPS 0.0271 vs 0.0287, oor 0.75 vs 0.91); TAA worse (0.0299 vs 0.0268); upscale +0.0007; noise LPIPS +0.0009 with lower detail error; blur and alias equal.
+  - **Indep** ([claude_p10_indep.json](claude_p10_indep.json)): sharp better (0.0172 vs 0.0187); TAA8 worse (0.0318 vs 0.0286); the rest within ±0.0015.
+  - **Strength response saturates** (W10, val P9): g 1.14 / 1.22 / 1.28 / 1.31 / 1.36 / 1.40 at S 0.4 / 0.8 / 1.2 / 1.6 / 2.4 / 4. H16 (looser limiter) buys intensity but not quality at matched g, so it was rejected.
+  - Not installed in-game. Motion (GPU path) measured under P11 above.
+- Previous: P9 `532d605975790c2eb75292db7da66b2d35319cf94263e953c0ed0dabb4a9f0ec`. **"P9"** = P8 + a band term in HQ/Fast regional modes (research log, phase 9; [METHOD.md](METHOD.md#band-term-p9)).
   - **Why:** on game upscaler output P8 kept only ~21% of its raw correction (the Nyquist protection and confidence attenuate everything near the pixel scale), so textures got ~27% of edge gain and its mid-band gain saturated at 1.26 even at Strength 4. Hence the user's Strength 4. The spectral oracle (XeSS vs native) shows the recoverable signal sits at 0.1–0.3 cycles/px, while P8's gain peaks near Nyquist where coherence with the reference is lowest.
   - **Algorithm:** amount = g · P8 amount + (1 − g) · 1.875 · Strength · support₃ · (Y − blur₅ₓ₅ Y), with g = the P8 softness gate saturate(2m − 1). The blur is separable [0.1, 0.1, 0.6, 0.1, 0.1]. support₃ uses 3× the regional noise floor. The P8 limiter (local range + gated peak allowance) applies to the blend. Soft regions (g = 1) are exactly P8. Lite, mode 0 and HDR handling otherwise unchanged.
   - **Cost:** the PS path reads the 16 off-axis texels as 4 bilinear quadrant fetches (exact for SDR/HDR10/HLG, whose luma is linear in code values; scRGB uses point taps). New sampler `AcuityBackBufferLinear` is declared after the stats textures (t4 in the harness). The CS path reads shared luma.
@@ -23,6 +87,14 @@ Last updated 2026-12-01 (Claude, phase 9: P9 band term; matched-intensity real-r
     - CAS, RCAS, NIS, LumaSharpen, AdaptiveSharpen and the original are worse than P9 at matched g in all three families. Plain USM σ1 is slightly better on LPIPS/detail on XeSS and FRUC but overshoots more.
     - Every sharpener worsens LPIPS vs the input on these sets (the inputs are already near native).
   - **Val (xess_synthetic Park/Street, selection; [claude_p9_pareto_val_ship.json](claude_p9_pareto_val_ship.json)):** P9 HQ default g 1.209: 24.25 / 0.0814 / 4.59; P8 s2.4 (g 1.208) 31.74 / 0.1209 / 5.67; USM σ1 a0.5 23.87 / 0.0842 / 5.67; CAS 0.5 27.06 / 0.1113 / 7.87.
+  - **Independent Kodak/Urban100** (frozen `indep_data.py` degradations, matched g; [claude_p9_indep.json](claude_p9_indep.json)). Detail / LPIPS / oor:
+    - Sharp: P9 default g 1.160, 17.01 / 0.0187 / 0.58. Best at matched g (LumaSharpen 1.25 g 1.142: 17.01 / 0.0349 / 6.67; USM σ1 a0.5 g 1.210: 18.73 / 0.0273 / 7.05; CAS 0.5: 24.09 / 0.0462 / 9.80). P8 cannot reach g 1.08.
+    - Noise: mixed vs P8. P9 g 1.149: 31.16 / 0.1364 / 1.98; P8 s1.6 g 1.158: 32.66 / 0.1341 / 2.31 (better LPIPS, worse detail and overshoot). Competitors ≥ 0.157.
+    - Blur: P9 = P8 (gate open): 31.76 / 0.1439 vs 31.82 / 0.1435.
+    - **Regressions:**
+      - TAA8 (8-tap jitter blur): P9 g 1.175, 17.03 / 0.0286 vs CAS 0.5 (g 1.188) 15.65 / 0.0184, LumaSharpen 1.25 16.16 / 0.0181, P8 s1.6 (g 1.216) 16.08 / 0.0221. This mild blur reads as sharp, so the band term replaces the better pixel-scale term. On real XeSS/FRUC output the band term wins, so synthetic TAA blur and real temporal upscaling disagree here.
+      - Upscale: P9 0.0893 vs P8 0.0852 at default; at g ≈ 1.25, P9 S1.6 0.0816 vs P8 s1.6 0.0757.
+      - Alias: P9 0.0967 vs CAS / RCAS / USM 0.085–0.086 at similar g, with lower overshoot (0.35 vs 0.72–1.47). P8 has the same gap (0.0950).
   - **Probes** ([claude_p9_probes.json](claude_p9_probes.json), HQ default): edge width/overshoot/ringing/halo identical to P8; noise gain 1.033 (P8 1.031; 1.128 before the 3× noise threshold). Blurred grating 0.26 c/px 0.437 → 0.463.
   - **Motion** (val, 60 FPS, mirrors; [claude_p9_motion_val.json](claude_p9_motion_val.json)): MC error P9 default 12.88 vs P8 12.82; at higher intensity P9 S1.6 14.62 / LPIPS 0.034 vs P8 s2.4 16.38 / 0.039.
   - **Costs on BSDS val (synthetic):** already-sharp photos are now sharpened (g 1.166, detail 14.47 vs P8 10.14): intended, the user wants perceptible sharpening at normal settings. Upscale LPIPS 0.0877 → 0.0909 and blur 0.1147 → 0.1156 at slightly higher g. Noise improves (detail 27.46 → 26.86).
@@ -249,11 +321,15 @@ The user's preferences:
 
 ## Next steps, in order
 
-1. **In-game check of P9** (needs the user's OK to install; P8 is in the game now). Expect visible sharpening at Strength 0.8–1.6 on DLSS/XeSS output; check foliage shimmer.
-2. **Fresh natural-photo final test:** the BSDS test split is spent (3 uses). A new set (e.g. DIV2K) needs the user's permission to download.
-3. **Lite:** still P8 (no softness map, so no gate). A band-only Lite would need the third stats pass; untested.
-4. **Validate mode 2 and the temporal path** with P9 beyond parity (motion benchmark through the GPU path).
-5. **Open trade-off:** plain USM σ1 edges P9 on LPIPS/detail on XeSS/FRUC test at matched g, with more overshoot. A wider or two-scale band term is the next hypothesis (dev/val only).
+The open weaknesses are tracked in [WEAKNESSES.md](WEAKNESSES.md) (W1–W14).
+
+
+1. **In-game P11, user judgement:** P11 is installed; measured cutscene pairs are above. Still needed: the user's visual verdict, gameplay frames at the usual 1440p output, foliage shimmer in motion, HUD/text, and whether S4's edge outlines need an algorithmic fix (W8, W10).
+2. **Fresh final tests:** BSDS test (3 uses) and the CGVQD test (3 uses) are spent; FH6 test has 1 use (P11). Dawnwalker DLSS/DLAA test has 1 use (P11).
+3. **W3 (synthetic TAA/upscale regressions in HQ and Lite):** needs a cue that separates real reconstruction output from linear blur.
+4. **W4:** plain USM σ1 edges Acuity on LPIPS on XeSS/FRUC test at matched g, with more overshoot.
+5. **W2:** probes done (text crisper, ~2× P8's change near glyphs, no halo; aliasing no worse than P8); in-game HUD check pending.
+6. **Repository:** policy in CLAUDE.md/AGENTS.md; run `python tools/repo_audit.py` each milestone. The tracked tree is 124.5 MiB (two Codex frozen files over 10 MiB). `.git` holds 6.0 GiB of unreachable local objects from an earlier reset: reclaimable only by the owner (`git reflog expire` + `git gc --prune`).
 
 ## Pitfalls (see ENGINEERING.md)
 
@@ -272,4 +348,4 @@ The user's preferences:
   - atlas fix
   - BSDS test, CGVQD full frames, visuals (§6)
 - **Phases 5–8 (Claude):** absolute strength (P6), colour fix (P7), regional soft-peak gate (P8).
-- **Phase 9 (Claude):** gain-budget and spectral-oracle audit, matched-intensity Pareto benchmark (`_p9_pareto.py`), new real-render splits (`p9_data.py`), band term (P9).
+- **Phase 9 (Claude):** gain-budget and spectral-oracle audit, matched-intensity Pareto benchmark (`_p9_pareto.py`), new real-render splits (`p9_data.py`), band term (P9), its fine-pattern protection (P10) and Lite band (P11).

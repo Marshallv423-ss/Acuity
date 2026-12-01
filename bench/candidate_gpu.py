@@ -34,7 +34,7 @@ def compile_program(w, h, fast, space, temporal=False, adaptive=None):
     options = {"GPURUN_EFFECT_VS": "F__AcuityVS"}
     if adaptive:
         from acuity_gpu import STATS_WRAP, STATS_WRAP_NOISE
-        regional = int(adaptive) >= 2 or int(fast) != 2  # softness statistics: mode 2, or HQ/Fast (P8 peak gate)
+        regional = True  # P11: every adaptive tier runs the three statistics passes (softness gate and band term)
         if f"register(t{3 if regional else 2})" not in source or ("F__AcuityScalePS" in source) != regional:
             raise RuntimeError("Unexpected regional-statistics resource layout")
         stats = ps.with_name(ps.stem + "_stats.hlsl")

@@ -1,0 +1,98 @@
+[
+ {
+  "mode": "dlss",
+  "file": "Dawnwalker 2026-12-01 12-50-07_3 Before.png",
+  "scene_g_mid": 1.278352975845337,
+  "scene_g_hf": 1.293920874595642,
+  "change_rms": 3.1900875568389893,
+  "p99_abs": 11.212597846984863
+ },
+ {
+  "mode": "dlss",
+  "file": "Dawnwalker 2026-12-01 12-50-50_4 Before.png",
+  "scene_g_mid": 1.277529239654541,
+  "scene_g_hf": 1.4389281272888184,
+  "change_rms": 3.4828648567199707,
+  "p99_abs": 14.00000286102295
+ },
+ {
+  "mode": "dlss",
+  "file": "Dawnwalker 2026-12-01 12-52-19_7 Before.png",
+  "scene_g_mid": 1.2786979675292969,
+  "scene_g_hf": 1.3990782499313354,
+  "change_rms": 3.2237160205841064,
+  "p99_abs": 12.000000953674316
+ },
+ {
+  "mode": "dlss",
+  "file": "Dawnwalker 2026-12-01 12-53-32_8 Before.png",
+  "scene_g_mid": 1.27578866481781,
+  "scene_g_hf": 1.327102541923523,
+  "change_rms": 3.6118807792663574,
+  "p99_abs": 12.999999046325684
+ },
+ {
+  "mode": "dlss",
+  "file": "Dawnwalker 2026-12-01 12-55-26_11 Before.png",
+  "scene_g_mid": 1.2660818099975586,
+  "scene_g_hf": 1.355599284172058,
+  "change_rms": 3.3965489864349365,
+  "p99_abs": 12.00000286102295
+ },
+ {
+  "mode": "dlss",
+  "file": "Dawnwalker 2026-12-01 12-55-49_12 Before.png",
+  "scene_g_mid": 1.2860580682754517,
+  "scene_g_hf": 1.368417501449585,
+  "change_rms": 2.815934896469116,
+  "p99_abs": 8.999999046325684
+ },
+ {
+  "mode": "dlaa",
+  "file": "Dawnwalker 2026-12-01 12-49-38_2 Before.png",
+  "scene_g_mid": 1.2800549268722534,
+  "scene_g_hf": 1.2810863256454468,
+  "change_rms": 3.2745370864868164,
+  "p99_abs": 11.999999046325684
+ },
+ {
+  "mode": "dlaa",
+  "file": "Dawnwalker 2026-12-01 12-51-07_5 Before.png",
+  "scene_g_mid": 1.2582156658172607,
+  "scene_g_hf": 1.383499026298523,
+  "change_rms": 3.5105936527252197,
+  "p99_abs": 14.212599754333496
+ },
+ {
+  "mode": "dlaa",
+  "file": "Dawnwalker 2026-12-01 12-51-58_6 Before.png",
+  "scene_g_mid": 1.278165578842163,
+  "scene_g_hf": 1.341575264930725,
+  "change_rms": 3.301117181777954,
+  "p99_abs": 12.284797668457031
+ },
+ {
+  "mode": "dlaa",
+  "file": "Dawnwalker 2026-12-01 12-53-48_9 Before.png",
+  "scene_g_mid": 1.2517940998077393,
+  "scene_g_hf": 1.2799464464187622,
+  "change_rms": 3.6395394802093506,
+  "p99_abs": 13.000001907348633
+ },
+ {
+  "mode": "dlaa",
+  "file": "Dawnwalker 2026-12-01 12-54-56_10 Before.png",
+  "scene_g_mid": 1.2579867839813232,
+  "scene_g_hf": 1.320268988609314,
+  "change_rms": 3.4140281677246094,
+  "p99_abs": 12.00000286102295
+ },
+ {
+  "mode": "dlaa",
+  "file": "Dawnwalker 2026-12-01 12-56-04_13 Before.png",
+  "scene_g_mid": 1.2820537090301514,
+  "scene_g_hf": 1.360397219657898,
+  "change_rms": 2.8683104515075684,
+  "p99_abs": 8.999999046325684
+ }
+]

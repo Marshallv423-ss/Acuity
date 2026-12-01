@@ -1,0 +1,171 @@
+C:\Users\mrytm\AppData\Local\Programs\Python\Python312\Lib\site-packages\torchvision\models\_utils.py:208: UserWarning: The parameter 'pretrained' is deprecated since 0.13 and may be removed in the future, please use 'weights' instead.
+  warnings.warn(
+C:\Users\mrytm\AppData\Local\Programs\Python\Python312\Lib\site-packages\torchvision\models\_utils.py:223: UserWarning: Arguments other than a weight enum or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior is equivalent to passing `weights=AlexNet_Weights.IMAGENET1K_V1`. You can also use `weights=AlexNet_Weights.DEFAULT` to get the most up-to-date weights.
+  warnings.warn(msg)
+bsds_sharp done
+bsds_blur done
+bsds_blur done
+bsds_blur done
+bsds_blur done
+bsds_blur done
+bsds_blur done
+bsds_blur done
+bsds_taa done
+bsds_upscale done
+bsds_upscale done
+bsds_upscale done
+bsds_upscale done
+bsds_upscale done
+bsds_upscale done
+bsds_noise done
+bsds_noise done
+bsds_noise done
+bsds_noise done
+bsds_noise done
+bsds_noise done
+bsds_noise done
+bsds_alias done
+== bsds_sharp
+Input                  gmid 1.000 ghf 1.000 det 0.00 lp 0.0000 psnr 120.00 chg 0.0 oor 0.00
+P8 HQ s0.8             gmid 1.064 ghf 1.331 det 10.14 lp 0.0201 psnr 38.30 chg 12.9 oor 0.64
+P8 HQ stab0 s0.25      gmid 1.068 ghf 1.294 det 8.94 lp 0.0132 psnr 39.31 chg 11.5 oor 0.72
+LumaSharpen 0.35       gmid 1.085 ghf 1.275 det 7.98 lp 0.0125 psnr 40.01 chg 10.6 oor 2.08
+P8 HQ s1.6             gmid 1.104 ghf 1.600 det 18.15 lp 0.0545 psnr 33.28 chg 23.0 oor 1.19
+P8 HQ stab0 s0.5       gmid 1.107 ghf 1.498 det 15.17 lp 0.0346 psnr 34.75 chg 19.5 oor 1.31
+LumaSharpen 0.65       gmid 1.121 ghf 1.384 det 11.63 lp 0.0281 psnr 36.65 chg 15.5 oor 3.51
+P8 HQ s2.4             gmid 1.131 ghf 1.808 det 24.23 lp 0.0825 psnr 30.77 chg 30.6 oor 1.66
+P8 HQ stab0 s0.75      gmid 1.131 ghf 1.647 det 19.71 lp 0.0538 psnr 32.49 chg 25.2 oor 1.76
+AMD CAS 0.25           gmid 1.142 ghf 1.562 det 17.31 lp 0.0513 psnr 33.35 chg 23.1 oor 6.29
+P8 HQ s3.2             gmid 1.148 ghf 1.960 det 28.70 lp 0.1031 psnr 29.29 chg 36.2 oor 2.05
+LumaSharpen 1.25       gmid 1.151 ghf 1.487 det 15.40 lp 0.0535 psnr 34.13 chg 20.5 oor 5.35
+P8 HQ s4.0             gmid 1.160 ghf 2.071 det 32.02 lp 0.1184 psnr 28.34 chg 40.3 oor 2.35
+Ship HQ S0.8           gmid 1.166 ghf 1.348 det 14.47 lp 0.0287 psnr 34.47 chg 19.9 oor 0.91
+H18 b0.25 S0.8         gmid 1.168 ghf 1.378 det 15.26 lp 0.0304 psnr 34.10 chg 20.8 oor 0.94
+H18 b0.5 S0.8          gmid 1.169 ghf 1.408 det 16.07 lp 0.0323 psnr 33.74 chg 21.7 oor 0.97
+H18 b0.75 S0.8         gmid 1.170 ghf 1.438 det 16.89 lp 0.0344 psnr 33.38 chg 22.6 oor 1.00
+AMD CAS 0.5            gmid 1.173 ghf 1.683 det 21.09 lp 0.0705 psnr 31.65 chg 28.1 oor 8.21
+H18 b0.75 S1.6         gmid 1.236 ghf 1.682 det 25.33 lp 0.0710 psnr 29.91 chg 33.5 oor 1.65
+H18 b0.5 S1.6          gmid 1.237 ghf 1.641 det 24.30 lp 0.0677 psnr 30.20 chg 32.4 oor 1.62
+H18 b0.25 S1.6         gmid 1.239 ghf 1.599 det 23.27 lp 0.0646 psnr 30.50 chg 31.3 oor 1.58
+Ship HQ S1.6           gmid 1.240 ghf 1.555 det 22.25 lp 0.0619 psnr 30.80 chg 30.2 oor 1.54
+AMD CAS 1.0            gmid 1.306 ghf 2.240 det 38.44 lp 0.1672 psnr 26.55 chg 51.4 oor 18.45
+== bsds_blur
+Input                  gmid 1.000 ghf 1.000 det 24.79 lp 0.1829 psnr 30.18 chg 0.0 oor 0.02
+LumaSharpen 0.35       gmid 1.080 ghf 1.363 det 22.91 lp 0.1569 psnr 31.73 chg 5.4 oor 0.04
+P8 HQ stab0 s0.25      gmid 1.121 ghf 1.738 det 22.27 lp 0.1393 psnr 32.06 chg 8.6 oor 0.05
+P8 HQ s0.8             gmid 1.136 ghf 2.263 det 22.23 lp 0.1282 psnr 31.89 chg 10.7 oor 0.04
+LumaSharpen 0.65       gmid 1.139 ghf 1.600 det 22.05 lp 0.1416 psnr 32.40 chg 9.1 oor 0.12
+Ship HQ S0.8           gmid 1.157 ghf 2.266 det 22.44 lp 0.1283 psnr 31.74 chg 11.8 oor 0.05
+H18 b0.25 S0.8         gmid 1.158 ghf 2.275 det 22.48 lp 0.1280 psnr 31.71 chg 12.0 oor 0.05
+H18 b0.5 S0.8          gmid 1.159 ghf 2.284 det 22.53 lp 0.1278 psnr 31.67 chg 12.2 oor 0.06
+H18 b0.75 S0.8         gmid 1.160 ghf 2.293 det 22.58 lp 0.1277 psnr 31.63 chg 12.4 oor 0.06
+AMD CAS 0.25           gmid 1.160 ghf 1.870 det 22.04 lp 0.1338 psnr 32.01 chg 12.1 oor 0.43
+AMD CAS 0.5            gmid 1.197 ghf 2.075 det 22.18 lp 0.1285 psnr 31.81 chg 14.8 oor 0.70
+LumaSharpen 1.25       gmid 1.217 ghf 1.961 det 21.85 lp 0.1265 psnr 32.18 chg 14.0 oor 0.40
+P8 HQ stab0 s0.5       gmid 1.224 ghf 2.376 det 21.71 lp 0.1160 psnr 32.21 chg 15.6 oor 0.19
+P8 HQ s1.6             gmid 1.255 ghf 3.503 det 22.54 lp 0.1055 psnr 31.75 chg 19.8 oor 0.16
+Ship HQ S1.6           gmid 1.283 ghf 3.487 det 22.99 lp 0.1064 psnr 31.50 chg 20.9 oor 0.19
+H18 b0.25 S1.6         gmid 1.283 ghf 3.501 det 23.10 lp 0.1061 psnr 31.46 chg 21.2 oor 0.19
+H18 b0.5 S1.6          gmid 1.284 ghf 3.514 det 23.21 lp 0.1060 psnr 31.41 chg 21.4 oor 0.20
+H18 b0.75 S1.6         gmid 1.284 ghf 3.526 det 23.34 lp 0.1060 psnr 31.35 chg 21.6 oor 0.20
+P8 HQ stab0 s0.75      gmid 1.305 ghf 2.917 det 22.02 lp 0.1058 psnr 32.07 chg 21.2 oor 0.38
+P8 HQ s2.4             gmid 1.346 ghf 4.530 det 24.05 lp 0.1007 psnr 31.10 chg 26.8 oor 0.34
+AMD CAS 1.0            gmid 1.372 ghf 3.177 det 24.96 lp 0.1246 psnr 30.54 chg 28.1 oor 3.00
+P8 HQ s3.2             gmid 1.412 ghf 5.324 det 25.73 lp 0.1021 psnr 30.39 chg 31.9 oor 0.56
+P8 HQ s4.0             gmid 1.458 ghf 5.932 det 27.22 lp 0.1054 psnr 29.80 chg 35.5 oor 0.77
+== bsds_taa
+Input                  gmid 1.000 ghf 1.000 det 15.53 lp 0.0549 psnr 35.06 chg 0.0 oor 0.00
+LumaSharpen 0.35       gmid 1.091 ghf 1.319 det 11.73 lp 0.0269 psnr 37.93 chg 7.6 oor 0.03
+P8 HQ stab0 s0.25      gmid 1.129 ghf 1.605 det 10.33 lp 0.0212 psnr 38.94 chg 11.9 oor 0.13
+P8 HQ s0.8             gmid 1.129 ghf 1.749 det 10.90 lp 0.0201 psnr 38.20 chg 13.7 oor 0.08
+LumaSharpen 0.65       gmid 1.145 ghf 1.500 det 10.25 lp 0.0173 psnr 38.84 chg 12.2 oor 0.20
+AMD CAS 0.25           gmid 1.161 ghf 1.661 det 9.79 lp 0.0191 psnr 38.19 chg 15.8 oor 0.74
+Ship HQ S0.8           gmid 1.177 ghf 1.754 det 11.36 lp 0.0268 psnr 37.79 chg 16.3 oor 0.14
+H18 b0.25 S0.8         gmid 1.180 ghf 1.779 det 11.34 lp 0.0254 psnr 37.77 chg 16.8 oor 0.15
+H18 b0.5 S0.8          gmid 1.183 ghf 1.804 det 11.34 lp 0.0242 psnr 37.74 chg 17.3 oor 0.16
+H18 b0.75 S0.8         gmid 1.186 ghf 1.828 det 11.38 lp 0.0232 psnr 37.68 chg 17.8 oor 0.17
+AMD CAS 0.5            gmid 1.197 ghf 1.811 det 9.87 lp 0.0224 psnr 37.36 chg 19.4 oor 1.40
+LumaSharpen 1.25       gmid 1.199 ghf 1.690 det 10.51 lp 0.0215 psnr 37.54 chg 17.5 oor 0.91
+P8 HQ stab0 s0.5       gmid 1.219 ghf 2.092 det 10.83 lp 0.0213 psnr 36.98 chg 20.7 oor 0.79
+P8 HQ s1.6             gmid 1.226 ghf 2.417 det 13.80 lp 0.0305 psnr 35.05 chg 24.7 oor 0.62
+P8 HQ stab0 s0.75      gmid 1.280 ghf 2.440 det 13.53 lp 0.0310 psnr 34.61 chg 27.1 oor 1.51
+Ship HQ S1.6           gmid 1.284 ghf 2.383 det 15.29 lp 0.0425 psnr 34.10 chg 27.1 oor 0.72
+H18 b0.25 S1.6         gmid 1.285 ghf 2.419 det 15.47 lp 0.0409 psnr 34.00 chg 27.7 oor 0.74
+H18 b0.5 S1.6          gmid 1.287 ghf 2.454 det 15.68 lp 0.0397 psnr 33.89 chg 28.3 oor 0.75
+H18 b0.75 S1.6         gmid 1.288 ghf 2.487 det 15.91 lp 0.0389 psnr 33.78 chg 28.8 oor 0.77
+P8 HQ s2.4             gmid 1.292 ghf 2.899 det 18.23 lp 0.0499 psnr 32.42 chg 32.7 oor 1.33
+P8 HQ s3.2             gmid 1.338 ghf 3.227 det 21.88 lp 0.0662 psnr 30.79 chg 38.4 oor 1.97
+AMD CAS 1.0            gmid 1.360 ghf 2.545 det 16.64 lp 0.0708 psnr 31.86 chg 36.2 oor 6.66
+P8 HQ s4.0             gmid 1.369 ghf 3.454 det 24.63 lp 0.0784 psnr 29.76 chg 42.3 oor 2.48
+== bsds_upscale
+Input                  gmid 1.000 ghf 1.000 det 24.78 lp 0.1442 psnr 31.09 chg 0.0 oor 0.07
+LumaSharpen 0.35       gmid 1.082 ghf 1.333 det 23.71 lp 0.1175 psnr 31.70 chg 6.0 oor 0.21
+P8 HQ stab0 s0.25      gmid 1.128 ghf 1.764 det 23.34 lp 0.0990 psnr 31.81 chg 10.3 oor 0.37
+LumaSharpen 0.65       gmid 1.139 ghf 1.547 det 23.43 lp 0.1032 psnr 31.74 chg 10.1 oor 0.45
+P8 HQ s0.8             gmid 1.140 ghf 2.198 det 23.45 lp 0.0877 psnr 31.73 chg 12.7 oor 0.31
+AMD CAS 0.25           gmid 1.156 ghf 1.706 det 23.76 lp 0.0993 psnr 31.38 chg 12.7 oor 0.85
+Ship HQ S0.8           gmid 1.157 ghf 2.201 det 23.50 lp 0.0909 psnr 31.65 chg 13.7 oor 0.37
+H18 b0.25 S0.8         gmid 1.159 ghf 2.210 det 23.51 lp 0.0904 psnr 31.63 chg 13.9 oor 0.38
+H18 b0.5 S0.8          gmid 1.161 ghf 2.219 det 23.53 lp 0.0900 psnr 31.62 chg 14.1 oor 0.39
+H18 b0.75 S0.8         gmid 1.162 ghf 2.228 det 23.55 lp 0.0897 psnr 31.60 chg 14.3 oor 0.40
+AMD CAS 0.5            gmid 1.191 ghf 1.872 det 24.03 lp 0.0960 psnr 31.10 chg 15.6 oor 1.28
+LumaSharpen 1.25       gmid 1.208 ghf 1.834 det 23.72 lp 0.0929 psnr 31.35 chg 15.2 oor 0.97
+P8 HQ stab0 s0.5       gmid 1.236 ghf 2.441 det 23.95 lp 0.0819 psnr 31.10 chg 18.8 oor 1.03
+P8 HQ s1.6             gmid 1.263 ghf 3.345 det 25.38 lp 0.0767 psnr 30.49 chg 23.5 oor 0.89
+Ship HQ S1.6           gmid 1.285 ghf 3.337 det 25.63 lp 0.0826 psnr 30.30 chg 24.6 oor 0.99
+H18 b0.25 S1.6         gmid 1.286 ghf 3.351 det 25.71 lp 0.0822 psnr 30.27 chg 24.9 oor 1.00
+H18 b0.5 S1.6          gmid 1.288 ghf 3.365 det 25.80 lp 0.0819 psnr 30.24 chg 25.1 oor 1.02
+H18 b0.75 S1.6         gmid 1.289 ghf 3.379 det 25.89 lp 0.0817 psnr 30.21 chg 25.4 oor 1.03
+P8 HQ stab0 s0.75      gmid 1.319 ghf 3.004 det 25.37 lp 0.0796 psnr 30.22 chg 25.3 oor 1.72
+AMD CAS 1.0            gmid 1.355 ghf 2.736 det 27.36 lp 0.1041 psnr 29.19 chg 29.3 oor 4.48
+P8 HQ s2.4             gmid 1.356 ghf 4.220 det 28.26 lp 0.0853 psnr 29.21 chg 31.7 oor 1.58
+P8 HQ s3.2             gmid 1.422 ghf 4.830 det 30.81 lp 0.0967 psnr 28.27 chg 37.6 oor 2.24
+P8 HQ s4.0             gmid 1.468 ghf 5.257 det 32.82 lp 0.1066 psnr 27.62 chg 41.7 oor 2.78
+== bsds_noise
+Input                  gmid 1.000 ghf 1.000 det 28.46 lp 0.1987 psnr 28.50 chg 0.0 oor 1.68
+LumaSharpen 0.35       gmid 1.084 ghf 1.325 det 28.79 lp 0.1847 psnr 28.74 chg 6.6 oor 2.62
+P8 HQ stab0 s0.25      gmid 1.094 ghf 1.445 det 27.54 lp 0.1643 psnr 29.13 chg 8.7 oor 1.89
+P8 HQ s0.8             gmid 1.103 ghf 1.633 det 27.46 lp 0.1606 psnr 29.18 chg 10.9 oor 1.88
+LumaSharpen 0.65       gmid 1.146 ghf 1.569 det 29.54 lp 0.1804 psnr 28.78 chg 11.6 oor 3.57
+Ship HQ S0.8           gmid 1.156 ghf 1.602 det 26.86 lp 0.1550 psnr 29.43 chg 12.2 oor 1.91
+H18 b0.25 S0.8         gmid 1.162 ghf 1.657 det 26.99 lp 0.1538 psnr 29.41 chg 13.0 oor 1.94
+AMD CAS 0.25           gmid 1.165 ghf 1.810 det 32.66 lp 0.1895 psnr 27.53 chg 17.3 oor 5.30
+P8 HQ stab0 s0.5       gmid 1.166 ghf 1.852 det 27.68 lp 0.1499 psnr 29.35 chg 15.6 oor 2.15
+H18 b0.5 S0.8          gmid 1.167 ghf 1.713 det 27.16 lp 0.1529 psnr 29.38 chg 13.7 oor 1.98
+H18 b0.75 S0.8         gmid 1.172 ghf 1.768 det 27.38 lp 0.1524 psnr 29.33 chg 14.5 oor 2.02
+P8 HQ s1.6             gmid 1.185 ghf 2.262 det 28.54 lp 0.1514 psnr 29.12 chg 20.0 oor 2.13
+AMD CAS 0.5            gmid 1.203 ghf 2.005 det 34.30 lp 0.1944 psnr 27.11 chg 21.4 oor 6.50
+LumaSharpen 1.25       gmid 1.218 ghf 1.899 det 31.34 lp 0.1863 psnr 28.54 chg 18.1 oor 5.23
+P8 HQ stab0 s0.75      gmid 1.219 ghf 2.179 det 28.43 lp 0.1460 psnr 29.25 chg 20.8 oor 2.41
+P8 HQ s2.4             gmid 1.244 ghf 2.741 det 30.62 lp 0.1538 psnr 28.62 chg 26.9 oor 2.42
+Ship HQ S1.6           gmid 1.258 ghf 2.160 det 27.45 lp 0.1453 psnr 29.44 chg 20.9 oor 2.18
+H18 b0.25 S1.6         gmid 1.263 ghf 2.246 det 27.91 lp 0.1452 psnr 29.33 chg 21.8 oor 2.24
+H18 b0.5 S1.6          gmid 1.266 ghf 2.328 det 28.44 lp 0.1456 psnr 29.20 chg 22.8 oor 2.31
+H18 b0.75 S1.6         gmid 1.269 ghf 2.405 det 28.99 lp 0.1465 psnr 29.07 chg 23.8 oor 2.38
+P8 HQ s3.2             gmid 1.283 ghf 3.079 det 32.73 lp 0.1588 psnr 28.08 chg 31.8 oor 2.73
+P8 HQ s4.0             gmid 1.310 ghf 3.320 det 34.53 lp 0.1641 psnr 27.62 chg 35.3 oor 3.02
+AMD CAS 1.0            gmid 1.385 ghf 3.009 det 44.90 lp 0.2439 psnr 24.74 chg 41.8 oor 14.22
+== bsds_alias
+Input                  gmid 1.000 ghf 1.000 det 34.84 lp 0.2093 psnr 25.01 chg 0.0 oor 0.77
+LumaSharpen 0.35       gmid 1.086 ghf 1.344 det 35.83 lp 0.1970 psnr 24.70 chg 6.6 oor 1.30
+P8 HQ stab0 s0.25      gmid 1.128 ghf 1.818 det 36.73 lp 0.1873 psnr 24.49 chg 10.9 oor 1.67
+P8 HQ s0.8             gmid 1.140 ghf 2.276 det 37.34 lp 0.1738 psnr 24.39 chg 13.8 oor 1.59
+Ship HQ S0.8           gmid 1.140 ghf 2.276 det 37.36 lp 0.1739 psnr 24.39 chg 13.9 oor 1.59
+H18 b0.25 S0.8         gmid 1.140 ghf 2.276 det 37.36 lp 0.1738 psnr 24.39 chg 13.9 oor 1.59
+H18 b0.5 S0.8          gmid 1.140 ghf 2.276 det 37.36 lp 0.1738 psnr 24.39 chg 13.9 oor 1.60
+H18 b0.75 S0.8         gmid 1.140 ghf 2.276 det 37.37 lp 0.1738 psnr 24.38 chg 14.0 oor 1.60
+LumaSharpen 0.65       gmid 1.141 ghf 1.578 det 36.64 lp 0.1917 psnr 24.46 chg 11.0 oor 1.87
+AMD CAS 0.25           gmid 1.150 ghf 1.852 det 37.16 lp 0.1956 psnr 24.33 chg 13.2 oor 2.49
+AMD CAS 0.5            gmid 1.183 ghf 2.071 det 37.85 lp 0.1964 psnr 24.15 chg 16.2 oor 3.14
+LumaSharpen 1.25       gmid 1.202 ghf 1.907 det 37.75 lp 0.1913 psnr 24.15 chg 16.4 oor 2.90
+P8 HQ stab0 s0.5       gmid 1.244 ghf 2.643 det 39.28 lp 0.1828 psnr 23.87 chg 20.6 oor 3.07
+P8 HQ s1.6             gmid 1.270 ghf 3.680 det 41.27 lp 0.1720 psnr 23.58 chg 26.3 oor 3.02
+Ship HQ S1.6           gmid 1.270 ghf 3.680 det 41.30 lp 0.1724 psnr 23.57 chg 26.5 oor 3.04
+H18 b0.25 S1.6         gmid 1.270 ghf 3.680 det 41.30 lp 0.1724 psnr 23.57 chg 26.5 oor 3.04
+H18 b0.5 S1.6          gmid 1.270 ghf 3.681 det 41.31 lp 0.1723 psnr 23.57 chg 26.5 oor 3.04
+H18 b0.75 S1.6         gmid 1.271 ghf 3.681 det 41.31 lp 0.1723 psnr 23.57 chg 26.5 oor 3.05
+AMD CAS 1.0            gmid 1.334 ghf 3.255 det 41.90 lp 0.2133 psnr 23.19 chg 29.9 oor 7.29
+P8 HQ stab0 s0.75      gmid 1.338 ghf 3.369 det 41.90 lp 0.1877 psnr 23.30 chg 28.8 oor 4.62
+P8 HQ s2.4             gmid 1.376 ghf 4.797 det 45.25 lp 0.1848 psnr 22.85 chg 36.4 oor 4.87
+P8 HQ s3.2             gmid 1.454 ghf 5.632 det 48.55 lp 0.1984 psnr 22.28 chg 43.8 oor 6.74
+P8 HQ s4.0             gmid 1.509 ghf 6.255 det 51.07 lp 0.2090 psnr 21.88 chg 49.1 oor 8.33

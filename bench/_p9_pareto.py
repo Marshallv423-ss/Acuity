@@ -42,6 +42,7 @@ def candidates():
         for fast, tn in ((False, "HQ"), (True, "Fast")):
             c[f"Ship {tn} S{S}"] = ship(S, fast)
             c[f"P8 {tn} S{S}"] = (lambda S, fast: lambda x: spatial(x, Controls(strength=S), fast))(S, fast)
+        c[f"Ship Lite S{S}"] = ship(S, 2)
     for sg in (1.0, 1.5):
         for a in (0.5, 1.0, 2.0, 4.0):
             for k in (0.0, 1.0):
@@ -49,6 +50,60 @@ def candidates():
     for m0, tau in ((0.75, 0.5), (1.0, 0.5), (1.0, 0.25)):
         for S in (0.8, 1.6):
             c[f"P9w {m0},{tau} S{S}"] = (lambda S, m0, tau: lambda x: p9_proto.p9(x, S, 1.875, 0.2, m0, tau))(S, m0, tau)
+    def stab(st, band):
+        def f(x):
+            cr.BAND = SHIP_BAND if band else None
+            try: return spatial(x, Controls(stability=st), False)
+            finally: cr.BAND = None
+        return f
+    for S in (0.8, 1.6):
+        for K in (3.0, 4.0):
+            c[f"H17g K{K} S{S}"] = (lambda S, K: lambda x: p9_proto.lite9(x, S, K, True))(S, K)
+            c[f"H17c K{K} S{S}"] = (lambda S, K: lambda x: p9_proto.lite9(x, S, K, True, kern="quad4"))(S, K)
+            c[f"H17n K{K} S{S}"] = (lambda S, K: lambda x: p9_proto.lite9(x, S, K, False))(S, K)
+    for rho, k in ((0.5, 1.875), (0.5, 2.5), (1.0, 2.5), (1.0, 3.0), (1.0, 3.5), (1.0, 4.0), (1.25, 4.0), (1.25, 4.5)):
+        for S in (0.8, 1.6):
+            c[f"H19 r{rho} k{k} S{S}"] = (lambda S, rho, k: lambda x: p9_proto.p9(x, S, k, nfm=3, rho=rho))(S, rho, k)
+    def h21(S, k, mode):  # H21: pooled limiter attenuation (candidate_ref.LIMIT_POOL)
+        def f(x):
+            cr.BAND, cr.LIMIT_POOL, cr.LIMIT_MODE = SHIP_BAND, k, mode
+            try: return spatial(x, Controls(strength=S), False)
+            finally: cr.BAND, cr.LIMIT_POOL, cr.LIMIT_MODE = None, 0, "max"
+        return f
+    for S in (0.8, 1.2, 1.6, 2.4, 4.0):
+        c[f"Ship HQ s{S}"] = ship(S, False)
+        for k, mode in ((1, "max1"), (1, "max"), (1, "rms"), (2, "rms")):
+            c[f"H21 {mode}{k} S{S}"] = h21(S, k, mode)
+    def h22(S, m0, tau, fast=False):  # H22: later-opening or no softness switch (candidate_ref.GATE_OPEN)
+        def f(x):
+            cr.BAND, cr.GATE_OPEN = SHIP_BAND, (m0, tau)
+            try: return spatial(x, Controls(strength=S), fast)
+            finally: cr.BAND, cr.GATE_OPEN = None, (0.5, 0.5)
+        return f
+    for S in (0.4, 0.8, 1.2, 1.6, 2.4):
+        for m0, tau in ((0.75, 0.5), (1.0, 0.5), (99.0, 1.0)):
+            c[f"H22 {m0},{tau} S{S}"] = h22(S, m0, tau)
+    for S in (0.4,):
+        c[f"Ship HQ s{S}"] = ship(S, False)
+    def h23(S, sg):  # H23: Gaussian band kernel (candidate_ref.BAND_SIGMA)
+        def f(x):
+            cr.BAND, cr.BAND_SIGMA = SHIP_BAND, sg
+            try: return spatial(x, Controls(strength=S), False)
+            finally: cr.BAND, cr.BAND_SIGMA = None, None
+        return f
+    for S in (0.4, 0.8, 1.2, 1.6):
+        for sg in (0.8, 1.0, 1.2):
+            c[f"H23 g{sg} S{S}"] = h23(S, sg)
+    for st in (0.0, 0.73, 1.0):
+        c[f"Stab P9 {st}"] = stab(st, True); c[f"Stab P8 {st}"] = stab(st, False)
+    for S in (0.8, 1.6):
+        for lm in (0.1, 0.25, 0.5):
+            c[f"H16m{lm} S{S}"] = (lambda S, lm: lambda x: p9_proto.p9(x, S, nfm=3, lim_margin=lm))(S, lm)
+        c[f"H16r5 S{S}"] = (lambda S: lambda x: p9_proto.p9(x, S, nfm=3, range5=True))(S)
+        c[f"H16r5m0.25 S{S}"] = (lambda S: lambda x: p9_proto.p9(x, S, nfm=3, range5=True, lim_margin=0.25))(S)
+    for beta in (0.25, 0.5, 0.75):
+        for S in (0.8, 1.6):
+            c[f"H18 b{beta} S{S}"] = (lambda S, beta: lambda x: p9_proto.p9(x, S, nfm=3, beta=beta))(S, beta)
     for nfm in (2, 3):
         for k in (1.875, 2.5):
             for S in (0.8, 1.6):
@@ -73,6 +128,20 @@ def candidates():
     for s in (0.25, 0.5, 0.75): c[f"P8 HQ stab0 s{s}"] = acuity(strength=s, stability=0.0)
     for a in (0.25, 0.5, 1.0): c[f"USM1.0 a{a}"] = usm(1.0, a)
     for a in (0.25, 0.5, 1.0): c[f"USM1.5 a{a}"] = usm(1.5, a)
+    def usmy(sg, a, lim=False):  # H20: luma-only USM (additive luma shift, RGB-cube clamp), optional 3x3 range limit
+        def f(x):
+            y = cr.perceptual_luma(x[:, :3], 1)
+            d = a * (y - gauss(y, sg))
+            if lim:
+                p_ = F.pad(y, (1, 1, 1, 1), mode="replicate"); H, W = y.shape[-2:]
+                nb = torch.stack([p_[:, :, 1 + dy:1 + dy + H, 1 + dx:1 + dx + W] for dy in (-1, 0, 1) for dx in (-1, 0, 1)], 0)
+                d = torch.minimum(torch.maximum(d, nb.amin(0) - y), nb.amax(0) - y)
+            rgb = x[:, :3]
+            d = torch.minimum(torch.maximum(d, -rgb.amin(1, keepdim=True)), 1 - rgb.amax(1, keepdim=True))
+            return (rgb + d).clamp(0, 1)
+        return f
+    for a in (0.25, 0.5, 0.75):
+        c[f"USMY1.0 a{a}"] = usmy(1.0, a); c[f"USMYL1.0 a{a}"] = usmy(1.0, a, True)
     for s in (0.25, 0.5, 1.0): c[f"AMD CAS {s}"] = native("AMD CAS", (s,))
     for s in (1.0, 0.5, 0.0): c[f"RCAS {s}"] = native("RCAS", (s, False))
     for s in (0.25, 0.5, 1.0): c[f"NIS {s}"] = native("NIS", (s,))
@@ -91,7 +160,13 @@ def spec_power(y, lo, hi):
     return P[..., m].sum(-1)
 
 def data(split):
-    if split in ("dev", "val", "test"):
+    if split == "dlss_test":  # Dawnwalker DLSS Balanced vs DLAA, 1440p, dlss_data.py
+        import dlss_data
+        for key, d, r in dlss_data.load(split): yield key.split("/")[1], d.cuda(), r.cuda()
+    elif split.startswith("fh6"):  # FH6 (FSR 4.1.1 vs native TAA), fh6_data.py
+        import fh6_data
+        for key, d, r in fh6_data.load(split, 8): yield key.split("/")[1][:7], d.cuda(), r.cuda()
+    elif split in ("dev", "val", "test", "fresh"):
         import p9_data
         for key, d, r in p9_data.load(split, 2): yield key.split("/")[0], d.cuda(), r.cuda()
     elif split == "indep":  # Kodak/Urban100, frozen independent degradations (indep_data.py); TAA kept separate
@@ -102,7 +177,7 @@ def data(split):
     else:
         from benchmark_spatial import datasets
         ids, truth, inputs = datasets("val", 16); truth = truth.cuda()
-        for family, name, x in inputs: yield "bsds_" + family, x.cuda(), truth
+        for family, name, x in inputs: yield "bsds_" + ("taa" if name == "taa" else family), x.cuda(), truth
 
 @torch.inference_mode()
 def main(split, out, names=None):

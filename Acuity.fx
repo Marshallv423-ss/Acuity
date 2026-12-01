@@ -129,10 +129,11 @@ sampler AcuityBackBuffer
 // Rise of the centre above both neighbours, as a fraction of local contrast, that fully opens the peak allowance.
 #define _ACUITY_PEAK_GATE 0.3
 // Band term (HQ/Fast, regional modes). Where the region reads sharp (softness gate g < 1) the correction
-// blends toward gain x Strength x (luma - blur), a mid-band boost with its own grain support at 3x the noise
-// floor: amount = g x pixel-scale amount + (1 - g) x band amount. The 5x5 blur is separable
+// blends toward gain x Strength x (1 - Stability x Nyquist) x (luma - blur), a mid-band boost that shares the
+// pixel-scale term's fine-pattern protection and has its own grain support at 3x the noise floor:
+// amount = g x pixel-scale amount + (1 - g) x band amount. The 5x5 blur is separable
 // [q/2, q/2, 1 - 2q, q/2, q/2] with q = 0.2: centre 0.36, the 8 axis texels 0.06, the 16 others 0.01.
-#define _ACUITY_BAND_GAIN 1.875
+#define _ACUITY_BAND_GAIN 4.0
 #define _ACUITY_BAND_NOISE 3.0
 #define _ACUITY_BAND_CENTER 0.36
 #define _ACUITY_BAND_AXIS 0.06
@@ -218,9 +219,8 @@ float2 AcuityOverlap(float left, float c, float right)
     return float2(a * b > 0.0 ? min(abs(a), abs(b)) : 0.0, abs(a) + abs(b));
 }
 
-// Regional softness statistics: HQ and Fast whenever adaptive (they gate the soft-peak allowance); Lite only
-// in mode 2 (it has no peak allowance).
-#define _ACUITY_REGIONAL (ACUITY_ADAPTIVE >= 2 || (ACUITY_ADAPTIVE == 1 && !_ACUITY_LITE))
+// Regional statistics run in every tier whenever adaptive: noise floor, softness gate and band term.
+#define _ACUITY_REGIONAL (ACUITY_ADAPTIVE >= 1)
 #define _ACUITY_SCALE_STRENGTH (ACUITY_ADAPTIVE >= 2)
 #if ACUITY_ADAPTIVE
 // Regional noise floor (ACUITY_ADAPTIVE >= 1): the quietest 8x8 block of each 64 px cell (mean 2x2 checker
@@ -228,12 +228,13 @@ float2 AcuityOverlap(float left, float c, float right)
 // Regional softness: the slope-overlap ratio pooled over a cell, weighted by total variation, measures how
 // soft the region's edges are, as a multiplier m (0.5 sharp to 2 soft). The ratio is the median over the 3x3
 // neighbouring cells, which removes estimation noise without letting an outlier cell (a HUD, a defocused
-// patch) move its neighbours. HQ and Fast open the soft-peak allowance only where the region is soft
-// (saturate(2m - 1)): already-resolved peaks in sharp regions are not pushed past their range. In mode 2
+// patch) move its neighbours. The softness gate saturate(2m - 1) opens HQ and Fast's soft-peak allowance only
+// where the region is soft, so already-resolved peaks in sharp regions are not pushed past their range, and
+// blends every tier's pixel-scale term toward the band term where the region reads sharp. In mode 2
 // (native-fidelity mode) m also scales Strength; on game upscaler output it reads nearly everything as sharp
 // and halves Strength.
 // Block pass: one texel per 8x8 block from 4 sites at distinct rows and columns, so the pattern cannot alias
-// with periodic content. Cell pass: one texel per 64x64 cell. Scale pass (mode 2): median and multiplier.
+// with periodic content. Cell pass: one texel per 64x64 cell. Scale pass: median and multiplier.
 #define _ACUITY_BLOCKS_X ((BUFFER_WIDTH + 7) / 8)
 #define _ACUITY_BLOCKS_Y ((BUFFER_HEIGHT + 7) / 8)
 #define _ACUITY_CELLS_X ((_ACUITY_BLOCKS_X + 7) / 8)
@@ -245,20 +246,13 @@ float2 AcuityOverlap(float left, float c, float right)
 #define _ACUITY_ADAPT_FLAT 1e-4 // cells with less total variation are neutral (ratio = pivot)
 #define _ACUITY_NOISE_GAIN 1.0  // grain threshold = noise floor x this
 
-#if _ACUITY_REGIONAL
 texture AcuityBlockTex { Width = _ACUITY_BLOCKS_X; Height = _ACUITY_BLOCKS_Y; Format = RGBA32F; };
 sampler AcuityBlocks { Texture = AcuityBlockTex; MinFilter = POINT; MagFilter = POINT; MipFilter = POINT; AddressU = CLAMP; AddressV = CLAMP; };
 texture AcuityCellTex { Width = _ACUITY_CELLS_X; Height = _ACUITY_CELLS_Y; Format = RG32F; };
 sampler AcuityCells { Texture = AcuityCellTex; MinFilter = POINT; MagFilter = POINT; MipFilter = POINT; AddressU = CLAMP; AddressV = CLAMP; };
 texture AcuityScaleTex { Width = _ACUITY_CELLS_X; Height = _ACUITY_CELLS_Y; Format = RG32F; };
 sampler AcuityScaleLinear { Texture = AcuityScaleTex; MinFilter = LINEAR; MagFilter = LINEAR; MipFilter = POINT; AddressU = CLAMP; AddressV = CLAMP; };
-#else
-texture AcuityBlockTex { Width = _ACUITY_BLOCKS_X; Height = _ACUITY_BLOCKS_Y; Format = R32F; };
-sampler AcuityBlocks { Texture = AcuityBlockTex; MinFilter = POINT; MagFilter = POINT; MipFilter = POINT; AddressU = CLAMP; AddressV = CLAMP; };
-texture AcuityCellTex { Width = _ACUITY_CELLS_X; Height = _ACUITY_CELLS_Y; Format = R32F; };
-sampler AcuityScaleLinear { Texture = AcuityCellTex; MinFilter = LINEAR; MagFilter = LINEAR; MipFilter = POINT; AddressU = CLAMP; AddressV = CLAMP; };
-#endif
-#if _ACUITY_REGIONAL && !_ACUITY_LITE && !_ACUITY_CS && BUFFER_COLOR_SPACE != 2
+#if !_ACUITY_CS && BUFFER_COLOR_SPACE != 2
 // Filtered backbuffer for the band term's off-axis quadrants (pixel-shader path; declared after the statistics
 // textures so their bindings keep their order).
 sampler AcuityBackBufferLinear
@@ -296,14 +290,9 @@ float4 AcuitySite(int2 pix)
     float r = g1.z, d = g1.x, dr = g1.y;
 #endif
     float checker = abs((ul - u) - (l - c)) + abs((c - r) - (d - dr));
-#if _ACUITY_REGIONAL
     return inside * float4(AcuityOverlap(l, c, r) + AcuityOverlap(u, c, d), checker, 1.0);
-#else
-    return inside * float4(0.0, 0.0, checker, 1.0);
-#endif
 }
 
-#if _ACUITY_REGIONAL
 float4 AcuityBlockPS(float4 position : SV_Position, float2 uv : TEXCOORD0) : SV_Target
 {
     // Four sites per 8x8 block, at distinct rows and columns (x, y) = (1, 0), (5, 3), (2, 4), (6, 7).
@@ -312,34 +301,7 @@ float4 AcuityBlockPS(float4 position : SV_Position, float2 uv : TEXCOORD0) : SV_
     return (AcuitySite(origin + int2(1, 0)) + AcuitySite(origin + int2(5, 3))) +
            (AcuitySite(origin + int2(2, 4)) + AcuitySite(origin + int2(6, 7)));
 }
-#else
-// Mean |checker| of the block (1e6 if no site lies inside the frame).
-float AcuityBlockPS(float4 position : SV_Position, float2 uv : TEXCOORD0) : SV_Target
-{
-    int2 origin = int2(position.xy) * 8;
-    float2 stats = ((AcuitySite(origin + int2(1, 0)) + AcuitySite(origin + int2(5, 3))) +
-                    (AcuitySite(origin + int2(2, 4)) + AcuitySite(origin + int2(6, 7)))).zw;
-    return stats.y > 0.0 ? stats.x / (2.0 * stats.y) : 1e6;
-}
 
-// Noise floor: the lowest block mean of the cell, from 16 gathers. Each gather is centred on a 2x2 block
-// footprint; CLAMP replicates the last row and column, which belong to the same cell, so the minimum is
-// unchanged at the frame border.
-float AcuityCellPS(float4 position : SV_Position, float2 uv : TEXCOORD0) : SV_Target
-{
-    float2 origin = floor(position.xy) * 8.0 + 1.0;
-    float4 quiet = 1e6;
-    [unroll] for (int y = 0; y < 8; y += 2)
-    {
-        [unroll] for (int x = 0; x < 8; x += 2)
-            quiet = min(quiet, tex2DgatherR(AcuityBlocks, (origin + float2(x, y)) / float2(_ACUITY_BLOCKS_X, _ACUITY_BLOCKS_Y)));
-    }
-    float q = min(min(quiet.x, quiet.y), min(quiet.z, quiet.w));
-    return q < 1e5 ? q : 0.0;
-}
-#endif
-
-#if _ACUITY_REGIONAL
 // Cell ratio (the pivot for nearly flat cells) and noise floor: the lowest mean |checker| of its blocks.
 float2 AcuityCellPS(float4 position : SV_Position, float2 uv : TEXCOORD0) : SV_Target
 {
@@ -388,7 +350,6 @@ float2 AcuityScalePS(float4 position : SV_Position, float2 uv : TEXCOORD0) : SV_
     float scale = clamp(1.0 + _ACUITY_ADAPT_SLOPE * (v4 - _ACUITY_ADAPT_PIVOT), _ACUITY_ADAPT_LOW, _ACUITY_ADAPT_HIGH);
     return float2(scale, centre.y);
 }
-#endif
 
 // Hardware bilinear interpolation between cell centres (one fetch; CLAMP replicates the border cells).
 // The texel-space position (pix + 0.5) / 64 - 0.5 is a multiple of 1/128. The extra 1/1024 texel keeps
@@ -400,16 +361,11 @@ float4 AcuityRegional(float4 settings, int2 pix, out float2 gate)
 {
     float2 texel = (float2(pix) + 0.5) * (1.0 / 64.0) + (1.0 / 1024.0);
     float4 uvl = float4(texel / float2(_ACUITY_CELLS_X, _ACUITY_CELLS_Y), 0.0, 0.0);
-#if _ACUITY_REGIONAL
     float2 region = tex2Dlod(AcuityScaleLinear, uvl).xy;
     float noise = _ACUITY_NOISE_GAIN * region.y;
     gate = float2(saturate(2.0 * region.x - 1.0), (_ACUITY_BAND_NOISE * _ACUITY_BAND_NOISE - 1.0) * (noise * noise));
 #if _ACUITY_SCALE_STRENGTH
     settings.x *= region.x;
-#endif
-#else
-    float noise = _ACUITY_NOISE_GAIN * tex2Dlod(AcuityScaleLinear, uvl).x;
-    gate = float2(1.0, 0.0);
 #endif
 #if _ACUITY_LITE
     settings.z += noise * noise;
@@ -488,7 +444,8 @@ AcuityProbe AcuityResolve(float c, float n, float s, float w, float e, float nw,
     [branch] if (gate.x < 1.0)
     {
         float bandSupport = (edge * edge + 1e-12) / (edge * edge + (settings.z * settings.z + gate.y) + 1e-12);
-        amount = amount * gate.x + (_ACUITY_BAND_GAIN * settings.x * band * bandSupport) * (1.0 - gate.x);
+        float bandGain = _ACUITY_BAND_GAIN * settings.x * (1.0 - settings.y * nyquist);
+        amount = amount * gate.x + (bandGain * band * bandSupport) * (1.0 - gate.x);
     }
     float peak = gate.x;
     float extra = (_ACUITY_MARGIN + settings.w) * probe.contrast;
@@ -570,8 +527,10 @@ AcuityProbe AcuityAnalyze(int2 pix, float3 color, float4 settings, float minimum
 // Lite: a 5-texel Laplacian with Nyquist protection and a smooth limit to the local range.
 // It has no slope estimator, so it costs about as much as the cheapest common sharpeners.
 // The shared sliders map onto its own scale: default strength 0.80 -> 0.75, protection 0.73 -> 0.90.
+// Where the region reads sharp (ACUITY_ADAPTIVE >= 1), it blends toward the HQ band term, with Lite's own
+// protection and Nyquist cue, under the same range limit.
 
-float AcuityLiteDelta(int2 pix, float c, float4 settings, float minimum)
+float AcuityLiteDelta(int2 pix, float c, float4 settings, float minimum, float2 gate)
 {
     float n = _ACUITY_SAMPLE(0, -1), s = _ACUITY_SAMPLE(0, 1), w = _ACUITY_SAMPLE(-1, 0), e = _ACUITY_SAMPLE(1, 0);
     float lap = c - 0.25 * ((n + s) + (w + e));
@@ -579,13 +538,29 @@ float AcuityLiteDelta(int2 pix, float c, float4 settings, float minimum)
     float high = max(max(max(n, s), max(w, e)), c);
     float range = high - low;
     float nyquist = saturate(abs(lap) / (range + _ACUITY_EPS) * _ACUITY_LITE_FREQ);
-    float gain = settings.x * (1.0 - settings.y * nyquist);
+    float protect = 1.0 - settings.y * nyquist;
+    float edge = (abs(e - w) + abs(s - n)) * 0.25;
+    float gain = settings.x * protect;
     [branch] if (settings.z > 0.0)
-    {
-        float edge = (abs(e - w) + abs(s - n)) * 0.25;
         gain *= (edge * edge + 1e-12) / (edge * edge + settings.z + 1e-12);
-    }
     float delta = gain * lap;
+#if _ACUITY_REGIONAL
+    [branch] if (gate.x < 1.0)
+    {
+        float axis = ((n + s) + (w + e)) + ((_ACUITY_SAMPLE(0, -2) + _ACUITY_SAMPLE(0, 2)) + (_ACUITY_SAMPLE(-2, 0) + _ACUITY_SAMPLE(2, 0)));
+#ifndef _ACUITY_QUAD
+        float off = ((_ACUITY_SAMPLE(-1, -1) + _ACUITY_SAMPLE(1, -1)) + (_ACUITY_SAMPLE(-1, 1) + _ACUITY_SAMPLE(1, 1))) +
+                    ((_ACUITY_SAMPLE(-2, -1) + _ACUITY_SAMPLE(2, -1)) + (_ACUITY_SAMPLE(-2, 1) + _ACUITY_SAMPLE(2, 1))) +
+                    ((_ACUITY_SAMPLE(-1, -2) + _ACUITY_SAMPLE(1, -2)) + (_ACUITY_SAMPLE(-1, 2) + _ACUITY_SAMPLE(1, 2))) +
+                    ((_ACUITY_SAMPLE(-2, -2) + _ACUITY_SAMPLE(2, -2)) + (_ACUITY_SAMPLE(-2, 2) + _ACUITY_SAMPLE(2, 2)));
+#else
+        float off = 4.0 * ((_ACUITY_QUAD(-1.5, -1.5) + _ACUITY_QUAD(1.5, -1.5)) + (_ACUITY_QUAD(-1.5, 1.5) + _ACUITY_QUAD(1.5, 1.5)));
+#endif
+        float bandSupport = (edge * edge + 1e-12) / (edge * edge + (settings.z + gate.y) + 1e-12);
+        float bandDelta = (_ACUITY_BAND_GAIN / _ACUITY_LITE_GAIN) * settings.x * protect * AcuityBand(c, axis, off) * bandSupport;
+        delta = delta * gate.x + bandDelta * (1.0 - gate.x);
+    }
+#endif
     float extra = settings.w * range;
     extra += minimum;
     float limit = (delta > 0.0 ? high - c : c - low) + extra + _ACUITY_EPS;
@@ -672,7 +647,7 @@ float4 AcuityPS(float4 position : SV_Position, float2 uv : TEXCOORD0,
     settings = AcuityRegional(settings, pix, gate);
 #if _ACUITY_LITE
     float c = AcuityLuma(color.rgb);
-    return AcuityApply(color, c, AcuityLiteDelta(pix, c, settings, minimum), 1.0);
+    return AcuityApply(color, c, AcuityLiteDelta(pix, c, settings, minimum, gate), 1.0);
 #else
     AcuityProbe probe = AcuityAnalyze(pix, color.rgb, settings, minimum, gate);
     return AcuityApply(color, probe.center, probe.delta, probe.confidence);
@@ -887,14 +862,12 @@ technique Acuity <
         PixelShader = AcuityCellPS;
         RenderTarget = AcuityCellTex;
     }
-#if _ACUITY_REGIONAL
     pass Scale
     {
         VertexShader = AcuityStatsVS;
         PixelShader = AcuityScalePS;
         RenderTarget = AcuityScaleTex;
     }
-#endif
 #endif
 #if _ACUITY_CS
     pass Restore

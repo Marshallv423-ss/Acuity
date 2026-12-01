@@ -20,7 +20,7 @@ TARGETS = {  # name: (__RENDERER__, backend args)
 def entries(target, fast, temporal, compute, adaptive=1):
     can_compute = target in ("D3D11", "D3D12", "OpenGL", "Vulkan")
     cs = can_compute and fast != 2 and (compute or temporal)
-    stats = ["F__AcuityStatsVS", "F__AcuityBlockPS", "F__AcuityCellPS"] + (["F__AcuityScalePS"] if (adaptive >= 2 or fast != 2) else []) if adaptive else []
+    stats = ["F__AcuityStatsVS", "F__AcuityBlockPS", "F__AcuityCellPS"] + ["F__AcuityScalePS"] if adaptive else []
     return ["F__AcuityVS"] + stats + (["E__AcuityCS_16_16_1", "F__AcuityApplyPS"] if cs else ["F__AcuityPS"])
 
 
@@ -48,7 +48,7 @@ def run():
                     sm3 = [("ps_3_0", "E__AcuityPS", ps), ("vs_3_0", "E__AcuityVS", out)]
                     if adaptive:
                         sm3 += [("ps_3_0", "E__AcuityBlockPS", ps), ("ps_3_0", "E__AcuityCellPS", ps), ("vs_3_0", "E__AcuityStatsVS", out)]
-                        sm3 += [("ps_3_0", "E__AcuityScalePS", ps)] if (adaptive >= 2 or fast != 2) else []
+                        sm3 += [("ps_3_0", "E__AcuityScalePS", ps)]
                     for profile, entry, path in sm3:
                         q = subprocess.run([SDK, "/nologo", "/T", profile, "/E", entry, "/O3", "/Fc", d / "a.asm", path], capture_output=True, text=True)
                         slots = re.findall(r"approximately (\d+) instruction slots", (d / "a.asm").read_text(errors="replace")) if q.returncode == 0 else []

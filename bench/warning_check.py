@@ -18,7 +18,7 @@ def check(shader=SHADER):
             if not adaptive and space != 1:
                 continue
             cs_path = fast != 2 and (compute or temporal)
-            stats = [("F__AcuityStatsVS", "vs"), ("F__AcuityBlockPS", "ps"), ("F__AcuityCellPS", "ps")] + ([("F__AcuityScalePS", "ps")] if (adaptive >= 2 or fast != 2) else []) if adaptive else []
+            stats = [("F__AcuityStatsVS", "vs"), ("F__AcuityBlockPS", "ps"), ("F__AcuityCellPS", "ps")] + [("F__AcuityScalePS", "ps")] if adaptive else []
             entries = [("F__AcuityVS", "vs")] + stats + ([("E__AcuityCS_16_16_1", "cs"), ("F__AcuityApplyPS", "ps")] if cs_path else [("F__AcuityPS", "ps")])
             for entry, stage in entries:
                 # Per-entry HLSL, exactly what ReShade's runtime hands to D3DCompile for this entry point.

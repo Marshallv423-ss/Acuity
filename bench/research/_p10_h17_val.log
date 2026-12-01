@@ -1,0 +1,24 @@
+C:\Users\mrytm\AppData\Local\Programs\Python\Python312\Lib\site-packages\torchvision\models\_utils.py:208: UserWarning: The parameter 'pretrained' is deprecated since 0.13 and may be removed in the future, please use 'weights' instead.
+  warnings.warn(
+C:\Users\mrytm\AppData\Local\Programs\Python\Python312\Lib\site-packages\torchvision\models\_utils.py:223: UserWarning: Arguments other than a weight enum or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior is equivalent to passing `weights=AlexNet_Weights.IMAGENET1K_V1`. You can also use `weights=AlexNet_Weights.DEFAULT` to get the most up-to-date weights.
+  warnings.warn(msg)
+xess_synthetic done
+xess_synthetic done
+xess_synthetic done
+xess_synthetic done
+xess_synthetic done
+xess_synthetic done
+== xess_synthetic
+Input                  gmid 1.000 ghf 1.000 det 18.64 lp 0.0653 psnr 29.22 chg 0.0 oor 2.25
+P8 Lite s0.8           gmid 1.094 ghf 1.504 det 23.40 lp 0.0771 psnr 28.11 chg 13.6 oor 3.06
+H17g K3.0 S0.8         gmid 1.124 ghf 1.306 det 21.82 lp 0.0718 psnr 28.32 chg 12.5 oor 3.02
+H17n K3.0 S0.8         gmid 1.142 ghf 1.185 det 21.08 lp 0.0723 psnr 28.42 chg 12.6 oor 3.04
+H17g K4.0 S0.8         gmid 1.145 ghf 1.350 det 22.51 lp 0.0743 psnr 28.14 chg 14.4 oor 3.19
+P8 Lite s2.0           gmid 1.172 ghf 2.040 det 30.45 lp 0.1088 psnr 26.63 chg 26.1 oor 4.28
+H17n K4.0 S0.8         gmid 1.176 ghf 1.290 det 22.34 lp 0.0759 psnr 28.08 chg 15.9 oor 3.31
+H17g K3.0 S1.6         gmid 1.199 ghf 1.640 det 26.04 lp 0.0866 psnr 27.33 chg 21.2 oor 3.82
+Ship HQ S0.8           gmid 1.204 ghf 1.399 det 23.39 lp 0.0784 psnr 27.84 chg 16.1 oor 4.23
+P8 Lite s4.0           gmid 1.207 ghf 2.331 det 34.79 lp 0.1322 psnr 25.83 chg 32.7 oor 5.19
+H17g K4.0 S1.6         gmid 1.220 ghf 1.707 det 27.12 lp 0.0906 psnr 27.10 chg 23.4 oor 4.07
+H17n K3.0 S1.6         gmid 1.224 ghf 1.482 det 24.75 lp 0.0833 psnr 27.50 chg 21.0 oor 3.80
+H17n K4.0 S1.6         gmid 1.254 ghf 1.630 det 26.71 lp 0.0897 psnr 27.07 chg 24.5 oor 4.19

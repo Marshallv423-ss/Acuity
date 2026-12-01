@@ -1,0 +1,9 @@
+#!/bin/sh
+# Acuity safeguard: blocks files >= 100 MiB, likely secrets and generated artifacts in the staged snapshot.
+# Enabled per clone with: git config core.hooksPath .githooks   (see README "Repository safeguards").
+root=$(git rev-parse --show-toplevel) || exit 1
+for py in python python3 py; do
+    if command -v "$py" >/dev/null 2>&1; then exec "$py" "$root/tools/repo_audit.py" --staged; fi
+done
+echo "pre-commit: Python not found on PATH; the repository audit cannot run. Install Python or add it to PATH." >&2
+exit 1

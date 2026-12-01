@@ -4,13 +4,13 @@ Acuity restores detail in soft images using the local shape of the luminance sig
 
 - **HQ (default):** pools slope evidence over 21 texels and restores the most.
 - **Fast:** uses a separately fitted 13-texel model.
-- **Lite:** a 5-texel kernel that costs about as much as the cheapest common sharpeners.
+- **Lite:** a 5-texel kernel plus the mid-band boost on sharp-reading regions; the cheapest tier.
 
 All three use a smooth limit to the local range. HQ and Fast add a soft-peak allowance that opens only on genuine thin lines and dots, so edges stay free of halos. The correction is a pure luminance shift, limited so that each pixel stays inside the RGB cube, so hue and saturation (R−Y, B−Y) are never changed and no chromatic fringes appear.
 
 By default (`ACUITY_ADAPTIVE=1`) every tier measures a **noise floor** for each 64-pixel region, from the quietest 8×8 block's pixel-scale checker energy, and raises the grain threshold to it. Flat noise is then not amplified. HQ and Fast also measure each region's **softness**:
 - In soft regions (blur, plain upscaling), they restore at the pixel scale and open the soft-peak allowance for thin lines and dots.
-- In regions that read as already sharp, such as DLSS/XeSS/TAA output, they switch to a **mid-band boost** (luma minus a 5×5 blur), limited to the local range and ignoring grain below 3× the noise floor. This puts the gain at the frequencies where a native render actually has more detail, rather than near the pixel scale, where upscaler output is mostly aliasing and reconstruction noise. Sharpening is clearly visible at the default strength.
+- In regions that read as already sharp, such as DLSS/XeSS/TAA output, they switch to a **mid-band boost** (luma minus a 5×5 blur), limited to the local range, ignoring grain below 3× the noise floor and reduced on pixel-scale patterns by Fine-pattern protection. This puts the gain at the frequencies where a native render actually has more detail, rather than near the pixel scale, where upscaler output is mostly aliasing and reconstruction noise. On real XeSS and frame-generation test clips, the default strength gives about the sharpening intensity that P8 (two versions back) needed Strength 2.4 for (measured offline; in-game confirmation pending).
 
 **Restoration strength is applied as set.**
 
@@ -25,12 +25,16 @@ Compared with the original Acuity:
 
 Noise amplification is 1.03× (fixed strength 1.09×). Mode 2 scored 0.683 on its own test run, because it changes already-sharp images less, but it gives very mild softness less correction.
 
-In 60 FPS motion tests on the held-out test split (11 scenarios), default HQ has the least motion-compensated frame-to-frame error of all methods: 17.0, or 16.5 with history. Fixed strength scores 17.5, LumaSharpen 18.2, RCAS 18.6, AMD CAS 19.0, and the original Acuity 19.1 (17.7 with history). HQ also flickers least. The original has slightly better per-frame LPIPS (0.041 vs 0.043) because it sharpens harder. Lite at fixed strength costs about the same as RCAS (0.065 ms at 4K) and 0.099 ms with the noise floor.
+In 60 FPS motion tests on the held-out test split (11 scenarios), default HQ has the least motion-compensated frame-to-frame error of all methods: 17.0, or 16.5 with history. Fixed strength scores 17.5, LumaSharpen 18.2, RCAS 18.6, AMD CAS 19.0, and the original Acuity 19.1 (17.7 with history). HQ also flickers least. The original has slightly better per-frame LPIPS (0.041 vs 0.043) because it sharpens harder. Lite at fixed strength costs about the same as RCAS (0.064 ms at 4K) and 0.170 ms at its default (noise floor and mid-band boost).
 
 **Real game renders, at matched sharpening intensity.** These numbers come from a held-out test of 19 clips, run once on the frozen shader: XeSS, path-traced, and NVIDIA frame generation, each scored against native or reference frames. Intensity is the mid-band (0.1–0.3 cycles/px) gain.
-- **Against the previous version:** at default, HQ sharpens as visibly as the previous version (P8) at Strength 2.4. On XeSS it has much less error (detail 13.2 vs 18.0, LPIPS 0.041 vs 0.070), and less overshoot. On noisy path-traced frames the previous version could not exceed 1.05× even at Strength 4.
-- **Against competitors:** CAS, RCAS, NIS, LumaSharpen, AdaptiveSharpen and the original Acuity all score worse at the same intensity. A plain unsharp mask (σ 1) is slightly better on LPIPS on XeSS and frame-generation clips but overshoots more. Acuity is best by far on path-traced noise.
-- **Against the input:** every sharpener moves these near-native frames away from the reference. Acuity's correction is the most faithful at a given visible strength.
+- **Against earlier versions:** at default, HQ (P10) sharpens about as visibly as P8 at Strength 2.4. On XeSS it has much less error (detail 12.7 vs 18.0, LPIPS 0.039 vs 0.070) and less overshoot. On noisy path-traced frames, P8 could not exceed 1.05× even at Strength 4. P10 is also better than P9 on all three families at equal intensity.
+- **Lite (P11):** Lite now has the mid-band boost too. At default on XeSS it reaches g 1.12 (P10 Lite 1.09) with less error (detail 12.6 vs 13.2, LPIPS 0.0365 vs 0.0371), and on path-traced noise it has the lowest error of all sharpeners tested (LPIPS 0.156).
+- **Against competitors:** CAS, RCAS, NIS, LumaSharpen, AdaptiveSharpen and the original Acuity all score worse at the same intensity. A plain unsharp mask (σ 1) is better on XeSS and frame-generation test clips at the same intensity (LPIPS about 0.039 vs 0.046 for Acuity at g 1.18 on XeSS), though it overshoots more and Acuity is better on the validation clips. Acuity is best by far on path-traced noise.
+- **Against the input:** every sharpener moves these near-native frames away from the reference. Results depend on the content; see the [weakness register](bench/research/WEAKNESSES.md).
+- **FSR 4 (independent data, run once):** on Forza Horizon 6 frames (AMD FSR 4.1.1 output scored against native TAA), HQ at default reaches the intensity P8 only reached at Strength 4 (g 1.21), with far less error (LPIPS 0.145 vs 0.192, detail 15.3 vs 20.8). It is the only sharpener tested that improved LPIPS over the FSR input at visible intensity, and it beat the unsharp mask, CAS, RCAS, NIS, LumaSharpen and AdaptiveSharpen at the same intensity. The reference is native TAA, not a perfect ground truth.
+- **DLSS (independent captures, run once):** on Dawnwalker at 1440p, DLSS Balanced is already close to native DLAA, so any sharpening moves away from native. At the same intensity Acuity stays closest: at g 1.10 LPIPS 0.063 vs 0.086 for P8 (which cannot go past g 1.12), with less noise gain and overshoot than every competitor. A plain unsharp mask has slightly lower detail error at stronger settings.
+- **In game:** in Dawnwalker (DLSS) the default already sharpens more than P8 did at Strength 4. The user reported the sharpening "clearly visible" at the Upscaled (50–58%) preset, with no foliage shimmer in motion.
 
 On already-sharp photographs the default now sharpens visibly too (on purpose).
 
@@ -56,14 +60,14 @@ Start with **Custom**, **Restoration strength 0.80** and **Fine-pattern protecti
 | Upscaled (50–58%) | 1.45 | 0.73 | 0.012 |
 | Noisy image | 0.80 | 0.62 | 0 |
 
-Use the scale presets as starting points for soft upscaling. For a very light touch, use HQ at strength 0.4 or Lite at 0.5. At those settings the fixed-strength version changes already-sharp images less than RCAS or half-strength CAS, and still restores more in every tested family. On game upscaler output, Strength 0.8 gives clearly visible sharpening and 1.6 strong sharpening; you should not need values near 4. Adaptive-shading artifacts scored best unfiltered with every method. For heavily aliased games, prefer Lite (`ACUITY_FAST=2`).
+Use the scale presets as starting points for soft upscaling. For a very light touch, use HQ at strength 0.4 or Lite at 0.5. At those settings the fixed-strength version changes already-sharp images less than RCAS or half-strength CAS, and still restores more in every tested family. On game upscaler output, Strength 0.8 measured about as strong as the previous version at 2.4, and 1.6 at least as strong as the previous version at 4 (offline; in-game confirmation pending). Adaptive-shading artifacts scored best unfiltered with every method. For heavily aliased games, prefer Lite (`ACUITY_FAST=2`).
 
 | ReShade preprocessor definition | Effect |
 |---|---|
 | `ACUITY_FAST=0` | HQ, the 21-texel estimator. This is the default. |
 | `ACUITY_FAST=1` | Fast, the 13-texel estimator. |
 | `ACUITY_FAST=2` | Lite, the 5-texel kernel. The sliders map onto its scale, so the defaults correspond to strength 0.75 and protection 0.90. No temporal path. |
-| `ACUITY_ADAPTIVE=1` | Regional noise floor, plus regional softness for HQ/Fast (soft-peak gate, and the mid-band boost on sharp-reading regions). Two small passes for Lite, three for HQ/Fast. Strength is applied as set. This is the default. `2` also scales strength by regional softness (most faithful to reference images, weaker on game upscaler output). `0` gives the previous version's fixed-strength pixel-scale restoration with no extra passes and no mid-band boost, about 0.09 ms cheaper at 4K for HQ. |
+| `ACUITY_ADAPTIVE=1` | Regional noise floor and regional softness in every tier: the mid-band boost on sharp-reading regions, and for HQ/Fast the soft-peak gate. Three small passes. Strength is applied as set. This is the default. `2` also scales strength by regional softness (most faithful to reference images, weaker on game upscaler output). `0` gives the previous version's fixed-strength pixel-scale restoration with no extra passes and no mid-band boost, about 0.09 ms cheaper at 4K for HQ and 0.11 ms for Lite. |
 | `ACUITY_TEMPORAL=1` | Enables correction history (D3D11, D3D12, OpenGL 4.3+ and Vulkan). It uses a shared-memory compute pass. The default is `0`, spatial only. |
 
 With history enabled, the temporal slider starts at **0.65**. It trades GPU time and history memory for less flicker in jitter and slow-motion cases. Renderers without compute support use the spatial path.
@@ -74,14 +78,15 @@ Complete technique times on an RTX 5070, measured with D3D11 GPU timestamps on R
 
 | Mode | 1080p | 4K |
 |---|---:|---:|
-| Lite (default / fixed / mode 2) | 0.030 / 0.016 / 0.031 ms | 0.099 / 0.064 / 0.105 ms |
-| Fast (default / fixed / mode 2) | 0.067 / 0.041 / 0.067 ms | 0.254 / 0.166 / 0.255 ms |
-| HQ (default / fixed / mode 2) | 0.077 / 0.051 / 0.078 ms | 0.294 / 0.207 / 0.294 ms |
-| *Previous version (P8): HQ / Fast default* | *0.067 / 0.057 ms* | *0.257 / 0.211 ms* |
+| Lite (default / fixed / mode 2) | 0.046 / 0.016 / 0.046 ms | 0.170 / 0.064 / 0.171 ms |
+| Fast (default / fixed / mode 2) | 0.067 / 0.040 / 0.067 ms | 0.258 / 0.165 / 0.255 ms |
+| HQ (default / fixed / mode 2) | 0.077 / 0.051 / 0.077 ms | 0.294 / 0.207 / 0.292 ms |
+| *P10 Lite default (before the Lite mid-band boost)* | *0.030 ms* | *0.098 ms* |
+| *P8 (before the mid-band boost): HQ / Fast default* | *0.067 / 0.057 ms* | *0.255 / 0.212 ms* |
 | *RCAS (no denoise / denoise)* | *0.015 / 0.018 ms* | *0.062 / 0.074 ms* |
 | *AMD CAS / original Acuity* | *0.020 / 0.025 ms* | *0.081 / 0.102 ms* |
 
-Median of 9 interleaved runs ([timing samples](bench/research/claude_timing_p9_modes.json)). The mid-band term is skipped where a region reads as soft, so its cost depends on content. At 4K the Lite noise floor costs 0.034 ms: 0.015 ms of pass overhead, 0.013 ms of block statistics and 0.007 ms of lookup ([cost ablation](bench/research/claude_cost_noisefloor.json)). In-game on D3D12 at 1440p, ReShade reported 0.170 ms for the previous version's HQ default (0.108 ms in the restore pass). Temporal modes and the other competitors were last timed with P5 ([P5 timing](bench/research/claude_timing_p5.json)): HQ temporal 0.43 ms and AdaptiveSharpen 0.59 ms at 4K.
+Median of 9 interleaved runs ([timing samples](bench/research/claude_timing_p11_modes.json); the P8 row is from [the P10 session](bench/research/claude_timing_p10_modes.json)). The mid-band term is skipped where a region reads as soft, so its cost depends on content. At 4K, Lite's three statistics passes cost about 0.04 ms and its mid-band term about 0.066 ms on the timing photograph ([variants](bench/research/claude_p11_lite_variants.json)). In-game on D3D12 at 1440p, ReShade reported 0.170 ms for the previous version's HQ default (0.108 ms in the restore pass). Temporal modes and the other competitors were last timed with P5 ([P5 timing](bench/research/claude_timing_p5.json)): HQ temporal 0.43 ms and AdaptiveSharpen 0.59 ms at 4K.
 
 Runtime was measured on D3D11. Compilation was checked with ReShade's compiler for D3D9, D3D10, D3D11, D3D12, OpenGL and Vulkan. The shader handles SDR, scRGB, PQ and HLG. GPU parity checks cover border pixels, alpha, gamut, frame gaps and setting changes. [GPU validation](bench/research/claude_gpu_validation.json) · [Compilation matrix](bench/research/claude_compile.json)
 
@@ -96,4 +101,16 @@ Runtime was measured on D3D11. Compilation was checked with ReShade's compiler f
 - [Reproduction instructions](bench/research/REPRODUCE.md)
 - [Research log](bench/research/README.md)
 
-Earlier versions are archived for reproducible comparisons: the [original effect](bench/reference/AcuityOriginal.fx) and [Codex's frozen candidate](bench/reference/AcuityCandidate.fx).
+Earlier versions are archived for reproducible comparisons: the [original effect](bench/reference/AcuityOriginal.fx) and [Codex's frozen candidate](bench/reference/AcuityCandidate.fx). Version history: [CHANGELOG.md](CHANGELOG.md).
+
+## Repository safeguards
+
+Datasets, upstream checkouts (`bench/ext/`), binaries and generated GPU buffers are not tracked; see [.gitignore](.gitignore) and [REPRODUCE.md](bench/research/REPRODUCE.md) for setup. `python tools/repo_audit.py` reports tracked and history size, files over 10 MiB, files of 100 MiB or more, likely secrets, generated artifacts and tracked files that match ignore rules (`--deep` also counts unreachable local objects).
+
+The same checks run as Git hooks from [.githooks](.githooks). Enable them once per clone; this works with GitHub Desktop, which runs the hooks through its bundled Git and needs Python on `PATH`:
+
+```powershell
+git config core.hooksPath .githooks
+```
+
+The pre-commit hook checks the staged files. The pre-push hook checks every object a push would publish. Either one stops the operation on a blocking finding.

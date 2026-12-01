@@ -2,7 +2,9 @@
 dev  : CGVQD clips evaluated before phase 9 (xess_input_scale x12, nppd_spp x4, alsarr x4) -> diagnosis and fitting.
 val  : xess_synthetic Park/Street (XeSS temporal-parameter distortions of seen scenes) -> selection.
 test : unseen scenes, run once after freezing: xess_synthetic Bridge, spp Jungle1/2 (path-tracing sample counts),
-       nvfruc Infiltrator/Meerkat (frame generation)."""
+       nvfruc Infiltrator/Meerkat (frame generation).
+fresh: every CGVQD clip in none of the above (frozen 2026-12-01 after P11, before any evaluation on it): the
+       remaining alsarr_shading_budget and nppd_spp levels, and num_gaussians (Gaussian-splatting renders)."""
 import csv
 from benchmark_rendered import CGVQD, material, extract, frames, clip_metadata
 
@@ -16,6 +18,9 @@ def clips(split):
         rows = _rows()
         if split == "val":
             sel = [r for r in rows if r["distortion_type"] == "xess_synthetic" and r["scene_name"] in ("Park", "Street")]
+        elif split == "fresh":
+            used = {r["dist_vid_path"] for r in material()}
+            sel = [r for r in rows if r["dist_vid_path"] not in used and r["distortion_type"] not in ("xess_synthetic", "spp", "nvfruc")]
         elif split == "test":
             sel = [r for r in rows if (r["distortion_type"] == "xess_synthetic" and r["scene_name"] == "Bridge")
                    or r["distortion_type"] in ("spp", "nvfruc")]

@@ -1,0 +1,14 @@
+{
+  "3840x2160": {
+    "Lite cur": 0.169589,
+    "Lite quad4": 0.1434,
+    "Lite noband": 0.104123,
+    "Original Acuity 1.0": 0.100465
+  },
+  "1920x1080": {
+    "Lite cur": 0.046142,
+    "Lite quad4": 0.039661,
+    "Lite noband": 0.031162,
+    "Original Acuity 1.0": 0.024911
+  }
+}

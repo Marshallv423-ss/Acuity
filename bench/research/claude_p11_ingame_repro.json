@@ -1,0 +1,170 @@
+[
+ {
+  "pair": 1,
+  "space1": {
+   "mean_abs_err_codes": 0.13816012622555718,
+   "corr": 0.9056374430656433,
+   "norm_ratio": 0.950631320476532
+  },
+  "space3": {
+   "mean_abs_err_codes": 0.14807220606599003,
+   "corr": 0.8828325867652893,
+   "norm_ratio": 0.912758469581604
+  },
+  "game_mean_abs_delta_codes": 0.3517589106922969
+ },
+ {
+  "pair": 2,
+  "space1": {
+   "mean_abs_err_codes": 0.13280760875204578,
+   "corr": 0.8897932171821594,
+   "norm_ratio": 0.9384275078773499
+  },
+  "space3": {
+   "mean_abs_err_codes": 0.1433770384755917,
+   "corr": 0.8581629395484924,
+   "norm_ratio": 0.8871632814407349
+  },
+  "game_mean_abs_delta_codes": 0.2785537310410291
+ },
+ {
+  "pair": 3,
+  "space1": {
+   "mean_abs_err_codes": 0.1812927398714237,
+   "corr": 0.9829632043838501,
+   "norm_ratio": 0.9857961535453796
+  },
+  "space3": {
+   "mean_abs_err_codes": 0.31653287122026086,
+   "corr": 0.8908111453056335,
+   "norm_ratio": 0.7599385976791382
+  },
+  "game_mean_abs_delta_codes": 0.9856751840561628
+ },
+ {
+  "pair": 4,
+  "space1": {
+   "mean_abs_err_codes": 0.08652375443489291,
+   "corr": 0.9286360740661621,
+   "norm_ratio": 0.9679442644119263
+  },
+  "space3": {
+   "mean_abs_err_codes": 0.09707617413369007,
+   "corr": 0.8778475522994995,
+   "norm_ratio": 0.8700205683708191
+  },
+  "game_mean_abs_delta_codes": 0.243329027434811
+ },
+ {
+  "pair": 5,
+  "space1": {
+   "mean_abs_err_codes": 0.10081423097290099,
+   "corr": 0.8979106545448303,
+   "norm_ratio": 0.9371151924133301
+  },
+  "space3": {
+   "mean_abs_err_codes": 0.10758432472357526,
+   "corr": 0.7022157311439514,
+   "norm_ratio": 0.5640245676040649
+  },
+  "game_mean_abs_delta_codes": 0.1559318765066564
+ },
+ {
+  "pair": 6,
+  "space1": {
+   "mean_abs_err_codes": 0.077415561536327,
+   "corr": 0.8942868113517761,
+   "norm_ratio": 0.9547894597053528
+  },
+  "space3": {
+   "mean_abs_err_codes": 0.07909568739705719,
+   "corr": 0.8910517692565918,
+   "norm_ratio": 0.9653471112251282
+  },
+  "game_mean_abs_delta_codes": 0.20485800661845133
+ },
+ {
+  "pair": 7,
+  "space1": {
+   "mean_abs_err_codes": 0.0690697472600732,
+   "corr": 0.9417239427566528,
+   "norm_ratio": 0.9684220552444458
+  },
+  "space3": {
+   "mean_abs_err_codes": 0.07297377058421262,
+   "corr": 0.9305333495140076,
+   "norm_ratio": 0.9449646472930908
+  },
+  "game_mean_abs_delta_codes": 0.22852045018225908
+ },
+ {
+  "pair": 8,
+  "space1": {
+   "mean_abs_err_codes": 0.10830558836460114,
+   "corr": 0.9897487759590149,
+   "norm_ratio": 0.9936180114746094
+  },
+  "space3": {
+   "mean_abs_err_codes": 0.19116354145808145,
+   "corr": 0.7879185676574707,
+   "norm_ratio": 0.548486590385437
+  },
+  "game_mean_abs_delta_codes": 0.5239790584892035
+ },
+ {
+  "pair": 9,
+  "space1": {
+   "mean_abs_err_codes": 0.1251624635187909,
+   "corr": 0.9787110090255737,
+   "norm_ratio": 0.9845380187034607
+  },
+  "space3": {
+   "mean_abs_err_codes": 0.17676636634860188,
+   "corr": 0.8763946890830994,
+   "norm_ratio": 0.7534298896789551
+  },
+  "game_mean_abs_delta_codes": 0.5804092367179692
+ },
+ {
+  "pair": 10,
+  "space1": {
+   "mean_abs_err_codes": 0.15852875512791798,
+   "corr": 0.9854476451873779,
+   "norm_ratio": 0.9889931678771973
+  },
+  "space3": {
+   "mean_abs_err_codes": 0.26322063349653035,
+   "corr": 0.888611912727356,
+   "norm_ratio": 0.7137389183044434
+  },
+  "game_mean_abs_delta_codes": 0.8376975869759917
+ },
+ {
+  "pair": 11,
+  "space1": {
+   "mean_abs_err_codes": 0.1664422609610483,
+   "corr": 0.9751008749008179,
+   "norm_ratio": 0.9882732033729553
+  },
+  "space3": {
+   "mean_abs_err_codes": 0.2605406491784379,
+   "corr": 0.9131318926811218,
+   "norm_ratio": 0.8360462784767151
+  },
+  "game_mean_abs_delta_codes": 0.8414639567490667
+ },
+ {
+  "pair": 12,
+  "space1": {
+   "mean_abs_err_codes": 0.10457706070155837,
+   "corr": 0.9929825067520142,
+   "norm_ratio": 0.99479079246521
+  },
+  "space3": {
+   "mean_abs_err_codes": 0.294376349193044,
+   "corr": 0.8407068848609924,
+   "norm_ratio": 0.6099620461463928
+  },
+  "game_mean_abs_delta_codes": 0.8615245646797121
+ }
+]

@@ -38,6 +38,11 @@
 /bench/research/ingame/*
 !/bench/research/ingame/off1.png
 !/bench/research/ingame/crop_compare.png
+!/bench/research/ingame/w2_text_crop.png
+!/bench/research/ingame/p11/
+/bench/research/ingame/p11/*
+!/bench/research/ingame/p11/crops_before_after.png
+!/bench/research/ingame/p11/gameplay_crops.png
 
 # Native build products and compiled shaders.
 /build/

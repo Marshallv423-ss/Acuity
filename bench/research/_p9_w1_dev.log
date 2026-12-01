@@ -1,0 +1,48 @@
+C:\Users\mrytm\AppData\Local\Programs\Python\Python312\Lib\site-packages\torchvision\models\_utils.py:208: UserWarning: The parameter 'pretrained' is deprecated since 0.13 and may be removed in the future, please use 'weights' instead.
+  warnings.warn(
+C:\Users\mrytm\AppData\Local\Programs\Python\Python312\Lib\site-packages\torchvision\models\_utils.py:223: UserWarning: Arguments other than a weight enum or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior is equivalent to passing `weights=AlexNet_Weights.IMAGENET1K_V1`. You can also use `weights=AlexNet_Weights.DEFAULT` to get the most up-to-date weights.
+  warnings.warn(msg)
+xess_input_scale done
+xess_input_scale done
+xess_input_scale done
+xess_input_scale done
+xess_input_scale done
+xess_input_scale done
+xess_input_scale done
+xess_input_scale done
+xess_input_scale done
+xess_input_scale done
+xess_input_scale done
+xess_input_scale done
+nppd_spp done
+nppd_spp done
+nppd_spp done
+nppd_spp done
+alsarr_shading_budget done
+alsarr_shading_budget done
+alsarr_shading_budget done
+alsarr_shading_budget done
+== xess_input_scale
+Input                  gmid 1.000 ghf 1.000 det 14.34 lp 0.0693 psnr 34.16 chg 0.0 oor 1.07
+Stab P8 1.0            gmid 1.016 ghf 1.244 det 15.15 lp 0.0660 psnr 33.78 chg 5.0 oor 1.11
+Stab P8 0.73           gmid 1.096 ghf 1.572 det 16.80 lp 0.0668 psnr 33.15 chg 8.7 oor 1.64
+Stab P9 1.0            gmid 1.145 ghf 1.370 det 16.24 lp 0.0652 psnr 32.93 chg 9.0 oor 1.66
+Stab P9 0.73           gmid 1.182 ghf 1.532 det 17.18 lp 0.0658 psnr 32.63 chg 11.1 oor 2.00
+Stab P8 0.0            gmid 1.208 ghf 2.066 det 20.70 lp 0.0807 psnr 31.60 chg 16.9 oor 2.86
+Stab P9 0.0            gmid 1.247 ghf 1.835 det 19.52 lp 0.0725 psnr 31.86 chg 16.1 oor 2.82
+== nppd_spp
+Input                  gmid 1.000 ghf 1.000 det 23.92 lp 0.1800 psnr 26.82 chg 0.0 oor 3.66
+Stab P8 1.0            gmid 1.005 ghf 1.099 det 24.23 lp 0.1734 psnr 26.78 chg 4.8 oor 3.74
+Stab P8 0.73           gmid 1.057 ghf 1.329 det 25.21 lp 0.1698 psnr 26.64 chg 8.8 oor 4.14
+Stab P8 0.0            gmid 1.104 ghf 1.613 det 27.62 lp 0.1701 psnr 26.29 chg 15.9 oor 4.73
+Stab P9 1.0            gmid 1.152 ghf 1.301 det 25.76 lp 0.1722 psnr 26.48 chg 12.6 oor 4.47
+Stab P9 0.73           gmid 1.157 ghf 1.329 det 25.97 lp 0.1714 psnr 26.45 chg 13.2 oor 4.53
+Stab P9 0.0            gmid 1.165 ghf 1.385 det 26.47 lp 0.1704 psnr 26.37 chg 14.7 oor 4.65
+== alsarr_shading_budget
+Stab P8 1.0            gmid 0.997 ghf 1.018 det 21.66 lp 0.1376 psnr 29.86 chg 1.8 oor 1.62
+Input                  gmid 1.000 ghf 1.000 det 21.49 lp 0.1366 psnr 29.92 chg 0.0 oor 1.61
+Stab P8 0.73           gmid 1.010 ghf 1.087 det 22.20 lp 0.1394 psnr 29.71 chg 3.4 oor 1.69
+Stab P8 0.0            gmid 1.018 ghf 1.157 det 23.16 lp 0.1416 psnr 29.40 chg 6.7 oor 1.78
+Stab P9 0.0            gmid 1.089 ghf 1.062 det 22.59 lp 0.1377 psnr 29.45 chg 7.8 oor 1.83
+Stab P9 0.73           gmid 1.089 ghf 1.062 det 22.59 lp 0.1377 psnr 29.45 chg 7.8 oor 1.83
+Stab P9 1.0            gmid 1.089 ghf 1.062 det 22.59 lp 0.1377 psnr 29.45 chg 7.8 oor 1.83

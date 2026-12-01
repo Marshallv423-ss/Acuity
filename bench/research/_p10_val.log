@@ -1,0 +1,45 @@
+C:\Users\mrytm\AppData\Local\Programs\Python\Python312\Lib\site-packages\torchvision\models\_utils.py:208: UserWarning: The parameter 'pretrained' is deprecated since 0.13 and may be removed in the future, please use 'weights' instead.
+  warnings.warn(
+C:\Users\mrytm\AppData\Local\Programs\Python\Python312\Lib\site-packages\torchvision\models\_utils.py:223: UserWarning: Arguments other than a weight enum or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior is equivalent to passing `weights=AlexNet_Weights.IMAGENET1K_V1`. You can also use `weights=AlexNet_Weights.DEFAULT` to get the most up-to-date weights.
+  warnings.warn(msg)
+xess_synthetic done
+xess_synthetic done
+xess_synthetic done
+xess_synthetic done
+xess_synthetic done
+xess_synthetic done
+== xess_synthetic
+Input                  gmid 1.000 ghf 1.000 det 18.64 lp 0.0653 psnr 29.22 chg 0.0 oor 2.25
+LumaSharpen 0.35       gmid 1.088 ghf 1.304 det 21.30 lp 0.0714 psnr 28.60 chg 7.6 oor 3.64
+P8 HQ s0.8             gmid 1.097 ghf 1.498 det 22.91 lp 0.0748 psnr 28.25 chg 11.8 oor 3.47
+P8 HQ stab0 s0.25      gmid 1.099 ghf 1.404 det 22.20 lp 0.0721 psnr 28.40 chg 10.2 oor 3.55
+RCAS 1.0               gmid 1.100 ghf 1.394 det 22.23 lp 0.0795 psnr 28.32 chg 10.4 oor 4.45
+Original 0.5           gmid 1.103 ghf 1.538 det 23.34 lp 0.0780 psnr 28.10 chg 13.7 oor 3.28
+USM1.0 a0.25           gmid 1.103 ghf 1.236 det 20.93 lp 0.0706 psnr 28.57 chg 7.6 oor 3.67
+LumaSharpen 0.65       gmid 1.148 ghf 1.485 det 23.21 lp 0.0816 psnr 28.09 chg 12.6 oor 5.00
+P8 HQ stab0 s0.5       gmid 1.161 ghf 1.698 det 25.61 lp 0.0869 psnr 27.61 chg 17.2 oor 4.64
+AMD CAS 0.25           gmid 1.161 ghf 1.609 det 25.17 lp 0.0978 psnr 27.27 chg 16.4 oor 6.46
+P8 HQ s1.6             gmid 1.165 ghf 1.918 det 27.75 lp 0.0989 psnr 27.17 chg 20.9 oor 4.66
+Original 1.0           gmid 1.171 ghf 1.994 det 28.93 lp 0.1065 psnr 26.91 chg 23.8 oor 4.42
+RCAS 0.5               gmid 1.181 ghf 1.716 det 26.28 lp 0.1071 psnr 27.36 chg 18.7 oor 7.15
+NIS 0.25               gmid 1.196 ghf 1.873 det 27.63 lp 0.1089 psnr 27.07 chg 21.1 oor 6.45
+AMD CAS 0.5            gmid 1.198 ghf 1.744 det 27.06 lp 0.1113 psnr 26.75 chg 20.1 oor 7.87
+Ship Fast S0.8         gmid 1.198 ghf 1.440 det 23.70 lp 0.0790 psnr 27.79 chg 16.7 oor 4.04
+P8 HQ stab0 s0.75      gmid 1.198 ghf 1.912 det 28.36 lp 0.1004 psnr 27.00 chg 22.1 oor 5.43
+Ship HQ S0.8           gmid 1.204 ghf 1.399 det 23.39 lp 0.0784 psnr 27.84 chg 16.1 oor 4.23
+USM1.0 a0.5            gmid 1.205 ghf 1.466 det 23.87 lp 0.0842 psnr 27.69 chg 15.0 oor 5.67
+P8 HQ s2.4             gmid 1.208 ghf 2.222 det 31.74 lp 0.1209 psnr 26.35 chg 27.5 oor 5.67
+LumaSharpen 1.25       gmid 1.217 ghf 1.687 det 25.65 lp 0.0999 psnr 27.44 chg 18.6 oor 7.18
+Original 2.0           gmid 1.231 ghf 2.477 det 35.78 lp 0.1441 psnr 25.63 chg 34.3 oor 6.00
+P8 HQ s3.2             gmid 1.236 ghf 2.431 det 34.69 lp 0.1377 psnr 25.78 chg 32.1 oor 6.46
+P8 HQ s4.0             gmid 1.254 ghf 2.576 det 36.82 lp 0.1501 psnr 25.39 chg 35.3 oor 7.08
+AdaptiveSharpen 0.5    gmid 1.264 ghf 1.552 det 25.81 lp 0.0996 psnr 27.05 chg 21.1 oor 6.92
+Ship Fast S1.6         gmid 1.293 ghf 1.842 det 28.98 lp 0.1002 psnr 26.58 chg 26.9 oor 5.45
+Ship HQ S1.6           gmid 1.313 ghf 1.758 det 28.37 lp 0.0990 psnr 26.63 chg 26.3 oor 5.84
+AMD CAS 1.0            gmid 1.368 ghf 2.394 det 37.13 lp 0.1822 psnr 24.40 chg 37.6 oor 15.93
+NIS 0.5                gmid 1.393 ghf 2.777 det 40.14 lp 0.1806 psnr 24.61 chg 40.8 oor 13.23
+USM1.0 a1.0            gmid 1.409 ghf 1.916 det 30.82 lp 0.1228 psnr 25.76 chg 29.5 oor 10.93
+AdaptiveSharpen 1.0    gmid 1.420 ghf 1.901 det 31.90 lp 0.1376 psnr 25.46 chg 33.7 oor 11.89
+RCAS 0.0               gmid 1.436 ghf 2.759 det 42.36 lp 0.2151 psnr 24.07 chg 45.0 oor 19.30
+AdaptiveSharpen 2.0    gmid 1.650 ghf 2.385 det 41.50 lp 0.1972 psnr 23.32 chg 51.9 oor 21.43
+NIS 1.0                gmid 1.718 ghf 4.182 det 61.20 lp 0.2835 psnr 21.39 chg 71.1 oor 26.53

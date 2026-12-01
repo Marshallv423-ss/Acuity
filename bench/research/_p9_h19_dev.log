@@ -1,0 +1,60 @@
+C:\Users\mrytm\AppData\Local\Programs\Python\Python312\Lib\site-packages\torchvision\models\_utils.py:208: UserWarning: The parameter 'pretrained' is deprecated since 0.13 and may be removed in the future, please use 'weights' instead.
+  warnings.warn(
+C:\Users\mrytm\AppData\Local\Programs\Python\Python312\Lib\site-packages\torchvision\models\_utils.py:223: UserWarning: Arguments other than a weight enum or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior is equivalent to passing `weights=AlexNet_Weights.IMAGENET1K_V1`. You can also use `weights=AlexNet_Weights.DEFAULT` to get the most up-to-date weights.
+  warnings.warn(msg)
+xess_input_scale done
+xess_input_scale done
+xess_input_scale done
+xess_input_scale done
+xess_input_scale done
+xess_input_scale done
+xess_input_scale done
+xess_input_scale done
+xess_input_scale done
+xess_input_scale done
+xess_input_scale done
+xess_input_scale done
+nppd_spp done
+nppd_spp done
+nppd_spp done
+nppd_spp done
+alsarr_shading_budget done
+alsarr_shading_budget done
+alsarr_shading_budget done
+alsarr_shading_budget done
+== xess_input_scale
+Input                  gmid 1.000 ghf 1.000 det 14.34 lp 0.0693 psnr 34.16 chg 0.0 oor 1.07
+H19 r1.0 k2.5 S0.8     gmid 1.141 ghf 1.411 det 16.26 lp 0.0634 psnr 33.19 chg 8.8 oor 1.68
+H19 r1.0 k3.0 S0.8     gmid 1.154 ghf 1.427 det 16.43 lp 0.0639 psnr 33.04 chg 9.4 oor 1.73
+H19 r0.5 k1.875 S0.8   gmid 1.157 ghf 1.469 det 16.64 lp 0.0643 psnr 32.97 chg 9.7 oor 1.82
+H19 r0.5 k2.5 S0.8     gmid 1.180 ghf 1.505 det 17.01 lp 0.0654 psnr 32.69 chg 10.9 oor 1.94
+Ship HQ S0.8           gmid 1.182 ghf 1.532 det 17.18 lp 0.0658 psnr 32.63 chg 11.1 oor 2.00
+H19 r1.0 k2.5 S1.6     gmid 1.241 ghf 1.788 det 19.10 lp 0.0724 psnr 31.87 chg 15.7 oor 2.40
+H19 r0.5 k1.875 S1.6   gmid 1.254 ghf 1.846 det 19.58 lp 0.0739 psnr 31.66 chg 16.5 oor 2.59
+H19 r1.0 k3.0 S1.6     gmid 1.258 ghf 1.815 det 19.44 lp 0.0738 psnr 31.64 chg 16.6 oor 2.50
+Ship HQ S1.6           gmid 1.278 ghf 1.909 det 20.25 lp 0.0764 psnr 31.32 chg 18.0 oor 2.81
+H19 r0.5 k2.5 S1.6     gmid 1.281 ghf 1.890 det 20.15 lp 0.0763 psnr 31.32 chg 18.0 oor 2.77
+== nppd_spp
+Input                  gmid 1.000 ghf 1.000 det 23.92 lp 0.1800 psnr 26.82 chg 0.0 oor 3.66
+H19 r1.0 k2.5 S0.8     gmid 1.123 ghf 1.196 det 24.96 lp 0.1727 psnr 26.62 chg 9.7 oor 4.23
+H19 r1.0 k3.0 S0.8     gmid 1.137 ghf 1.220 det 25.19 lp 0.1724 psnr 26.57 chg 10.9 oor 4.30
+H19 r0.5 k1.875 S0.8   gmid 1.137 ghf 1.265 det 25.38 lp 0.1718 psnr 26.55 chg 11.2 oor 4.37
+Ship HQ S0.8           gmid 1.157 ghf 1.329 det 25.97 lp 0.1714 psnr 26.45 chg 13.2 oor 4.53
+H19 r0.5 k2.5 S0.8     gmid 1.158 ghf 1.306 det 25.83 lp 0.1716 psnr 26.46 chg 13.0 oor 4.50
+H19 r1.0 k2.5 S1.6     gmid 1.183 ghf 1.357 det 26.57 lp 0.1712 psnr 26.32 chg 15.8 oor 4.66
+H19 r0.5 k1.875 S1.6   gmid 1.191 ghf 1.416 det 27.05 lp 0.1712 psnr 26.25 chg 16.9 oor 4.79
+H19 r1.0 k3.0 S1.6     gmid 1.197 ghf 1.393 det 27.02 lp 0.1716 psnr 26.23 chg 17.2 oor 4.77
+Ship HQ S1.6           gmid 1.205 ghf 1.473 det 27.75 lp 0.1719 psnr 26.13 chg 18.6 oor 4.96
+H19 r0.5 k2.5 S1.6     gmid 1.210 ghf 1.465 det 27.74 lp 0.1722 psnr 26.12 chg 18.8 oor 4.96
+== alsarr_shading_budget
+Input                  gmid 1.000 ghf 1.000 det 21.49 lp 0.1366 psnr 29.92 chg 0.0 oor 1.61
+H19 r1.0 k2.5 S0.8     gmid 1.070 ghf 1.039 det 22.08 lp 0.1372 psnr 29.65 chg 5.6 oor 1.76
+H19 r1.0 k3.0 S0.8     gmid 1.078 ghf 1.043 det 22.21 lp 0.1374 psnr 29.59 chg 6.4 oor 1.78
+H19 r0.5 k1.875 S0.8   gmid 1.078 ghf 1.052 det 22.30 lp 0.1374 psnr 29.57 chg 6.5 oor 1.79
+Ship HQ S0.8           gmid 1.089 ghf 1.062 det 22.59 lp 0.1377 psnr 29.45 chg 7.8 oor 1.83
+H19 r0.5 k2.5 S0.8     gmid 1.089 ghf 1.059 det 22.53 lp 0.1377 psnr 29.47 chg 7.7 oor 1.83
+H19 r1.0 k2.5 S1.6     gmid 1.099 ghf 1.059 det 22.68 lp 0.1381 psnr 29.38 chg 8.7 oor 1.85
+H19 r0.5 k1.875 S1.6   gmid 1.105 ghf 1.069 det 22.93 lp 0.1383 psnr 29.30 chg 9.4 oor 1.88
+H19 r1.0 k3.0 S1.6     gmid 1.107 ghf 1.066 det 22.90 lp 0.1385 psnr 29.30 chg 9.5 oor 1.88
+Ship HQ S1.6           gmid 1.115 ghf 1.077 det 23.26 lp 0.1387 psnr 29.17 chg 10.6 oor 1.93
+H19 r0.5 k2.5 S1.6     gmid 1.116 ghf 1.077 det 23.25 lp 0.1389 psnr 29.17 chg 10.7 oor 1.93

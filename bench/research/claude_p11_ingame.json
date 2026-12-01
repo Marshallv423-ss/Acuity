@@ -1,0 +1,196 @@
+{
+ "note": "P11 in-game before/after pairs (ReShade SaveBeforeShot) from Dawnwalker; measures what Acuity did.\n\nSame spectral gains as _p9_pareto.py (g_mid 0.10-0.30 c/px, g_hf 0.40-0.50) on BT.709 luma of the PNG codes.\nTop 16 rows (driver/DLSS debug text) are cropped. Frames with mean luma < 0.02 are skipped (black/loading).\n",
+ "game": "The Blood of Dawnwalker, D3D12, DLSS, swap chain 1280x720 R10G10B10A2, ReShade 6.8.0, Acuity P11 HQ ADAPTIVE=1 TEMPORAL=1",
+ "rows": [
+  {
+   "pair": 1,
+   "group": "Preset 4 (Upscaled 50-58%: S1.45, P0.73)",
+   "mean_luma": 0.10950829088687897,
+   "g_mid": 1.3362696170806885,
+   "g_hf": 1.4047670364379883,
+   "change_rms_x1000": 3.415201425552368,
+   "changed_px_frac_ge2_codes": 0.021705210208892822,
+   "p99_abs_change_codes": 2.999999761581421,
+   "overshoot_rms_x1000": 0.905346691608429,
+   "overshoot_px_frac_ge2_codes": 0.0010087445843964815
+  },
+  {
+   "pair": 2,
+   "group": "Preset 4 (Upscaled 50-58%: S1.45, P0.73)",
+   "mean_luma": 0.08798893541097641,
+   "g_mid": 1.3807222843170166,
+   "g_hf": 1.4277251958847046,
+   "change_rms_x1000": 3.1173617839813232,
+   "changed_px_frac_ge2_codes": 0.01891978830099106,
+   "p99_abs_change_codes": 2.999999761581421,
+   "overshoot_rms_x1000": 0.8572335243225098,
+   "overshoot_px_frac_ge2_codes": 0.00040727094165049493
+  },
+  {
+   "pair": 3,
+   "group": "Preset 4 (Upscaled 50-58%: S1.45, P0.73)",
+   "mean_luma": 0.12180787324905396,
+   "g_mid": 1.3228986263275146,
+   "g_hf": 1.2703673839569092,
+   "change_rms_x1000": 9.087077140808105,
+   "changed_px_frac_ge2_codes": 0.12912818789482117,
+   "p99_abs_change_codes": 9.00000286102295,
+   "overshoot_rms_x1000": 1.2582008838653564,
+   "overshoot_px_frac_ge2_codes": 0.0013305663596838713
+  },
+  {
+   "pair": 4,
+   "group": "Preset 4 (Upscaled 50-58%: S1.45, P0.73)",
+   "mean_luma": 0.09983059018850327,
+   "g_mid": 1.333950400352478,
+   "g_hf": 1.385001540184021,
+   "change_rms_x1000": 3.087331771850586,
+   "changed_px_frac_ge2_codes": 0.015606134198606014,
+   "p99_abs_change_codes": 2.999999761581421,
+   "overshoot_rms_x1000": 0.6160615086555481,
+   "overshoot_px_frac_ge2_codes": 0.000294078461593017
+  },
+  {
+   "pair": 5,
+   "group": "Custom S0.80",
+   "mean_luma": 0.10527157783508301,
+   "g_mid": 1.1759378910064697,
+   "g_hf": 1.1971691846847534,
+   "change_rms_x1000": 2.815288543701172,
+   "changed_px_frac_ge2_codes": 0.003656560555100441,
+   "p99_abs_change_codes": 1.000003695487976,
+   "overshoot_rms_x1000": 0.5047891736030579,
+   "overshoot_px_frac_ge2_codes": 3.8840553315822035e-05
+  },
+  {
+   "pair": 6,
+   "group": "Custom S0.80",
+   "mean_luma": 0.1100567877292633,
+   "g_mid": 1.1841222047805786,
+   "g_hf": 1.1248061656951904,
+   "change_rms_x1000": 2.4080142974853516,
+   "changed_px_frac_ge2_codes": 0.012821821495890617,
+   "p99_abs_change_codes": 2.9278032779693604,
+   "overshoot_rms_x1000": 0.3235892653465271,
+   "overshoot_px_frac_ge2_codes": 0.0
+  },
+  {
+   "pair": 7,
+   "group": "Custom S0.80",
+   "mean_luma": 0.1155393198132515,
+   "g_mid": 1.2327218055725098,
+   "g_hf": 1.1545045375823975,
+   "change_rms_x1000": 3.0478341579437256,
+   "changed_px_frac_ge2_codes": 0.019560102373361588,
+   "p99_abs_change_codes": 3.0000035762786865,
+   "overshoot_rms_x1000": 0.4142545759677887,
+   "overshoot_px_frac_ge2_codes": 0.00010542435484239832
+  },
+  {
+   "pair": 8,
+   "group": "Custom S1.63",
+   "mean_luma": 0.09343745559453964,
+   "g_mid": 1.2872569561004639,
+   "g_hf": 1.2720235586166382,
+   "change_rms_x1000": 9.047382354736328,
+   "changed_px_frac_ge2_codes": 0.05134943127632141,
+   "p99_abs_change_codes": 6.999995708465576,
+   "overshoot_rms_x1000": 0.6561723351478577,
+   "overshoot_px_frac_ge2_codes": 6.103515261202119e-05
+  },
+  {
+   "pair": 9,
+   "group": "Custom S1.63",
+   "mean_luma": 0.1004737839102745,
+   "g_mid": 1.31314218044281,
+   "g_hf": 1.327579140663147,
+   "change_rms_x1000": 6.760890483856201,
+   "changed_px_frac_ge2_codes": 0.06753706187009811,
+   "p99_abs_change_codes": 6.787397384643555,
+   "overshoot_rms_x1000": 0.7464635968208313,
+   "overshoot_px_frac_ge2_codes": 7.768110663164407e-05
+  },
+  {
+   "pair": 10,
+   "group": "Custom S1.63",
+   "mean_luma": 0.11378131061792374,
+   "g_mid": 1.3198926448822021,
+   "g_hf": 1.3437711000442505,
+   "change_rms_x1000": 9.197663307189941,
+   "changed_px_frac_ge2_codes": 0.0943603515625,
+   "p99_abs_change_codes": 9.00000286102295,
+   "overshoot_rms_x1000": 1.6018105745315552,
+   "overshoot_px_frac_ge2_codes": 0.003717595711350441
+  },
+  {
+   "pair": 11,
+   "group": "Custom S4.00",
+   "mean_luma": 0.06756820529699326,
+   "g_mid": 1.5207875967025757,
+   "g_hf": 2.3009350299835205,
+   "change_rms_x1000": 7.296322822570801,
+   "changed_px_frac_ge2_codes": 0.11984974145889282,
+   "p99_abs_change_codes": 7.787400722503662,
+   "overshoot_rms_x1000": 2.178147315979004,
+   "overshoot_px_frac_ge2_codes": 0.010749955661594868
+  },
+  {
+   "pair": 12,
+   "group": "Custom S4.00",
+   "mean_luma": 0.17136937379837036,
+   "g_mid": 1.3623356819152832,
+   "g_hf": 1.4470384120941162,
+   "change_rms_x1000": 10.95773983001709,
+   "changed_px_frac_ge2_codes": 0.10534112900495529,
+   "p99_abs_change_codes": 11.999999046325684,
+   "overshoot_rms_x1000": 1.0861424207687378,
+   "overshoot_px_frac_ge2_codes": 0.002060768660157919
+  }
+ ],
+ "summary": {
+  "Preset 4 (Upscaled 50-58%: S1.45, P0.73)": {
+   "mean_luma": 0.10478392243385315,
+   "g_mid": 1.3434602320194244,
+   "g_hf": 1.3719652891159058,
+   "change_rms_x1000": 4.676743030548096,
+   "changed_px_frac_ge2_codes": 0.046339830150827765,
+   "p99_abs_change_codes": 4.500000536441803,
+   "overshoot_rms_x1000": 0.9092106521129608,
+   "overshoot_px_frac_ge2_codes": 0.0007601650868309662,
+   "pairs": 4
+  },
+  "Custom S0.80": {
+   "mean_luma": 0.11028922845919926,
+   "g_mid": 1.1975939671198528,
+   "g_hf": 1.1588266293207805,
+   "change_rms_x1000": 2.7570456663767495,
+   "changed_px_frac_ge2_codes": 0.012012828141450882,
+   "p99_abs_change_codes": 2.309270183245341,
+   "overshoot_rms_x1000": 0.4142110049724579,
+   "overshoot_px_frac_ge2_codes": 4.8088302719406784e-05,
+   "pairs": 3
+  },
+  "Custom S1.63": {
+   "mean_luma": 0.10256418337424596,
+   "g_mid": 1.3067639271418254,
+   "g_hf": 1.314457933108012,
+   "change_rms_x1000": 8.335312048594156,
+   "changed_px_frac_ge2_codes": 0.07108228156963985,
+   "p99_abs_change_codes": 7.59579865137736,
+   "overshoot_rms_x1000": 1.0014821688334148,
+   "overshoot_px_frac_ge2_codes": 0.0012854373235313687,
+   "pairs": 3
+  },
+  "Custom S4.00": {
+   "mean_luma": 0.11946878954768181,
+   "g_mid": 1.4415616393089294,
+   "g_hf": 1.8739867210388184,
+   "change_rms_x1000": 9.127031326293945,
+   "changed_px_frac_ge2_codes": 0.11259543523192406,
+   "p99_abs_change_codes": 9.893699884414673,
+   "overshoot_rms_x1000": 1.6321448683738708,
+   "overshoot_px_frac_ge2_codes": 0.006405362160876393,
+   "pairs": 2
+  }
+ }
+}

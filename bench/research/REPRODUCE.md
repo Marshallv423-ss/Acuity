@@ -142,3 +142,37 @@ python _time_modes9.py            # research/claude_timing_p9_modes.json (game c
 ```
 
 Candidate names are prefixes; `Ship …` rows run the mirror with `BAND` on, `P8 …` rows with `BAND = None`. Prototype families (`Band`, `B9`, `Hyb`, `Ad`, `P9`, `P9w`, `P9n`) are in `p9_proto.py`.
+
+P10 (H19) and the rejected H16/H18 runs (`Ship …` rows now use the P10 mirror, `BAND = (4.0, 3.0, 0.2)`):
+
+```powershell
+python _p9_pareto.py dev research/claude_p9_h19b_dev.json Input "H19 r1.0 k3.5" "H19 r1.0 k4.0" "H19 r1.25" "Ship HQ"
+python _p9_pareto.py val research/claude_p10_val.json Input Ship "P8 HQ s" USM1.0 "AMD CAS" RCAS NIS LumaSharpen AdaptiveSharpen Original
+python _p9_pareto.py test research/claude_p10_test.json Input Ship USM1.0 "AMD CAS" RCAS NIS LumaSharpen AdaptiveSharpen Original
+python _p9_pareto.py indep research/claude_p10_indep.json Input "Ship HQ"
+python _p9_h19probe.py            # research/claude_p9_h19_probes.json
+python _p9_w1.py                  # research/claude_p9_w1.json (Stability effect, P8 vs P9)
+python _time_modes10.py           # research/claude_timing_p10_modes.json (game closed)
+```
+
+P11 (H17, band term in Lite). `Ship Lite …` rows run the mirror with `BAND`; `P8 Lite …` rows are P10 Lite (Lite was unchanged from P8 to P10):
+
+```powershell
+python _p9_pareto.py dev research/claude_p10_h17_dev.json Input H17 "P8 Lite" "Ship HQ S0.8"      # also val, bsds_val
+python _p9_pareto.py dev research/claude_p11_h17c_dev.json Input "H17g K4" H17c "P8 Lite"       # also val, bsds_val
+python _p11_mircheck.py           # mirror vs p9_proto.lite9 (max 6e-7)
+python _p9_pareto.py test research/claude_p11_test.json Input "Ship Lite" "Ship HQ S0.8" "P8 Lite" USM1.0 "AMD CAS" RCAS LumaSharpen
+python _p9_pareto.py indep research/claude_p11_indep.json Input "Ship Lite" "P8 Lite" "Ship HQ S0.8"
+python _p11_probes.py             # research/claude_p11_probes.json
+python _time_modes11.py           # research/claude_timing_p11_modes.json (game closed)
+python _p11_ingame.py; python _p11_ingame_repro.py; python _p11_ingame_gate.py   # in-game pairs in research/ingame/p11 (local only)
+python _p9_pareto.py dev research/claude_p11_h21_dev.json "Ship HQ s" H21 USM1.0 Input   # also val; summary: python _matched.py <json> 1.15,1.2,1.25 "Ship HQ" H21 USM1.0
+python _p9_pareto.py dev research/claude_p11_h22_dev.json Input "Ship HQ s" H22 "P8 HQ s" USM1.0   # also val, bsds_val
+# FH6: download data/train-0000{0,1}-of-00002.parquet from huggingface.co/datasets/Botya/FH6-Temporal-Upscaling-Benchmark into bench/ext/fh6
+python _p9_pareto.py fh6_dev research/claude_p11_fh6_dev.json Input "Ship HQ s" "Ship Lite" "P8 HQ s" "P8 Lite s" USM1.0 "AMD CAS" RCAS NIS LumaSharpen AdaptiveSharpen   # also fh6_test (run once per frozen version)
+python _p9_pareto.py dlss_test research/claude_p11_dlss_test.json Input "Ship HQ s" "Ship Lite" "P8 HQ s" "P8 Lite s" USM1.0 "AMD CAS" RCAS NIS LumaSharpen AdaptiveSharpen   # user captures in research/ingame/dlss (local)
+python _p11_gameplay.py           # research/claude_p11_gameplay.json, ingame/p11/gameplay_crops.png (pairs 14-15, local)
+python _p11_w2probes.py          # research/claude_p11_w2probes.json (HUD text, aliased vs AA gratings)
+python _p9_pareto.py fresh research/claude_p11_fresh.json Input Ship "P8 HQ s" "P8 Lite s" USM1.0 "AMD CAS" RCAS NIS LumaSharpen AdaptiveSharpen Original   # fresh split, run once
+python benchmark_motion.py --roles research/validation_shortlist_roles.json --split val --output research/claude_val_motion_p10.json --fps 60   # ACUITY_ADAPTIVE=2 for _mode2
+```

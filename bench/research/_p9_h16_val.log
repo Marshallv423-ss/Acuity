@@ -1,0 +1,27 @@
+C:\Users\mrytm\AppData\Local\Programs\Python\Python312\Lib\site-packages\torchvision\models\_utils.py:208: UserWarning: The parameter 'pretrained' is deprecated since 0.13 and may be removed in the future, please use 'weights' instead.
+  warnings.warn(
+C:\Users\mrytm\AppData\Local\Programs\Python\Python312\Lib\site-packages\torchvision\models\_utils.py:223: UserWarning: Arguments other than a weight enum or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior is equivalent to passing `weights=AlexNet_Weights.IMAGENET1K_V1`. You can also use `weights=AlexNet_Weights.DEFAULT` to get the most up-to-date weights.
+  warnings.warn(msg)
+xess_synthetic done
+xess_synthetic done
+xess_synthetic done
+xess_synthetic done
+xess_synthetic done
+xess_synthetic done
+== xess_synthetic
+Input                  gmid 1.000 ghf 1.000 det 18.64 lp 0.0653 psnr 29.22 chg 0.0 oor 2.25
+USM1.0 a0.25           gmid 1.103 ghf 1.236 det 20.93 lp 0.0706 psnr 28.57 chg 7.6 oor 3.67
+USM1.0 a0.5            gmid 1.205 ghf 1.466 det 23.87 lp 0.0842 psnr 27.69 chg 15.0 oor 5.67
+Ship HQ S0.8           gmid 1.209 ghf 1.484 det 24.25 lp 0.0814 psnr 27.69 chg 16.9 oor 4.59
+H16r5 S0.8             gmid 1.220 ghf 1.546 det 24.93 lp 0.0841 psnr 27.56 chg 17.8 oor 4.99
+H16m0.1 S0.8           gmid 1.243 ghf 1.558 det 25.26 lp 0.0864 psnr 27.41 chg 18.7 oor 5.47
+H16m0.25 S0.8          gmid 1.277 ghf 1.630 det 26.37 lp 0.0921 psnr 27.12 chg 20.8 oor 6.40
+H16r5m0.25 S0.8        gmid 1.281 ghf 1.651 det 26.65 lp 0.0932 psnr 27.07 chg 21.1 oor 6.56
+Ship HQ S1.6           gmid 1.300 ghf 1.799 det 28.66 lp 0.1001 psnr 26.63 chg 25.8 oor 6.05
+H16m0.5 S0.8           gmid 1.305 ghf 1.686 det 27.32 lp 0.0971 psnr 26.87 chg 22.6 oor 7.12
+H16r5 S1.6             gmid 1.322 ghf 1.921 det 30.10 lp 0.1074 psnr 26.37 chg 27.6 oor 6.95
+H16m0.1 S1.6           gmid 1.354 ghf 1.918 det 30.44 lp 0.1093 psnr 26.19 chg 28.8 oor 7.61
+USM1.0 a1.0            gmid 1.409 ghf 1.916 det 30.82 lp 0.1228 psnr 25.76 chg 29.5 oor 10.93
+H16m0.25 S1.6          gmid 1.422 ghf 2.058 det 32.70 lp 0.1213 psnr 25.64 chg 32.8 oor 9.72
+H16r5m0.25 S1.6        gmid 1.436 ghf 2.127 det 33.61 lp 0.1256 psnr 25.48 chg 34.0 oor 10.33
+H16m0.5 S1.6           gmid 1.505 ghf 2.212 det 35.44 lp 0.1357 psnr 24.99 chg 37.8 oor 12.20

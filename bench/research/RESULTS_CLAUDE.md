@@ -246,3 +246,89 @@ Run once on the frozen shader `532d6059…` ([claude_p9_test.json](claude_p9_tes
 | Path-traced spp | g 1.103: 31.62 / 0.1653 / 11.53 | S4 (max), g 1.046: 42.22 / 0.2454 / 13.00 | RCAS 0.5, g 1.060: 32.36 / 0.1825 / 13.56 |
 
 Timing, probes, motion and validation: [STATUS.md](STATUS.md), research log phase 9.
+
+### P9 on the independent Kodak/Urban100 set (matched g; [claude_p9_indep.json](claude_p9_indep.json))
+
+| Family | P9 HQ default | Best other at similar g (LPIPS) |
+|---|---|---|
+| Sharp | g 1.160: 17.01 / 0.0187 / 0.58 | USM σ1 a0.5 g 1.210: 0.0273 (oor 7.05) |
+| Noise | g 1.149: 31.16 / 0.1364 / 1.98 | P8 s1.6 g 1.158: 0.1341 (detail 32.66, oor 2.31) |
+| Blur | g 1.162: 31.76 / 0.1439 / 0.10 | P8 s0.8 g 1.146: 0.1435 |
+| TAA8 | g 1.175: 17.03 / 0.0286 / 0.03 | LumaSharpen 1.25 g 1.207: 0.0181; CAS 0.5 g 1.188: 0.0184 |
+| Upscale | g 1.164: 33.92 / 0.0893 / 1.31 | P8 s0.8 g 1.132: 0.0852; LumaSharpen 1.25 g 1.204: 0.0898 |
+| Alias | g 1.174: 47.19 / 0.0967 / 0.35 | RCAS 0.5 g 1.144: 0.0851; CAS 0.5 g 1.182: 0.0853 |
+
+## P10 (band term with fine-pattern protection), real-render test ([claude_p10_test.json](claude_p10_test.json))
+
+| Family | P10 HQ default | P9 HQ default | USM σ1 a0.5 |
+|---|---|---|---|
+| XeSS Bridge | g 1.149: 12.72 / 0.0394 / 1.92 | g 1.153: 13.17 / 0.0406 / 2.06 | g 1.180: 12.89 / 0.0390 / 2.66 |
+| NVIDIA FRUC | g 1.181: 13.02 / 0.0492 / 1.81 | g 1.182: 13.60 / 0.0505 / 1.98 | g 1.194: 12.67 / 0.0431 / 2.86 |
+| Path-traced spp | g 1.104: 30.45 / 0.1616 / 11.24 | g 1.103: 31.62 / 0.1653 / 11.53 | g 1.216: 41.03 / 0.2452 / 19.64 |
+
+## P11 (band term in Lite), real-render test ([claude_p11_test.json](claude_p11_test.json))
+
+Third use of the real-render test split, the first for Lite. g / detail / LPIPS / oor:
+
+| Family | P11 Lite default | P10 Lite default | P10 Lite S2.0 | Closest competitor in g |
+|---|---|---|---|---|
+| XeSS Bridge | g 1.118: 12.62 / 0.0365 / 1.55 | g 1.088: 13.18 / 0.0371 / 1.52 | g 1.154: 17.44 / 0.0584 / 1.89 | LumaSharpen 0.65 g 1.125: 12.51 / 0.0379 / 2.36 |
+| NVIDIA FRUC | g 1.135: 12.59 / 0.0422 / 1.24 | g 1.095: 12.82 / 0.0430 / 1.21 | g 1.180: 19.38 / 0.0886 / 1.51 | LumaSharpen 0.65 g 1.128: 11.65 / 0.0423 / 2.41 |
+| Path-traced spp | g 1.078: 28.86 / 0.1563 / 10.85 | g 1.038: 31.24 / 0.1689 / 11.23 | g 1.076: 38.70 / 0.2030 / 12.41 | RCAS 0.5 g 1.060: 32.36 / 0.1825 / 13.56 |
+
+USM σ1 interpolated to the same g is better on LPIPS on XeSS and FRUC (W4). Indep ([claude_p11_indep.json](claude_p11_indep.json)): sharp and noise better than P10 Lite; TAA8 0.0391 vs 0.0329, upscale and blur slightly worse (W3).
+
+## P11 in-game (Dawnwalker, [claude_p11_ingame.json](claude_p11_ingame.json))
+
+Exact before/after pairs (ReShade `SaveBeforeShot`), 12 cutscene frames, HQ with temporal history, 1280×720 swap chain. Mean g_mid / g_hf / change RMS ×1000: S0.80 1.198 / 1.159 / 2.8; Preset 4 (S1.45) 1.343 / 1.372 / 4.7; S1.63 1.307 / 1.314 / 8.3; S4.00 1.442 / 1.874 / 9.1. Overshoot beyond the input 3×3 range by ≥ 2 codes: ≤ 0.1% of pixels up to S1.63, 0.6% at S4. Different scenes per setting, so the rows are not a matched sweep.
+
+## P11 on Dawnwalker DLSS Balanced vs DLAA, 1440p ([claude_p11_dlss_test.json](claude_p11_dlss_test.json))
+
+Six user-captured scenes, 35 aligned 512² tiles, run once. DLSS Balanced is already close to DLAA (reference/input mid-band amplitude 1.00–1.06), so every sharpener increases the error; the comparison is at matched intensity.
+
+| Method | g_mid | LPIPS | detail RMSE | g_hf | oor |
+|---|---|---|---|---|---|
+| Input (DLSS Balanced) | 1.000 | 0.0589 | 7.84 | 1.00 | 3.19 |
+| P11 HQ S0.4 | 1.098 | 0.0627 | 8.60 | 1.09 | 3.40 |
+| P11 HQ S0.8 | 1.181 | 0.0696 | 9.59 | 1.20 | 3.63 |
+| P11 Lite S0.8 | 1.130 | 0.0645 | 9.11 | 1.10 | 3.44 |
+| P8 HQ S4 | 1.120 | 0.1002 | 12.60 | 1.93 | 4.13 |
+| USM σ1 (interp. g 1.20) | 1.20 | 0.0757 | 9.70 | 1.41 | 4.25 |
+| LumaSharpen 0.65 | 1.187 | 0.0823 | 9.98 | 1.58 | 4.38 |
+| AMD CAS 0.25 | 1.200 | 0.0905 | 10.50 | 1.77 | 4.86 |
+| NIS 0.25 | 1.168 | 0.0898 | 11.24 | 1.68 | 4.33 |
+| RCAS 0.5 | 1.232 | 0.0978 | 10.77 | 1.86 | 4.99 |
+
+## P11 on FH6 (FSR 4.1.1 vs native TAA, fresh; [claude_p11_fh6_test.json](claude_p11_fh6_test.json))
+
+| Method (test, pooled over 3 clips × 8 frames) | g_mid | LPIPS | detail RMSE | g_hf | oor |
+|---|---|---|---|---|---|
+| Input | 1.000 | 0.1457 | 14.10 | 1.00 | 2.92 |
+| **P11 HQ S0.4** | 1.128 | **0.1420** | 14.59 | 1.20 | 3.18 |
+| **P11 HQ S0.8** | 1.214 | **0.1451** | 15.34 | 1.46 | 3.44 |
+| P11 Lite S0.8 | 1.162 | 0.1434 | 15.03 | 1.41 | 3.24 |
+| P8 HQ S4 | 1.212 | 0.1919 | 20.75 | 2.87 | 3.97 |
+| USM σ1 (interp. g 1.20) | 1.20 | 0.1493 | 16.07 | 1.52 | 4.00 |
+| AdaptiveSharpen 0.5 | 1.244 | 0.1486 | 16.10 | 1.52 | 4.09 |
+| LumaSharpen 1.25 | 1.231 | 0.1636 | 17.91 | 1.92 | 4.98 |
+| AMD CAS 0.5 | 1.172 | 0.1630 | 18.03 | 1.83 | 5.15 |
+| RCAS 0.5 | 1.154 | 0.1609 | 17.88 | 1.79 | 4.90 |
+| NIS 0.25 | 1.153 | 0.1524 | 16.86 | 1.82 | 3.72 |
+
+The reference is native TAA (not supersampled); residual misalignment affects all methods equally.
+
+## P11 on Dawnwalker gameplay frames ([claude_p11_gameplay.json](claude_p11_gameplay.json))
+
+Two gameplay frames with HUD (1280×720, DLSS). The in-game S4 output matches the mirror (corr 0.994–0.995), so the settings were swept offline on the Before frames. Scene mid-band / high-band gain: P11 S0.8 1.13–1.19 / 1.20–1.23, Preset 4 1.19–1.27 / 1.33–1.40, S4 1.23–1.33 / 1.52–1.63; P8 S0.8 1.04 / 1.25, Preset 4 1.06–1.07 / 1.44, S4 1.07–1.08 / 1.78–1.81. P11's default exceeds P8's maximum mid-band gain at lower high-band gain. Pixels overshooting the input 3×3 range by ≥ 2 codes: ≤ 1% for all.
+
+## P11 on the fresh real-render split ([claude_p11_fresh.json](claude_p11_fresh.json))
+
+The 14 CGVQD clips no earlier phase evaluated, frozen after P11 and run once. g / detail / LPIPS / oor:
+
+| Family | P11 HQ default | P8 HQ Strength 4 | Best competitor near the same g |
+|---|---|---|---|
+| NPPD 8 spp (2) | 1.155: 23.55 / 0.1501 / 2.82 | 1.104: 29.67 / 0.1643 / 3.55 | LumaSharpen 1.25 1.154: 24.91 / 0.1519 / 4.70 |
+| ALSARR shading (4) | 1.115: 18.29 / 0.0834 / 0.91 | 1.024: 21.54 / 0.1000 / 0.96 | USM σ1 a0.25 1.100: 18.62 / 0.0872 / 1.57 |
+| Gaussian splatting (8) | 1.138: 13.29 / 0.1079 / 2.55 | 1.452: 27.48 / 0.2063 / 7.10 | LumaSharpen 0.65 1.137: 11.71 / 0.0958 / 2.91 |
+
+On Gaussian splatting P11 equals P8 (the regions read as soft) and is worse than USM, LumaSharpen and CAS at matched g (W15).

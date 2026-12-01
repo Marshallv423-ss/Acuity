@@ -1,0 +1,123 @@
+{
+ "P11 HQ S0.8": {
+  "hud_flat_rms_near_text": 11.176918983459473,
+  "hud_flat_max_abs": 65.00000762939453,
+  "hud_flat_rms_background": 0.0,
+  "hud_texture_rms_near_text": 12.887653350830078,
+  "hud_texture_max_abs": 70.0,
+  "hud_texture_rms_background": 3.4552371501922607,
+  "grating_gain_aa_mean": 1.0326374570528667,
+  "grating_gain_aliased_mean": 1.0388087034225464,
+  "hud_texture_w_mean": 0.0
+ },
+ "P8 HQ S0.8": {
+  "hud_flat_rms_near_text": 4.9618096351623535,
+  "hud_flat_max_abs": 25.999998092651367,
+  "hud_flat_rms_background": 0.0,
+  "hud_texture_rms_near_text": 6.034597396850586,
+  "hud_texture_max_abs": 32.999996185302734,
+  "hud_texture_rms_background": 2.6460986137390137,
+  "grating_gain_aa_mean": 1.036930216683282,
+  "grating_gain_aliased_mean": 1.043776763810052,
+  "hud_texture_w_mean": 0.0
+ },
+ "P11 Lite S0.8": {
+  "hud_flat_rms_near_text": 10.02078914642334,
+  "hud_flat_max_abs": 65.00000762939453,
+  "hud_flat_rms_background": 0.0,
+  "hud_texture_rms_near_text": 10.773714065551758,
+  "hud_texture_max_abs": 70.99998474121094,
+  "hud_texture_rms_background": 2.9022583961486816,
+  "grating_gain_aa_mean": 1.0375719798935785,
+  "grating_gain_aliased_mean": 1.0349811050626967,
+  "hud_texture_w_mean": 0.0
+ },
+ "P11 HQ S1.6": {
+  "hud_flat_rms_near_text": 16.038860321044922,
+  "hud_flat_max_abs": 87.00001525878906,
+  "hud_flat_rms_background": 0.0,
+  "hud_texture_rms_near_text": 18.183195114135742,
+  "hud_texture_max_abs": 107.00001525878906,
+  "hud_texture_rms_background": 6.05385160446167,
+  "grating_gain_aa_mean": 1.0650312105814617,
+  "grating_gain_aliased_mean": 1.06725017229716,
+  "hud_texture_w_mean": 0.0
+ },
+ "P8 HQ S1.6": {
+  "hud_flat_rms_near_text": 8.409032821655273,
+  "hud_flat_max_abs": 47.000003814697266,
+  "hud_flat_rms_background": 0.0,
+  "hud_texture_rms_near_text": 10.420729637145996,
+  "hud_texture_max_abs": 62.0,
+  "hud_texture_rms_background": 4.861898899078369,
+  "grating_gain_aa_mean": 1.069774455494351,
+  "grating_gain_aliased_mean": 1.0768813292185466,
+  "hud_texture_w_mean": 0.0
+ },
+ "P11 Lite S1.6": {
+  "hud_flat_rms_near_text": 15.07841968536377,
+  "hud_flat_max_abs": 88.00001525878906,
+  "hud_flat_rms_background": 0.0,
+  "hud_texture_rms_near_text": 15.984140396118164,
+  "hud_texture_max_abs": 109.00001525878906,
+  "hud_texture_rms_background": 5.119777679443359,
+  "grating_gain_aa_mean": 1.0611975987752278,
+  "grating_gain_aliased_mean": 1.0586003330018785,
+  "hud_texture_w_mean": 0.0
+ },
+ "P11 HQ S4.0": {
+  "hud_flat_rms_near_text": 20.422016143798828,
+  "hud_flat_max_abs": 111.00003051757812,
+  "hud_flat_rms_background": 0.0,
+  "hud_texture_rms_near_text": 22.904939651489258,
+  "hud_texture_max_abs": 117.00001525878906,
+  "hud_texture_rms_background": 9.610151290893555,
+  "grating_gain_aa_mean": 1.1090723276138306,
+  "grating_gain_aliased_mean": 1.1153780221939087,
+  "hud_texture_w_mean": 0.0
+ },
+ "P8 HQ S4.0": {
+  "hud_flat_rms_near_text": 15.266430854797363,
+  "hud_flat_max_abs": 77.00000762939453,
+  "hud_flat_rms_background": 0.0,
+  "hud_texture_rms_near_text": 18.14097785949707,
+  "hud_texture_max_abs": 83.0,
+  "hud_texture_rms_background": 8.56145191192627,
+  "grating_gain_aa_mean": 1.130352709028456,
+  "grating_gain_aliased_mean": 1.1392388476265802,
+  "hud_texture_w_mean": 0.0
+ },
+ "P11 Lite S4.0": {
+  "hud_flat_rms_near_text": 19.797597885131836,
+  "hud_flat_max_abs": 113.0,
+  "hud_flat_rms_background": 0.0,
+  "hud_texture_rms_near_text": 20.811779022216797,
+  "hud_texture_max_abs": 119.00001525878906,
+  "hud_texture_rms_background": 8.215972900390625,
+  "grating_gain_aa_mean": 1.0997965468300714,
+  "grating_gain_aliased_mean": 1.0967716640896268,
+  "hud_texture_w_mean": 0.0
+ },
+ "USM1.0 a0.25": {
+  "hud_flat_rms_near_text": 9.293457984924316,
+  "hud_flat_max_abs": 27.000028610229492,
+  "hud_flat_rms_background": 0.0,
+  "hud_texture_rms_near_text": 8.475509643554688,
+  "hud_texture_max_abs": 28.000028610229492,
+  "hud_texture_rms_background": 2.1027486324310303,
+  "grating_gain_aa_mean": 1.2275650103886921,
+  "grating_gain_aliased_mean": 1.2303289969762166,
+  "hud_texture_w_mean": 0.0
+ },
+ "USM1.0 a0.5": {
+  "hud_flat_rms_near_text": 16.344375610351562,
+  "hud_flat_max_abs": 47.0000114440918,
+  "hud_flat_rms_background": 0.013205070979893208,
+  "hud_texture_rms_near_text": 15.224486351013184,
+  "hud_texture_max_abs": 50.999996185302734,
+  "hud_texture_rms_background": 4.173494338989258,
+  "grating_gain_aa_mean": 1.459380070368449,
+  "grating_gain_aliased_mean": 1.4579339027404785,
+  "hud_texture_w_mean": 0.0
+ }
+}

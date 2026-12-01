@@ -22,12 +22,12 @@ The positive and negative limits each start with the distance to the correspondi
 The local confidence saturates at an overlap ratio of about 0.53. As a result, the fixed-strength gain ignored blur severity, changed already-sharp images and amplified noise. Small passes estimate noise and softness per region.
 
 - **`ACUITY_ADAPTIVE=1` (default since P6):** every tier raises its grain threshold to the regional noise floor, and **Strength is used as set**, so the slider means the same on every image.
-  - HQ and Fast (P8) run all three passes below and use m only to gate the soft-peak allowance.
-  - Lite has no peak allowance, so it runs the Block and Cell passes only (R32F blocks holding the mean |checker|, R32F cells holding the noise floor).
+  - Every tier runs all three passes below (Lite since P11) and uses m only through the softness gate g = saturate(2m − 1): HQ and Fast gate the soft-peak allowance with it (P8), and every tier blends toward the band term where g < 1 (P9 HQ/Fast, P11 Lite).
+  - Up to P10, Lite in mode 1 ran the Block and Cell passes only (R32F blocks holding the mean |checker|, R32F cells holding the noise floor).
 - **`ACUITY_ADAPTIVE=2` (P5):** all three passes below. Strength is also multiplied by the regional softness m. This is the fidelity-calibrated mode: it scores best on the BSDS benchmark, but on game upscaler output m stays near 0.5, so it halves the user's Strength (in-game feedback, 2026-12-01).
 - **`ACUITY_ADAPTIVE=0`:** fixed strength, no passes.
 
-The steps below describe the three-pass statistics (mode 2, and mode 1 for HQ/Fast). Lite in mode 1 runs the same noise-floor arithmetic, without overlap sums, the ratio or the Scale pass, and its bilinear lookup reads the cells texture.
+The steps below describe the three-pass statistics, used by every tier in modes 1 and 2.
 
 1. **Block pass** (one RG32F texel per 8×8 block).
    - It samples four sites at distinct rows and columns, (x, y) = (1,0), (5,3), (2,4), (6,7).
@@ -57,12 +57,12 @@ Per-pass overhead dominates at low resolution. The first version (8 rook sites w
 
 ## Band term (P9)
 
-HQ and Fast in the regional modes (`ACUITY_ADAPTIVE` 1 and 2) blend the pixel-scale amount with a mid-band term, using the softness gate g = saturate(2m − 1) that also gates the soft-peak allowance:
+HQ and Fast in the regional modes (`ACUITY_ADAPTIVE` 1 and 2), and Lite since P11 (see below), blend the pixel-scale amount with a mid-band term, using the softness gate g = saturate(2m − 1) that also gates the soft-peak allowance:
 
-amount = g · amount_pixel + (1 − g) · K · S · Y_hp · e² / (e² + t² + 8·nf²), with Y_hp = Y − B₅ₓ₅ ∗ Y
+amount = g · amount_pixel + (1 − g) · K · S · (1 − P·ν) · Y_hp · e² / (e² + t² + 8·nf²), with Y_hp = Y − B₅ₓ₅ ∗ Y
 
 - B₅ₓ₅ is separable [q/2, q/2, 1 − 2q, q/2, q/2], q = 0.2 (variance 5q, σ = 1). Weights: centre 0.36, the 8 axis texels 0.06, the 16 others 0.01.
-- K = 1.875, so the default S = 0.8 gives a band gain of 1.5. S includes mode 2's m scaling.
+- K = 4 (P10). P is Fine-pattern protection (Stability) and ν the pixel term's Nyquist cue |near| / (span·freq), so the band shares the pixel term's protection factor. At the default P = 0.73 the band gain ranges over 0.27–1 × 4S. S includes mode 2's m scaling. P9 used K = 1.875 without the protection factor; that made the slider ineffective in band regions (noise gain fixed at 1.033) and was worse at matched intensity on real XeSS.
 - e is the grain-support edge measure, t the grain threshold raised to the noise floor nf as before. The band's own threshold is √(t² + 8·nf²), i.e. 3·nf at Grain protection 0. At 1·nf the flat-noise gain was 1.128; at 3·nf it is 1.033 (P8 1.031), with XeSS mid-band gain 1.193 → 1.182.
 - The P8 limiter (local 3×3 range, margin, gated peak allowance) applies to the blended amount, so edges keep P8's halo and overshoot behaviour.
 
@@ -73,6 +73,8 @@ Implementation: the PS path reads the 16 off-axis texels as four bilinear fetche
 ## Lite tier
 
 `ACUITY_FAST=2` uses a 5-texel Laplacian `c − mean(N)` with the same Nyquist protection (`|lap|/(C+ε)` against 0.22) and the same smooth limit to the 5-texel range plus 1.5% of local contrast. There is no slope estimator. The shared sliders map onto its scale: strength × 0.9375 (kernel gain 3.75 × strength), protection + 0.17. SDR applies the luma shift additively; the HDR paths are shared with HQ and Fast. Lite has no history path.
+
+Band term in Lite (P11): with `ACUITY_ADAPTIVE` ≥ 1, delta = g · delta_lite + (1 − g) · K · S′ · (1 − P′·ν_lite) · Y_hp · e² / (e² + t² + 9·nf²), before the same smooth range limit. K = 4 and Y_hp, g, e and nf are as in the HQ band term. S′ = strength × 0.9375 and P′ = protection + 0.17 are Lite's mapped sliders, and ν_lite is Lite's own Nyquist cue. In code the gain is (`_ACUITY_BAND_GAIN` / `_ACUITY_LITE_GAIN`) × settings.x. The band needs 8 extra fetches (4 axis texels at distance 2, 4 bilinear off-axis quadrants; scRGB uses 16 point taps), skipped where g = 1. A 4-fetch variant (centre 0.216, cross 0.12, quadrants 0.019; H17c) saved 0.026 ms at 4K but was 1–2% worse on detail RMSE on every real-render family.
 
 ## Color
 

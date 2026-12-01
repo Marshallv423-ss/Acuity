@@ -76,18 +76,25 @@ PROT_MAP = None
 PEAK_SOFT = None  # H9 research toggle: (rho0, tau) or None
 PEAK_REGIONAL = (0.5, 0.5)  # H11, shipping in P8: allowance x clamp((m - 0.5) / 0.5) when ADAPTIVE; None disables
 # P9 band term (phase 9): (gain per strength, noise-floor multiple, q of the 5x5 separable [q/2,q/2,1-2q,q/2,q/2] blur).
-# amount = w * amount_P8 + (1 - w) * K * strength * support_band * (y - blur(y)), w = the P8 gate clamp(2m - 1).
-BAND = (1.875, 3.0, 0.2)
+# amount = w * amount_P8 + (1 - w) * K * strength * (1 - stability * nyquist) * support_band * (y - blur(y)),
+# w = the P8 gate clamp(2m - 1). The Nyquist cue and Stability are the pixel term's own (H19, P10).
+BAND = (4.0, 3.0, 0.2)  # P10 (H19): K = 4 with the Stability x Nyquist protection; P9 was (1.875, 3.0, 0.2) without it
 
 
 def band_highpass(y, q):
     """y - blur(y), 25 taps with replicate borders, summed in the shader's order."""
+    if BAND_SIGMA:  # H23 research toggle: separable 5-tap Gaussian blur of the given sigma instead of the q kernel
+        import math
+        w = [math.exp(-k * k / (2 * BAND_SIGMA ** 2)) for k in (-2, -1, 0, 1, 2)]; w = [v / sum(w) for v in w]
+        t = taps(y, 2)
+        return t(0, 0) - sum(w[i + 2] * w[j + 2] * t(i, j) for i in range(-2, 3) for j in range(-2, 3))
     t = taps(y, 2)
     a, o = (1 - 2 * q) * (q / 2), (q / 2) * (q / 2)
     axis = (t(0, -1) + t(0, 1)) + (t(-1, 0) + t(1, 0)) + ((t(0, -2) + t(0, 2)) + (t(-2, 0) + t(2, 0)))
     off = ((t(-1, -1) + t(1, -1)) + (t(-1, 1) + t(1, 1))) + ((t(-2, -1) + t(2, -1)) + (t(-2, 1) + t(2, 1))) +           ((t(-1, -2) + t(1, -2)) + (t(-1, 2) + t(1, 2))) + ((t(-2, -2) + t(2, -2)) + (t(-2, 2) + t(2, 2)))
     c = t(0, 0)
     return c - ((1 - 2 * q) ** 2 * c + a * axis + o * off)
+BAND_SIGMA = None  # H23: Gaussian band kernel sigma (None = shipping q kernel)
 QUIET_POOL = 1  # H2: blocks pooled k x k before the regional minimum (1 = shipping)
 SUPPORT_CURV = 0.0  # H1: weight of the 4-neighbour Laplacian in the grain-support structure energy
 GAMUT = "clamp"  # SDR out-of-cube handling: "clamp" (limit the luma shift; P7) or "compress" (chroma toward the target; P6 and earlier)
@@ -137,6 +144,10 @@ def effective(controls):
 
 
 PEAK_GATE = 0.3
+GATE_OPEN = (0.5, 0.5)  # H22: HQ/Fast band/pixel switch w = clamp((m - m0) / tau); (0.5, 0.5) = shipping, large m0 = band everywhere
+LIMIT_POOL = 0      # H21: limiter attenuation pooled over a (2k+1)^2 neighbourhood; 0 = per-pixel (shipping)
+LIMIT_MODE = "max"  # "max" (neighbourhood max ratio, then per-pixel) or "rms"
+LIMIT_GAIN = 1.0    # H21: extra pre-limit gain so the pooled limiter can be compared at matched intensity
 USE_PEAK_GATE = True    # False reproduces the Codex frozen candidate
 HQ_GREEN_CUE = True     # False reproduces the Codex frozen candidate
 HQ_TRIPLETS = [((-1, -1), (0, -1), (1, -1)), ((-1, 0), (0, 0), (1, 0)), ((-1, 1), (0, 1), (1, 1)),
@@ -277,10 +288,10 @@ def analyze(rgb, controls=Controls(), fast=False, space=1):
     amount = gain * support * (k1 * near + k2 * diag + k3 * far)
     if BAND is not None and ADAPTIVE:  # P9: band term where the region reads sharp (w < 1)
         mreg, quiet = regional(rgb, space)
-        wgt = ((mreg - 0.5) / 0.5).clamp(0, 1)
+        wgt = ((mreg - GATE_OPEN[0]) / GATE_OPEN[1]).clamp(0, 1)
         edge = 0.25 * ((e - w).abs() + (s - n).abs())
         band2 = grain_adjust * grain_adjust + (BAND[1] * NOISE_GAIN * quiet).square()
-        ub = BAND[0] * (strength * m) * band_highpass(y, BAND[2]) * (edge.square() + 1e-12) / (edge.square() + band2 + 1e-12)
+        ub = BAND[0] * (strength * m) * (1 - stability * nyquist) * band_highpass(y, BAND[2]) * (edge.square() + 1e-12) / (edge.square() + band2 + 1e-12)
         amount = torch.where(wgt < 1, amount * wgt + ub * (1 - wgt), amount)
     extra = (margin + margin_adjust) * span
     if controls.preset == 0:
@@ -302,7 +313,18 @@ def analyze(rgb, controls=Controls(), fast=False, space=1):
     gate_dn = (peak_dn * scale).clamp(0, 1) if USE_PEAK_GATE else 1.0
     upper = (hi - c) + extra + allowance * gate_up + EPS
     lower = (c - lo) + extra + allowance * gate_dn + EPS
-    normalized = (amount / torch.where(amount >= 0, upper, lower)).square()
+    ratio = amount / torch.where(amount >= 0, upper, lower)
+    if LIMIT_POOL:  # H21 research toggle: share the limiter's attenuation over a neighbourhood (0 = shipping per-pixel)
+        import torch.nn.functional as F
+        k = 2 * LIMIT_POOL + 1
+        amount = amount * LIMIT_GAIN
+        r = ratio.abs()
+        pooled = F.max_pool2d(r, k, 1, LIMIT_POOL) if LIMIT_MODE.startswith("max") else F.avg_pool2d(r.square(), k, 1, LIMIT_POOL, count_include_pad=False).sqrt()
+        amount = amount * torch.rsqrt((1 + pooled.square().square()).sqrt())
+        if LIMIT_MODE == "max1":  # pooled max >= |ratio| already keeps |delta| below the limit
+            return c, amount, confidence, span, (n, s, w, e), upper, lower
+        ratio = amount / torch.where(amount >= 0, upper, lower)
+    normalized = ratio.square()
     delta = amount * torch.rsqrt((1 + normalized.square()).sqrt())
     return c, delta, confidence, span, (n, s, w, e), upper, lower
 
@@ -329,6 +351,14 @@ def lite_delta(rgb, controls=Controls(), space=1):
         threshold2 = torch.as_tensor(threshold2, device=y.device, dtype=y.dtype)
         gain = gain * torch.where(threshold2 > 0, (edge.square() + 1e-12) / (edge.square() + threshold2 + 1e-12), torch.ones_like(edge))
     delta = gain * lap
+    if BAND is not None and ADAPTIVE:  # P11: band term where the region reads sharp (see analyze)
+        mreg, quiet = regional(rgb, space)
+        wgt = ((mreg - 0.5) / 0.5).clamp(0, 1)
+        edge = 0.25 * ((e - w).abs() + (s - n).abs())
+        band2 = grain_adjust * grain_adjust + (BAND[1] * NOISE_GAIN * quiet).square()
+        ub = (BAND[0] * strength * m) * (1 - min(max(stability + 0.17, 0.0), 1.0) * nyquist) * band_highpass(y, BAND[2])
+        ub = ub * (edge.square() + 1e-12) / (edge.square() + band2 + 1e-12)
+        delta = torch.where(wgt < 1, delta * wgt + ub * (1 - wgt), delta)
     extra = (0.015 + margin_adjust) * span
     if controls.preset == 0:
         extra = extra + min(max(controls.floor, 0.0), 0.05)
