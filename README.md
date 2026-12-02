@@ -25,7 +25,7 @@ Compared with the original Acuity:
 
 Noise amplification is 1.03× (fixed strength 1.09×). Mode 2 scored 0.683 on its own test run, because it changes already-sharp images less, but it gives very mild softness less correction.
 
-In 60 FPS motion tests on the held-out test split (11 scenarios), default HQ has the least motion-compensated frame-to-frame error of all methods: 17.0, or 16.5 with history. Fixed strength scores 17.5, LumaSharpen 18.2, RCAS 18.6, AMD CAS 19.0, and the original Acuity 19.1 (17.7 with history). HQ also flickers least. The original has slightly better per-frame LPIPS (0.041 vs 0.043) because it sharpens harder. Lite at fixed strength costs about the same as RCAS (0.064 ms at 4K) and 0.170 ms at its default (noise floor and mid-band boost).
+In 60 FPS motion tests on the held-out test split (11 scenarios), default HQ has the least motion-compensated frame-to-frame error of all methods: 17.0, or 16.5 with history. Fixed strength scores 17.5, LumaSharpen 18.2, RCAS 18.6, AMD CAS 19.0, and the original Acuity 19.1 (17.7 with history). HQ also flickers least. The original has slightly better per-frame LPIPS (0.041 vs 0.043) because it sharpens harder. Lite at fixed strength costs about the same as RCAS (0.058 ms at 4K) and 0.168 ms at its default (noise floor and mid-band boost).
 
 **Real game renders, at matched sharpening intensity.** These numbers come from a held-out test of 19 clips, run once on the frozen shader: XeSS, path-traced, and NVIDIA frame generation, each scored against native or reference frames. Intensity is the mid-band (0.1–0.3 cycles/px) gain.
 - **Against earlier versions:** at default, HQ (P10) sharpens about as visibly as P8 at Strength 2.4. On XeSS it has much less error (detail 12.7 vs 18.0, LPIPS 0.039 vs 0.070) and less overshoot. On noisy path-traced frames, P8 could not exceed 1.05× even at Strength 4. P10 is also better than P9 on all three families at equal intensity.
@@ -50,7 +50,7 @@ Start with **Custom**, **Restoration strength 0.80** and **Fine-pattern protecti
 - **Restoration strength** scales the correction (0–4). It is applied as set by default; with `ACUITY_ADAPTIVE=2` it is further multiplied by the regional softness factor (0.5–2).
 - **Fine-pattern protection** reduces gain on pixel-scale curvature.
 - **Grain protection:** raise it if noise becomes pronounced.
-- **Advanced:** extra contrast allowance, a minimum correction allowance and two debug views.
+- **Advanced:** extra contrast allowance, a minimum correction allowance and five debug views: the correction, the restoration confidence, the regional softness gate (white where a region reads soft and gets pixel-scale restoration, black where it reads sharp and gets the mid-band boost), the regional noise floor (white = 8 codes) and the limiter attenuation (white where the local range limit removes the correction).
 
 | Preset | Strength | Fine-pattern protection | Extra contrast allowance |
 |---|---:|---:|---:|
@@ -68,7 +68,10 @@ Use the scale presets as starting points for soft upscaling. For a very light to
 | `ACUITY_FAST=1` | Fast, the 13-texel estimator. |
 | `ACUITY_FAST=2` | Lite, the 5-texel kernel. The sliders map onto its scale, so the defaults correspond to strength 0.75 and protection 0.90. No temporal path. |
 | `ACUITY_ADAPTIVE=1` | Regional noise floor and regional softness in every tier: the mid-band boost on sharp-reading regions, and for HQ/Fast the soft-peak gate. Three small passes. Strength is applied as set. This is the default. `2` also scales strength by regional softness (most faithful to reference images, weaker on game upscaler output). `0` gives the previous version's fixed-strength pixel-scale restoration with no extra passes and no mid-band boost, about 0.09 ms cheaper at 4K for HQ and 0.11 ms for Lite. |
+| `ACUITY_LITE_FAST_BAND=1` | Lite only, opt-in: a 4-fetch mid-band kernel instead of the 8-fetch one. Lite default is about 15% faster (4K 0.168 → 0.141 ms), at slightly lower accuracy on sharp content (+0.001 to +0.003 LPIPS at matched intensity on the validation sets). Default `0`. |
 | `ACUITY_TEMPORAL=1` | Enables correction history (D3D11, D3D12, OpenGL 4.3+ and Vulkan). It uses a shared-memory compute pass. The default is `0`, spatial only. |
+
+**HUD and text.** Acuity cannot tell a HUD from the scene in a single frame. Its range limiter keeps text free of halos, but HUD edges are sharpened like scene edges (about as much as USM at the same scene intensity; measured in `bench/_w1_hud.py`). To leave a fixed HUD untouched, use a mask effect such as `UIMask.fx` from the standard reshade-shaders repository around Acuity, with a mask image made for the game.
 
 With history enabled, the temporal slider starts at **0.65**. It trades GPU time and history memory for less flicker in jitter and slow-motion cases. Renderers without compute support use the spatial path.
 
@@ -78,15 +81,17 @@ Complete technique times on an RTX 5070, measured with D3D11 GPU timestamps on R
 
 | Mode | 1080p | 4K |
 |---|---:|---:|
-| Lite (default / fixed / mode 2) | 0.046 / 0.016 / 0.046 ms | 0.170 / 0.064 / 0.171 ms |
-| Fast (default / fixed / mode 2) | 0.067 / 0.040 / 0.067 ms | 0.258 / 0.165 / 0.255 ms |
-| HQ (default / fixed / mode 2) | 0.077 / 0.051 / 0.077 ms | 0.294 / 0.207 / 0.292 ms |
+| Lite (default / fixed / mode 2) | 0.046 / 0.014 / 0.046 ms | 0.168 / 0.058 / 0.168 ms |
+| Fast (default / fixed / mode 2) | 0.062 / 0.037 / 0.062 ms | 0.235 / 0.152 / 0.235 ms |
+| HQ (default / fixed / mode 2) | 0.072 / 0.047 / 0.073 ms | 0.277 / 0.191 / 0.278 ms |
+| *P11 HQ / Fast / Lite default (before the P12 optimization; same output)* | *0.077 / 0.067 / 0.046 ms* | *0.293 / 0.255 / 0.171 ms* |
 | *P10 Lite default (before the Lite mid-band boost)* | *0.030 ms* | *0.098 ms* |
 | *P8 (before the mid-band boost): HQ / Fast default* | *0.067 / 0.057 ms* | *0.255 / 0.212 ms* |
-| *RCAS (no denoise / denoise)* | *0.015 / 0.018 ms* | *0.062 / 0.074 ms* |
-| *AMD CAS / original Acuity* | *0.020 / 0.025 ms* | *0.081 / 0.102 ms* |
+| *RCAS (no denoise / denoise)* | *0.015 / 0.018 ms* | *0.062 / 0.075 ms* |
+| *AMD CAS / original Acuity* | *0.020 / 0.025 ms* | *0.081 / 0.101 ms* |
+| *LumaSharpen / ReShade CAS / NIS / AdaptiveSharpen* | *0.019 / 0.027 / 0.029 / 0.135 ms* | *0.077 / 0.111 / 0.118 / 0.571 ms* |
 
-Median of 9 interleaved runs ([timing samples](bench/research/claude_timing_p11_modes.json); the P8 row is from [the P10 session](bench/research/claude_timing_p10_modes.json)). The mid-band term is skipped where a region reads as soft, so its cost depends on content. At 4K, Lite's three statistics passes cost about 0.04 ms and its mid-band term about 0.066 ms on the timing photograph ([variants](bench/research/claude_p11_lite_variants.json)). In-game on D3D12 at 1440p, ReShade reported 0.170 ms for the previous version's HQ default (0.108 ms in the restore pass). Temporal modes and the other competitors were last timed with P5 ([P5 timing](bench/research/claude_timing_p5.json)): HQ temporal 0.43 ms and AdaptiveSharpen 0.59 ms at 4K.
+Median of 9 interleaved runs ([timing samples](bench/research/claude_timing_p12_modes.json); the P8 row is from [the P10 session](bench/research/claude_timing_p10_modes.json)). The mid-band term is skipped where a region reads as soft, so its cost depends on content. At 4K, the three statistics passes cost about 0.03 ms in every tier, and Lite's regional read and mid-band term about 0.08 ms on the timing photograph ([breakdown](bench/research/claude_timing_breakdown_o1.json)). In-game on D3D12 at 1440p, ReShade reported 0.170 ms for the previous version's HQ default (0.108 ms in the restore pass). Temporal modes were last timed with P5 ([P5 timing](bench/research/claude_timing_p5.json)): HQ temporal 0.43 ms at 4K.
 
 Runtime was measured on D3D11. Compilation was checked with ReShade's compiler for D3D9, D3D10, D3D11, D3D12, OpenGL and Vulkan. The shader handles SDR, scRGB, PQ and HLG. GPU parity checks cover border pixels, alpha, gamut, frame gaps and setting changes. [GPU validation](bench/research/claude_gpu_validation.json) · [Compilation matrix](bench/research/claude_compile.json)
 

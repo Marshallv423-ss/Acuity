@@ -1,0 +1,188 @@
+{
+ "3840x2160": {
+  "P11 HQ fixed": {
+   "median": 0.206939,
+   "min": 0.206204,
+   "max": 0.221926
+  },
+  "P11 HQ default": {
+   "median": 0.306494,
+   "min": 0.290726,
+   "max": 0.317106
+  },
+  "P11 Fast fixed": {
+   "median": 0.165841,
+   "min": 0.164612,
+   "max": 0.177913
+  },
+  "P11 Fast default": {
+   "median": 0.257532,
+   "min": 0.251411,
+   "max": 0.2787
+  },
+  "P11 Lite fixed": {
+   "median": 0.064123,
+   "min": 0.063898,
+   "max": 0.069265
+  },
+  "P11 Lite default": {
+   "median": 0.17602,
+   "min": 0.169435,
+   "max": 0.192161
+  },
+  "nosat HQ fixed": {
+   "median": 0.195089,
+   "min": 0.194267,
+   "max": 0.209793
+  },
+  "nosat HQ default": {
+   "median": 0.281416,
+   "min": 0.273258,
+   "max": 0.303316
+  },
+  "nosat Fast fixed": {
+   "median": 0.151624,
+   "min": 0.151321,
+   "max": 0.16448
+  },
+  "nosat Fast default": {
+   "median": 0.236221,
+   "min": 0.232727,
+   "max": 0.264199
+  },
+  "nosat Lite fixed": {
+   "median": 0.060348,
+   "min": 0.059719,
+   "max": 0.065102
+  },
+  "nosat Lite default": {
+   "median": 0.175288,
+   "min": 0.167567,
+   "max": 0.183365
+  }
+ },
+ "2560x1440": {
+  "P11 HQ fixed": {
+   "median": 0.09179,
+   "min": 0.091457,
+   "max": 0.105197
+  },
+  "P11 HQ default": {
+   "median": 0.133131,
+   "min": 0.132741,
+   "max": 0.142489
+  },
+  "P11 Fast fixed": {
+   "median": 0.073116,
+   "min": 0.072635,
+   "max": 0.077873
+  },
+  "P11 Fast default": {
+   "median": 0.114895,
+   "min": 0.114454,
+   "max": 0.124893
+  },
+  "P11 Lite fixed": {
+   "median": 0.028348,
+   "min": 0.028276,
+   "max": 0.030049
+  },
+  "P11 Lite default": {
+   "median": 0.077754,
+   "min": 0.077598,
+   "max": 0.083748
+  },
+  "nosat HQ fixed": {
+   "median": 0.086574,
+   "min": 0.086099,
+   "max": 0.092274
+  },
+  "nosat HQ default": {
+   "median": 0.124952,
+   "min": 0.124639,
+   "max": 0.133515
+  },
+  "nosat Fast fixed": {
+   "median": 0.067074,
+   "min": 0.066761,
+   "max": 0.07105
+  },
+  "nosat Fast default": {
+   "median": 0.107429,
+   "min": 0.106744,
+   "max": 0.113948
+  },
+  "nosat Lite fixed": {
+   "median": 0.026475,
+   "min": 0.026446,
+   "max": 0.027996
+  },
+  "nosat Lite default": {
+   "median": 0.077145,
+   "min": 0.076485,
+   "max": 0.083879
+  }
+ },
+ "1920x1080": {
+  "P11 HQ fixed": {
+   "median": 0.050997,
+   "min": 0.050728,
+   "max": 0.054889
+  },
+  "P11 HQ default": {
+   "median": 0.07745,
+   "min": 0.07683,
+   "max": 0.083385
+  },
+  "P11 Fast fixed": {
+   "median": 0.040561,
+   "min": 0.040448,
+   "max": 0.045351
+  },
+  "P11 Fast default": {
+   "median": 0.067089,
+   "min": 0.066469,
+   "max": 0.072843
+  },
+  "P11 Lite fixed": {
+   "median": 0.016919,
+   "min": 0.015894,
+   "max": 0.019798
+  },
+  "P11 Lite default": {
+   "median": 0.046379,
+   "min": 0.046274,
+   "max": 0.051015
+  },
+  "nosat HQ fixed": {
+   "median": 0.047961,
+   "min": 0.047898,
+   "max": 0.052659
+  },
+  "nosat HQ default": {
+   "median": 0.072698,
+   "min": 0.071985,
+   "max": 0.078308
+  },
+  "nosat Fast fixed": {
+   "median": 0.037312,
+   "min": 0.037229,
+   "max": 0.039965
+  },
+  "nosat Fast default": {
+   "median": 0.063571,
+   "min": 0.062241,
+   "max": 0.068196
+  },
+  "nosat Lite fixed": {
+   "median": 0.01489,
+   "min": 0.014842,
+   "max": 0.016373
+  },
+  "nosat Lite default": {
+   "median": 0.046113,
+   "min": 0.045922,
+   "max": 0.052065
+  }
+ }
+}

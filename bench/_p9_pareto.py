@@ -94,6 +94,34 @@ def candidates():
     for S in (0.4, 0.8, 1.2, 1.6):
         for sg in (0.8, 1.0, 1.2):
             c[f"H23 g{sg} S{S}"] = h23(S, sg)
+    def h24(S, c0, pw, fast=False):  # H24 (W1/W16): band gain tapered by local contrast (candidate_ref.BAND_CONTRAST)
+        def f(x):
+            cr.BAND, cr.BAND_CONTRAST = SHIP_BAND, (c0, pw)
+            try: return spatial(x, Controls(strength=S), fast)
+            finally: cr.BAND, cr.BAND_CONTRAST = None, None
+        return f
+    def pinwheel(p, q, b, g):  # H25: 4 bilinear fetches at (p, q) and its 90-degree rotations + the 4 axis taps
+        import numpy as np
+        K = np.zeros((5, 5)); K[2, 2] = 1 - b - g
+        for x, y in ((1, 0), (-1, 0), (0, 1), (0, -1)): K[y + 2, x + 2] += b / 4
+        for px, py in ((p, q), (-q, p), (-p, -q), (q, -p)):
+            x0, y0 = int(np.floor(px)), int(np.floor(py)); fx, fy = px - x0, py - y0
+            for dx, dy, w in ((0, 0, (1 - fx) * (1 - fy)), (1, 0, fx * (1 - fy)), (0, 1, (1 - fx) * fy), (1, 1, fx * fy)):
+                K[y0 + dy + 2, x0 + dx + 2] += g * w / 4
+        return K
+    def h25(S, K):
+        def f(x):
+            cr.BAND, cr.LITE_KERNEL = SHIP_BAND, K
+            try: return spatial(x, Controls(strength=S), 2)
+            finally: cr.BAND, cr.LITE_KERNEL = None, None
+        return f
+    K25 = {"pin125": pinwheel(0.125, 1.25, -0.7301, 1.3413), "pin": pinwheel(1.5, -0.5, 0.0835, 0.5581)}
+    for S in (0.4, 0.8, 1.2, 1.6, 2.4, 4.0):
+        for kn, K in K25.items(): c[f"H25 {kn} Lite S{S}"] = h25(S, K)
+    for S in (0.8, 1.2, 1.6, 2.4):
+        for c0 in (0.10, 0.15, 0.25, 0.35, 0.5):
+            c[f"H24 c{c0} HQ S{S}"] = h24(S, c0, 2); c[f"H24 c{c0} Lite S{S}"] = h24(S, c0, 2, 2)
+        c[f"Ship Lite s{S}"] = ship(S, 2)
     for st in (0.0, 0.73, 1.0):
         c[f"Stab P9 {st}"] = stab(st, True); c[f"Stab P8 {st}"] = stab(st, False)
     for S in (0.8, 1.6):
@@ -166,6 +194,9 @@ def data(split):
     elif split.startswith("fh6"):  # FH6 (FSR 4.1.1 vs native TAA), fh6_data.py
         import fh6_data
         for key, d, r in fh6_data.load(split, 8): yield key.split("/")[1][:7], d.cuda(), r.cuda()
+    elif split in ("splat_dev", "splat_test"):
+        import p9_data
+        for key, d, r in p9_data.load(split, 4): yield key.split("/", 1)[1], d.cuda(), r.cuda()
     elif split in ("dev", "val", "test", "fresh"):
         import p9_data
         for key, d, r in p9_data.load(split, 2): yield key.split("/")[0], d.cuda(), r.cuda()

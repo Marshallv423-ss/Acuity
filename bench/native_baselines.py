@@ -65,6 +65,9 @@ def run_checked(args, **kwargs):
     return subprocess.run([str(a) for a in args], check=True, text=True, capture_output=True, **kwargs).stdout
 
 
+PERF_MODE = os.environ.get("ACUITY_PERF_MODE") == "1"
+
+
 @lru_cache(maxsize=None)
 def compile_fx(effect, width, height, entries, defines=()):
     WORK.mkdir(parents=True, exist_ok=True)
@@ -78,11 +81,13 @@ def compile_fx(effect, width, height, entries, defines=()):
         output = Path(scratch) / "code.hlsl"
         args = [FXC, "--hlsl", "--shader-model", "50", "--width", width, "--height", height,
                 "-D", "__RENDERER__=0xb000", "-I", EXT / "reshade-shaders" / "Shaders"]
+        if PERF_MODE:  # ReShade Performance Mode: uniforms become specialization constants (default UI values baked)
+            args.append("--spec-constants")
         for define in defines:
             args.extend(("-D", define))
         run_checked([*args, "-Fo", output, shader_path])
         source = output.read_text(encoding="utf-8")
-    suffix = "_".join(defines).replace("=", "")
+    suffix = "_".join(defines).replace("=", "") + ("_perf" if PERF_MODE else "")
     paths = []
     for name, channels in entries:
         # Effects whose pixel shader also reads per-draw constants from its own vertex shader

@@ -13,6 +13,9 @@
 #ifndef ACUITY_COMPUTE
     #define ACUITY_COMPUTE 0 // 1 forces the shared-memory compute path for spatial mode (temporal mode always uses it)
 #endif
+#ifndef ACUITY_LITE_FAST_BAND
+    #define ACUITY_LITE_FAST_BAND 0 // Lite only: 1 uses a 4-fetch mid-band kernel, about 15% faster at default, slightly less accurate on sharp content
+#endif
 #ifndef ACUITY_ADAPTIVE
     #define ACUITY_ADAPTIVE 1 // 0 fixed; 1 regional noise floor, softness gate and band term (Strength is used as set); 2 also scales strength by regional softness
 #endif
@@ -76,7 +79,8 @@ uniform float OvershootFloor <
 uniform int DebugView <
     ui_type = "combo";
     ui_category = "Advanced";
-    ui_items = "Off\0Correction\0Restoration confidence\0";
+    ui_items = "Off\0Correction\0Restoration confidence\0Regional softness gate\0Regional noise floor\0Limiter attenuation\0";
+    ui_tooltip = "Softness gate: white where a region reads soft (pixel-scale restoration), black where it reads sharp (mid-band boost).\nNoise floor: the regional grain threshold, white = 8 codes.\nLimiter attenuation: white where the local range limit removes the correction.";
     ui_label = "Debug view";
 > = 0;
 
@@ -181,7 +185,9 @@ float3 AcuityFinite(float3 color)
     #endif
     return clamp(color, -65504.0, 65504.0);
 #else
-    return saturate(color);
+    // SDR and HDR10/HLG back buffers are UNORM, so fetched values are already in [0, 1]. Dropping the
+    // saturate here and in AcuityLuma/AcuityCue/the green gathers is bit-exact and 5-12% faster (O1).
+    return color;
 #endif
 }
 
@@ -191,9 +197,9 @@ float AcuityLuma(float3 color)
     float rootY = sqrt(max(dot(AcuityFinite(color), float3(0.2126, 0.7152, 0.0722)), 0.0));
     return rootY / (1.0 + rootY);
 #elif BUFFER_COLOR_SPACE == 3 || BUFFER_COLOR_SPACE == 4
-    return dot(saturate(color), float3(0.2627, 0.6780, 0.0593));
+    return dot(color, float3(0.2627, 0.6780, 0.0593));
 #else
-    return dot(saturate(color), float3(0.2126, 0.7152, 0.0722));
+    return dot(color, float3(0.2126, 0.7152, 0.0722));
 #endif
 }
 
@@ -204,7 +210,7 @@ float AcuityCue(float3 color)
 #if BUFFER_COLOR_SPACE == 2
     return AcuityLuma(color);
 #else
-    return saturate(color.g);
+    return color.g;
 #endif
 }
 
@@ -284,8 +290,8 @@ float4 AcuitySite(int2 pix)
     // Two green gathers return the quads (up-left, up, left, centre) and (centre, right, down, down-right).
     // The coordinates sit a quarter texel inside the top-left texel of each 2x2 footprint; CLAMP
     // addressing replicates the border like the clamped fetches.
-    float4 g0 = saturate(tex2DgatherG(AcuityBackBuffer, (float2(pix) - 0.25) * float2(BUFFER_RCP_WIDTH, BUFFER_RCP_HEIGHT)));
-    float4 g1 = saturate(tex2DgatherG(AcuityBackBuffer, (float2(pix) + 0.75) * float2(BUFFER_RCP_WIDTH, BUFFER_RCP_HEIGHT)));
+    float4 g0 = tex2DgatherG(AcuityBackBuffer, (float2(pix) - 0.25) * float2(BUFFER_RCP_WIDTH, BUFFER_RCP_HEIGHT));
+    float4 g1 = tex2DgatherG(AcuityBackBuffer, (float2(pix) + 0.75) * float2(BUFFER_RCP_WIDTH, BUFFER_RCP_HEIGHT));
     float c = g0.y, l = g0.x, u = g0.z, ul = g0.w;
     float r = g1.z, d = g1.x, dr = g1.y;
 #endif
@@ -405,6 +411,7 @@ struct AcuityProbe
     float upper;
     float lower;
     float delta;
+    float clip;
 };
 
 #if !_ACUITY_LITE
@@ -461,7 +468,9 @@ AcuityProbe AcuityResolve(float c, float n, float s, float w, float e, float nw,
     probe.lower = (c - low) + extra + peakAllowance * saturate(peakDown * peakScale) + _ACUITY_EPS;
     float normalized = amount / (amount >= 0.0 ? probe.upper : probe.lower);
     normalized *= normalized;
-    probe.delta = amount * rsqrt(sqrt(1.0 + normalized * normalized));
+    float attenuation = rsqrt(sqrt(1.0 + normalized * normalized));
+    probe.delta = amount * attenuation;
+    probe.clip = 1.0 - attenuation;
     return probe;
 }
 
@@ -530,7 +539,7 @@ AcuityProbe AcuityAnalyze(int2 pix, float3 color, float4 settings, float minimum
 // Where the region reads sharp (ACUITY_ADAPTIVE >= 1), it blends toward the HQ band term, with Lite's own
 // protection and Nyquist cue, under the same range limit.
 
-float AcuityLiteDelta(int2 pix, float c, float4 settings, float minimum, float2 gate)
+float AcuityLiteDelta(int2 pix, float c, float4 settings, float minimum, float2 gate, out float clip)
 {
     float n = _ACUITY_SAMPLE(0, -1), s = _ACUITY_SAMPLE(0, 1), w = _ACUITY_SAMPLE(-1, 0), e = _ACUITY_SAMPLE(1, 0);
     float lap = c - 0.25 * ((n + s) + (w + e));
@@ -547,6 +556,12 @@ float AcuityLiteDelta(int2 pix, float c, float4 settings, float minimum, float2 
 #if _ACUITY_REGIONAL
     [branch] if (gate.x < 1.0)
     {
+#if ACUITY_LITE_FAST_BAND && defined(_ACUITY_QUAD)
+        // H25 (opt-in): 4 bilinear fetches at (0.125, 1.25) and its 90-degree rotations plus the axis taps, least-squares
+        // fitted to the 5x5 band response. 15% faster Lite default; +0.001 to +0.003 LPIPS on sharp content at matched intensity.
+        float ring = (_ACUITY_QUAD(0.125, 1.25) + _ACUITY_QUAD(-1.25, 0.125)) + (_ACUITY_QUAD(-0.125, -1.25) + _ACUITY_QUAD(1.25, -0.125));
+#define _ACUITY_LITE_HP (0.6112 * c + 0.182525 * ((n + s) + (w + e)) - 0.335325 * ring)
+#else
         float axis = ((n + s) + (w + e)) + ((_ACUITY_SAMPLE(0, -2) + _ACUITY_SAMPLE(0, 2)) + (_ACUITY_SAMPLE(-2, 0) + _ACUITY_SAMPLE(2, 0)));
 #ifndef _ACUITY_QUAD
         float off = ((_ACUITY_SAMPLE(-1, -1) + _ACUITY_SAMPLE(1, -1)) + (_ACUITY_SAMPLE(-1, 1) + _ACUITY_SAMPLE(1, 1))) +
@@ -556,8 +571,10 @@ float AcuityLiteDelta(int2 pix, float c, float4 settings, float minimum, float2 
 #else
         float off = 4.0 * ((_ACUITY_QUAD(-1.5, -1.5) + _ACUITY_QUAD(1.5, -1.5)) + (_ACUITY_QUAD(-1.5, 1.5) + _ACUITY_QUAD(1.5, 1.5)));
 #endif
+#define _ACUITY_LITE_HP AcuityBand(c, axis, off)
+#endif
         float bandSupport = (edge * edge + 1e-12) / (edge * edge + (settings.z + gate.y) + 1e-12);
-        float bandDelta = (_ACUITY_BAND_GAIN / _ACUITY_LITE_GAIN) * settings.x * protect * AcuityBand(c, axis, off) * bandSupport;
+        float bandDelta = (_ACUITY_BAND_GAIN / _ACUITY_LITE_GAIN) * settings.x * protect * _ACUITY_LITE_HP * bandSupport;
         delta = delta * gate.x + bandDelta * (1.0 - gate.x);
     }
 #endif
@@ -566,7 +583,9 @@ float AcuityLiteDelta(int2 pix, float c, float4 settings, float minimum, float2 
     float limit = (delta > 0.0 ? high - c : c - low) + extra + _ACUITY_EPS;
     float t = delta / limit;
     t *= t;
-    return delta * rsqrt(sqrt(1.0 + t * t));
+    float attenuation = rsqrt(sqrt(1.0 + t * t));
+    clip = 1.0 - attenuation;
+    return delta * attenuation;
 }
 #endif
 
@@ -605,10 +624,19 @@ float3 AcuityEncode(float3 light)
 }
 #endif
 
+// Debug views 3-5: softness gate, regional noise floor (gate.y = (k^2 - 1) noise^2; white = 8 codes), limiter attenuation.
+float AcuityDebugValue(float confidence, float2 gate, float clip)
+{
+#if _ACUITY_REGIONAL
+    float noise = saturate(32.0 * sqrt(max(gate.y, 0.0) / (_ACUITY_BAND_NOISE * _ACUITY_BAND_NOISE - 1.0)));
+#else
+    float noise = 0.0;  // no regional passes (and a constant sqrt(0) warns X4008 in ps_3_0)
+#endif
+    return DebugView == 3 ? gate.x : DebugView == 4 ? noise : DebugView == 5 ? clip : confidence;
+}
+
 float4 AcuityApply(float4 color, float c, float delta, float confidence)
 {
-    float value = DebugView == 1 ? saturate(0.5 + 4.0 * delta) : confidence;
-    float4 debug = float4(value, value, value, color.a);
     color.rgb = AcuityFinite(color.rgb);
     float4 source = color;
 #if BUFFER_COLOR_SPACE == 2
@@ -634,7 +662,13 @@ float4 AcuityApply(float4 color, float c, float delta, float confidence)
 #endif
     // Single exit (early returns trigger X4000 in D3DCompile).
     color = abs(delta) < 1e-8 ? source : color;
-    return DebugView > 0 ? debug : color;
+    // Uniform branch: the debug view costs nothing per pixel when off (normal mode: -9 VGPRs in HQ).
+    [branch] if (DebugView > 0)
+    {
+        float value = DebugView == 1 ? saturate(0.5 + 4.0 * delta) : confidence;
+        color = float4(value, value, value, color.a);
+    }
+    return color;
 }
 
 #if !_ACUITY_CS
@@ -647,10 +681,12 @@ float4 AcuityPS(float4 position : SV_Position, float2 uv : TEXCOORD0,
     settings = AcuityRegional(settings, pix, gate);
 #if _ACUITY_LITE
     float c = AcuityLuma(color.rgb);
-    return AcuityApply(color, c, AcuityLiteDelta(pix, c, settings, minimum, gate), 1.0);
+    float clip;
+    float delta = AcuityLiteDelta(pix, c, settings, minimum, gate, clip);
+    return AcuityApply(color, c, delta, AcuityDebugValue(1.0, gate, clip));
 #else
     AcuityProbe probe = AcuityAnalyze(pix, color.rgb, settings, minimum, gate);
-    return AcuityApply(color, probe.center, probe.delta, probe.confidence);
+    return AcuityApply(color, probe.center, probe.delta, AcuityDebugValue(probe.confidence, gate, probe.clip));
 #endif
 }
 #else
@@ -814,7 +850,7 @@ void AcuityCS(uint3 dispatchID : SV_DispatchThreadID, uint3 groupID : SV_GroupID
             delta = clamp(delta + weight * clamp(history - delta, -radius, radius), -probe.lower, probe.upper);
     }
 #endif
-    float value = DebugView == 2 ? probe.confidence : delta;
+    float value = DebugView >= 2 ? AcuityDebugValue(probe.confidence, gate, probe.clip) : delta;
     uint state = (f32tof16(value) << 16u) | f32tof16(probe.center);
 #if _ACUITY_HISTORY
     [branch] if (even)

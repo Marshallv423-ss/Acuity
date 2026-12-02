@@ -1,0 +1,63 @@
+{
+  "source": "../Acuity.fx",
+  "backend": "spirv",
+  "shader_model": 50,
+  "renderer": "0x20000",
+  "performance_mode": true,
+  "optimized": true,
+  "optimizer_version": "v2026.5",
+  "isa_target": "gfx1100",
+  "uniform_values": {
+    "Preset": "0",
+    "Strength": "0.8",
+    "Stability": "0.73",
+    "GrainThreshold": "0",
+    "Overshoot": "0",
+    "OvershootFloor": "0",
+    "DebugView": "0"
+  },
+  "entry_points": [
+    {
+      "name": "E__AcuityStatsVS",
+      "stage": "vertex",
+      "tex": 0, "alu": 6, "mov": 4, "mem": 4, "flow": 2, "total": 17, "alu_lanes": 8, "trans": 0, "trans_lanes": 0,
+      "unoptimized": { "tex": 0, "alu": 6, "mov": 4, "mem": 15, "flow": 5, "total": 35, "alu_lanes": 8, "trans": 0, "trans_lanes": 0 },
+      "isa": { "valu": 14, "trans": 0, "salu": 16, "vmem": 2, "smem": 1, "scratch": 0, "branch": 3, "total": 52, "vgprs": 9, "sgprs": 14, "scratch_bytes": 0, "vgpr_spills": 0, "isa_bytes": 0, "cost": 14 }
+    },
+    {
+      "name": "E__AcuityBlockPS",
+      "stage": "pixel",
+      "tex": 8, "alu": 173, "mov": 25, "mem": 114, "flow": 2, "total": 323, "alu_lanes": 252, "trans": 0, "trans_lanes": 0,
+      "unoptimized": { "tex": 2, "alu": 43, "mov": 6, "mem": 108, "flow": 15, "total": 184, "alu_lanes": 74, "trans": 0, "trans_lanes": 0 },
+      "isa": { "valu": 180, "trans": 0, "salu": 9, "vmem": 8, "smem": 2, "scratch": 0, "branch": 0, "total": 220, "vgprs": 42, "sgprs": 16, "scratch_bytes": 0, "vgpr_spills": 0, "isa_bytes": 0, "cost": 180 }
+    },
+    {
+      "name": "E__AcuityCellPS",
+      "stage": "pixel",
+      "tex": 1, "alu": 22, "mov": 5, "mem": 27, "flow": 32, "total": 88, "alu_lanes": 26, "trans": 2, "trans_lanes": 2,
+      "unoptimized": { "tex": 1, "alu": 22, "mov": 5, "mem": 59, "flow": 34, "total": 125, "alu_lanes": 26, "trans": 2, "trans_lanes": 2 },
+      "isa": { "valu": 706, "trans": 65, "salu": 139, "vmem": 64, "smem": 1, "scratch": 0, "branch": 0, "total": 1045, "vgprs": 221, "sgprs": 106, "scratch_bytes": 0, "vgpr_spills": 0, "isa_bytes": 0, "cost": 901 }
+    },
+    {
+      "name": "E__AcuityScalePS",
+      "stage": "pixel",
+      "tex": 9, "alu": 39, "mov": 28, "mem": 48, "flow": 2, "total": 127, "alu_lanes": 44, "trans": 0, "trans_lanes": 0,
+      "unoptimized": { "tex": 9, "alu": 47, "mov": 28, "mem": 260, "flow": 5, "total": 353, "alu_lanes": 52, "trans": 0, "trans_lanes": 0 },
+      "isa": { "valu": 35, "trans": 0, "salu": 3, "vmem": 9, "smem": 1, "scratch": 0, "branch": 0, "total": 64, "vgprs": 19, "sgprs": 8, "scratch_bytes": 0, "vgpr_spills": 0, "isa_bytes": 0, "cost": 35 }
+    },
+    {
+      "name": "E__AcuityVS",
+      "stage": "vertex",
+      "tex": 0, "alu": 6, "mov": 4, "mem": 6, "flow": 2, "total": 19, "alu_lanes": 8, "trans": 0, "trans_lanes": 0,
+      "unoptimized": { "tex": 0, "alu": 20, "mov": 10, "mem": 26, "flow": 11, "total": 76, "alu_lanes": 40, "trans": 0, "trans_lanes": 0 },
+      "isa": { "valu": 17, "trans": 0, "salu": 16, "vmem": 4, "smem": 1, "scratch": 0, "branch": 3, "total": 58, "vgprs": 14, "sgprs": 14, "scratch_bytes": 0, "vgpr_spills": 0, "isa_bytes": 0, "cost": 17 }
+    },
+    {
+      "name": "E__AcuityPS",
+      "stage": "pixel",
+      "tex": 26, "alu": 449, "mov": 95, "mem": 202, "flow": 26, "total": 799, "alu_lanes": 563, "trans": 9, "trans_lanes": 9,
+      "unoptimized": { "tex": 26, "alu": 291, "mov": 84, "mem": 909, "flow": 109, "total": 1477, "alu_lanes": 380, "trans": 9, "trans_lanes": 9 },
+      "isa": { "valu": 432, "trans": 8, "salu": 20, "vmem": 26, "smem": 5, "scratch": 0, "branch": 2, "total": 587, "vgprs": 70, "sgprs": 26, "scratch_bytes": 0, "vgpr_spills": 0, "isa_bytes": 0, "cost": 456 }
+    }
+  ]
+}

@@ -30,6 +30,15 @@ The deliverable is [Acuity.fx](Acuity.fx), a single ReShade FX effect with three
 
 - Maintain STATUS.md as the authoritative development checkpoint. Update it after significant experiments, implementation changes, validation runs, and research milestones. Keep it concise and self-contained. At session startup, read STATUS.md first and retrieve supporting documentation on demand. Never exhaustively reload the research history.
 
+## Optimization tools (permanent; shared with AGENTS.md)
+
+For every shader optimization or cost claim, use the tools in [bench/research/TOOLS.md](bench/research/TOOLS.md) (all under the ignored `bench/ext/`; rebuild with `bench/build_rti.bat`):
+- **RTI fxstat + AMD RGA** (`bench/_rti_baseline.py out.json [fx]`): save a baseline before editing; judge on RDNA ISA (COST = VALU + 3·TRANS, VMEM, VGPRs, scratch), not SPIR-V/DXBC counts; measure performance mode and normal mode (`--no-performance-mode`).
+- **reshadefx-optimization skill** (`.claude/skills/reshadefx-optimization/SKILL.md`): follow its measure → equivalence → compile workflow. Its Git/delivery steps are overridden by the Git boundaries below.
+- **SweetOpt** (`sopt-fx`, GPL, tool only): suggestions are hypotheses; never copy its code into Acuity.fx (MIT). Reject rewrites that rely on narrowed input ranges.
+- **Equivalence:** numpy sweep for each algebraic rewrite, plus `bench/_equiv_gpu.py candidate.fx` on real frames (max |diff| in codes).
+- **Real GPU timing is mandatory:** `bench/_time_variants.py` (interleaved, normal mode; `ACUITY_PERF_MODE=1` for performance mode) and `bench/_time_breakdown.py` (per-pass cost). Keep a change only if it is faster on the RTX 5070, not just cheaper in ISA.
+
 ## Repository maintenance (permanent; shared with AGENTS.md)
 
 Maintain the repository as part of every development cycle, without being asked:

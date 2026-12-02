@@ -118,7 +118,7 @@ def validate():
     cases = []
     controls = (Controls(), Controls(preset=2), Controls(preset=5),
                 Controls(strength=0), Controls(strength=3, stability=0, margin=0.20, floor=0.05),
-                Controls(debug=1), Controls(debug=2))
+                Controls(debug=1), Controls(debug=2), Controls(debug=3), Controls(debug=4), Controls(debug=5))
     for w, h in ((131, 97), (1, 17)):
         imgs = calibration_inputs(w, h)
         for fast in (False, True, 2):
@@ -142,6 +142,8 @@ def validate():
                     # with the largest correction in the case. Fixed-strength cases below stay at 1e-5.
                     change = torch.nan_to_num(reference[:, :3] - torch.nan_to_num(image[:, :3], 0, 0, 0), 0, 0, 0).abs().max().item()
                     allowed = floor + 3e-3 * change
+                    if params.debug >= 4:  # noise-floor and limiter views show regional quantities read through hardware bilinear: one 8-bit code
+                        allowed = max(allowed, (2 if params.debug == 5 else 1) / 255)  # view 5 is a ratio of two tiny values in near-flat pixels
                     cases.append({"mode": "spatial", "width": w, "height": h, "space": space, "fast": fast,
                                   "control": vars(params), "max_abs": d.max().item(), "mean_abs": d.mean().item(),
                                   "allowed": allowed})

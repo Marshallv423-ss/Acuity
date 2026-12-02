@@ -1,6 +1,10 @@
-# Benchmark datasets, installed metrics, and pinned upstream checkouts.
-# See bench/research/REPRODUCE.md for setup and source revisions.
+# Benchmark datasets, installed metrics, pinned upstream checkouts, and external analysis tools
+# (RTI, SPIRV-Tools, RGA, SweetOpt and their outputs). See bench/research/REPRODUCE.md and TOOLS.md.
 /bench/ext/
+
+# Claude Code: keep the project skills, ignore machine-local settings.
+/.claude/*
+!/.claude/skills/
 
 # Downloaded archives and split archive parts.
 *.zip

@@ -1,0 +1,46 @@
+C:\Users\mrytm\AppData\Local\Programs\Python\Python312\Lib\site-packages\torchvision\models\_utils.py:208: UserWarning: The parameter 'pretrained' is deprecated since 0.13 and may be removed in the future, please use 'weights' instead.
+  warnings.warn(
+C:\Users\mrytm\AppData\Local\Programs\Python\Python312\Lib\site-packages\torchvision\models\_utils.py:223: UserWarning: Arguments other than a weight enum or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior is equivalent to passing `weights=AlexNet_Weights.IMAGENET1K_V1`. You can also use `weights=AlexNet_Weights.DEFAULT` to get the most up-to-date weights.
+  warnings.warn(msg)
+Clip_01 done
+Clip_02 done
+Clip_03 done
+== Clip_01
+H25 pin125 Lite S0.4   gmid 1.092 ghf 1.149 det 14.77 lp 0.1444 psnr 30.42 chg 3.8 oor 2.43
+H25 pin125 Lite S0.8   gmid 1.158 ghf 1.415 det 15.40 lp 0.1465 psnr 30.21 chg 6.9 oor 2.60
+Ship Lite S0.8         gmid 1.166 ghf 1.427 det 15.42 lp 0.1463 psnr 30.20 chg 7.1 oor 2.61
+Ship Lite s0.8         gmid 1.166 ghf 1.427 det 15.42 lp 0.1463 psnr 30.20 chg 7.1 oor 2.61
+H25 pin125 Lite S1.2   gmid 1.200 ghf 1.673 det 16.11 lp 0.1515 psnr 30.00 chg 9.1 oor 2.75
+Ship Lite s1.2         gmid 1.207 ghf 1.690 det 16.14 lp 0.1510 psnr 29.98 chg 9.4 oor 2.77
+H25 pin125 Lite S1.6   gmid 1.226 ghf 1.877 det 16.73 lp 0.1568 psnr 29.83 chg 10.7 oor 2.87
+Ship Lite S1.6         gmid 1.233 ghf 1.894 det 16.76 lp 0.1561 psnr 29.81 chg 11.0 oor 2.89
+Ship Lite s1.6         gmid 1.233 ghf 1.894 det 16.76 lp 0.1561 psnr 29.81 chg 11.0 oor 2.89
+H25 pin125 Lite S2.4   gmid 1.255 ghf 2.146 det 17.65 lp 0.1652 psnr 29.59 chg 12.7 oor 3.04
+Ship Lite s2.4         gmid 1.261 ghf 2.157 det 17.68 lp 0.1643 psnr 29.57 chg 12.9 oor 3.05
+H25 pin125 Lite S4.0   gmid 1.277 ghf 2.401 det 18.62 lp 0.1750 psnr 29.35 chg 14.6 oor 3.22
+== Clip_02
+H25 pin125 Lite S0.4   gmid 1.094 ghf 1.124 det 14.39 lp 0.1335 psnr 29.96 chg 4.0 oor 2.88
+H25 pin125 Lite S0.8   gmid 1.164 ghf 1.362 det 15.12 lp 0.1353 psnr 29.73 chg 7.3 oor 3.08
+Ship Lite S0.8         gmid 1.173 ghf 1.370 det 15.15 lp 0.1350 psnr 29.72 chg 7.6 oor 3.10
+Ship Lite s0.8         gmid 1.173 ghf 1.370 det 15.15 lp 0.1350 psnr 29.72 chg 7.6 oor 3.10
+H25 pin125 Lite S1.2   gmid 1.209 ghf 1.595 det 15.92 lp 0.1399 psnr 29.52 chg 9.6 oor 3.25
+Ship Lite s1.2         gmid 1.218 ghf 1.608 det 15.96 lp 0.1393 psnr 29.50 chg 9.9 oor 3.27
+H25 pin125 Lite S1.6   gmid 1.238 ghf 1.779 det 16.61 lp 0.1448 psnr 29.35 chg 11.3 oor 3.39
+Ship Lite S1.6         gmid 1.245 ghf 1.793 det 16.65 lp 0.1440 psnr 29.33 chg 11.5 oor 3.40
+Ship Lite s1.6         gmid 1.245 ghf 1.793 det 16.65 lp 0.1440 psnr 29.33 chg 11.5 oor 3.40
+H25 pin125 Lite S2.4   gmid 1.269 ghf 2.022 det 17.62 lp 0.1529 psnr 29.12 chg 13.4 oor 3.58
+Ship Lite s2.4         gmid 1.275 ghf 2.032 det 17.66 lp 0.1518 psnr 29.10 chg 13.6 oor 3.59
+H25 pin125 Lite S4.0   gmid 1.293 ghf 2.258 det 18.71 lp 0.1626 psnr 28.88 chg 15.4 oor 3.78
+== Clip_03
+H25 pin125 Lite S0.4   gmid 1.090 ghf 1.178 det 15.08 lp 0.1495 psnr 30.26 chg 4.1 oor 2.72
+H25 pin125 Lite S0.8   gmid 1.157 ghf 1.479 det 15.76 lp 0.1509 psnr 30.05 chg 7.5 oor 2.88
+Ship Lite S0.8         gmid 1.165 ghf 1.493 det 15.78 lp 0.1505 psnr 30.04 chg 7.7 oor 2.89
+Ship Lite s0.8         gmid 1.165 ghf 1.493 det 15.78 lp 0.1505 psnr 30.04 chg 7.7 oor 2.89
+H25 pin125 Lite S1.2   gmid 1.199 ghf 1.764 det 16.56 lp 0.1556 psnr 29.83 chg 10.0 oor 3.03
+Ship Lite s1.2         gmid 1.208 ghf 1.785 det 16.59 lp 0.1551 psnr 29.81 chg 10.2 oor 3.04
+H25 pin125 Lite S1.6   gmid 1.226 ghf 1.988 det 17.28 lp 0.1608 psnr 29.64 chg 11.8 oor 3.14
+Ship Lite S1.6         gmid 1.234 ghf 2.010 det 17.32 lp 0.1602 psnr 29.62 chg 12.0 oor 3.16
+Ship Lite s1.6         gmid 1.234 ghf 2.010 det 17.32 lp 0.1602 psnr 29.62 chg 12.0 oor 3.16
+H25 pin125 Lite S2.4   gmid 1.256 ghf 2.282 det 18.34 lp 0.1693 psnr 29.38 chg 14.0 oor 3.31
+Ship Lite s2.4         gmid 1.262 ghf 2.299 det 18.38 lp 0.1685 psnr 29.36 chg 14.2 oor 3.32
+H25 pin125 Lite S4.0   gmid 1.279 ghf 2.564 det 19.49 lp 0.1795 psnr 29.11 chg 16.1 oor 3.48

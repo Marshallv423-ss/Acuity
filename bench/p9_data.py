@@ -21,6 +21,10 @@ def clips(split):
         elif split == "fresh":
             used = {r["dist_vid_path"] for r in material()}
             sel = [r for r in rows if r["dist_vid_path"] not in used and r["distortion_type"] not in ("xess_synthetic", "spp", "nvfruc")]
+        elif split in ("splat_dev", "splat_test"):  # W15 (2026-12-01): fresh num_gaussians split by scene; Dock held out
+            used = {r["dist_vid_path"] for r in material()}
+            scene = "Clothes" if split == "splat_dev" else "Dock"
+            sel = [r for r in rows if r["dist_vid_path"] not in used and r["distortion_type"] == "num_gaussians" and r["scene_name"] == scene]
         elif split == "test":
             sel = [r for r in rows if (r["distortion_type"] == "xess_synthetic" and r["scene_name"] == "Bridge")
                    or r["distortion_type"] in ("spp", "nvfruc")]

@@ -176,3 +176,41 @@ python _p11_w2probes.py          # research/claude_p11_w2probes.json (HUD text, 
 python _p9_pareto.py fresh research/claude_p11_fresh.json Input Ship "P8 HQ s" "P8 Lite s" USM1.0 "AMD CAS" RCAS NIS LumaSharpen AdaptiveSharpen Original   # fresh split, run once
 python benchmark_motion.py --roles research/validation_shortlist_roles.json --split val --output research/claude_val_motion_p10.json --fps 60   # ACUITY_ADAPTIVE=2 for _mode2
 ```
+
+## P12 (optimization; tools in TOOLS.md)
+
+```powershell
+build_rti.bat                     # RTI tools + SPIRV-Tools into bench/ext (MSVC); RGA 2.15 unpacked to bench/ext/rga
+python _rti_baseline.py research/claude_rti_o1.json            # fxstat + RGA, all configs, perf and normal mode (P11: claude_rti_baseline_p11.json with baselines/AcuityP11.fx)
+python _equiv_gpu.py ext/opt/Acuity_o1.fx research/claude_equiv_o1.json   # GPU bit-equivalence vs production on real frames
+python _time_variants.py research/claude_timing_variants_o1.json P11=baselines/AcuityP11.fx nosat=ext/opt/Acuity_nosat.fx   # ACUITY_PERF_MODE=1 for _perf
+python _time_breakdown.py research/claude_timing_breakdown_o1.json   # fixed / stats passes / regional+band per tier
+python _time_variants.py research/claude_timing_variants_o3.json o1=ext/opt/Acuity_o1p.fx o3flat=ext/opt/Acuity_o3.fx   # O3 rejected
+python candidate_gpu.py --output research/claude_gpu_validation_o1.json
+python _time_modes12.py           # research/claude_timing_p12_modes.json (README table)
+python _w1_hud.py                 # research/claude_w1_hud_dev.json (synthetic HUD over dev frames)
+python _p9_pareto.py dev research/claude_p12_h24_dev.json Input "Ship HQ s" "Ship Lite" H24 USM1.0 LumaSharpen
+```
+
+## P14 and phase-10 studies
+
+```powershell
+python _time_variants.py research/claude_timing_variants_h25.json p12=../Acuity.fx h25=ext/opt/Acuity_h25.fx   # H25 timing (run on P12)
+python _p9_pareto.py dev research/claude_p12_h25_dev.json "Ship Lite" "H25" USM1.0   # also val, fh6_dev, bsds_val with "Ship Lite" "H25 pin125"
+python _p9_pareto.py splat_dev research/claude_p12_w15_splat_dev.json Input "Ship HQ s" "Ship Lite" "H22 99.0" "P8 HQ s" USM1.0 LumaSharpen "AMD CAS"
+python _w15_cue.py                # input vs reference high/mid spectral ratio per family
+python _w2_temporal.py fh6_dev research/claude_p12_w2_temporal_fh6_dev.json   # fh6_test once: claude_p13_w2_temporal_fh6_test.json
+python candidate_gpu.py --output research/claude_gpu_validation_p14.json
+python _equiv_gpu.py baselines/AcuityP12.fx research/claude_equiv_p14_vs_p12.json
+python _time_variants.py research/claude_timing_variants_p14.json p12=baselines/AcuityP12.fx p14=../Acuity.fx
+```
+
+## P15 (opt-in ACUITY_LITE_FAST_BAND)
+
+```powershell
+# ext/opt/Acuity_p14_fastband.fx = Acuity.fx with the ACUITY_LITE_FAST_BAND default set to 1
+python _fastband_parity.py ext/opt/Acuity_p14_fastband.fx research/claude_gpu_validation_fastband.json   # define on vs mirror LITE_KERNEL
+python candidate_gpu.py --output research/claude_gpu_validation_p15.json
+python _equiv_gpu.py baselines/AcuityP12.fx research/claude_equiv_p15_vs_p12.json   # default build: 0 codes
+python _time_variants.py research/claude_timing_variants_p15.json p12=baselines/AcuityP12.fx p15=../Acuity.fx fastband=ext/opt/Acuity_p14_fastband.fx
+```

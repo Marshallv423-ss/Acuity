@@ -1,0 +1,10260 @@
+{
+ "fx": "Acuity.fx",
+ "sha256": "5d5b799b9b2c3ac19dfe96cf03d25b199332a0667a9ca9eacfaa86d92dfe4fbd",
+ "fxstat": "rti 11e4e05d, reshade v6.8.0, MSVC build",
+ "rga": "2.15",
+ "asics": [
+  "gfx1100",
+  "gfx1201"
+ ],
+ "configs": {
+  "HQ A0": {
+   "spirv perf gfx1100": {
+    "E__AcuityVS": {
+     "tex": 0,
+     "alu": 6,
+     "total": 19,
+     "alu_lanes": 8,
+     "trans_lanes": 0,
+     "isa": {
+      "valu": 17,
+      "trans": 0,
+      "salu": 16,
+      "vmem": 4,
+      "smem": 1,
+      "scratch": 0,
+      "branch": 3,
+      "total": 58,
+      "vgprs": 14,
+      "sgprs": 14,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 17
+     }
+    },
+    "E__AcuityPS": {
+     "tex": 33,
+     "alu": 464,
+     "total": 813,
+     "alu_lanes": 589,
+     "trans_lanes": 8,
+     "isa": {
+      "valu": 365,
+      "trans": 7,
+      "salu": 16,
+      "vmem": 21,
+      "smem": 1,
+      "scratch": 0,
+      "branch": 1,
+      "total": 476,
+      "vgprs": 78,
+      "sgprs": 13,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 386
+     }
+    }
+   },
+   "spirv perf gfx1201": {
+    "E__AcuityVS": {
+     "tex": 0,
+     "alu": 6,
+     "total": 19,
+     "alu_lanes": 8,
+     "trans_lanes": 0,
+     "isa": {
+      "valu": 17,
+      "trans": 0,
+      "salu": 26,
+      "vmem": 4,
+      "smem": 1,
+      "scratch": 0,
+      "branch": 4,
+      "total": 63,
+      "vgprs": 11,
+      "sgprs": 14,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 17
+     }
+    },
+    "E__AcuityPS": {
+     "tex": 33,
+     "alu": 464,
+     "total": 813,
+     "alu_lanes": 589,
+     "trans_lanes": 8,
+     "isa": {
+      "valu": 365,
+      "trans": 7,
+      "salu": 56,
+      "vmem": 21,
+      "smem": 1,
+      "scratch": 0,
+      "branch": 1,
+      "total": 469,
+      "vgprs": 78,
+      "sgprs": 13,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 386
+     }
+    }
+   },
+   "dxbc perf": {
+    "F__AcuityVS": {
+     "tex": 0,
+     "alu": 3,
+     "total": 8
+    },
+    "F__AcuityPS": {
+     "tex": 21,
+     "alu": 287,
+     "total": 366
+    }
+   },
+   "spirv normal gfx1100": {
+    "E__AcuityVS": {
+     "tex": 0,
+     "alu": 20,
+     "total": 51,
+     "alu_lanes": 40,
+     "trans_lanes": 0,
+     "isa": {
+      "valu": 35,
+      "trans": 0,
+      "salu": 33,
+      "vmem": 4,
+      "smem": 4,
+      "scratch": 0,
+      "branch": 3,
+      "total": 101,
+      "vgprs": 14,
+      "sgprs": 32,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 35
+     }
+    },
+    "E__AcuityPS": {
+     "tex": 33,
+     "alu": 471,
+     "total": 822,
+     "alu_lanes": 599,
+     "trans_lanes": 8,
+     "isa": {
+      "valu": 370,
+      "trans": 7,
+      "salu": 21,
+      "vmem": 21,
+      "smem": 3,
+      "scratch": 0,
+      "branch": 1,
+      "total": 482,
+      "vgprs": 78,
+      "sgprs": 18,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 391
+     }
+    }
+   },
+   "spirv normal gfx1201": {
+    "E__AcuityVS": {
+     "tex": 0,
+     "alu": 20,
+     "total": 51,
+     "alu_lanes": 40,
+     "trans_lanes": 0,
+     "isa": {
+      "valu": 20,
+      "trans": 0,
+      "salu": 63,
+      "vmem": 4,
+      "smem": 4,
+      "scratch": 0,
+      "branch": 4,
+      "total": 103,
+      "vgprs": 13,
+      "sgprs": 26,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 20
+     }
+    },
+    "E__AcuityPS": {
+     "tex": 33,
+     "alu": 471,
+     "total": 822,
+     "alu_lanes": 599,
+     "trans_lanes": 8,
+     "isa": {
+      "valu": 370,
+      "trans": 7,
+      "salu": 64,
+      "vmem": 21,
+      "smem": 3,
+      "scratch": 0,
+      "branch": 1,
+      "total": 480,
+      "vgprs": 78,
+      "sgprs": 18,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 391
+     }
+    }
+   },
+   "dxbc normal": {
+    "F__AcuityVS": {
+     "tex": 0,
+     "alu": 16,
+     "total": 19
+    },
+    "F__AcuityPS": {
+     "tex": 21,
+     "alu": 293,
+     "total": 373
+    }
+   }
+  },
+  "HQ A1": {
+   "spirv perf gfx1100": {
+    "E__AcuityStatsVS": {
+     "tex": 0,
+     "alu": 6,
+     "total": 17,
+     "alu_lanes": 8,
+     "trans_lanes": 0,
+     "isa": {
+      "valu": 14,
+      "trans": 0,
+      "salu": 16,
+      "vmem": 2,
+      "smem": 1,
+      "scratch": 0,
+      "branch": 3,
+      "total": 52,
+      "vgprs": 9,
+      "sgprs": 14,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 14
+     }
+    },
+    "E__AcuityBlockPS": {
+     "tex": 8,
+     "alu": 173,
+     "total": 323,
+     "alu_lanes": 252,
+     "trans_lanes": 0,
+     "isa": {
+      "valu": 180,
+      "trans": 0,
+      "salu": 9,
+      "vmem": 8,
+      "smem": 2,
+      "scratch": 0,
+      "branch": 0,
+      "total": 220,
+      "vgprs": 42,
+      "sgprs": 16,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 180
+     }
+    },
+    "E__AcuityCellPS": {
+     "tex": 1,
+     "alu": 22,
+     "total": 88,
+     "alu_lanes": 26,
+     "trans_lanes": 2,
+     "isa": {
+      "valu": 706,
+      "trans": 65,
+      "salu": 139,
+      "vmem": 64,
+      "smem": 1,
+      "scratch": 0,
+      "branch": 0,
+      "total": 1045,
+      "vgprs": 221,
+      "sgprs": 106,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 901
+     }
+    },
+    "E__AcuityScalePS": {
+     "tex": 9,
+     "alu": 39,
+     "total": 127,
+     "alu_lanes": 44,
+     "trans_lanes": 0,
+     "isa": {
+      "valu": 35,
+      "trans": 0,
+      "salu": 3,
+      "vmem": 9,
+      "smem": 1,
+      "scratch": 0,
+      "branch": 0,
+      "total": 64,
+      "vgprs": 19,
+      "sgprs": 8,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 35
+     }
+    },
+    "E__AcuityVS": {
+     "tex": 0,
+     "alu": 6,
+     "total": 19,
+     "alu_lanes": 8,
+     "trans_lanes": 0,
+     "isa": {
+      "valu": 17,
+      "trans": 0,
+      "salu": 16,
+      "vmem": 4,
+      "smem": 1,
+      "scratch": 0,
+      "branch": 3,
+      "total": 58,
+      "vgprs": 14,
+      "sgprs": 14,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 17
+     }
+    },
+    "E__AcuityPS": {
+     "tex": 26,
+     "alu": 449,
+     "total": 799,
+     "alu_lanes": 563,
+     "trans_lanes": 9,
+     "isa": {
+      "valu": 432,
+      "trans": 8,
+      "salu": 20,
+      "vmem": 26,
+      "smem": 5,
+      "scratch": 0,
+      "branch": 2,
+      "total": 587,
+      "vgprs": 70,
+      "sgprs": 26,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 456
+     }
+    }
+   },
+   "spirv perf gfx1201": {
+    "E__AcuityStatsVS": {
+     "tex": 0,
+     "alu": 6,
+     "total": 17,
+     "alu_lanes": 8,
+     "trans_lanes": 0,
+     "isa": {
+      "valu": 14,
+      "trans": 0,
+      "salu": 26,
+      "vmem": 2,
+      "smem": 1,
+      "scratch": 0,
+      "branch": 4,
+      "total": 57,
+      "vgprs": 8,
+      "sgprs": 14,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 14
+     }
+    },
+    "E__AcuityBlockPS": {
+     "tex": 8,
+     "alu": 173,
+     "total": 323,
+     "alu_lanes": 252,
+     "trans_lanes": 0,
+     "isa": {
+      "valu": 180,
+      "trans": 0,
+      "salu": 25,
+      "vmem": 8,
+      "smem": 2,
+      "scratch": 0,
+      "branch": 0,
+      "total": 223,
+      "vgprs": 42,
+      "sgprs": 16,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 180
+     }
+    },
+    "E__AcuityCellPS": {
+     "tex": 1,
+     "alu": 22,
+     "total": 88,
+     "alu_lanes": 26,
+     "trans_lanes": 2,
+     "isa": {
+      "valu": 706,
+      "trans": 65,
+      "salu": 198,
+      "vmem": 64,
+      "smem": 1,
+      "scratch": 0,
+      "branch": 0,
+      "total": 1005,
+      "vgprs": 219,
+      "sgprs": 106,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 901
+     }
+    },
+    "E__AcuityScalePS": {
+     "tex": 9,
+     "alu": 39,
+     "total": 127,
+     "alu_lanes": 44,
+     "trans_lanes": 0,
+     "isa": {
+      "valu": 35,
+      "trans": 0,
+      "salu": 10,
+      "vmem": 9,
+      "smem": 1,
+      "scratch": 0,
+      "branch": 0,
+      "total": 65,
+      "vgprs": 19,
+      "sgprs": 8,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 35
+     }
+    },
+    "E__AcuityVS": {
+     "tex": 0,
+     "alu": 6,
+     "total": 19,
+     "alu_lanes": 8,
+     "trans_lanes": 0,
+     "isa": {
+      "valu": 17,
+      "trans": 0,
+      "salu": 26,
+      "vmem": 4,
+      "smem": 1,
+      "scratch": 0,
+      "branch": 4,
+      "total": 63,
+      "vgprs": 11,
+      "sgprs": 14,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 17
+     }
+    },
+    "E__AcuityPS": {
+     "tex": 26,
+     "alu": 449,
+     "total": 799,
+     "alu_lanes": 563,
+     "trans_lanes": 9,
+     "isa": {
+      "valu": 432,
+      "trans": 8,
+      "salu": 69,
+      "vmem": 26,
+      "smem": 5,
+      "scratch": 0,
+      "branch": 2,
+      "total": 578,
+      "vgprs": 71,
+      "sgprs": 26,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 456
+     }
+    }
+   },
+   "dxbc perf": {
+    "F__AcuityStatsVS": {
+     "tex": 0,
+     "alu": 3,
+     "total": 6
+    },
+    "F__AcuityBlockPS": {
+     "tex": 8,
+     "alu": 76,
+     "total": 97
+    },
+    "F__AcuityCellPS": {
+     "tex": 64,
+     "alu": 553,
+     "total": 713
+    },
+    "F__AcuityScalePS": {
+     "tex": 9,
+     "alu": 35,
+     "total": 54
+    },
+    "F__AcuityVS": {
+     "tex": 0,
+     "alu": 3,
+     "total": 8
+    },
+    "F__AcuityPS": {
+     "tex": 26,
+     "alu": 330,
+     "total": 424
+    }
+   },
+   "spirv normal gfx1100": {
+    "E__AcuityStatsVS": {
+     "tex": 0,
+     "alu": 6,
+     "total": 17,
+     "alu_lanes": 8,
+     "trans_lanes": 0,
+     "isa": {
+      "valu": 14,
+      "trans": 0,
+      "salu": 16,
+      "vmem": 2,
+      "smem": 1,
+      "scratch": 0,
+      "branch": 3,
+      "total": 52,
+      "vgprs": 9,
+      "sgprs": 14,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 14
+     }
+    },
+    "E__AcuityBlockPS": {
+     "tex": 8,
+     "alu": 173,
+     "total": 323,
+     "alu_lanes": 252,
+     "trans_lanes": 0,
+     "isa": {
+      "valu": 180,
+      "trans": 0,
+      "salu": 9,
+      "vmem": 8,
+      "smem": 2,
+      "scratch": 0,
+      "branch": 0,
+      "total": 220,
+      "vgprs": 42,
+      "sgprs": 16,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 180
+     }
+    },
+    "E__AcuityCellPS": {
+     "tex": 1,
+     "alu": 22,
+     "total": 88,
+     "alu_lanes": 26,
+     "trans_lanes": 2,
+     "isa": {
+      "valu": 706,
+      "trans": 65,
+      "salu": 139,
+      "vmem": 64,
+      "smem": 1,
+      "scratch": 0,
+      "branch": 0,
+      "total": 1045,
+      "vgprs": 221,
+      "sgprs": 106,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 901
+     }
+    },
+    "E__AcuityScalePS": {
+     "tex": 9,
+     "alu": 39,
+     "total": 127,
+     "alu_lanes": 44,
+     "trans_lanes": 0,
+     "isa": {
+      "valu": 35,
+      "trans": 0,
+      "salu": 3,
+      "vmem": 9,
+      "smem": 1,
+      "scratch": 0,
+      "branch": 0,
+      "total": 64,
+      "vgprs": 19,
+      "sgprs": 8,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 35
+     }
+    },
+    "E__AcuityVS": {
+     "tex": 0,
+     "alu": 20,
+     "total": 51,
+     "alu_lanes": 40,
+     "trans_lanes": 0,
+     "isa": {
+      "valu": 35,
+      "trans": 0,
+      "salu": 33,
+      "vmem": 4,
+      "smem": 4,
+      "scratch": 0,
+      "branch": 3,
+      "total": 101,
+      "vgprs": 14,
+      "sgprs": 32,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 35
+     }
+    },
+    "E__AcuityPS": {
+     "tex": 26,
+     "alu": 456,
+     "total": 808,
+     "alu_lanes": 573,
+     "trans_lanes": 9,
+     "isa": {
+      "valu": 437,
+      "trans": 8,
+      "salu": 25,
+      "vmem": 26,
+      "smem": 7,
+      "scratch": 0,
+      "branch": 2,
+      "total": 600,
+      "vgprs": 70,
+      "sgprs": 30,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 461
+     }
+    }
+   },
+   "spirv normal gfx1201": {
+    "E__AcuityStatsVS": {
+     "tex": 0,
+     "alu": 6,
+     "total": 17,
+     "alu_lanes": 8,
+     "trans_lanes": 0,
+     "isa": {
+      "valu": 14,
+      "trans": 0,
+      "salu": 26,
+      "vmem": 2,
+      "smem": 1,
+      "scratch": 0,
+      "branch": 4,
+      "total": 57,
+      "vgprs": 8,
+      "sgprs": 14,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 14
+     }
+    },
+    "E__AcuityBlockPS": {
+     "tex": 8,
+     "alu": 173,
+     "total": 323,
+     "alu_lanes": 252,
+     "trans_lanes": 0,
+     "isa": {
+      "valu": 180,
+      "trans": 0,
+      "salu": 25,
+      "vmem": 8,
+      "smem": 2,
+      "scratch": 0,
+      "branch": 0,
+      "total": 223,
+      "vgprs": 42,
+      "sgprs": 16,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 180
+     }
+    },
+    "E__AcuityCellPS": {
+     "tex": 1,
+     "alu": 22,
+     "total": 88,
+     "alu_lanes": 26,
+     "trans_lanes": 2,
+     "isa": {
+      "valu": 706,
+      "trans": 65,
+      "salu": 198,
+      "vmem": 64,
+      "smem": 1,
+      "scratch": 0,
+      "branch": 0,
+      "total": 1005,
+      "vgprs": 219,
+      "sgprs": 106,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 901
+     }
+    },
+    "E__AcuityScalePS": {
+     "tex": 9,
+     "alu": 39,
+     "total": 127,
+     "alu_lanes": 44,
+     "trans_lanes": 0,
+     "isa": {
+      "valu": 35,
+      "trans": 0,
+      "salu": 10,
+      "vmem": 9,
+      "smem": 1,
+      "scratch": 0,
+      "branch": 0,
+      "total": 65,
+      "vgprs": 19,
+      "sgprs": 8,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 35
+     }
+    },
+    "E__AcuityVS": {
+     "tex": 0,
+     "alu": 20,
+     "total": 51,
+     "alu_lanes": 40,
+     "trans_lanes": 0,
+     "isa": {
+      "valu": 20,
+      "trans": 0,
+      "salu": 63,
+      "vmem": 4,
+      "smem": 4,
+      "scratch": 0,
+      "branch": 4,
+      "total": 103,
+      "vgprs": 13,
+      "sgprs": 26,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 20
+     }
+    },
+    "E__AcuityPS": {
+     "tex": 26,
+     "alu": 456,
+     "total": 808,
+     "alu_lanes": 573,
+     "trans_lanes": 9,
+     "isa": {
+      "valu": 437,
+      "trans": 8,
+      "salu": 78,
+      "vmem": 26,
+      "smem": 7,
+      "scratch": 0,
+      "branch": 2,
+      "total": 591,
+      "vgprs": 71,
+      "sgprs": 30,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 461
+     }
+    }
+   },
+   "dxbc normal": {
+    "F__AcuityStatsVS": {
+     "tex": 0,
+     "alu": 3,
+     "total": 6
+    },
+    "F__AcuityBlockPS": {
+     "tex": 8,
+     "alu": 76,
+     "total": 97
+    },
+    "F__AcuityCellPS": {
+     "tex": 64,
+     "alu": 553,
+     "total": 713
+    },
+    "F__AcuityScalePS": {
+     "tex": 9,
+     "alu": 35,
+     "total": 54
+    },
+    "F__AcuityVS": {
+     "tex": 0,
+     "alu": 16,
+     "total": 19
+    },
+    "F__AcuityPS": {
+     "tex": 26,
+     "alu": 335,
+     "total": 430
+    }
+   }
+  },
+  "HQ A2": {
+   "spirv perf gfx1100": {
+    "E__AcuityStatsVS": {
+     "tex": 0,
+     "alu": 6,
+     "total": 17,
+     "alu_lanes": 8,
+     "trans_lanes": 0,
+     "isa": {
+      "valu": 14,
+      "trans": 0,
+      "salu": 16,
+      "vmem": 2,
+      "smem": 1,
+      "scratch": 0,
+      "branch": 3,
+      "total": 52,
+      "vgprs": 9,
+      "sgprs": 14,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 14
+     }
+    },
+    "E__AcuityBlockPS": {
+     "tex": 8,
+     "alu": 173,
+     "total": 323,
+     "alu_lanes": 252,
+     "trans_lanes": 0,
+     "isa": {
+      "valu": 180,
+      "trans": 0,
+      "salu": 9,
+      "vmem": 8,
+      "smem": 2,
+      "scratch": 0,
+      "branch": 0,
+      "total": 220,
+      "vgprs": 42,
+      "sgprs": 16,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 180
+     }
+    },
+    "E__AcuityCellPS": {
+     "tex": 1,
+     "alu": 22,
+     "total": 88,
+     "alu_lanes": 26,
+     "trans_lanes": 2,
+     "isa": {
+      "valu": 706,
+      "trans": 65,
+      "salu": 139,
+      "vmem": 64,
+      "smem": 1,
+      "scratch": 0,
+      "branch": 0,
+      "total": 1045,
+      "vgprs": 221,
+      "sgprs": 106,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 901
+     }
+    },
+    "E__AcuityScalePS": {
+     "tex": 9,
+     "alu": 39,
+     "total": 127,
+     "alu_lanes": 44,
+     "trans_lanes": 0,
+     "isa": {
+      "valu": 35,
+      "trans": 0,
+      "salu": 3,
+      "vmem": 9,
+      "smem": 1,
+      "scratch": 0,
+      "branch": 0,
+      "total": 64,
+      "vgprs": 19,
+      "sgprs": 8,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 35
+     }
+    },
+    "E__AcuityVS": {
+     "tex": 0,
+     "alu": 6,
+     "total": 19,
+     "alu_lanes": 8,
+     "trans_lanes": 0,
+     "isa": {
+      "valu": 17,
+      "trans": 0,
+      "salu": 16,
+      "vmem": 4,
+      "smem": 1,
+      "scratch": 0,
+      "branch": 3,
+      "total": 58,
+      "vgprs": 14,
+      "sgprs": 14,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 17
+     }
+    },
+    "E__AcuityPS": {
+     "tex": 26,
+     "alu": 450,
+     "total": 804,
+     "alu_lanes": 564,
+     "trans_lanes": 9,
+     "isa": {
+      "valu": 433,
+      "trans": 8,
+      "salu": 20,
+      "vmem": 26,
+      "smem": 5,
+      "scratch": 0,
+      "branch": 2,
+      "total": 588,
+      "vgprs": 70,
+      "sgprs": 26,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 457
+     }
+    }
+   },
+   "spirv perf gfx1201": {
+    "E__AcuityStatsVS": {
+     "tex": 0,
+     "alu": 6,
+     "total": 17,
+     "alu_lanes": 8,
+     "trans_lanes": 0,
+     "isa": {
+      "valu": 14,
+      "trans": 0,
+      "salu": 26,
+      "vmem": 2,
+      "smem": 1,
+      "scratch": 0,
+      "branch": 4,
+      "total": 57,
+      "vgprs": 8,
+      "sgprs": 14,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 14
+     }
+    },
+    "E__AcuityBlockPS": {
+     "tex": 8,
+     "alu": 173,
+     "total": 323,
+     "alu_lanes": 252,
+     "trans_lanes": 0,
+     "isa": {
+      "valu": 180,
+      "trans": 0,
+      "salu": 25,
+      "vmem": 8,
+      "smem": 2,
+      "scratch": 0,
+      "branch": 0,
+      "total": 223,
+      "vgprs": 42,
+      "sgprs": 16,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 180
+     }
+    },
+    "E__AcuityCellPS": {
+     "tex": 1,
+     "alu": 22,
+     "total": 88,
+     "alu_lanes": 26,
+     "trans_lanes": 2,
+     "isa": {
+      "valu": 706,
+      "trans": 65,
+      "salu": 198,
+      "vmem": 64,
+      "smem": 1,
+      "scratch": 0,
+      "branch": 0,
+      "total": 1005,
+      "vgprs": 219,
+      "sgprs": 106,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 901
+     }
+    },
+    "E__AcuityScalePS": {
+     "tex": 9,
+     "alu": 39,
+     "total": 127,
+     "alu_lanes": 44,
+     "trans_lanes": 0,
+     "isa": {
+      "valu": 35,
+      "trans": 0,
+      "salu": 10,
+      "vmem": 9,
+      "smem": 1,
+      "scratch": 0,
+      "branch": 0,
+      "total": 65,
+      "vgprs": 19,
+      "sgprs": 8,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 35
+     }
+    },
+    "E__AcuityVS": {
+     "tex": 0,
+     "alu": 6,
+     "total": 19,
+     "alu_lanes": 8,
+     "trans_lanes": 0,
+     "isa": {
+      "valu": 17,
+      "trans": 0,
+      "salu": 26,
+      "vmem": 4,
+      "smem": 1,
+      "scratch": 0,
+      "branch": 4,
+      "total": 63,
+      "vgprs": 11,
+      "sgprs": 14,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 17
+     }
+    },
+    "E__AcuityPS": {
+     "tex": 26,
+     "alu": 450,
+     "total": 804,
+     "alu_lanes": 564,
+     "trans_lanes": 9,
+     "isa": {
+      "valu": 433,
+      "trans": 8,
+      "salu": 69,
+      "vmem": 26,
+      "smem": 5,
+      "scratch": 0,
+      "branch": 2,
+      "total": 580,
+      "vgprs": 71,
+      "sgprs": 26,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 457
+     }
+    }
+   },
+   "dxbc perf": {
+    "F__AcuityStatsVS": {
+     "tex": 0,
+     "alu": 3,
+     "total": 6
+    },
+    "F__AcuityBlockPS": {
+     "tex": 8,
+     "alu": 76,
+     "total": 97
+    },
+    "F__AcuityCellPS": {
+     "tex": 64,
+     "alu": 553,
+     "total": 713
+    },
+    "F__AcuityScalePS": {
+     "tex": 9,
+     "alu": 35,
+     "total": 54
+    },
+    "F__AcuityVS": {
+     "tex": 0,
+     "alu": 3,
+     "total": 8
+    },
+    "F__AcuityPS": {
+     "tex": 26,
+     "alu": 329,
+     "total": 423
+    }
+   },
+   "spirv normal gfx1100": {
+    "E__AcuityStatsVS": {
+     "tex": 0,
+     "alu": 6,
+     "total": 17,
+     "alu_lanes": 8,
+     "trans_lanes": 0,
+     "isa": {
+      "valu": 14,
+      "trans": 0,
+      "salu": 16,
+      "vmem": 2,
+      "smem": 1,
+      "scratch": 0,
+      "branch": 3,
+      "total": 52,
+      "vgprs": 9,
+      "sgprs": 14,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 14
+     }
+    },
+    "E__AcuityBlockPS": {
+     "tex": 8,
+     "alu": 173,
+     "total": 323,
+     "alu_lanes": 252,
+     "trans_lanes": 0,
+     "isa": {
+      "valu": 180,
+      "trans": 0,
+      "salu": 9,
+      "vmem": 8,
+      "smem": 2,
+      "scratch": 0,
+      "branch": 0,
+      "total": 220,
+      "vgprs": 42,
+      "sgprs": 16,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 180
+     }
+    },
+    "E__AcuityCellPS": {
+     "tex": 1,
+     "alu": 22,
+     "total": 88,
+     "alu_lanes": 26,
+     "trans_lanes": 2,
+     "isa": {
+      "valu": 706,
+      "trans": 65,
+      "salu": 139,
+      "vmem": 64,
+      "smem": 1,
+      "scratch": 0,
+      "branch": 0,
+      "total": 1045,
+      "vgprs": 221,
+      "sgprs": 106,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 901
+     }
+    },
+    "E__AcuityScalePS": {
+     "tex": 9,
+     "alu": 39,
+     "total": 127,
+     "alu_lanes": 44,
+     "trans_lanes": 0,
+     "isa": {
+      "valu": 35,
+      "trans": 0,
+      "salu": 3,
+      "vmem": 9,
+      "smem": 1,
+      "scratch": 0,
+      "branch": 0,
+      "total": 64,
+      "vgprs": 19,
+      "sgprs": 8,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 35
+     }
+    },
+    "E__AcuityVS": {
+     "tex": 0,
+     "alu": 20,
+     "total": 51,
+     "alu_lanes": 40,
+     "trans_lanes": 0,
+     "isa": {
+      "valu": 35,
+      "trans": 0,
+      "salu": 33,
+      "vmem": 4,
+      "smem": 4,
+      "scratch": 0,
+      "branch": 3,
+      "total": 101,
+      "vgprs": 14,
+      "sgprs": 32,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 35
+     }
+    },
+    "E__AcuityPS": {
+     "tex": 26,
+     "alu": 457,
+     "total": 813,
+     "alu_lanes": 574,
+     "trans_lanes": 9,
+     "isa": {
+      "valu": 438,
+      "trans": 8,
+      "salu": 25,
+      "vmem": 26,
+      "smem": 7,
+      "scratch": 0,
+      "branch": 2,
+      "total": 601,
+      "vgprs": 70,
+      "sgprs": 30,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 462
+     }
+    }
+   },
+   "spirv normal gfx1201": {
+    "E__AcuityStatsVS": {
+     "tex": 0,
+     "alu": 6,
+     "total": 17,
+     "alu_lanes": 8,
+     "trans_lanes": 0,
+     "isa": {
+      "valu": 14,
+      "trans": 0,
+      "salu": 26,
+      "vmem": 2,
+      "smem": 1,
+      "scratch": 0,
+      "branch": 4,
+      "total": 57,
+      "vgprs": 8,
+      "sgprs": 14,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 14
+     }
+    },
+    "E__AcuityBlockPS": {
+     "tex": 8,
+     "alu": 173,
+     "total": 323,
+     "alu_lanes": 252,
+     "trans_lanes": 0,
+     "isa": {
+      "valu": 180,
+      "trans": 0,
+      "salu": 25,
+      "vmem": 8,
+      "smem": 2,
+      "scratch": 0,
+      "branch": 0,
+      "total": 223,
+      "vgprs": 42,
+      "sgprs": 16,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 180
+     }
+    },
+    "E__AcuityCellPS": {
+     "tex": 1,
+     "alu": 22,
+     "total": 88,
+     "alu_lanes": 26,
+     "trans_lanes": 2,
+     "isa": {
+      "valu": 706,
+      "trans": 65,
+      "salu": 198,
+      "vmem": 64,
+      "smem": 1,
+      "scratch": 0,
+      "branch": 0,
+      "total": 1005,
+      "vgprs": 219,
+      "sgprs": 106,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 901
+     }
+    },
+    "E__AcuityScalePS": {
+     "tex": 9,
+     "alu": 39,
+     "total": 127,
+     "alu_lanes": 44,
+     "trans_lanes": 0,
+     "isa": {
+      "valu": 35,
+      "trans": 0,
+      "salu": 10,
+      "vmem": 9,
+      "smem": 1,
+      "scratch": 0,
+      "branch": 0,
+      "total": 65,
+      "vgprs": 19,
+      "sgprs": 8,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 35
+     }
+    },
+    "E__AcuityVS": {
+     "tex": 0,
+     "alu": 20,
+     "total": 51,
+     "alu_lanes": 40,
+     "trans_lanes": 0,
+     "isa": {
+      "valu": 20,
+      "trans": 0,
+      "salu": 63,
+      "vmem": 4,
+      "smem": 4,
+      "scratch": 0,
+      "branch": 4,
+      "total": 103,
+      "vgprs": 13,
+      "sgprs": 26,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 20
+     }
+    },
+    "E__AcuityPS": {
+     "tex": 26,
+     "alu": 457,
+     "total": 813,
+     "alu_lanes": 574,
+     "trans_lanes": 9,
+     "isa": {
+      "valu": 438,
+      "trans": 8,
+      "salu": 78,
+      "vmem": 26,
+      "smem": 7,
+      "scratch": 0,
+      "branch": 2,
+      "total": 593,
+      "vgprs": 71,
+      "sgprs": 30,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 462
+     }
+    }
+   },
+   "dxbc normal": {
+    "F__AcuityStatsVS": {
+     "tex": 0,
+     "alu": 3,
+     "total": 6
+    },
+    "F__AcuityBlockPS": {
+     "tex": 8,
+     "alu": 76,
+     "total": 97
+    },
+    "F__AcuityCellPS": {
+     "tex": 64,
+     "alu": 553,
+     "total": 713
+    },
+    "F__AcuityScalePS": {
+     "tex": 9,
+     "alu": 35,
+     "total": 54
+    },
+    "F__AcuityVS": {
+     "tex": 0,
+     "alu": 16,
+     "total": 19
+    },
+    "F__AcuityPS": {
+     "tex": 26,
+     "alu": 334,
+     "total": 429
+    }
+   }
+  },
+  "Fast A0": {
+   "spirv perf gfx1100": {
+    "E__AcuityVS": {
+     "tex": 0,
+     "alu": 6,
+     "total": 19,
+     "alu_lanes": 8,
+     "trans_lanes": 0,
+     "isa": {
+      "valu": 17,
+      "trans": 0,
+      "salu": 16,
+      "vmem": 4,
+      "smem": 1,
+      "scratch": 0,
+      "branch": 3,
+      "total": 58,
+      "vgprs": 14,
+      "sgprs": 14,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 17
+     }
+    },
+    "E__AcuityPS": {
+     "tex": 25,
+     "alu": 401,
+     "total": 619,
+     "alu_lanes": 518,
+     "trans_lanes": 9,
+     "isa": {
+      "valu": 299,
+      "trans": 8,
+      "salu": 17,
+      "vmem": 13,
+      "smem": 1,
+      "scratch": 0,
+      "branch": 1,
+      "total": 397,
+      "vgprs": 51,
+      "sgprs": 10,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 323
+     }
+    }
+   },
+   "spirv perf gfx1201": {
+    "E__AcuityVS": {
+     "tex": 0,
+     "alu": 6,
+     "total": 19,
+     "alu_lanes": 8,
+     "trans_lanes": 0,
+     "isa": {
+      "valu": 17,
+      "trans": 0,
+      "salu": 26,
+      "vmem": 4,
+      "smem": 1,
+      "scratch": 0,
+      "branch": 4,
+      "total": 63,
+      "vgprs": 11,
+      "sgprs": 14,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 17
+     }
+    },
+    "E__AcuityPS": {
+     "tex": 25,
+     "alu": 401,
+     "total": 619,
+     "alu_lanes": 518,
+     "trans_lanes": 9,
+     "isa": {
+      "valu": 299,
+      "trans": 8,
+      "salu": 40,
+      "vmem": 13,
+      "smem": 1,
+      "scratch": 0,
+      "branch": 1,
+      "total": 396,
+      "vgprs": 51,
+      "sgprs": 10,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 323
+     }
+    }
+   },
+   "dxbc perf": {
+    "F__AcuityVS": {
+     "tex": 0,
+     "alu": 3,
+     "total": 8
+    },
+    "F__AcuityPS": {
+     "tex": 13,
+     "alu": 216,
+     "total": 265
+    }
+   },
+   "spirv normal gfx1100": {
+    "E__AcuityVS": {
+     "tex": 0,
+     "alu": 20,
+     "total": 51,
+     "alu_lanes": 40,
+     "trans_lanes": 0,
+     "isa": {
+      "valu": 35,
+      "trans": 0,
+      "salu": 33,
+      "vmem": 4,
+      "smem": 4,
+      "scratch": 0,
+      "branch": 3,
+      "total": 101,
+      "vgprs": 14,
+      "sgprs": 32,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 35
+     }
+    },
+    "E__AcuityPS": {
+     "tex": 25,
+     "alu": 408,
+     "total": 628,
+     "alu_lanes": 528,
+     "trans_lanes": 9,
+     "isa": {
+      "valu": 304,
+      "trans": 8,
+      "salu": 22,
+      "vmem": 13,
+      "smem": 3,
+      "scratch": 0,
+      "branch": 1,
+      "total": 411,
+      "vgprs": 51,
+      "sgprs": 14,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 328
+     }
+    }
+   },
+   "spirv normal gfx1201": {
+    "E__AcuityVS": {
+     "tex": 0,
+     "alu": 20,
+     "total": 51,
+     "alu_lanes": 40,
+     "trans_lanes": 0,
+     "isa": {
+      "valu": 20,
+      "trans": 0,
+      "salu": 63,
+      "vmem": 4,
+      "smem": 4,
+      "scratch": 0,
+      "branch": 4,
+      "total": 103,
+      "vgprs": 13,
+      "sgprs": 26,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 20
+     }
+    },
+    "E__AcuityPS": {
+     "tex": 25,
+     "alu": 408,
+     "total": 628,
+     "alu_lanes": 528,
+     "trans_lanes": 9,
+     "isa": {
+      "valu": 304,
+      "trans": 8,
+      "salu": 48,
+      "vmem": 13,
+      "smem": 3,
+      "scratch": 0,
+      "branch": 1,
+      "total": 408,
+      "vgprs": 51,
+      "sgprs": 14,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 328
+     }
+    }
+   },
+   "dxbc normal": {
+    "F__AcuityVS": {
+     "tex": 0,
+     "alu": 16,
+     "total": 19
+    },
+    "F__AcuityPS": {
+     "tex": 13,
+     "alu": 221,
+     "total": 271
+    }
+   }
+  },
+  "Fast A1": {
+   "spirv perf gfx1100": {
+    "E__AcuityStatsVS": {
+     "tex": 0,
+     "alu": 6,
+     "total": 17,
+     "alu_lanes": 8,
+     "trans_lanes": 0,
+     "isa": {
+      "valu": 14,
+      "trans": 0,
+      "salu": 16,
+      "vmem": 2,
+      "smem": 1,
+      "scratch": 0,
+      "branch": 3,
+      "total": 52,
+      "vgprs": 9,
+      "sgprs": 14,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 14
+     }
+    },
+    "E__AcuityBlockPS": {
+     "tex": 8,
+     "alu": 173,
+     "total": 323,
+     "alu_lanes": 252,
+     "trans_lanes": 0,
+     "isa": {
+      "valu": 180,
+      "trans": 0,
+      "salu": 9,
+      "vmem": 8,
+      "smem": 2,
+      "scratch": 0,
+      "branch": 0,
+      "total": 220,
+      "vgprs": 42,
+      "sgprs": 16,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 180
+     }
+    },
+    "E__AcuityCellPS": {
+     "tex": 1,
+     "alu": 22,
+     "total": 88,
+     "alu_lanes": 26,
+     "trans_lanes": 2,
+     "isa": {
+      "valu": 706,
+      "trans": 65,
+      "salu": 139,
+      "vmem": 64,
+      "smem": 1,
+      "scratch": 0,
+      "branch": 0,
+      "total": 1045,
+      "vgprs": 221,
+      "sgprs": 106,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 901
+     }
+    },
+    "E__AcuityScalePS": {
+     "tex": 9,
+     "alu": 39,
+     "total": 127,
+     "alu_lanes": 44,
+     "trans_lanes": 0,
+     "isa": {
+      "valu": 35,
+      "trans": 0,
+      "salu": 3,
+      "vmem": 9,
+      "smem": 1,
+      "scratch": 0,
+      "branch": 0,
+      "total": 64,
+      "vgprs": 19,
+      "sgprs": 8,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 35
+     }
+    },
+    "E__AcuityVS": {
+     "tex": 0,
+     "alu": 6,
+     "total": 19,
+     "alu_lanes": 8,
+     "trans_lanes": 0,
+     "isa": {
+      "valu": 17,
+      "trans": 0,
+      "salu": 16,
+      "vmem": 4,
+      "smem": 1,
+      "scratch": 0,
+      "branch": 3,
+      "total": 58,
+      "vgprs": 14,
+      "sgprs": 14,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 17
+     }
+    },
+    "E__AcuityPS": {
+     "tex": 18,
+     "alu": 370,
+     "total": 589,
+     "alu_lanes": 460,
+     "trans_lanes": 10,
+     "isa": {
+      "valu": 362,
+      "trans": 9,
+      "salu": 25,
+      "vmem": 18,
+      "smem": 5,
+      "scratch": 0,
+      "branch": 2,
+      "total": 500,
+      "vgprs": 50,
+      "sgprs": 30,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 389
+     }
+    }
+   },
+   "spirv perf gfx1201": {
+    "E__AcuityStatsVS": {
+     "tex": 0,
+     "alu": 6,
+     "total": 17,
+     "alu_lanes": 8,
+     "trans_lanes": 0,
+     "isa": {
+      "valu": 14,
+      "trans": 0,
+      "salu": 26,
+      "vmem": 2,
+      "smem": 1,
+      "scratch": 0,
+      "branch": 4,
+      "total": 57,
+      "vgprs": 8,
+      "sgprs": 14,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 14
+     }
+    },
+    "E__AcuityBlockPS": {
+     "tex": 8,
+     "alu": 173,
+     "total": 323,
+     "alu_lanes": 252,
+     "trans_lanes": 0,
+     "isa": {
+      "valu": 180,
+      "trans": 0,
+      "salu": 25,
+      "vmem": 8,
+      "smem": 2,
+      "scratch": 0,
+      "branch": 0,
+      "total": 223,
+      "vgprs": 42,
+      "sgprs": 16,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 180
+     }
+    },
+    "E__AcuityCellPS": {
+     "tex": 1,
+     "alu": 22,
+     "total": 88,
+     "alu_lanes": 26,
+     "trans_lanes": 2,
+     "isa": {
+      "valu": 706,
+      "trans": 65,
+      "salu": 198,
+      "vmem": 64,
+      "smem": 1,
+      "scratch": 0,
+      "branch": 0,
+      "total": 1005,
+      "vgprs": 219,
+      "sgprs": 106,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 901
+     }
+    },
+    "E__AcuityScalePS": {
+     "tex": 9,
+     "alu": 39,
+     "total": 127,
+     "alu_lanes": 44,
+     "trans_lanes": 0,
+     "isa": {
+      "valu": 35,
+      "trans": 0,
+      "salu": 10,
+      "vmem": 9,
+      "smem": 1,
+      "scratch": 0,
+      "branch": 0,
+      "total": 65,
+      "vgprs": 19,
+      "sgprs": 8,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 35
+     }
+    },
+    "E__AcuityVS": {
+     "tex": 0,
+     "alu": 6,
+     "total": 19,
+     "alu_lanes": 8,
+     "trans_lanes": 0,
+     "isa": {
+      "valu": 17,
+      "trans": 0,
+      "salu": 26,
+      "vmem": 4,
+      "smem": 1,
+      "scratch": 0,
+      "branch": 4,
+      "total": 63,
+      "vgprs": 11,
+      "sgprs": 14,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 17
+     }
+    },
+    "E__AcuityPS": {
+     "tex": 18,
+     "alu": 370,
+     "total": 589,
+     "alu_lanes": 460,
+     "trans_lanes": 10,
+     "isa": {
+      "valu": 362,
+      "trans": 9,
+      "salu": 54,
+      "vmem": 18,
+      "smem": 5,
+      "scratch": 0,
+      "branch": 2,
+      "total": 500,
+      "vgprs": 50,
+      "sgprs": 30,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 389
+     }
+    }
+   },
+   "dxbc perf": {
+    "F__AcuityStatsVS": {
+     "tex": 0,
+     "alu": 3,
+     "total": 6
+    },
+    "F__AcuityBlockPS": {
+     "tex": 8,
+     "alu": 76,
+     "total": 97
+    },
+    "F__AcuityCellPS": {
+     "tex": 64,
+     "alu": 553,
+     "total": 713
+    },
+    "F__AcuityScalePS": {
+     "tex": 9,
+     "alu": 35,
+     "total": 54
+    },
+    "F__AcuityVS": {
+     "tex": 0,
+     "alu": 3,
+     "total": 8
+    },
+    "F__AcuityPS": {
+     "tex": 18,
+     "alu": 264,
+     "total": 328
+    }
+   },
+   "spirv normal gfx1100": {
+    "E__AcuityStatsVS": {
+     "tex": 0,
+     "alu": 6,
+     "total": 17,
+     "alu_lanes": 8,
+     "trans_lanes": 0,
+     "isa": {
+      "valu": 14,
+      "trans": 0,
+      "salu": 16,
+      "vmem": 2,
+      "smem": 1,
+      "scratch": 0,
+      "branch": 3,
+      "total": 52,
+      "vgprs": 9,
+      "sgprs": 14,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 14
+     }
+    },
+    "E__AcuityBlockPS": {
+     "tex": 8,
+     "alu": 173,
+     "total": 323,
+     "alu_lanes": 252,
+     "trans_lanes": 0,
+     "isa": {
+      "valu": 180,
+      "trans": 0,
+      "salu": 9,
+      "vmem": 8,
+      "smem": 2,
+      "scratch": 0,
+      "branch": 0,
+      "total": 220,
+      "vgprs": 42,
+      "sgprs": 16,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 180
+     }
+    },
+    "E__AcuityCellPS": {
+     "tex": 1,
+     "alu": 22,
+     "total": 88,
+     "alu_lanes": 26,
+     "trans_lanes": 2,
+     "isa": {
+      "valu": 706,
+      "trans": 65,
+      "salu": 139,
+      "vmem": 64,
+      "smem": 1,
+      "scratch": 0,
+      "branch": 0,
+      "total": 1045,
+      "vgprs": 221,
+      "sgprs": 106,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 901
+     }
+    },
+    "E__AcuityScalePS": {
+     "tex": 9,
+     "alu": 39,
+     "total": 127,
+     "alu_lanes": 44,
+     "trans_lanes": 0,
+     "isa": {
+      "valu": 35,
+      "trans": 0,
+      "salu": 3,
+      "vmem": 9,
+      "smem": 1,
+      "scratch": 0,
+      "branch": 0,
+      "total": 64,
+      "vgprs": 19,
+      "sgprs": 8,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 35
+     }
+    },
+    "E__AcuityVS": {
+     "tex": 0,
+     "alu": 20,
+     "total": 51,
+     "alu_lanes": 40,
+     "trans_lanes": 0,
+     "isa": {
+      "valu": 35,
+      "trans": 0,
+      "salu": 33,
+      "vmem": 4,
+      "smem": 4,
+      "scratch": 0,
+      "branch": 3,
+      "total": 101,
+      "vgprs": 14,
+      "sgprs": 32,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 35
+     }
+    },
+    "E__AcuityPS": {
+     "tex": 18,
+     "alu": 377,
+     "total": 598,
+     "alu_lanes": 470,
+     "trans_lanes": 10,
+     "isa": {
+      "valu": 367,
+      "trans": 9,
+      "salu": 30,
+      "vmem": 18,
+      "smem": 7,
+      "scratch": 0,
+      "branch": 2,
+      "total": 514,
+      "vgprs": 50,
+      "sgprs": 30,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 394
+     }
+    }
+   },
+   "spirv normal gfx1201": {
+    "E__AcuityStatsVS": {
+     "tex": 0,
+     "alu": 6,
+     "total": 17,
+     "alu_lanes": 8,
+     "trans_lanes": 0,
+     "isa": {
+      "valu": 14,
+      "trans": 0,
+      "salu": 26,
+      "vmem": 2,
+      "smem": 1,
+      "scratch": 0,
+      "branch": 4,
+      "total": 57,
+      "vgprs": 8,
+      "sgprs": 14,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 14
+     }
+    },
+    "E__AcuityBlockPS": {
+     "tex": 8,
+     "alu": 173,
+     "total": 323,
+     "alu_lanes": 252,
+     "trans_lanes": 0,
+     "isa": {
+      "valu": 180,
+      "trans": 0,
+      "salu": 25,
+      "vmem": 8,
+      "smem": 2,
+      "scratch": 0,
+      "branch": 0,
+      "total": 223,
+      "vgprs": 42,
+      "sgprs": 16,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 180
+     }
+    },
+    "E__AcuityCellPS": {
+     "tex": 1,
+     "alu": 22,
+     "total": 88,
+     "alu_lanes": 26,
+     "trans_lanes": 2,
+     "isa": {
+      "valu": 706,
+      "trans": 65,
+      "salu": 198,
+      "vmem": 64,
+      "smem": 1,
+      "scratch": 0,
+      "branch": 0,
+      "total": 1005,
+      "vgprs": 219,
+      "sgprs": 106,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 901
+     }
+    },
+    "E__AcuityScalePS": {
+     "tex": 9,
+     "alu": 39,
+     "total": 127,
+     "alu_lanes": 44,
+     "trans_lanes": 0,
+     "isa": {
+      "valu": 35,
+      "trans": 0,
+      "salu": 10,
+      "vmem": 9,
+      "smem": 1,
+      "scratch": 0,
+      "branch": 0,
+      "total": 65,
+      "vgprs": 19,
+      "sgprs": 8,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 35
+     }
+    },
+    "E__AcuityVS": {
+     "tex": 0,
+     "alu": 20,
+     "total": 51,
+     "alu_lanes": 40,
+     "trans_lanes": 0,
+     "isa": {
+      "valu": 20,
+      "trans": 0,
+      "salu": 63,
+      "vmem": 4,
+      "smem": 4,
+      "scratch": 0,
+      "branch": 4,
+      "total": 103,
+      "vgprs": 13,
+      "sgprs": 26,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 20
+     }
+    },
+    "E__AcuityPS": {
+     "tex": 18,
+     "alu": 377,
+     "total": 598,
+     "alu_lanes": 470,
+     "trans_lanes": 10,
+     "isa": {
+      "valu": 367,
+      "trans": 9,
+      "salu": 65,
+      "vmem": 18,
+      "smem": 7,
+      "scratch": 0,
+      "branch": 2,
+      "total": 517,
+      "vgprs": 50,
+      "sgprs": 30,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 394
+     }
+    }
+   },
+   "dxbc normal": {
+    "F__AcuityStatsVS": {
+     "tex": 0,
+     "alu": 3,
+     "total": 6
+    },
+    "F__AcuityBlockPS": {
+     "tex": 8,
+     "alu": 76,
+     "total": 97
+    },
+    "F__AcuityCellPS": {
+     "tex": 64,
+     "alu": 553,
+     "total": 713
+    },
+    "F__AcuityScalePS": {
+     "tex": 9,
+     "alu": 35,
+     "total": 54
+    },
+    "F__AcuityVS": {
+     "tex": 0,
+     "alu": 16,
+     "total": 19
+    },
+    "F__AcuityPS": {
+     "tex": 18,
+     "alu": 269,
+     "total": 334
+    }
+   }
+  },
+  "Fast A2": {
+   "spirv perf gfx1100": {
+    "E__AcuityStatsVS": {
+     "tex": 0,
+     "alu": 6,
+     "total": 17,
+     "alu_lanes": 8,
+     "trans_lanes": 0,
+     "isa": {
+      "valu": 14,
+      "trans": 0,
+      "salu": 16,
+      "vmem": 2,
+      "smem": 1,
+      "scratch": 0,
+      "branch": 3,
+      "total": 52,
+      "vgprs": 9,
+      "sgprs": 14,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 14
+     }
+    },
+    "E__AcuityBlockPS": {
+     "tex": 8,
+     "alu": 173,
+     "total": 323,
+     "alu_lanes": 252,
+     "trans_lanes": 0,
+     "isa": {
+      "valu": 180,
+      "trans": 0,
+      "salu": 9,
+      "vmem": 8,
+      "smem": 2,
+      "scratch": 0,
+      "branch": 0,
+      "total": 220,
+      "vgprs": 42,
+      "sgprs": 16,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 180
+     }
+    },
+    "E__AcuityCellPS": {
+     "tex": 1,
+     "alu": 22,
+     "total": 88,
+     "alu_lanes": 26,
+     "trans_lanes": 2,
+     "isa": {
+      "valu": 706,
+      "trans": 65,
+      "salu": 139,
+      "vmem": 64,
+      "smem": 1,
+      "scratch": 0,
+      "branch": 0,
+      "total": 1045,
+      "vgprs": 221,
+      "sgprs": 106,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 901
+     }
+    },
+    "E__AcuityScalePS": {
+     "tex": 9,
+     "alu": 39,
+     "total": 127,
+     "alu_lanes": 44,
+     "trans_lanes": 0,
+     "isa": {
+      "valu": 35,
+      "trans": 0,
+      "salu": 3,
+      "vmem": 9,
+      "smem": 1,
+      "scratch": 0,
+      "branch": 0,
+      "total": 64,
+      "vgprs": 19,
+      "sgprs": 8,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 35
+     }
+    },
+    "E__AcuityVS": {
+     "tex": 0,
+     "alu": 6,
+     "total": 19,
+     "alu_lanes": 8,
+     "trans_lanes": 0,
+     "isa": {
+      "valu": 17,
+      "trans": 0,
+      "salu": 16,
+      "vmem": 4,
+      "smem": 1,
+      "scratch": 0,
+      "branch": 3,
+      "total": 58,
+      "vgprs": 14,
+      "sgprs": 14,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 17
+     }
+    },
+    "E__AcuityPS": {
+     "tex": 18,
+     "alu": 371,
+     "total": 594,
+     "alu_lanes": 461,
+     "trans_lanes": 10,
+     "isa": {
+      "valu": 363,
+      "trans": 9,
+      "salu": 25,
+      "vmem": 18,
+      "smem": 5,
+      "scratch": 0,
+      "branch": 2,
+      "total": 500,
+      "vgprs": 51,
+      "sgprs": 30,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 390
+     }
+    }
+   },
+   "spirv perf gfx1201": {
+    "E__AcuityStatsVS": {
+     "tex": 0,
+     "alu": 6,
+     "total": 17,
+     "alu_lanes": 8,
+     "trans_lanes": 0,
+     "isa": {
+      "valu": 14,
+      "trans": 0,
+      "salu": 26,
+      "vmem": 2,
+      "smem": 1,
+      "scratch": 0,
+      "branch": 4,
+      "total": 57,
+      "vgprs": 8,
+      "sgprs": 14,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 14
+     }
+    },
+    "E__AcuityBlockPS": {
+     "tex": 8,
+     "alu": 173,
+     "total": 323,
+     "alu_lanes": 252,
+     "trans_lanes": 0,
+     "isa": {
+      "valu": 180,
+      "trans": 0,
+      "salu": 25,
+      "vmem": 8,
+      "smem": 2,
+      "scratch": 0,
+      "branch": 0,
+      "total": 223,
+      "vgprs": 42,
+      "sgprs": 16,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 180
+     }
+    },
+    "E__AcuityCellPS": {
+     "tex": 1,
+     "alu": 22,
+     "total": 88,
+     "alu_lanes": 26,
+     "trans_lanes": 2,
+     "isa": {
+      "valu": 706,
+      "trans": 65,
+      "salu": 198,
+      "vmem": 64,
+      "smem": 1,
+      "scratch": 0,
+      "branch": 0,
+      "total": 1005,
+      "vgprs": 219,
+      "sgprs": 106,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 901
+     }
+    },
+    "E__AcuityScalePS": {
+     "tex": 9,
+     "alu": 39,
+     "total": 127,
+     "alu_lanes": 44,
+     "trans_lanes": 0,
+     "isa": {
+      "valu": 35,
+      "trans": 0,
+      "salu": 10,
+      "vmem": 9,
+      "smem": 1,
+      "scratch": 0,
+      "branch": 0,
+      "total": 65,
+      "vgprs": 19,
+      "sgprs": 8,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 35
+     }
+    },
+    "E__AcuityVS": {
+     "tex": 0,
+     "alu": 6,
+     "total": 19,
+     "alu_lanes": 8,
+     "trans_lanes": 0,
+     "isa": {
+      "valu": 17,
+      "trans": 0,
+      "salu": 26,
+      "vmem": 4,
+      "smem": 1,
+      "scratch": 0,
+      "branch": 4,
+      "total": 63,
+      "vgprs": 11,
+      "sgprs": 14,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 17
+     }
+    },
+    "E__AcuityPS": {
+     "tex": 18,
+     "alu": 371,
+     "total": 594,
+     "alu_lanes": 461,
+     "trans_lanes": 10,
+     "isa": {
+      "valu": 363,
+      "trans": 9,
+      "salu": 54,
+      "vmem": 18,
+      "smem": 5,
+      "scratch": 0,
+      "branch": 2,
+      "total": 502,
+      "vgprs": 51,
+      "sgprs": 30,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 390
+     }
+    }
+   },
+   "dxbc perf": {
+    "F__AcuityStatsVS": {
+     "tex": 0,
+     "alu": 3,
+     "total": 6
+    },
+    "F__AcuityBlockPS": {
+     "tex": 8,
+     "alu": 76,
+     "total": 97
+    },
+    "F__AcuityCellPS": {
+     "tex": 64,
+     "alu": 553,
+     "total": 713
+    },
+    "F__AcuityScalePS": {
+     "tex": 9,
+     "alu": 35,
+     "total": 54
+    },
+    "F__AcuityVS": {
+     "tex": 0,
+     "alu": 3,
+     "total": 8
+    },
+    "F__AcuityPS": {
+     "tex": 18,
+     "alu": 264,
+     "total": 328
+    }
+   },
+   "spirv normal gfx1100": {
+    "E__AcuityStatsVS": {
+     "tex": 0,
+     "alu": 6,
+     "total": 17,
+     "alu_lanes": 8,
+     "trans_lanes": 0,
+     "isa": {
+      "valu": 14,
+      "trans": 0,
+      "salu": 16,
+      "vmem": 2,
+      "smem": 1,
+      "scratch": 0,
+      "branch": 3,
+      "total": 52,
+      "vgprs": 9,
+      "sgprs": 14,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 14
+     }
+    },
+    "E__AcuityBlockPS": {
+     "tex": 8,
+     "alu": 173,
+     "total": 323,
+     "alu_lanes": 252,
+     "trans_lanes": 0,
+     "isa": {
+      "valu": 180,
+      "trans": 0,
+      "salu": 9,
+      "vmem": 8,
+      "smem": 2,
+      "scratch": 0,
+      "branch": 0,
+      "total": 220,
+      "vgprs": 42,
+      "sgprs": 16,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 180
+     }
+    },
+    "E__AcuityCellPS": {
+     "tex": 1,
+     "alu": 22,
+     "total": 88,
+     "alu_lanes": 26,
+     "trans_lanes": 2,
+     "isa": {
+      "valu": 706,
+      "trans": 65,
+      "salu": 139,
+      "vmem": 64,
+      "smem": 1,
+      "scratch": 0,
+      "branch": 0,
+      "total": 1045,
+      "vgprs": 221,
+      "sgprs": 106,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 901
+     }
+    },
+    "E__AcuityScalePS": {
+     "tex": 9,
+     "alu": 39,
+     "total": 127,
+     "alu_lanes": 44,
+     "trans_lanes": 0,
+     "isa": {
+      "valu": 35,
+      "trans": 0,
+      "salu": 3,
+      "vmem": 9,
+      "smem": 1,
+      "scratch": 0,
+      "branch": 0,
+      "total": 64,
+      "vgprs": 19,
+      "sgprs": 8,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 35
+     }
+    },
+    "E__AcuityVS": {
+     "tex": 0,
+     "alu": 20,
+     "total": 51,
+     "alu_lanes": 40,
+     "trans_lanes": 0,
+     "isa": {
+      "valu": 35,
+      "trans": 0,
+      "salu": 33,
+      "vmem": 4,
+      "smem": 4,
+      "scratch": 0,
+      "branch": 3,
+      "total": 101,
+      "vgprs": 14,
+      "sgprs": 32,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 35
+     }
+    },
+    "E__AcuityPS": {
+     "tex": 18,
+     "alu": 378,
+     "total": 603,
+     "alu_lanes": 471,
+     "trans_lanes": 10,
+     "isa": {
+      "valu": 368,
+      "trans": 9,
+      "salu": 30,
+      "vmem": 18,
+      "smem": 7,
+      "scratch": 0,
+      "branch": 2,
+      "total": 514,
+      "vgprs": 51,
+      "sgprs": 30,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 395
+     }
+    }
+   },
+   "spirv normal gfx1201": {
+    "E__AcuityStatsVS": {
+     "tex": 0,
+     "alu": 6,
+     "total": 17,
+     "alu_lanes": 8,
+     "trans_lanes": 0,
+     "isa": {
+      "valu": 14,
+      "trans": 0,
+      "salu": 26,
+      "vmem": 2,
+      "smem": 1,
+      "scratch": 0,
+      "branch": 4,
+      "total": 57,
+      "vgprs": 8,
+      "sgprs": 14,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 14
+     }
+    },
+    "E__AcuityBlockPS": {
+     "tex": 8,
+     "alu": 173,
+     "total": 323,
+     "alu_lanes": 252,
+     "trans_lanes": 0,
+     "isa": {
+      "valu": 180,
+      "trans": 0,
+      "salu": 25,
+      "vmem": 8,
+      "smem": 2,
+      "scratch": 0,
+      "branch": 0,
+      "total": 223,
+      "vgprs": 42,
+      "sgprs": 16,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 180
+     }
+    },
+    "E__AcuityCellPS": {
+     "tex": 1,
+     "alu": 22,
+     "total": 88,
+     "alu_lanes": 26,
+     "trans_lanes": 2,
+     "isa": {
+      "valu": 706,
+      "trans": 65,
+      "salu": 198,
+      "vmem": 64,
+      "smem": 1,
+      "scratch": 0,
+      "branch": 0,
+      "total": 1005,
+      "vgprs": 219,
+      "sgprs": 106,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 901
+     }
+    },
+    "E__AcuityScalePS": {
+     "tex": 9,
+     "alu": 39,
+     "total": 127,
+     "alu_lanes": 44,
+     "trans_lanes": 0,
+     "isa": {
+      "valu": 35,
+      "trans": 0,
+      "salu": 10,
+      "vmem": 9,
+      "smem": 1,
+      "scratch": 0,
+      "branch": 0,
+      "total": 65,
+      "vgprs": 19,
+      "sgprs": 8,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 35
+     }
+    },
+    "E__AcuityVS": {
+     "tex": 0,
+     "alu": 20,
+     "total": 51,
+     "alu_lanes": 40,
+     "trans_lanes": 0,
+     "isa": {
+      "valu": 20,
+      "trans": 0,
+      "salu": 63,
+      "vmem": 4,
+      "smem": 4,
+      "scratch": 0,
+      "branch": 4,
+      "total": 103,
+      "vgprs": 13,
+      "sgprs": 26,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 20
+     }
+    },
+    "E__AcuityPS": {
+     "tex": 18,
+     "alu": 378,
+     "total": 603,
+     "alu_lanes": 471,
+     "trans_lanes": 10,
+     "isa": {
+      "valu": 368,
+      "trans": 9,
+      "salu": 65,
+      "vmem": 18,
+      "smem": 7,
+      "scratch": 0,
+      "branch": 2,
+      "total": 517,
+      "vgprs": 51,
+      "sgprs": 30,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 395
+     }
+    }
+   },
+   "dxbc normal": {
+    "F__AcuityStatsVS": {
+     "tex": 0,
+     "alu": 3,
+     "total": 6
+    },
+    "F__AcuityBlockPS": {
+     "tex": 8,
+     "alu": 76,
+     "total": 97
+    },
+    "F__AcuityCellPS": {
+     "tex": 64,
+     "alu": 553,
+     "total": 713
+    },
+    "F__AcuityScalePS": {
+     "tex": 9,
+     "alu": 35,
+     "total": 54
+    },
+    "F__AcuityVS": {
+     "tex": 0,
+     "alu": 16,
+     "total": 19
+    },
+    "F__AcuityPS": {
+     "tex": 18,
+     "alu": 269,
+     "total": 334
+    }
+   }
+  },
+  "Lite A0": {
+   "spirv perf gfx1100": {
+    "E__AcuityVS": {
+     "tex": 0,
+     "alu": 11,
+     "total": 38,
+     "alu_lanes": 13,
+     "trans_lanes": 0,
+     "isa": {
+      "valu": 17,
+      "trans": 0,
+      "salu": 16,
+      "vmem": 4,
+      "smem": 1,
+      "scratch": 0,
+      "branch": 3,
+      "total": 58,
+      "vgprs": 14,
+      "sgprs": 14,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 17
+     }
+    },
+    "E__AcuityPS": {
+     "tex": 5,
+     "alu": 83,
+     "total": 164,
+     "alu_lanes": 111,
+     "trans_lanes": 5,
+     "isa": {
+      "valu": 106,
+      "trans": 5,
+      "salu": 19,
+      "vmem": 5,
+      "smem": 1,
+      "scratch": 0,
+      "branch": 1,
+      "total": 174,
+      "vgprs": 24,
+      "sgprs": 10,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 121
+     }
+    }
+   },
+   "spirv perf gfx1201": {
+    "E__AcuityVS": {
+     "tex": 0,
+     "alu": 11,
+     "total": 38,
+     "alu_lanes": 13,
+     "trans_lanes": 0,
+     "isa": {
+      "valu": 17,
+      "trans": 0,
+      "salu": 26,
+      "vmem": 4,
+      "smem": 1,
+      "scratch": 0,
+      "branch": 4,
+      "total": 63,
+      "vgprs": 11,
+      "sgprs": 14,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 17
+     }
+    },
+    "E__AcuityPS": {
+     "tex": 5,
+     "alu": 83,
+     "total": 164,
+     "alu_lanes": 111,
+     "trans_lanes": 5,
+     "isa": {
+      "valu": 106,
+      "trans": 5,
+      "salu": 29,
+      "vmem": 5,
+      "smem": 1,
+      "scratch": 0,
+      "branch": 1,
+      "total": 170,
+      "vgprs": 24,
+      "sgprs": 10,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 121
+     }
+    }
+   },
+   "dxbc perf": {
+    "F__AcuityVS": {
+     "tex": 0,
+     "alu": 3,
+     "total": 8
+    },
+    "F__AcuityPS": {
+     "tex": 5,
+     "alu": 64,
+     "total": 85
+    }
+   },
+   "spirv normal gfx1100": {
+    "E__AcuityVS": {
+     "tex": 0,
+     "alu": 25,
+     "total": 70,
+     "alu_lanes": 45,
+     "trans_lanes": 0,
+     "isa": {
+      "valu": 39,
+      "trans": 0,
+      "salu": 33,
+      "vmem": 4,
+      "smem": 4,
+      "scratch": 0,
+      "branch": 3,
+      "total": 106,
+      "vgprs": 14,
+      "sgprs": 32,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 39
+     }
+    },
+    "E__AcuityPS": {
+     "tex": 5,
+     "alu": 90,
+     "total": 173,
+     "alu_lanes": 121,
+     "trans_lanes": 5,
+     "isa": {
+      "valu": 111,
+      "trans": 5,
+      "salu": 24,
+      "vmem": 5,
+      "smem": 3,
+      "scratch": 0,
+      "branch": 1,
+      "total": 187,
+      "vgprs": 24,
+      "sgprs": 14,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 126
+     }
+    }
+   },
+   "spirv normal gfx1201": {
+    "E__AcuityVS": {
+     "tex": 0,
+     "alu": 25,
+     "total": 70,
+     "alu_lanes": 45,
+     "trans_lanes": 0,
+     "isa": {
+      "valu": 24,
+      "trans": 0,
+      "salu": 63,
+      "vmem": 4,
+      "smem": 4,
+      "scratch": 0,
+      "branch": 4,
+      "total": 107,
+      "vgprs": 13,
+      "sgprs": 26,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 24
+     }
+    },
+    "E__AcuityPS": {
+     "tex": 5,
+     "alu": 90,
+     "total": 173,
+     "alu_lanes": 121,
+     "trans_lanes": 5,
+     "isa": {
+      "valu": 111,
+      "trans": 5,
+      "salu": 36,
+      "vmem": 5,
+      "smem": 3,
+      "scratch": 0,
+      "branch": 1,
+      "total": 181,
+      "vgprs": 24,
+      "sgprs": 14,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 126
+     }
+    }
+   },
+   "dxbc normal": {
+    "F__AcuityVS": {
+     "tex": 0,
+     "alu": 21,
+     "total": 24
+    },
+    "F__AcuityPS": {
+     "tex": 5,
+     "alu": 69,
+     "total": 91
+    }
+   }
+  },
+  "Lite A1": {
+   "spirv perf gfx1100": {
+    "E__AcuityStatsVS": {
+     "tex": 0,
+     "alu": 6,
+     "total": 17,
+     "alu_lanes": 8,
+     "trans_lanes": 0,
+     "isa": {
+      "valu": 14,
+      "trans": 0,
+      "salu": 16,
+      "vmem": 2,
+      "smem": 1,
+      "scratch": 0,
+      "branch": 3,
+      "total": 52,
+      "vgprs": 9,
+      "sgprs": 14,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 14
+     }
+    },
+    "E__AcuityBlockPS": {
+     "tex": 8,
+     "alu": 173,
+     "total": 323,
+     "alu_lanes": 252,
+     "trans_lanes": 0,
+     "isa": {
+      "valu": 180,
+      "trans": 0,
+      "salu": 9,
+      "vmem": 8,
+      "smem": 2,
+      "scratch": 0,
+      "branch": 0,
+      "total": 220,
+      "vgprs": 42,
+      "sgprs": 16,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 180
+     }
+    },
+    "E__AcuityCellPS": {
+     "tex": 1,
+     "alu": 22,
+     "total": 88,
+     "alu_lanes": 26,
+     "trans_lanes": 2,
+     "isa": {
+      "valu": 706,
+      "trans": 65,
+      "salu": 139,
+      "vmem": 64,
+      "smem": 1,
+      "scratch": 0,
+      "branch": 0,
+      "total": 1045,
+      "vgprs": 221,
+      "sgprs": 106,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 901
+     }
+    },
+    "E__AcuityScalePS": {
+     "tex": 9,
+     "alu": 39,
+     "total": 127,
+     "alu_lanes": 44,
+     "trans_lanes": 0,
+     "isa": {
+      "valu": 35,
+      "trans": 0,
+      "salu": 3,
+      "vmem": 9,
+      "smem": 1,
+      "scratch": 0,
+      "branch": 0,
+      "total": 64,
+      "vgprs": 19,
+      "sgprs": 8,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 35
+     }
+    },
+    "E__AcuityVS": {
+     "tex": 0,
+     "alu": 11,
+     "total": 38,
+     "alu_lanes": 13,
+     "trans_lanes": 0,
+     "isa": {
+      "valu": 17,
+      "trans": 0,
+      "salu": 16,
+      "vmem": 4,
+      "smem": 1,
+      "scratch": 0,
+      "branch": 3,
+      "total": 58,
+      "vgprs": 14,
+      "sgprs": 14,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 17
+     }
+    },
+    "E__AcuityPS": {
+     "tex": 14,
+     "alu": 155,
+     "total": 318,
+     "alu_lanes": 220,
+     "trans_lanes": 6,
+     "isa": {
+      "valu": 191,
+      "trans": 6,
+      "salu": 22,
+      "vmem": 14,
+      "smem": 5,
+      "scratch": 0,
+      "branch": 1,
+      "total": 294,
+      "vgprs": 48,
+      "sgprs": 26,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 209
+     }
+    }
+   },
+   "spirv perf gfx1201": {
+    "E__AcuityStatsVS": {
+     "tex": 0,
+     "alu": 6,
+     "total": 17,
+     "alu_lanes": 8,
+     "trans_lanes": 0,
+     "isa": {
+      "valu": 14,
+      "trans": 0,
+      "salu": 26,
+      "vmem": 2,
+      "smem": 1,
+      "scratch": 0,
+      "branch": 4,
+      "total": 57,
+      "vgprs": 8,
+      "sgprs": 14,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 14
+     }
+    },
+    "E__AcuityBlockPS": {
+     "tex": 8,
+     "alu": 173,
+     "total": 323,
+     "alu_lanes": 252,
+     "trans_lanes": 0,
+     "isa": {
+      "valu": 180,
+      "trans": 0,
+      "salu": 25,
+      "vmem": 8,
+      "smem": 2,
+      "scratch": 0,
+      "branch": 0,
+      "total": 223,
+      "vgprs": 42,
+      "sgprs": 16,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 180
+     }
+    },
+    "E__AcuityCellPS": {
+     "tex": 1,
+     "alu": 22,
+     "total": 88,
+     "alu_lanes": 26,
+     "trans_lanes": 2,
+     "isa": {
+      "valu": 706,
+      "trans": 65,
+      "salu": 198,
+      "vmem": 64,
+      "smem": 1,
+      "scratch": 0,
+      "branch": 0,
+      "total": 1005,
+      "vgprs": 219,
+      "sgprs": 106,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 901
+     }
+    },
+    "E__AcuityScalePS": {
+     "tex": 9,
+     "alu": 39,
+     "total": 127,
+     "alu_lanes": 44,
+     "trans_lanes": 0,
+     "isa": {
+      "valu": 35,
+      "trans": 0,
+      "salu": 10,
+      "vmem": 9,
+      "smem": 1,
+      "scratch": 0,
+      "branch": 0,
+      "total": 65,
+      "vgprs": 19,
+      "sgprs": 8,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 35
+     }
+    },
+    "E__AcuityVS": {
+     "tex": 0,
+     "alu": 11,
+     "total": 38,
+     "alu_lanes": 13,
+     "trans_lanes": 0,
+     "isa": {
+      "valu": 17,
+      "trans": 0,
+      "salu": 26,
+      "vmem": 4,
+      "smem": 1,
+      "scratch": 0,
+      "branch": 4,
+      "total": 63,
+      "vgprs": 11,
+      "sgprs": 14,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 17
+     }
+    },
+    "E__AcuityPS": {
+     "tex": 14,
+     "alu": 155,
+     "total": 318,
+     "alu_lanes": 220,
+     "trans_lanes": 6,
+     "isa": {
+      "valu": 191,
+      "trans": 6,
+      "salu": 47,
+      "vmem": 14,
+      "smem": 5,
+      "scratch": 0,
+      "branch": 1,
+      "total": 304,
+      "vgprs": 48,
+      "sgprs": 26,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 209
+     }
+    }
+   },
+   "dxbc perf": {
+    "F__AcuityStatsVS": {
+     "tex": 0,
+     "alu": 3,
+     "total": 6
+    },
+    "F__AcuityBlockPS": {
+     "tex": 8,
+     "alu": 76,
+     "total": 97
+    },
+    "F__AcuityCellPS": {
+     "tex": 64,
+     "alu": 553,
+     "total": 713
+    },
+    "F__AcuityScalePS": {
+     "tex": 9,
+     "alu": 35,
+     "total": 54
+    },
+    "F__AcuityVS": {
+     "tex": 0,
+     "alu": 3,
+     "total": 8
+    },
+    "F__AcuityPS": {
+     "tex": 14,
+     "alu": 112,
+     "total": 160
+    }
+   },
+   "spirv normal gfx1100": {
+    "E__AcuityStatsVS": {
+     "tex": 0,
+     "alu": 6,
+     "total": 17,
+     "alu_lanes": 8,
+     "trans_lanes": 0,
+     "isa": {
+      "valu": 14,
+      "trans": 0,
+      "salu": 16,
+      "vmem": 2,
+      "smem": 1,
+      "scratch": 0,
+      "branch": 3,
+      "total": 52,
+      "vgprs": 9,
+      "sgprs": 14,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 14
+     }
+    },
+    "E__AcuityBlockPS": {
+     "tex": 8,
+     "alu": 173,
+     "total": 323,
+     "alu_lanes": 252,
+     "trans_lanes": 0,
+     "isa": {
+      "valu": 180,
+      "trans": 0,
+      "salu": 9,
+      "vmem": 8,
+      "smem": 2,
+      "scratch": 0,
+      "branch": 0,
+      "total": 220,
+      "vgprs": 42,
+      "sgprs": 16,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 180
+     }
+    },
+    "E__AcuityCellPS": {
+     "tex": 1,
+     "alu": 22,
+     "total": 88,
+     "alu_lanes": 26,
+     "trans_lanes": 2,
+     "isa": {
+      "valu": 706,
+      "trans": 65,
+      "salu": 139,
+      "vmem": 64,
+      "smem": 1,
+      "scratch": 0,
+      "branch": 0,
+      "total": 1045,
+      "vgprs": 221,
+      "sgprs": 106,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 901
+     }
+    },
+    "E__AcuityScalePS": {
+     "tex": 9,
+     "alu": 39,
+     "total": 127,
+     "alu_lanes": 44,
+     "trans_lanes": 0,
+     "isa": {
+      "valu": 35,
+      "trans": 0,
+      "salu": 3,
+      "vmem": 9,
+      "smem": 1,
+      "scratch": 0,
+      "branch": 0,
+      "total": 64,
+      "vgprs": 19,
+      "sgprs": 8,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 35
+     }
+    },
+    "E__AcuityVS": {
+     "tex": 0,
+     "alu": 25,
+     "total": 70,
+     "alu_lanes": 45,
+     "trans_lanes": 0,
+     "isa": {
+      "valu": 39,
+      "trans": 0,
+      "salu": 33,
+      "vmem": 4,
+      "smem": 4,
+      "scratch": 0,
+      "branch": 3,
+      "total": 106,
+      "vgprs": 14,
+      "sgprs": 32,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 39
+     }
+    },
+    "E__AcuityPS": {
+     "tex": 14,
+     "alu": 162,
+     "total": 327,
+     "alu_lanes": 230,
+     "trans_lanes": 6,
+     "isa": {
+      "valu": 196,
+      "trans": 6,
+      "salu": 27,
+      "vmem": 14,
+      "smem": 7,
+      "scratch": 0,
+      "branch": 1,
+      "total": 308,
+      "vgprs": 48,
+      "sgprs": 30,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 214
+     }
+    }
+   },
+   "spirv normal gfx1201": {
+    "E__AcuityStatsVS": {
+     "tex": 0,
+     "alu": 6,
+     "total": 17,
+     "alu_lanes": 8,
+     "trans_lanes": 0,
+     "isa": {
+      "valu": 14,
+      "trans": 0,
+      "salu": 26,
+      "vmem": 2,
+      "smem": 1,
+      "scratch": 0,
+      "branch": 4,
+      "total": 57,
+      "vgprs": 8,
+      "sgprs": 14,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 14
+     }
+    },
+    "E__AcuityBlockPS": {
+     "tex": 8,
+     "alu": 173,
+     "total": 323,
+     "alu_lanes": 252,
+     "trans_lanes": 0,
+     "isa": {
+      "valu": 180,
+      "trans": 0,
+      "salu": 25,
+      "vmem": 8,
+      "smem": 2,
+      "scratch": 0,
+      "branch": 0,
+      "total": 223,
+      "vgprs": 42,
+      "sgprs": 16,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 180
+     }
+    },
+    "E__AcuityCellPS": {
+     "tex": 1,
+     "alu": 22,
+     "total": 88,
+     "alu_lanes": 26,
+     "trans_lanes": 2,
+     "isa": {
+      "valu": 706,
+      "trans": 65,
+      "salu": 198,
+      "vmem": 64,
+      "smem": 1,
+      "scratch": 0,
+      "branch": 0,
+      "total": 1005,
+      "vgprs": 219,
+      "sgprs": 106,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 901
+     }
+    },
+    "E__AcuityScalePS": {
+     "tex": 9,
+     "alu": 39,
+     "total": 127,
+     "alu_lanes": 44,
+     "trans_lanes": 0,
+     "isa": {
+      "valu": 35,
+      "trans": 0,
+      "salu": 10,
+      "vmem": 9,
+      "smem": 1,
+      "scratch": 0,
+      "branch": 0,
+      "total": 65,
+      "vgprs": 19,
+      "sgprs": 8,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 35
+     }
+    },
+    "E__AcuityVS": {
+     "tex": 0,
+     "alu": 25,
+     "total": 70,
+     "alu_lanes": 45,
+     "trans_lanes": 0,
+     "isa": {
+      "valu": 24,
+      "trans": 0,
+      "salu": 63,
+      "vmem": 4,
+      "smem": 4,
+      "scratch": 0,
+      "branch": 4,
+      "total": 107,
+      "vgprs": 13,
+      "sgprs": 26,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 24
+     }
+    },
+    "E__AcuityPS": {
+     "tex": 14,
+     "alu": 162,
+     "total": 327,
+     "alu_lanes": 230,
+     "trans_lanes": 6,
+     "isa": {
+      "valu": 196,
+      "trans": 6,
+      "salu": 55,
+      "vmem": 14,
+      "smem": 7,
+      "scratch": 0,
+      "branch": 1,
+      "total": 316,
+      "vgprs": 48,
+      "sgprs": 30,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 214
+     }
+    }
+   },
+   "dxbc normal": {
+    "F__AcuityStatsVS": {
+     "tex": 0,
+     "alu": 3,
+     "total": 6
+    },
+    "F__AcuityBlockPS": {
+     "tex": 8,
+     "alu": 76,
+     "total": 97
+    },
+    "F__AcuityCellPS": {
+     "tex": 64,
+     "alu": 553,
+     "total": 713
+    },
+    "F__AcuityScalePS": {
+     "tex": 9,
+     "alu": 35,
+     "total": 54
+    },
+    "F__AcuityVS": {
+     "tex": 0,
+     "alu": 21,
+     "total": 24
+    },
+    "F__AcuityPS": {
+     "tex": 14,
+     "alu": 117,
+     "total": 166
+    }
+   }
+  },
+  "Lite A2": {
+   "spirv perf gfx1100": {
+    "E__AcuityStatsVS": {
+     "tex": 0,
+     "alu": 6,
+     "total": 17,
+     "alu_lanes": 8,
+     "trans_lanes": 0,
+     "isa": {
+      "valu": 14,
+      "trans": 0,
+      "salu": 16,
+      "vmem": 2,
+      "smem": 1,
+      "scratch": 0,
+      "branch": 3,
+      "total": 52,
+      "vgprs": 9,
+      "sgprs": 14,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 14
+     }
+    },
+    "E__AcuityBlockPS": {
+     "tex": 8,
+     "alu": 173,
+     "total": 323,
+     "alu_lanes": 252,
+     "trans_lanes": 0,
+     "isa": {
+      "valu": 180,
+      "trans": 0,
+      "salu": 9,
+      "vmem": 8,
+      "smem": 2,
+      "scratch": 0,
+      "branch": 0,
+      "total": 220,
+      "vgprs": 42,
+      "sgprs": 16,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 180
+     }
+    },
+    "E__AcuityCellPS": {
+     "tex": 1,
+     "alu": 22,
+     "total": 88,
+     "alu_lanes": 26,
+     "trans_lanes": 2,
+     "isa": {
+      "valu": 706,
+      "trans": 65,
+      "salu": 139,
+      "vmem": 64,
+      "smem": 1,
+      "scratch": 0,
+      "branch": 0,
+      "total": 1045,
+      "vgprs": 221,
+      "sgprs": 106,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 901
+     }
+    },
+    "E__AcuityScalePS": {
+     "tex": 9,
+     "alu": 39,
+     "total": 127,
+     "alu_lanes": 44,
+     "trans_lanes": 0,
+     "isa": {
+      "valu": 35,
+      "trans": 0,
+      "salu": 3,
+      "vmem": 9,
+      "smem": 1,
+      "scratch": 0,
+      "branch": 0,
+      "total": 64,
+      "vgprs": 19,
+      "sgprs": 8,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 35
+     }
+    },
+    "E__AcuityVS": {
+     "tex": 0,
+     "alu": 11,
+     "total": 38,
+     "alu_lanes": 13,
+     "trans_lanes": 0,
+     "isa": {
+      "valu": 17,
+      "trans": 0,
+      "salu": 16,
+      "vmem": 4,
+      "smem": 1,
+      "scratch": 0,
+      "branch": 3,
+      "total": 58,
+      "vgprs": 14,
+      "sgprs": 14,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 17
+     }
+    },
+    "E__AcuityPS": {
+     "tex": 14,
+     "alu": 156,
+     "total": 323,
+     "alu_lanes": 221,
+     "trans_lanes": 6,
+     "isa": {
+      "valu": 192,
+      "trans": 6,
+      "salu": 22,
+      "vmem": 14,
+      "smem": 5,
+      "scratch": 0,
+      "branch": 1,
+      "total": 295,
+      "vgprs": 48,
+      "sgprs": 26,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 210
+     }
+    }
+   },
+   "spirv perf gfx1201": {
+    "E__AcuityStatsVS": {
+     "tex": 0,
+     "alu": 6,
+     "total": 17,
+     "alu_lanes": 8,
+     "trans_lanes": 0,
+     "isa": {
+      "valu": 14,
+      "trans": 0,
+      "salu": 26,
+      "vmem": 2,
+      "smem": 1,
+      "scratch": 0,
+      "branch": 4,
+      "total": 57,
+      "vgprs": 8,
+      "sgprs": 14,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 14
+     }
+    },
+    "E__AcuityBlockPS": {
+     "tex": 8,
+     "alu": 173,
+     "total": 323,
+     "alu_lanes": 252,
+     "trans_lanes": 0,
+     "isa": {
+      "valu": 180,
+      "trans": 0,
+      "salu": 25,
+      "vmem": 8,
+      "smem": 2,
+      "scratch": 0,
+      "branch": 0,
+      "total": 223,
+      "vgprs": 42,
+      "sgprs": 16,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 180
+     }
+    },
+    "E__AcuityCellPS": {
+     "tex": 1,
+     "alu": 22,
+     "total": 88,
+     "alu_lanes": 26,
+     "trans_lanes": 2,
+     "isa": {
+      "valu": 706,
+      "trans": 65,
+      "salu": 198,
+      "vmem": 64,
+      "smem": 1,
+      "scratch": 0,
+      "branch": 0,
+      "total": 1005,
+      "vgprs": 219,
+      "sgprs": 106,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 901
+     }
+    },
+    "E__AcuityScalePS": {
+     "tex": 9,
+     "alu": 39,
+     "total": 127,
+     "alu_lanes": 44,
+     "trans_lanes": 0,
+     "isa": {
+      "valu": 35,
+      "trans": 0,
+      "salu": 10,
+      "vmem": 9,
+      "smem": 1,
+      "scratch": 0,
+      "branch": 0,
+      "total": 65,
+      "vgprs": 19,
+      "sgprs": 8,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 35
+     }
+    },
+    "E__AcuityVS": {
+     "tex": 0,
+     "alu": 11,
+     "total": 38,
+     "alu_lanes": 13,
+     "trans_lanes": 0,
+     "isa": {
+      "valu": 17,
+      "trans": 0,
+      "salu": 26,
+      "vmem": 4,
+      "smem": 1,
+      "scratch": 0,
+      "branch": 4,
+      "total": 63,
+      "vgprs": 11,
+      "sgprs": 14,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 17
+     }
+    },
+    "E__AcuityPS": {
+     "tex": 14,
+     "alu": 156,
+     "total": 323,
+     "alu_lanes": 221,
+     "trans_lanes": 6,
+     "isa": {
+      "valu": 192,
+      "trans": 6,
+      "salu": 48,
+      "vmem": 14,
+      "smem": 5,
+      "scratch": 0,
+      "branch": 1,
+      "total": 306,
+      "vgprs": 48,
+      "sgprs": 26,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 210
+     }
+    }
+   },
+   "dxbc perf": {
+    "F__AcuityStatsVS": {
+     "tex": 0,
+     "alu": 3,
+     "total": 6
+    },
+    "F__AcuityBlockPS": {
+     "tex": 8,
+     "alu": 76,
+     "total": 97
+    },
+    "F__AcuityCellPS": {
+     "tex": 64,
+     "alu": 553,
+     "total": 713
+    },
+    "F__AcuityScalePS": {
+     "tex": 9,
+     "alu": 35,
+     "total": 54
+    },
+    "F__AcuityVS": {
+     "tex": 0,
+     "alu": 3,
+     "total": 8
+    },
+    "F__AcuityPS": {
+     "tex": 14,
+     "alu": 113,
+     "total": 161
+    }
+   },
+   "spirv normal gfx1100": {
+    "E__AcuityStatsVS": {
+     "tex": 0,
+     "alu": 6,
+     "total": 17,
+     "alu_lanes": 8,
+     "trans_lanes": 0,
+     "isa": {
+      "valu": 14,
+      "trans": 0,
+      "salu": 16,
+      "vmem": 2,
+      "smem": 1,
+      "scratch": 0,
+      "branch": 3,
+      "total": 52,
+      "vgprs": 9,
+      "sgprs": 14,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 14
+     }
+    },
+    "E__AcuityBlockPS": {
+     "tex": 8,
+     "alu": 173,
+     "total": 323,
+     "alu_lanes": 252,
+     "trans_lanes": 0,
+     "isa": {
+      "valu": 180,
+      "trans": 0,
+      "salu": 9,
+      "vmem": 8,
+      "smem": 2,
+      "scratch": 0,
+      "branch": 0,
+      "total": 220,
+      "vgprs": 42,
+      "sgprs": 16,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 180
+     }
+    },
+    "E__AcuityCellPS": {
+     "tex": 1,
+     "alu": 22,
+     "total": 88,
+     "alu_lanes": 26,
+     "trans_lanes": 2,
+     "isa": {
+      "valu": 706,
+      "trans": 65,
+      "salu": 139,
+      "vmem": 64,
+      "smem": 1,
+      "scratch": 0,
+      "branch": 0,
+      "total": 1045,
+      "vgprs": 221,
+      "sgprs": 106,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 901
+     }
+    },
+    "E__AcuityScalePS": {
+     "tex": 9,
+     "alu": 39,
+     "total": 127,
+     "alu_lanes": 44,
+     "trans_lanes": 0,
+     "isa": {
+      "valu": 35,
+      "trans": 0,
+      "salu": 3,
+      "vmem": 9,
+      "smem": 1,
+      "scratch": 0,
+      "branch": 0,
+      "total": 64,
+      "vgprs": 19,
+      "sgprs": 8,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 35
+     }
+    },
+    "E__AcuityVS": {
+     "tex": 0,
+     "alu": 25,
+     "total": 70,
+     "alu_lanes": 45,
+     "trans_lanes": 0,
+     "isa": {
+      "valu": 39,
+      "trans": 0,
+      "salu": 33,
+      "vmem": 4,
+      "smem": 4,
+      "scratch": 0,
+      "branch": 3,
+      "total": 106,
+      "vgprs": 14,
+      "sgprs": 32,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 39
+     }
+    },
+    "E__AcuityPS": {
+     "tex": 14,
+     "alu": 163,
+     "total": 332,
+     "alu_lanes": 231,
+     "trans_lanes": 6,
+     "isa": {
+      "valu": 197,
+      "trans": 6,
+      "salu": 27,
+      "vmem": 14,
+      "smem": 7,
+      "scratch": 0,
+      "branch": 1,
+      "total": 309,
+      "vgprs": 48,
+      "sgprs": 30,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 215
+     }
+    }
+   },
+   "spirv normal gfx1201": {
+    "E__AcuityStatsVS": {
+     "tex": 0,
+     "alu": 6,
+     "total": 17,
+     "alu_lanes": 8,
+     "trans_lanes": 0,
+     "isa": {
+      "valu": 14,
+      "trans": 0,
+      "salu": 26,
+      "vmem": 2,
+      "smem": 1,
+      "scratch": 0,
+      "branch": 4,
+      "total": 57,
+      "vgprs": 8,
+      "sgprs": 14,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 14
+     }
+    },
+    "E__AcuityBlockPS": {
+     "tex": 8,
+     "alu": 173,
+     "total": 323,
+     "alu_lanes": 252,
+     "trans_lanes": 0,
+     "isa": {
+      "valu": 180,
+      "trans": 0,
+      "salu": 25,
+      "vmem": 8,
+      "smem": 2,
+      "scratch": 0,
+      "branch": 0,
+      "total": 223,
+      "vgprs": 42,
+      "sgprs": 16,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 180
+     }
+    },
+    "E__AcuityCellPS": {
+     "tex": 1,
+     "alu": 22,
+     "total": 88,
+     "alu_lanes": 26,
+     "trans_lanes": 2,
+     "isa": {
+      "valu": 706,
+      "trans": 65,
+      "salu": 198,
+      "vmem": 64,
+      "smem": 1,
+      "scratch": 0,
+      "branch": 0,
+      "total": 1005,
+      "vgprs": 219,
+      "sgprs": 106,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 901
+     }
+    },
+    "E__AcuityScalePS": {
+     "tex": 9,
+     "alu": 39,
+     "total": 127,
+     "alu_lanes": 44,
+     "trans_lanes": 0,
+     "isa": {
+      "valu": 35,
+      "trans": 0,
+      "salu": 10,
+      "vmem": 9,
+      "smem": 1,
+      "scratch": 0,
+      "branch": 0,
+      "total": 65,
+      "vgprs": 19,
+      "sgprs": 8,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 35
+     }
+    },
+    "E__AcuityVS": {
+     "tex": 0,
+     "alu": 25,
+     "total": 70,
+     "alu_lanes": 45,
+     "trans_lanes": 0,
+     "isa": {
+      "valu": 24,
+      "trans": 0,
+      "salu": 63,
+      "vmem": 4,
+      "smem": 4,
+      "scratch": 0,
+      "branch": 4,
+      "total": 107,
+      "vgprs": 13,
+      "sgprs": 26,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 24
+     }
+    },
+    "E__AcuityPS": {
+     "tex": 14,
+     "alu": 163,
+     "total": 332,
+     "alu_lanes": 231,
+     "trans_lanes": 6,
+     "isa": {
+      "valu": 197,
+      "trans": 6,
+      "salu": 56,
+      "vmem": 14,
+      "smem": 7,
+      "scratch": 0,
+      "branch": 1,
+      "total": 318,
+      "vgprs": 48,
+      "sgprs": 30,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 215
+     }
+    }
+   },
+   "dxbc normal": {
+    "F__AcuityStatsVS": {
+     "tex": 0,
+     "alu": 3,
+     "total": 6
+    },
+    "F__AcuityBlockPS": {
+     "tex": 8,
+     "alu": 76,
+     "total": 97
+    },
+    "F__AcuityCellPS": {
+     "tex": 64,
+     "alu": 553,
+     "total": 713
+    },
+    "F__AcuityScalePS": {
+     "tex": 9,
+     "alu": 35,
+     "total": 54
+    },
+    "F__AcuityVS": {
+     "tex": 0,
+     "alu": 21,
+     "total": 24
+    },
+    "F__AcuityPS": {
+     "tex": 14,
+     "alu": 118,
+     "total": 167
+    }
+   }
+  },
+  "HQ A1 compute": {
+   "spirv perf gfx1100": {
+    "E__AcuityStatsVS": {
+     "tex": 0,
+     "alu": 6,
+     "total": 17,
+     "alu_lanes": 8,
+     "trans_lanes": 0,
+     "isa": {
+      "valu": 14,
+      "trans": 0,
+      "salu": 16,
+      "vmem": 2,
+      "smem": 1,
+      "scratch": 0,
+      "branch": 3,
+      "total": 52,
+      "vgprs": 9,
+      "sgprs": 14,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 14
+     }
+    },
+    "E__AcuityBlockPS": {
+     "tex": 8,
+     "alu": 173,
+     "total": 323,
+     "alu_lanes": 252,
+     "trans_lanes": 0,
+     "isa": {
+      "valu": 180,
+      "trans": 0,
+      "salu": 9,
+      "vmem": 8,
+      "smem": 2,
+      "scratch": 0,
+      "branch": 0,
+      "total": 220,
+      "vgprs": 42,
+      "sgprs": 16,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 180
+     }
+    },
+    "E__AcuityCellPS": {
+     "tex": 1,
+     "alu": 22,
+     "total": 88,
+     "alu_lanes": 26,
+     "trans_lanes": 2,
+     "isa": {
+      "valu": 706,
+      "trans": 65,
+      "salu": 139,
+      "vmem": 64,
+      "smem": 1,
+      "scratch": 0,
+      "branch": 0,
+      "total": 1045,
+      "vgprs": 221,
+      "sgprs": 106,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 901
+     }
+    },
+    "E__AcuityScalePS": {
+     "tex": 9,
+     "alu": 39,
+     "total": 127,
+     "alu_lanes": 44,
+     "trans_lanes": 0,
+     "isa": {
+      "valu": 35,
+      "trans": 0,
+      "salu": 3,
+      "vmem": 9,
+      "smem": 1,
+      "scratch": 0,
+      "branch": 0,
+      "total": 64,
+      "vgprs": 19,
+      "sgprs": 8,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 35
+     }
+    },
+    "E__AcuityCS_16_16_1": {
+     "tex": 3,
+     "alu": 293,
+     "total": 540,
+     "alu_lanes": 315,
+     "trans_lanes": 9,
+     "isa": {
+      "valu": 230,
+      "trans": 8,
+      "salu": 33,
+      "vmem": 3,
+      "smem": 4,
+      "scratch": 0,
+      "branch": 7,
+      "total": 373,
+      "vgprs": 47,
+      "sgprs": 22,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 254
+     }
+    },
+    "E__AcuityVS": {
+     "tex": 0,
+     "alu": 6,
+     "total": 19,
+     "alu_lanes": 8,
+     "trans_lanes": 0,
+     "isa": {
+      "valu": 17,
+      "trans": 0,
+      "salu": 16,
+      "vmem": 4,
+      "smem": 1,
+      "scratch": 0,
+      "branch": 3,
+      "total": 58,
+      "vgprs": 14,
+      "sgprs": 14,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 17
+     }
+    },
+    "E__AcuityApplyPS": {
+     "tex": 2,
+     "alu": 16,
+     "total": 64,
+     "alu_lanes": 27,
+     "trans_lanes": 0,
+     "isa": {
+      "valu": 17,
+      "trans": 0,
+      "salu": 3,
+      "vmem": 2,
+      "smem": 2,
+      "scratch": 0,
+      "branch": 0,
+      "total": 34,
+      "vgprs": 7,
+      "sgprs": 18,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 17
+     }
+    }
+   },
+   "spirv perf gfx1201": {
+    "E__AcuityStatsVS": {
+     "tex": 0,
+     "alu": 6,
+     "total": 17,
+     "alu_lanes": 8,
+     "trans_lanes": 0,
+     "isa": {
+      "valu": 14,
+      "trans": 0,
+      "salu": 26,
+      "vmem": 2,
+      "smem": 1,
+      "scratch": 0,
+      "branch": 4,
+      "total": 57,
+      "vgprs": 8,
+      "sgprs": 14,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 14
+     }
+    },
+    "E__AcuityBlockPS": {
+     "tex": 8,
+     "alu": 173,
+     "total": 323,
+     "alu_lanes": 252,
+     "trans_lanes": 0,
+     "isa": {
+      "valu": 180,
+      "trans": 0,
+      "salu": 25,
+      "vmem": 8,
+      "smem": 2,
+      "scratch": 0,
+      "branch": 0,
+      "total": 223,
+      "vgprs": 42,
+      "sgprs": 16,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 180
+     }
+    },
+    "E__AcuityCellPS": {
+     "tex": 1,
+     "alu": 22,
+     "total": 88,
+     "alu_lanes": 26,
+     "trans_lanes": 2,
+     "isa": {
+      "valu": 706,
+      "trans": 65,
+      "salu": 198,
+      "vmem": 64,
+      "smem": 1,
+      "scratch": 0,
+      "branch": 0,
+      "total": 1005,
+      "vgprs": 219,
+      "sgprs": 106,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 901
+     }
+    },
+    "E__AcuityScalePS": {
+     "tex": 9,
+     "alu": 39,
+     "total": 127,
+     "alu_lanes": 44,
+     "trans_lanes": 0,
+     "isa": {
+      "valu": 35,
+      "trans": 0,
+      "salu": 10,
+      "vmem": 9,
+      "smem": 1,
+      "scratch": 0,
+      "branch": 0,
+      "total": 65,
+      "vgprs": 19,
+      "sgprs": 8,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 35
+     }
+    },
+    "E__AcuityCS_16_16_1": {
+     "tex": 3,
+     "alu": 293,
+     "total": 540,
+     "alu_lanes": 315,
+     "trans_lanes": 9,
+     "isa": {
+      "valu": 230,
+      "trans": 8,
+      "salu": 65,
+      "vmem": 3,
+      "smem": 4,
+      "scratch": 0,
+      "branch": 7,
+      "total": 377,
+      "vgprs": 47,
+      "sgprs": 22,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 254
+     }
+    },
+    "E__AcuityVS": {
+     "tex": 0,
+     "alu": 6,
+     "total": 19,
+     "alu_lanes": 8,
+     "trans_lanes": 0,
+     "isa": {
+      "valu": 17,
+      "trans": 0,
+      "salu": 26,
+      "vmem": 4,
+      "smem": 1,
+      "scratch": 0,
+      "branch": 4,
+      "total": 63,
+      "vgprs": 11,
+      "sgprs": 14,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 17
+     }
+    },
+    "E__AcuityApplyPS": {
+     "tex": 2,
+     "alu": 16,
+     "total": 64,
+     "alu_lanes": 27,
+     "trans_lanes": 0,
+     "isa": {
+      "valu": 17,
+      "trans": 0,
+      "salu": 7,
+      "vmem": 2,
+      "smem": 2,
+      "scratch": 0,
+      "branch": 0,
+      "total": 35,
+      "vgprs": 8,
+      "sgprs": 18,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 17
+     }
+    }
+   },
+   "dxbc perf": {
+    "F__AcuityStatsVS": {
+     "tex": 0,
+     "alu": 3,
+     "total": 6
+    },
+    "F__AcuityBlockPS": {
+     "tex": 8,
+     "alu": 76,
+     "total": 97
+    },
+    "F__AcuityCellPS": {
+     "tex": 64,
+     "alu": 553,
+     "total": 713
+    },
+    "F__AcuityScalePS": {
+     "tex": 9,
+     "alu": 35,
+     "total": 54
+    },
+    "E__AcuityCS_16_16_1": {
+     "tex": 41,
+     "alu": 200,
+     "total": 269
+    },
+    "F__AcuityVS": {
+     "tex": 0,
+     "alu": 3,
+     "total": 8
+    },
+    "F__AcuityApplyPS": {
+     "tex": 2,
+     "alu": 13,
+     "total": 19
+    }
+   },
+   "spirv normal gfx1100": {
+    "E__AcuityStatsVS": {
+     "tex": 0,
+     "alu": 6,
+     "total": 17,
+     "alu_lanes": 8,
+     "trans_lanes": 0,
+     "isa": {
+      "valu": 14,
+      "trans": 0,
+      "salu": 16,
+      "vmem": 2,
+      "smem": 1,
+      "scratch": 0,
+      "branch": 3,
+      "total": 52,
+      "vgprs": 9,
+      "sgprs": 14,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 14
+     }
+    },
+    "E__AcuityBlockPS": {
+     "tex": 8,
+     "alu": 173,
+     "total": 323,
+     "alu_lanes": 252,
+     "trans_lanes": 0,
+     "isa": {
+      "valu": 180,
+      "trans": 0,
+      "salu": 9,
+      "vmem": 8,
+      "smem": 2,
+      "scratch": 0,
+      "branch": 0,
+      "total": 220,
+      "vgprs": 42,
+      "sgprs": 16,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 180
+     }
+    },
+    "E__AcuityCellPS": {
+     "tex": 1,
+     "alu": 22,
+     "total": 88,
+     "alu_lanes": 26,
+     "trans_lanes": 2,
+     "isa": {
+      "valu": 706,
+      "trans": 65,
+      "salu": 139,
+      "vmem": 64,
+      "smem": 1,
+      "scratch": 0,
+      "branch": 0,
+      "total": 1045,
+      "vgprs": 221,
+      "sgprs": 106,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 901
+     }
+    },
+    "E__AcuityScalePS": {
+     "tex": 9,
+     "alu": 39,
+     "total": 127,
+     "alu_lanes": 44,
+     "trans_lanes": 0,
+     "isa": {
+      "valu": 35,
+      "trans": 0,
+      "salu": 3,
+      "vmem": 9,
+      "smem": 1,
+      "scratch": 0,
+      "branch": 0,
+      "total": 64,
+      "vgprs": 19,
+      "sgprs": 8,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 35
+     }
+    },
+    "E__AcuityCS_16_16_1": {
+     "tex": 3,
+     "alu": 310,
+     "total": 577,
+     "alu_lanes": 350,
+     "trans_lanes": 9,
+     "isa": {
+      "valu": 257,
+      "trans": 8,
+      "salu": 51,
+      "vmem": 3,
+      "smem": 8,
+      "scratch": 0,
+      "branch": 7,
+      "total": 444,
+      "vgprs": 47,
+      "sgprs": 26,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 281
+     }
+    },
+    "E__AcuityVS": {
+     "tex": 0,
+     "alu": 20,
+     "total": 51,
+     "alu_lanes": 40,
+     "trans_lanes": 0,
+     "isa": {
+      "valu": 35,
+      "trans": 0,
+      "salu": 33,
+      "vmem": 4,
+      "smem": 4,
+      "scratch": 0,
+      "branch": 3,
+      "total": 101,
+      "vgprs": 14,
+      "sgprs": 32,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 35
+     }
+    },
+    "E__AcuityApplyPS": {
+     "tex": 2,
+     "alu": 23,
+     "total": 73,
+     "alu_lanes": 37,
+     "trans_lanes": 0,
+     "isa": {
+      "valu": 22,
+      "trans": 0,
+      "salu": 10,
+      "vmem": 2,
+      "smem": 4,
+      "scratch": 0,
+      "branch": 0,
+      "total": 50,
+      "vgprs": 9,
+      "sgprs": 24,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 22
+     }
+    }
+   },
+   "spirv normal gfx1201": {
+    "E__AcuityStatsVS": {
+     "tex": 0,
+     "alu": 6,
+     "total": 17,
+     "alu_lanes": 8,
+     "trans_lanes": 0,
+     "isa": {
+      "valu": 14,
+      "trans": 0,
+      "salu": 26,
+      "vmem": 2,
+      "smem": 1,
+      "scratch": 0,
+      "branch": 4,
+      "total": 57,
+      "vgprs": 8,
+      "sgprs": 14,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 14
+     }
+    },
+    "E__AcuityBlockPS": {
+     "tex": 8,
+     "alu": 173,
+     "total": 323,
+     "alu_lanes": 252,
+     "trans_lanes": 0,
+     "isa": {
+      "valu": 180,
+      "trans": 0,
+      "salu": 25,
+      "vmem": 8,
+      "smem": 2,
+      "scratch": 0,
+      "branch": 0,
+      "total": 223,
+      "vgprs": 42,
+      "sgprs": 16,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 180
+     }
+    },
+    "E__AcuityCellPS": {
+     "tex": 1,
+     "alu": 22,
+     "total": 88,
+     "alu_lanes": 26,
+     "trans_lanes": 2,
+     "isa": {
+      "valu": 706,
+      "trans": 65,
+      "salu": 198,
+      "vmem": 64,
+      "smem": 1,
+      "scratch": 0,
+      "branch": 0,
+      "total": 1005,
+      "vgprs": 219,
+      "sgprs": 106,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 901
+     }
+    },
+    "E__AcuityScalePS": {
+     "tex": 9,
+     "alu": 39,
+     "total": 127,
+     "alu_lanes": 44,
+     "trans_lanes": 0,
+     "isa": {
+      "valu": 35,
+      "trans": 0,
+      "salu": 10,
+      "vmem": 9,
+      "smem": 1,
+      "scratch": 0,
+      "branch": 0,
+      "total": 65,
+      "vgprs": 19,
+      "sgprs": 8,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 35
+     }
+    },
+    "E__AcuityCS_16_16_1": {
+     "tex": 3,
+     "alu": 310,
+     "total": 577,
+     "alu_lanes": 350,
+     "trans_lanes": 9,
+     "isa": {
+      "valu": 242,
+      "trans": 8,
+      "salu": 107,
+      "vmem": 3,
+      "smem": 7,
+      "scratch": 0,
+      "branch": 7,
+      "total": 436,
+      "vgprs": 47,
+      "sgprs": 25,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 266
+     }
+    },
+    "E__AcuityVS": {
+     "tex": 0,
+     "alu": 20,
+     "total": 51,
+     "alu_lanes": 40,
+     "trans_lanes": 0,
+     "isa": {
+      "valu": 20,
+      "trans": 0,
+      "salu": 63,
+      "vmem": 4,
+      "smem": 4,
+      "scratch": 0,
+      "branch": 4,
+      "total": 103,
+      "vgprs": 13,
+      "sgprs": 26,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 20
+     }
+    },
+    "E__AcuityApplyPS": {
+     "tex": 2,
+     "alu": 23,
+     "total": 73,
+     "alu_lanes": 37,
+     "trans_lanes": 0,
+     "isa": {
+      "valu": 22,
+      "trans": 0,
+      "salu": 18,
+      "vmem": 2,
+      "smem": 4,
+      "scratch": 0,
+      "branch": 0,
+      "total": 52,
+      "vgprs": 9,
+      "sgprs": 24,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 22
+     }
+    }
+   },
+   "dxbc normal": {
+    "F__AcuityStatsVS": {
+     "tex": 0,
+     "alu": 3,
+     "total": 6
+    },
+    "F__AcuityBlockPS": {
+     "tex": 8,
+     "alu": 76,
+     "total": 97
+    },
+    "F__AcuityCellPS": {
+     "tex": 64,
+     "alu": 553,
+     "total": 713
+    },
+    "F__AcuityScalePS": {
+     "tex": 9,
+     "alu": 35,
+     "total": 54
+    },
+    "E__AcuityCS_16_16_1": {
+     "tex": 41,
+     "alu": 217,
+     "total": 286
+    },
+    "F__AcuityVS": {
+     "tex": 0,
+     "alu": 16,
+     "total": 19
+    },
+    "F__AcuityApplyPS": {
+     "tex": 2,
+     "alu": 18,
+     "total": 24
+    }
+   }
+  },
+  "HQ A1 temporal": {
+   "spirv perf gfx1100": {
+    "E__AcuityStatsVS": {
+     "tex": 0,
+     "alu": 6,
+     "total": 17,
+     "alu_lanes": 8,
+     "trans_lanes": 0,
+     "isa": {
+      "valu": 14,
+      "trans": 0,
+      "salu": 16,
+      "vmem": 2,
+      "smem": 1,
+      "scratch": 0,
+      "branch": 3,
+      "total": 52,
+      "vgprs": 9,
+      "sgprs": 14,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 14
+     }
+    },
+    "E__AcuityBlockPS": {
+     "tex": 8,
+     "alu": 173,
+     "total": 323,
+     "alu_lanes": 252,
+     "trans_lanes": 0,
+     "isa": {
+      "valu": 180,
+      "trans": 0,
+      "salu": 9,
+      "vmem": 8,
+      "smem": 2,
+      "scratch": 0,
+      "branch": 0,
+      "total": 220,
+      "vgprs": 42,
+      "sgprs": 16,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 180
+     }
+    },
+    "E__AcuityCellPS": {
+     "tex": 1,
+     "alu": 22,
+     "total": 88,
+     "alu_lanes": 26,
+     "trans_lanes": 2,
+     "isa": {
+      "valu": 706,
+      "trans": 65,
+      "salu": 139,
+      "vmem": 64,
+      "smem": 1,
+      "scratch": 0,
+      "branch": 0,
+      "total": 1045,
+      "vgprs": 221,
+      "sgprs": 106,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 901
+     }
+    },
+    "E__AcuityScalePS": {
+     "tex": 9,
+     "alu": 39,
+     "total": 127,
+     "alu_lanes": 44,
+     "trans_lanes": 0,
+     "isa": {
+      "valu": 35,
+      "trans": 0,
+      "salu": 3,
+      "vmem": 9,
+      "smem": 1,
+      "scratch": 0,
+      "branch": 0,
+      "total": 64,
+      "vgprs": 19,
+      "sgprs": 8,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 35
+     }
+    },
+    "E__AcuityCS_16_16_1": {
+     "tex": 16,
+     "alu": 375,
+     "total": 783,
+     "alu_lanes": 420,
+     "trans_lanes": 12,
+     "isa": {
+      "valu": 280,
+      "trans": 11,
+      "salu": 56,
+      "vmem": 10,
+      "smem": 9,
+      "scratch": 0,
+      "branch": 10,
+      "total": 489,
+      "vgprs": 47,
+      "sgprs": 34,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 313
+     }
+    },
+    "E__AcuityVS": {
+     "tex": 0,
+     "alu": 6,
+     "total": 19,
+     "alu_lanes": 8,
+     "trans_lanes": 0,
+     "isa": {
+      "valu": 17,
+      "trans": 0,
+      "salu": 16,
+      "vmem": 4,
+      "smem": 1,
+      "scratch": 0,
+      "branch": 3,
+      "total": 58,
+      "vgprs": 14,
+      "sgprs": 14,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 17
+     }
+    },
+    "E__AcuityApplyPS": {
+     "tex": 3,
+     "alu": 18,
+     "total": 80,
+     "alu_lanes": 29,
+     "trans_lanes": 0,
+     "isa": {
+      "valu": 17,
+      "trans": 0,
+      "salu": 8,
+      "vmem": 2,
+      "smem": 4,
+      "scratch": 0,
+      "branch": 0,
+      "total": 43,
+      "vgprs": 7,
+      "sgprs": 22,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 17
+     }
+    }
+   },
+   "spirv perf gfx1201": {
+    "E__AcuityStatsVS": {
+     "tex": 0,
+     "alu": 6,
+     "total": 17,
+     "alu_lanes": 8,
+     "trans_lanes": 0,
+     "isa": {
+      "valu": 14,
+      "trans": 0,
+      "salu": 26,
+      "vmem": 2,
+      "smem": 1,
+      "scratch": 0,
+      "branch": 4,
+      "total": 57,
+      "vgprs": 8,
+      "sgprs": 14,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 14
+     }
+    },
+    "E__AcuityBlockPS": {
+     "tex": 8,
+     "alu": 173,
+     "total": 323,
+     "alu_lanes": 252,
+     "trans_lanes": 0,
+     "isa": {
+      "valu": 180,
+      "trans": 0,
+      "salu": 25,
+      "vmem": 8,
+      "smem": 2,
+      "scratch": 0,
+      "branch": 0,
+      "total": 223,
+      "vgprs": 42,
+      "sgprs": 16,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 180
+     }
+    },
+    "E__AcuityCellPS": {
+     "tex": 1,
+     "alu": 22,
+     "total": 88,
+     "alu_lanes": 26,
+     "trans_lanes": 2,
+     "isa": {
+      "valu": 706,
+      "trans": 65,
+      "salu": 198,
+      "vmem": 64,
+      "smem": 1,
+      "scratch": 0,
+      "branch": 0,
+      "total": 1005,
+      "vgprs": 219,
+      "sgprs": 106,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 901
+     }
+    },
+    "E__AcuityScalePS": {
+     "tex": 9,
+     "alu": 39,
+     "total": 127,
+     "alu_lanes": 44,
+     "trans_lanes": 0,
+     "isa": {
+      "valu": 35,
+      "trans": 0,
+      "salu": 10,
+      "vmem": 9,
+      "smem": 1,
+      "scratch": 0,
+      "branch": 0,
+      "total": 65,
+      "vgprs": 19,
+      "sgprs": 8,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 35
+     }
+    },
+    "E__AcuityCS_16_16_1": {
+     "tex": 16,
+     "alu": 375,
+     "total": 783,
+     "alu_lanes": 420,
+     "trans_lanes": 12,
+     "isa": {
+      "valu": 278,
+      "trans": 11,
+      "salu": 109,
+      "vmem": 10,
+      "smem": 9,
+      "scratch": 0,
+      "branch": 10,
+      "total": 495,
+      "vgprs": 47,
+      "sgprs": 34,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 311
+     }
+    },
+    "E__AcuityVS": {
+     "tex": 0,
+     "alu": 6,
+     "total": 19,
+     "alu_lanes": 8,
+     "trans_lanes": 0,
+     "isa": {
+      "valu": 17,
+      "trans": 0,
+      "salu": 26,
+      "vmem": 4,
+      "smem": 1,
+      "scratch": 0,
+      "branch": 4,
+      "total": 63,
+      "vgprs": 11,
+      "sgprs": 14,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 17
+     }
+    },
+    "E__AcuityApplyPS": {
+     "tex": 3,
+     "alu": 18,
+     "total": 80,
+     "alu_lanes": 29,
+     "trans_lanes": 0,
+     "isa": {
+      "valu": 17,
+      "trans": 0,
+      "salu": 14,
+      "vmem": 2,
+      "smem": 4,
+      "scratch": 0,
+      "branch": 0,
+      "total": 44,
+      "vgprs": 8,
+      "sgprs": 22,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 17
+     }
+    }
+   },
+   "dxbc perf": {
+    "F__AcuityStatsVS": {
+     "tex": 0,
+     "alu": 3,
+     "total": 6
+    },
+    "F__AcuityBlockPS": {
+     "tex": 8,
+     "alu": 76,
+     "total": 97
+    },
+    "F__AcuityCellPS": {
+     "tex": 64,
+     "alu": 553,
+     "total": 713
+    },
+    "F__AcuityScalePS": {
+     "tex": 9,
+     "alu": 35,
+     "total": 54
+    },
+    "E__AcuityCS_16_16_1": {
+     "tex": 53,
+     "alu": 240,
+     "total": 348
+    },
+    "F__AcuityVS": {
+     "tex": 0,
+     "alu": 3,
+     "total": 8
+    },
+    "F__AcuityApplyPS": {
+     "tex": 3,
+     "alu": 14,
+     "total": 26
+    }
+   },
+   "spirv normal gfx1100": {
+    "E__AcuityStatsVS": {
+     "tex": 0,
+     "alu": 6,
+     "total": 17,
+     "alu_lanes": 8,
+     "trans_lanes": 0,
+     "isa": {
+      "valu": 14,
+      "trans": 0,
+      "salu": 16,
+      "vmem": 2,
+      "smem": 1,
+      "scratch": 0,
+      "branch": 3,
+      "total": 52,
+      "vgprs": 9,
+      "sgprs": 14,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 14
+     }
+    },
+    "E__AcuityBlockPS": {
+     "tex": 8,
+     "alu": 173,
+     "total": 323,
+     "alu_lanes": 252,
+     "trans_lanes": 0,
+     "isa": {
+      "valu": 180,
+      "trans": 0,
+      "salu": 9,
+      "vmem": 8,
+      "smem": 2,
+      "scratch": 0,
+      "branch": 0,
+      "total": 220,
+      "vgprs": 42,
+      "sgprs": 16,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 180
+     }
+    },
+    "E__AcuityCellPS": {
+     "tex": 1,
+     "alu": 22,
+     "total": 88,
+     "alu_lanes": 26,
+     "trans_lanes": 2,
+     "isa": {
+      "valu": 706,
+      "trans": 65,
+      "salu": 139,
+      "vmem": 64,
+      "smem": 1,
+      "scratch": 0,
+      "branch": 0,
+      "total": 1045,
+      "vgprs": 221,
+      "sgprs": 106,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 901
+     }
+    },
+    "E__AcuityScalePS": {
+     "tex": 9,
+     "alu": 39,
+     "total": 127,
+     "alu_lanes": 44,
+     "trans_lanes": 0,
+     "isa": {
+      "valu": 35,
+      "trans": 0,
+      "salu": 3,
+      "vmem": 9,
+      "smem": 1,
+      "scratch": 0,
+      "branch": 0,
+      "total": 64,
+      "vgprs": 19,
+      "sgprs": 8,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 35
+     }
+    },
+    "E__AcuityCS_16_16_1": {
+     "tex": 16,
+     "alu": 405,
+     "total": 835,
+     "alu_lanes": 468,
+     "trans_lanes": 12,
+     "isa": {
+      "valu": 315,
+      "trans": 11,
+      "salu": 91,
+      "vmem": 10,
+      "smem": 10,
+      "scratch": 0,
+      "branch": 10,
+      "total": 591,
+      "vgprs": 51,
+      "sgprs": 33,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 348
+     }
+    },
+    "E__AcuityVS": {
+     "tex": 0,
+     "alu": 20,
+     "total": 51,
+     "alu_lanes": 40,
+     "trans_lanes": 0,
+     "isa": {
+      "valu": 35,
+      "trans": 0,
+      "salu": 33,
+      "vmem": 4,
+      "smem": 4,
+      "scratch": 0,
+      "branch": 3,
+      "total": 101,
+      "vgprs": 14,
+      "sgprs": 32,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 35
+     }
+    },
+    "E__AcuityApplyPS": {
+     "tex": 3,
+     "alu": 25,
+     "total": 89,
+     "alu_lanes": 39,
+     "trans_lanes": 0,
+     "isa": {
+      "valu": 22,
+      "trans": 0,
+      "salu": 14,
+      "vmem": 2,
+      "smem": 5,
+      "scratch": 0,
+      "branch": 0,
+      "total": 56,
+      "vgprs": 9,
+      "sgprs": 22,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 22
+     }
+    }
+   },
+   "spirv normal gfx1201": {
+    "E__AcuityStatsVS": {
+     "tex": 0,
+     "alu": 6,
+     "total": 17,
+     "alu_lanes": 8,
+     "trans_lanes": 0,
+     "isa": {
+      "valu": 14,
+      "trans": 0,
+      "salu": 26,
+      "vmem": 2,
+      "smem": 1,
+      "scratch": 0,
+      "branch": 4,
+      "total": 57,
+      "vgprs": 8,
+      "sgprs": 14,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 14
+     }
+    },
+    "E__AcuityBlockPS": {
+     "tex": 8,
+     "alu": 173,
+     "total": 323,
+     "alu_lanes": 252,
+     "trans_lanes": 0,
+     "isa": {
+      "valu": 180,
+      "trans": 0,
+      "salu": 25,
+      "vmem": 8,
+      "smem": 2,
+      "scratch": 0,
+      "branch": 0,
+      "total": 223,
+      "vgprs": 42,
+      "sgprs": 16,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 180
+     }
+    },
+    "E__AcuityCellPS": {
+     "tex": 1,
+     "alu": 22,
+     "total": 88,
+     "alu_lanes": 26,
+     "trans_lanes": 2,
+     "isa": {
+      "valu": 706,
+      "trans": 65,
+      "salu": 198,
+      "vmem": 64,
+      "smem": 1,
+      "scratch": 0,
+      "branch": 0,
+      "total": 1005,
+      "vgprs": 219,
+      "sgprs": 106,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 901
+     }
+    },
+    "E__AcuityScalePS": {
+     "tex": 9,
+     "alu": 39,
+     "total": 127,
+     "alu_lanes": 44,
+     "trans_lanes": 0,
+     "isa": {
+      "valu": 35,
+      "trans": 0,
+      "salu": 10,
+      "vmem": 9,
+      "smem": 1,
+      "scratch": 0,
+      "branch": 0,
+      "total": 65,
+      "vgprs": 19,
+      "sgprs": 8,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 35
+     }
+    },
+    "E__AcuityCS_16_16_1": {
+     "tex": 16,
+     "alu": 405,
+     "total": 835,
+     "alu_lanes": 468,
+     "trans_lanes": 12,
+     "isa": {
+      "valu": 297,
+      "trans": 11,
+      "salu": 173,
+      "vmem": 10,
+      "smem": 10,
+      "scratch": 0,
+      "branch": 10,
+      "total": 586,
+      "vgprs": 51,
+      "sgprs": 46,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 330
+     }
+    },
+    "E__AcuityVS": {
+     "tex": 0,
+     "alu": 20,
+     "total": 51,
+     "alu_lanes": 40,
+     "trans_lanes": 0,
+     "isa": {
+      "valu": 20,
+      "trans": 0,
+      "salu": 63,
+      "vmem": 4,
+      "smem": 4,
+      "scratch": 0,
+      "branch": 4,
+      "total": 103,
+      "vgprs": 13,
+      "sgprs": 26,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 20
+     }
+    },
+    "E__AcuityApplyPS": {
+     "tex": 3,
+     "alu": 25,
+     "total": 89,
+     "alu_lanes": 39,
+     "trans_lanes": 0,
+     "isa": {
+      "valu": 22,
+      "trans": 0,
+      "salu": 22,
+      "vmem": 2,
+      "smem": 5,
+      "scratch": 0,
+      "branch": 0,
+      "total": 57,
+      "vgprs": 9,
+      "sgprs": 23,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 22
+     }
+    }
+   },
+   "dxbc normal": {
+    "F__AcuityStatsVS": {
+     "tex": 0,
+     "alu": 3,
+     "total": 6
+    },
+    "F__AcuityBlockPS": {
+     "tex": 8,
+     "alu": 76,
+     "total": 97
+    },
+    "F__AcuityCellPS": {
+     "tex": 64,
+     "alu": 553,
+     "total": 713
+    },
+    "F__AcuityScalePS": {
+     "tex": 9,
+     "alu": 35,
+     "total": 54
+    },
+    "E__AcuityCS_16_16_1": {
+     "tex": 53,
+     "alu": 282,
+     "total": 391
+    },
+    "F__AcuityVS": {
+     "tex": 0,
+     "alu": 16,
+     "total": 19
+    },
+    "F__AcuityApplyPS": {
+     "tex": 3,
+     "alu": 19,
+     "total": 32
+    }
+   }
+  },
+  "Lite A1 temporal": {
+   "spirv perf gfx1100": {
+    "E__AcuityStatsVS": {
+     "tex": 0,
+     "alu": 6,
+     "total": 17,
+     "alu_lanes": 8,
+     "trans_lanes": 0,
+     "isa": {
+      "valu": 14,
+      "trans": 0,
+      "salu": 16,
+      "vmem": 2,
+      "smem": 1,
+      "scratch": 0,
+      "branch": 3,
+      "total": 52,
+      "vgprs": 9,
+      "sgprs": 14,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 14
+     }
+    },
+    "E__AcuityBlockPS": {
+     "tex": 8,
+     "alu": 173,
+     "total": 323,
+     "alu_lanes": 252,
+     "trans_lanes": 0,
+     "isa": {
+      "valu": 180,
+      "trans": 0,
+      "salu": 9,
+      "vmem": 8,
+      "smem": 2,
+      "scratch": 0,
+      "branch": 0,
+      "total": 220,
+      "vgprs": 42,
+      "sgprs": 16,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 180
+     }
+    },
+    "E__AcuityCellPS": {
+     "tex": 1,
+     "alu": 22,
+     "total": 88,
+     "alu_lanes": 26,
+     "trans_lanes": 2,
+     "isa": {
+      "valu": 706,
+      "trans": 65,
+      "salu": 139,
+      "vmem": 64,
+      "smem": 1,
+      "scratch": 0,
+      "branch": 0,
+      "total": 1045,
+      "vgprs": 221,
+      "sgprs": 106,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 901
+     }
+    },
+    "E__AcuityScalePS": {
+     "tex": 9,
+     "alu": 39,
+     "total": 127,
+     "alu_lanes": 44,
+     "trans_lanes": 0,
+     "isa": {
+      "valu": 35,
+      "trans": 0,
+      "salu": 3,
+      "vmem": 9,
+      "smem": 1,
+      "scratch": 0,
+      "branch": 0,
+      "total": 64,
+      "vgprs": 19,
+      "sgprs": 8,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 35
+     }
+    },
+    "E__AcuityVS": {
+     "tex": 0,
+     "alu": 11,
+     "total": 38,
+     "alu_lanes": 13,
+     "trans_lanes": 0,
+     "isa": {
+      "valu": 17,
+      "trans": 0,
+      "salu": 16,
+      "vmem": 4,
+      "smem": 1,
+      "scratch": 0,
+      "branch": 3,
+      "total": 58,
+      "vgprs": 14,
+      "sgprs": 14,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 17
+     }
+    },
+    "E__AcuityPS": {
+     "tex": 14,
+     "alu": 155,
+     "total": 318,
+     "alu_lanes": 220,
+     "trans_lanes": 6,
+     "isa": {
+      "valu": 191,
+      "trans": 6,
+      "salu": 22,
+      "vmem": 14,
+      "smem": 5,
+      "scratch": 0,
+      "branch": 1,
+      "total": 294,
+      "vgprs": 48,
+      "sgprs": 26,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 209
+     }
+    }
+   },
+   "spirv perf gfx1201": {
+    "E__AcuityStatsVS": {
+     "tex": 0,
+     "alu": 6,
+     "total": 17,
+     "alu_lanes": 8,
+     "trans_lanes": 0,
+     "isa": {
+      "valu": 14,
+      "trans": 0,
+      "salu": 26,
+      "vmem": 2,
+      "smem": 1,
+      "scratch": 0,
+      "branch": 4,
+      "total": 57,
+      "vgprs": 8,
+      "sgprs": 14,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 14
+     }
+    },
+    "E__AcuityBlockPS": {
+     "tex": 8,
+     "alu": 173,
+     "total": 323,
+     "alu_lanes": 252,
+     "trans_lanes": 0,
+     "isa": {
+      "valu": 180,
+      "trans": 0,
+      "salu": 25,
+      "vmem": 8,
+      "smem": 2,
+      "scratch": 0,
+      "branch": 0,
+      "total": 223,
+      "vgprs": 42,
+      "sgprs": 16,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 180
+     }
+    },
+    "E__AcuityCellPS": {
+     "tex": 1,
+     "alu": 22,
+     "total": 88,
+     "alu_lanes": 26,
+     "trans_lanes": 2,
+     "isa": {
+      "valu": 706,
+      "trans": 65,
+      "salu": 198,
+      "vmem": 64,
+      "smem": 1,
+      "scratch": 0,
+      "branch": 0,
+      "total": 1005,
+      "vgprs": 219,
+      "sgprs": 106,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 901
+     }
+    },
+    "E__AcuityScalePS": {
+     "tex": 9,
+     "alu": 39,
+     "total": 127,
+     "alu_lanes": 44,
+     "trans_lanes": 0,
+     "isa": {
+      "valu": 35,
+      "trans": 0,
+      "salu": 10,
+      "vmem": 9,
+      "smem": 1,
+      "scratch": 0,
+      "branch": 0,
+      "total": 65,
+      "vgprs": 19,
+      "sgprs": 8,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 35
+     }
+    },
+    "E__AcuityVS": {
+     "tex": 0,
+     "alu": 11,
+     "total": 38,
+     "alu_lanes": 13,
+     "trans_lanes": 0,
+     "isa": {
+      "valu": 17,
+      "trans": 0,
+      "salu": 26,
+      "vmem": 4,
+      "smem": 1,
+      "scratch": 0,
+      "branch": 4,
+      "total": 63,
+      "vgprs": 11,
+      "sgprs": 14,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 17
+     }
+    },
+    "E__AcuityPS": {
+     "tex": 14,
+     "alu": 155,
+     "total": 318,
+     "alu_lanes": 220,
+     "trans_lanes": 6,
+     "isa": {
+      "valu": 191,
+      "trans": 6,
+      "salu": 47,
+      "vmem": 14,
+      "smem": 5,
+      "scratch": 0,
+      "branch": 1,
+      "total": 304,
+      "vgprs": 48,
+      "sgprs": 26,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 209
+     }
+    }
+   },
+   "dxbc perf": {
+    "F__AcuityStatsVS": {
+     "tex": 0,
+     "alu": 3,
+     "total": 6
+    },
+    "F__AcuityBlockPS": {
+     "tex": 8,
+     "alu": 76,
+     "total": 97
+    },
+    "F__AcuityCellPS": {
+     "tex": 64,
+     "alu": 553,
+     "total": 713
+    },
+    "F__AcuityScalePS": {
+     "tex": 9,
+     "alu": 35,
+     "total": 54
+    },
+    "F__AcuityVS": {
+     "tex": 0,
+     "alu": 3,
+     "total": 8
+    },
+    "F__AcuityPS": {
+     "tex": 14,
+     "alu": 112,
+     "total": 160
+    }
+   },
+   "spirv normal gfx1100": {
+    "E__AcuityStatsVS": {
+     "tex": 0,
+     "alu": 6,
+     "total": 17,
+     "alu_lanes": 8,
+     "trans_lanes": 0,
+     "isa": {
+      "valu": 14,
+      "trans": 0,
+      "salu": 16,
+      "vmem": 2,
+      "smem": 1,
+      "scratch": 0,
+      "branch": 3,
+      "total": 52,
+      "vgprs": 9,
+      "sgprs": 14,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 14
+     }
+    },
+    "E__AcuityBlockPS": {
+     "tex": 8,
+     "alu": 173,
+     "total": 323,
+     "alu_lanes": 252,
+     "trans_lanes": 0,
+     "isa": {
+      "valu": 180,
+      "trans": 0,
+      "salu": 9,
+      "vmem": 8,
+      "smem": 2,
+      "scratch": 0,
+      "branch": 0,
+      "total": 220,
+      "vgprs": 42,
+      "sgprs": 16,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 180
+     }
+    },
+    "E__AcuityCellPS": {
+     "tex": 1,
+     "alu": 22,
+     "total": 88,
+     "alu_lanes": 26,
+     "trans_lanes": 2,
+     "isa": {
+      "valu": 706,
+      "trans": 65,
+      "salu": 139,
+      "vmem": 64,
+      "smem": 1,
+      "scratch": 0,
+      "branch": 0,
+      "total": 1045,
+      "vgprs": 221,
+      "sgprs": 106,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 901
+     }
+    },
+    "E__AcuityScalePS": {
+     "tex": 9,
+     "alu": 39,
+     "total": 127,
+     "alu_lanes": 44,
+     "trans_lanes": 0,
+     "isa": {
+      "valu": 35,
+      "trans": 0,
+      "salu": 3,
+      "vmem": 9,
+      "smem": 1,
+      "scratch": 0,
+      "branch": 0,
+      "total": 64,
+      "vgprs": 19,
+      "sgprs": 8,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 35
+     }
+    },
+    "E__AcuityVS": {
+     "tex": 0,
+     "alu": 25,
+     "total": 70,
+     "alu_lanes": 45,
+     "trans_lanes": 0,
+     "isa": {
+      "valu": 39,
+      "trans": 0,
+      "salu": 33,
+      "vmem": 4,
+      "smem": 4,
+      "scratch": 0,
+      "branch": 3,
+      "total": 106,
+      "vgprs": 14,
+      "sgprs": 32,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 39
+     }
+    },
+    "E__AcuityPS": {
+     "tex": 14,
+     "alu": 162,
+     "total": 327,
+     "alu_lanes": 230,
+     "trans_lanes": 6,
+     "isa": {
+      "valu": 196,
+      "trans": 6,
+      "salu": 27,
+      "vmem": 14,
+      "smem": 7,
+      "scratch": 0,
+      "branch": 1,
+      "total": 308,
+      "vgprs": 48,
+      "sgprs": 30,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 214
+     }
+    }
+   },
+   "spirv normal gfx1201": {
+    "E__AcuityStatsVS": {
+     "tex": 0,
+     "alu": 6,
+     "total": 17,
+     "alu_lanes": 8,
+     "trans_lanes": 0,
+     "isa": {
+      "valu": 14,
+      "trans": 0,
+      "salu": 26,
+      "vmem": 2,
+      "smem": 1,
+      "scratch": 0,
+      "branch": 4,
+      "total": 57,
+      "vgprs": 8,
+      "sgprs": 14,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 14
+     }
+    },
+    "E__AcuityBlockPS": {
+     "tex": 8,
+     "alu": 173,
+     "total": 323,
+     "alu_lanes": 252,
+     "trans_lanes": 0,
+     "isa": {
+      "valu": 180,
+      "trans": 0,
+      "salu": 25,
+      "vmem": 8,
+      "smem": 2,
+      "scratch": 0,
+      "branch": 0,
+      "total": 223,
+      "vgprs": 42,
+      "sgprs": 16,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 180
+     }
+    },
+    "E__AcuityCellPS": {
+     "tex": 1,
+     "alu": 22,
+     "total": 88,
+     "alu_lanes": 26,
+     "trans_lanes": 2,
+     "isa": {
+      "valu": 706,
+      "trans": 65,
+      "salu": 198,
+      "vmem": 64,
+      "smem": 1,
+      "scratch": 0,
+      "branch": 0,
+      "total": 1005,
+      "vgprs": 219,
+      "sgprs": 106,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 901
+     }
+    },
+    "E__AcuityScalePS": {
+     "tex": 9,
+     "alu": 39,
+     "total": 127,
+     "alu_lanes": 44,
+     "trans_lanes": 0,
+     "isa": {
+      "valu": 35,
+      "trans": 0,
+      "salu": 10,
+      "vmem": 9,
+      "smem": 1,
+      "scratch": 0,
+      "branch": 0,
+      "total": 65,
+      "vgprs": 19,
+      "sgprs": 8,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 35
+     }
+    },
+    "E__AcuityVS": {
+     "tex": 0,
+     "alu": 25,
+     "total": 70,
+     "alu_lanes": 45,
+     "trans_lanes": 0,
+     "isa": {
+      "valu": 24,
+      "trans": 0,
+      "salu": 63,
+      "vmem": 4,
+      "smem": 4,
+      "scratch": 0,
+      "branch": 4,
+      "total": 107,
+      "vgprs": 13,
+      "sgprs": 26,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 24
+     }
+    },
+    "E__AcuityPS": {
+     "tex": 14,
+     "alu": 162,
+     "total": 327,
+     "alu_lanes": 230,
+     "trans_lanes": 6,
+     "isa": {
+      "valu": 196,
+      "trans": 6,
+      "salu": 55,
+      "vmem": 14,
+      "smem": 7,
+      "scratch": 0,
+      "branch": 1,
+      "total": 316,
+      "vgprs": 48,
+      "sgprs": 30,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 214
+     }
+    }
+   },
+   "dxbc normal": {
+    "F__AcuityStatsVS": {
+     "tex": 0,
+     "alu": 3,
+     "total": 6
+    },
+    "F__AcuityBlockPS": {
+     "tex": 8,
+     "alu": 76,
+     "total": 97
+    },
+    "F__AcuityCellPS": {
+     "tex": 64,
+     "alu": 553,
+     "total": 713
+    },
+    "F__AcuityScalePS": {
+     "tex": 9,
+     "alu": 35,
+     "total": 54
+    },
+    "F__AcuityVS": {
+     "tex": 0,
+     "alu": 21,
+     "total": 24
+    },
+    "F__AcuityPS": {
+     "tex": 14,
+     "alu": 117,
+     "total": 166
+    }
+   }
+  },
+  "HQ A1 scRGB": {
+   "spirv perf gfx1100": {
+    "E__AcuityStatsVS": {
+     "tex": 0,
+     "alu": 6,
+     "total": 17,
+     "alu_lanes": 8,
+     "trans_lanes": 0,
+     "isa": {
+      "valu": 14,
+      "trans": 0,
+      "salu": 16,
+      "vmem": 2,
+      "smem": 1,
+      "scratch": 0,
+      "branch": 3,
+      "total": 52,
+      "vgprs": 9,
+      "sgprs": 14,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 14
+     }
+    },
+    "E__AcuityBlockPS": {
+     "tex": 28,
+     "alu": 529,
+     "total": 1283,
+     "alu_lanes": 836,
+     "trans_lanes": 56,
+     "isa": {
+      "valu": 609,
+      "trans": 56,
+      "salu": 8,
+      "vmem": 28,
+      "smem": 1,
+      "scratch": 0,
+      "branch": 0,
+      "total": 934,
+      "vgprs": 38,
+      "sgprs": 15,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 777
+     }
+    },
+    "E__AcuityCellPS": {
+     "tex": 1,
+     "alu": 22,
+     "total": 88,
+     "alu_lanes": 26,
+     "trans_lanes": 2,
+     "isa": {
+      "valu": 706,
+      "trans": 65,
+      "salu": 139,
+      "vmem": 64,
+      "smem": 1,
+      "scratch": 0,
+      "branch": 0,
+      "total": 1045,
+      "vgprs": 221,
+      "sgprs": 106,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 901
+     }
+    },
+    "E__AcuityScalePS": {
+     "tex": 9,
+     "alu": 39,
+     "total": 127,
+     "alu_lanes": 44,
+     "trans_lanes": 0,
+     "isa": {
+      "valu": 35,
+      "trans": 0,
+      "salu": 3,
+      "vmem": 9,
+      "smem": 1,
+      "scratch": 0,
+      "branch": 0,
+      "total": 64,
+      "vgprs": 19,
+      "sgprs": 8,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 35
+     }
+    },
+    "E__AcuityVS": {
+     "tex": 0,
+     "alu": 6,
+     "total": 19,
+     "alu_lanes": 8,
+     "trans_lanes": 0,
+     "isa": {
+      "valu": 17,
+      "trans": 0,
+      "salu": 16,
+      "vmem": 4,
+      "smem": 1,
+      "scratch": 0,
+      "branch": 3,
+      "total": 58,
+      "vgprs": 14,
+      "sgprs": 14,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 17
+     }
+    },
+    "E__AcuityPS": {
+     "tex": 34,
+     "alu": 972,
+     "total": 2186,
+     "alu_lanes": 1426,
+     "trans_lanes": 103,
+     "isa": {
+      "valu": 767,
+      "trans": 60,
+      "salu": 32,
+      "vmem": 26,
+      "smem": 3,
+      "scratch": 0,
+      "branch": 2,
+      "total": 1135,
+      "vgprs": 60,
+      "sgprs": 22,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 947
+     }
+    }
+   },
+   "spirv perf gfx1201": {
+    "E__AcuityStatsVS": {
+     "tex": 0,
+     "alu": 6,
+     "total": 17,
+     "alu_lanes": 8,
+     "trans_lanes": 0,
+     "isa": {
+      "valu": 14,
+      "trans": 0,
+      "salu": 26,
+      "vmem": 2,
+      "smem": 1,
+      "scratch": 0,
+      "branch": 4,
+      "total": 57,
+      "vgprs": 8,
+      "sgprs": 14,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 14
+     }
+    },
+    "E__AcuityBlockPS": {
+     "tex": 28,
+     "alu": 529,
+     "total": 1283,
+     "alu_lanes": 836,
+     "trans_lanes": 56,
+     "isa": {
+      "valu": 609,
+      "trans": 56,
+      "salu": 103,
+      "vmem": 28,
+      "smem": 1,
+      "scratch": 0,
+      "branch": 0,
+      "total": 931,
+      "vgprs": 33,
+      "sgprs": 15,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 777
+     }
+    },
+    "E__AcuityCellPS": {
+     "tex": 1,
+     "alu": 22,
+     "total": 88,
+     "alu_lanes": 26,
+     "trans_lanes": 2,
+     "isa": {
+      "valu": 706,
+      "trans": 65,
+      "salu": 198,
+      "vmem": 64,
+      "smem": 1,
+      "scratch": 0,
+      "branch": 0,
+      "total": 1005,
+      "vgprs": 219,
+      "sgprs": 106,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 901
+     }
+    },
+    "E__AcuityScalePS": {
+     "tex": 9,
+     "alu": 39,
+     "total": 127,
+     "alu_lanes": 44,
+     "trans_lanes": 0,
+     "isa": {
+      "valu": 35,
+      "trans": 0,
+      "salu": 10,
+      "vmem": 9,
+      "smem": 1,
+      "scratch": 0,
+      "branch": 0,
+      "total": 65,
+      "vgprs": 19,
+      "sgprs": 8,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 35
+     }
+    },
+    "E__AcuityVS": {
+     "tex": 0,
+     "alu": 6,
+     "total": 19,
+     "alu_lanes": 8,
+     "trans_lanes": 0,
+     "isa": {
+      "valu": 17,
+      "trans": 0,
+      "salu": 26,
+      "vmem": 4,
+      "smem": 1,
+      "scratch": 0,
+      "branch": 4,
+      "total": 63,
+      "vgprs": 11,
+      "sgprs": 14,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 17
+     }
+    },
+    "E__AcuityPS": {
+     "tex": 34,
+     "alu": 972,
+     "total": 2186,
+     "alu_lanes": 1426,
+     "trans_lanes": 103,
+     "isa": {
+      "valu": 767,
+      "trans": 60,
+      "salu": 134,
+      "vmem": 26,
+      "smem": 3,
+      "scratch": 0,
+      "branch": 2,
+      "total": 1119,
+      "vgprs": 60,
+      "sgprs": 22,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 947
+     }
+    }
+   },
+   "dxbc perf": {
+    "F__AcuityStatsVS": {
+     "tex": 0,
+     "alu": 3,
+     "total": 6
+    },
+    "F__AcuityBlockPS": {
+     "tex": 28,
+     "alu": 426,
+     "total": 499
+    },
+    "F__AcuityCellPS": {
+     "tex": 64,
+     "alu": 553,
+     "total": 713
+    },
+    "F__AcuityScalePS": {
+     "tex": 9,
+     "alu": 35,
+     "total": 54
+    },
+    "F__AcuityVS": {
+     "tex": 0,
+     "alu": 3,
+     "total": 8
+    },
+    "F__AcuityPS": {
+     "tex": 26,
+     "alu": 583,
+     "total": 658
+    }
+   },
+   "spirv normal gfx1100": {
+    "E__AcuityStatsVS": {
+     "tex": 0,
+     "alu": 6,
+     "total": 17,
+     "alu_lanes": 8,
+     "trans_lanes": 0,
+     "isa": {
+      "valu": 14,
+      "trans": 0,
+      "salu": 16,
+      "vmem": 2,
+      "smem": 1,
+      "scratch": 0,
+      "branch": 3,
+      "total": 52,
+      "vgprs": 9,
+      "sgprs": 14,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 14
+     }
+    },
+    "E__AcuityBlockPS": {
+     "tex": 28,
+     "alu": 529,
+     "total": 1283,
+     "alu_lanes": 836,
+     "trans_lanes": 56,
+     "isa": {
+      "valu": 609,
+      "trans": 56,
+      "salu": 8,
+      "vmem": 28,
+      "smem": 1,
+      "scratch": 0,
+      "branch": 0,
+      "total": 934,
+      "vgprs": 38,
+      "sgprs": 15,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 777
+     }
+    },
+    "E__AcuityCellPS": {
+     "tex": 1,
+     "alu": 22,
+     "total": 88,
+     "alu_lanes": 26,
+     "trans_lanes": 2,
+     "isa": {
+      "valu": 706,
+      "trans": 65,
+      "salu": 139,
+      "vmem": 64,
+      "smem": 1,
+      "scratch": 0,
+      "branch": 0,
+      "total": 1045,
+      "vgprs": 221,
+      "sgprs": 106,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 901
+     }
+    },
+    "E__AcuityScalePS": {
+     "tex": 9,
+     "alu": 39,
+     "total": 127,
+     "alu_lanes": 44,
+     "trans_lanes": 0,
+     "isa": {
+      "valu": 35,
+      "trans": 0,
+      "salu": 3,
+      "vmem": 9,
+      "smem": 1,
+      "scratch": 0,
+      "branch": 0,
+      "total": 64,
+      "vgprs": 19,
+      "sgprs": 8,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 35
+     }
+    },
+    "E__AcuityVS": {
+     "tex": 0,
+     "alu": 20,
+     "total": 51,
+     "alu_lanes": 40,
+     "trans_lanes": 0,
+     "isa": {
+      "valu": 35,
+      "trans": 0,
+      "salu": 33,
+      "vmem": 4,
+      "smem": 4,
+      "scratch": 0,
+      "branch": 3,
+      "total": 101,
+      "vgprs": 14,
+      "sgprs": 32,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 35
+     }
+    },
+    "E__AcuityPS": {
+     "tex": 34,
+     "alu": 979,
+     "total": 2195,
+     "alu_lanes": 1436,
+     "trans_lanes": 103,
+     "isa": {
+      "valu": 772,
+      "trans": 60,
+      "salu": 37,
+      "vmem": 26,
+      "smem": 5,
+      "scratch": 0,
+      "branch": 2,
+      "total": 1144,
+      "vgprs": 60,
+      "sgprs": 30,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 952
+     }
+    }
+   },
+   "spirv normal gfx1201": {
+    "E__AcuityStatsVS": {
+     "tex": 0,
+     "alu": 6,
+     "total": 17,
+     "alu_lanes": 8,
+     "trans_lanes": 0,
+     "isa": {
+      "valu": 14,
+      "trans": 0,
+      "salu": 26,
+      "vmem": 2,
+      "smem": 1,
+      "scratch": 0,
+      "branch": 4,
+      "total": 57,
+      "vgprs": 8,
+      "sgprs": 14,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 14
+     }
+    },
+    "E__AcuityBlockPS": {
+     "tex": 28,
+     "alu": 529,
+     "total": 1283,
+     "alu_lanes": 836,
+     "trans_lanes": 56,
+     "isa": {
+      "valu": 609,
+      "trans": 56,
+      "salu": 103,
+      "vmem": 28,
+      "smem": 1,
+      "scratch": 0,
+      "branch": 0,
+      "total": 931,
+      "vgprs": 33,
+      "sgprs": 15,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 777
+     }
+    },
+    "E__AcuityCellPS": {
+     "tex": 1,
+     "alu": 22,
+     "total": 88,
+     "alu_lanes": 26,
+     "trans_lanes": 2,
+     "isa": {
+      "valu": 706,
+      "trans": 65,
+      "salu": 198,
+      "vmem": 64,
+      "smem": 1,
+      "scratch": 0,
+      "branch": 0,
+      "total": 1005,
+      "vgprs": 219,
+      "sgprs": 106,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 901
+     }
+    },
+    "E__AcuityScalePS": {
+     "tex": 9,
+     "alu": 39,
+     "total": 127,
+     "alu_lanes": 44,
+     "trans_lanes": 0,
+     "isa": {
+      "valu": 35,
+      "trans": 0,
+      "salu": 10,
+      "vmem": 9,
+      "smem": 1,
+      "scratch": 0,
+      "branch": 0,
+      "total": 65,
+      "vgprs": 19,
+      "sgprs": 8,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 35
+     }
+    },
+    "E__AcuityVS": {
+     "tex": 0,
+     "alu": 20,
+     "total": 51,
+     "alu_lanes": 40,
+     "trans_lanes": 0,
+     "isa": {
+      "valu": 20,
+      "trans": 0,
+      "salu": 63,
+      "vmem": 4,
+      "smem": 4,
+      "scratch": 0,
+      "branch": 4,
+      "total": 103,
+      "vgprs": 13,
+      "sgprs": 26,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 20
+     }
+    },
+    "E__AcuityPS": {
+     "tex": 34,
+     "alu": 979,
+     "total": 2195,
+     "alu_lanes": 1436,
+     "trans_lanes": 103,
+     "isa": {
+      "valu": 772,
+      "trans": 60,
+      "salu": 141,
+      "vmem": 26,
+      "smem": 5,
+      "scratch": 0,
+      "branch": 2,
+      "total": 1133,
+      "vgprs": 60,
+      "sgprs": 30,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 952
+     }
+    }
+   },
+   "dxbc normal": {
+    "F__AcuityStatsVS": {
+     "tex": 0,
+     "alu": 3,
+     "total": 6
+    },
+    "F__AcuityBlockPS": {
+     "tex": 28,
+     "alu": 426,
+     "total": 499
+    },
+    "F__AcuityCellPS": {
+     "tex": 64,
+     "alu": 553,
+     "total": 713
+    },
+    "F__AcuityScalePS": {
+     "tex": 9,
+     "alu": 35,
+     "total": 54
+    },
+    "F__AcuityVS": {
+     "tex": 0,
+     "alu": 16,
+     "total": 19
+    },
+    "F__AcuityPS": {
+     "tex": 26,
+     "alu": 588,
+     "total": 664
+    }
+   }
+  },
+  "Lite A1 scRGB": {
+   "spirv perf gfx1100": {
+    "E__AcuityStatsVS": {
+     "tex": 0,
+     "alu": 6,
+     "total": 17,
+     "alu_lanes": 8,
+     "trans_lanes": 0,
+     "isa": {
+      "valu": 14,
+      "trans": 0,
+      "salu": 16,
+      "vmem": 2,
+      "smem": 1,
+      "scratch": 0,
+      "branch": 3,
+      "total": 52,
+      "vgprs": 9,
+      "sgprs": 14,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 14
+     }
+    },
+    "E__AcuityBlockPS": {
+     "tex": 28,
+     "alu": 529,
+     "total": 1283,
+     "alu_lanes": 836,
+     "trans_lanes": 56,
+     "isa": {
+      "valu": 609,
+      "trans": 56,
+      "salu": 8,
+      "vmem": 28,
+      "smem": 1,
+      "scratch": 0,
+      "branch": 0,
+      "total": 934,
+      "vgprs": 38,
+      "sgprs": 15,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 777
+     }
+    },
+    "E__AcuityCellPS": {
+     "tex": 1,
+     "alu": 22,
+     "total": 88,
+     "alu_lanes": 26,
+     "trans_lanes": 2,
+     "isa": {
+      "valu": 706,
+      "trans": 65,
+      "salu": 139,
+      "vmem": 64,
+      "smem": 1,
+      "scratch": 0,
+      "branch": 0,
+      "total": 1045,
+      "vgprs": 221,
+      "sgprs": 106,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 901
+     }
+    },
+    "E__AcuityScalePS": {
+     "tex": 9,
+     "alu": 39,
+     "total": 127,
+     "alu_lanes": 44,
+     "trans_lanes": 0,
+     "isa": {
+      "valu": 35,
+      "trans": 0,
+      "salu": 3,
+      "vmem": 9,
+      "smem": 1,
+      "scratch": 0,
+      "branch": 0,
+      "total": 64,
+      "vgprs": 19,
+      "sgprs": 8,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 35
+     }
+    },
+    "E__AcuityVS": {
+     "tex": 0,
+     "alu": 11,
+     "total": 38,
+     "alu_lanes": 13,
+     "trans_lanes": 0,
+     "isa": {
+      "valu": 17,
+      "trans": 0,
+      "salu": 16,
+      "vmem": 4,
+      "smem": 1,
+      "scratch": 0,
+      "branch": 3,
+      "total": 58,
+      "vgprs": 14,
+      "sgprs": 14,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 17
+     }
+    },
+    "E__AcuityPS": {
+     "tex": 26,
+     "alu": 479,
+     "total": 1186,
+     "alu_lanes": 748,
+     "trans_lanes": 58,
+     "isa": {
+      "valu": 547,
+      "trans": 58,
+      "salu": 26,
+      "vmem": 26,
+      "smem": 3,
+      "scratch": 0,
+      "branch": 1,
+      "total": 871,
+      "vgprs": 52,
+      "sgprs": 24,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 721
+     }
+    }
+   },
+   "spirv perf gfx1201": {
+    "E__AcuityStatsVS": {
+     "tex": 0,
+     "alu": 6,
+     "total": 17,
+     "alu_lanes": 8,
+     "trans_lanes": 0,
+     "isa": {
+      "valu": 14,
+      "trans": 0,
+      "salu": 26,
+      "vmem": 2,
+      "smem": 1,
+      "scratch": 0,
+      "branch": 4,
+      "total": 57,
+      "vgprs": 8,
+      "sgprs": 14,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 14
+     }
+    },
+    "E__AcuityBlockPS": {
+     "tex": 28,
+     "alu": 529,
+     "total": 1283,
+     "alu_lanes": 836,
+     "trans_lanes": 56,
+     "isa": {
+      "valu": 609,
+      "trans": 56,
+      "salu": 103,
+      "vmem": 28,
+      "smem": 1,
+      "scratch": 0,
+      "branch": 0,
+      "total": 931,
+      "vgprs": 33,
+      "sgprs": 15,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 777
+     }
+    },
+    "E__AcuityCellPS": {
+     "tex": 1,
+     "alu": 22,
+     "total": 88,
+     "alu_lanes": 26,
+     "trans_lanes": 2,
+     "isa": {
+      "valu": 706,
+      "trans": 65,
+      "salu": 198,
+      "vmem": 64,
+      "smem": 1,
+      "scratch": 0,
+      "branch": 0,
+      "total": 1005,
+      "vgprs": 219,
+      "sgprs": 106,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 901
+     }
+    },
+    "E__AcuityScalePS": {
+     "tex": 9,
+     "alu": 39,
+     "total": 127,
+     "alu_lanes": 44,
+     "trans_lanes": 0,
+     "isa": {
+      "valu": 35,
+      "trans": 0,
+      "salu": 10,
+      "vmem": 9,
+      "smem": 1,
+      "scratch": 0,
+      "branch": 0,
+      "total": 65,
+      "vgprs": 19,
+      "sgprs": 8,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 35
+     }
+    },
+    "E__AcuityVS": {
+     "tex": 0,
+     "alu": 11,
+     "total": 38,
+     "alu_lanes": 13,
+     "trans_lanes": 0,
+     "isa": {
+      "valu": 17,
+      "trans": 0,
+      "salu": 26,
+      "vmem": 4,
+      "smem": 1,
+      "scratch": 0,
+      "branch": 4,
+      "total": 63,
+      "vgprs": 11,
+      "sgprs": 14,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 17
+     }
+    },
+    "E__AcuityPS": {
+     "tex": 26,
+     "alu": 479,
+     "total": 1186,
+     "alu_lanes": 748,
+     "trans_lanes": 58,
+     "isa": {
+      "valu": 547,
+      "trans": 58,
+      "salu": 118,
+      "vmem": 26,
+      "smem": 3,
+      "scratch": 0,
+      "branch": 1,
+      "total": 870,
+      "vgprs": 52,
+      "sgprs": 24,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 721
+     }
+    }
+   },
+   "dxbc perf": {
+    "F__AcuityStatsVS": {
+     "tex": 0,
+     "alu": 3,
+     "total": 6
+    },
+    "F__AcuityBlockPS": {
+     "tex": 28,
+     "alu": 426,
+     "total": 499
+    },
+    "F__AcuityCellPS": {
+     "tex": 64,
+     "alu": 553,
+     "total": 713
+    },
+    "F__AcuityScalePS": {
+     "tex": 9,
+     "alu": 35,
+     "total": 54
+    },
+    "F__AcuityVS": {
+     "tex": 0,
+     "alu": 3,
+     "total": 8
+    },
+    "F__AcuityPS": {
+     "tex": 26,
+     "alu": 390,
+     "total": 461
+    }
+   },
+   "spirv normal gfx1100": {
+    "E__AcuityStatsVS": {
+     "tex": 0,
+     "alu": 6,
+     "total": 17,
+     "alu_lanes": 8,
+     "trans_lanes": 0,
+     "isa": {
+      "valu": 14,
+      "trans": 0,
+      "salu": 16,
+      "vmem": 2,
+      "smem": 1,
+      "scratch": 0,
+      "branch": 3,
+      "total": 52,
+      "vgprs": 9,
+      "sgprs": 14,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 14
+     }
+    },
+    "E__AcuityBlockPS": {
+     "tex": 28,
+     "alu": 529,
+     "total": 1283,
+     "alu_lanes": 836,
+     "trans_lanes": 56,
+     "isa": {
+      "valu": 609,
+      "trans": 56,
+      "salu": 8,
+      "vmem": 28,
+      "smem": 1,
+      "scratch": 0,
+      "branch": 0,
+      "total": 934,
+      "vgprs": 38,
+      "sgprs": 15,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 777
+     }
+    },
+    "E__AcuityCellPS": {
+     "tex": 1,
+     "alu": 22,
+     "total": 88,
+     "alu_lanes": 26,
+     "trans_lanes": 2,
+     "isa": {
+      "valu": 706,
+      "trans": 65,
+      "salu": 139,
+      "vmem": 64,
+      "smem": 1,
+      "scratch": 0,
+      "branch": 0,
+      "total": 1045,
+      "vgprs": 221,
+      "sgprs": 106,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 901
+     }
+    },
+    "E__AcuityScalePS": {
+     "tex": 9,
+     "alu": 39,
+     "total": 127,
+     "alu_lanes": 44,
+     "trans_lanes": 0,
+     "isa": {
+      "valu": 35,
+      "trans": 0,
+      "salu": 3,
+      "vmem": 9,
+      "smem": 1,
+      "scratch": 0,
+      "branch": 0,
+      "total": 64,
+      "vgprs": 19,
+      "sgprs": 8,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 35
+     }
+    },
+    "E__AcuityVS": {
+     "tex": 0,
+     "alu": 25,
+     "total": 70,
+     "alu_lanes": 45,
+     "trans_lanes": 0,
+     "isa": {
+      "valu": 39,
+      "trans": 0,
+      "salu": 33,
+      "vmem": 4,
+      "smem": 4,
+      "scratch": 0,
+      "branch": 3,
+      "total": 106,
+      "vgprs": 14,
+      "sgprs": 32,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 39
+     }
+    },
+    "E__AcuityPS": {
+     "tex": 26,
+     "alu": 486,
+     "total": 1195,
+     "alu_lanes": 758,
+     "trans_lanes": 58,
+     "isa": {
+      "valu": 552,
+      "trans": 58,
+      "salu": 31,
+      "vmem": 26,
+      "smem": 5,
+      "scratch": 0,
+      "branch": 1,
+      "total": 882,
+      "vgprs": 52,
+      "sgprs": 28,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 726
+     }
+    }
+   },
+   "spirv normal gfx1201": {
+    "E__AcuityStatsVS": {
+     "tex": 0,
+     "alu": 6,
+     "total": 17,
+     "alu_lanes": 8,
+     "trans_lanes": 0,
+     "isa": {
+      "valu": 14,
+      "trans": 0,
+      "salu": 26,
+      "vmem": 2,
+      "smem": 1,
+      "scratch": 0,
+      "branch": 4,
+      "total": 57,
+      "vgprs": 8,
+      "sgprs": 14,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 14
+     }
+    },
+    "E__AcuityBlockPS": {
+     "tex": 28,
+     "alu": 529,
+     "total": 1283,
+     "alu_lanes": 836,
+     "trans_lanes": 56,
+     "isa": {
+      "valu": 609,
+      "trans": 56,
+      "salu": 103,
+      "vmem": 28,
+      "smem": 1,
+      "scratch": 0,
+      "branch": 0,
+      "total": 931,
+      "vgprs": 33,
+      "sgprs": 15,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 777
+     }
+    },
+    "E__AcuityCellPS": {
+     "tex": 1,
+     "alu": 22,
+     "total": 88,
+     "alu_lanes": 26,
+     "trans_lanes": 2,
+     "isa": {
+      "valu": 706,
+      "trans": 65,
+      "salu": 198,
+      "vmem": 64,
+      "smem": 1,
+      "scratch": 0,
+      "branch": 0,
+      "total": 1005,
+      "vgprs": 219,
+      "sgprs": 106,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 901
+     }
+    },
+    "E__AcuityScalePS": {
+     "tex": 9,
+     "alu": 39,
+     "total": 127,
+     "alu_lanes": 44,
+     "trans_lanes": 0,
+     "isa": {
+      "valu": 35,
+      "trans": 0,
+      "salu": 10,
+      "vmem": 9,
+      "smem": 1,
+      "scratch": 0,
+      "branch": 0,
+      "total": 65,
+      "vgprs": 19,
+      "sgprs": 8,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 35
+     }
+    },
+    "E__AcuityVS": {
+     "tex": 0,
+     "alu": 25,
+     "total": 70,
+     "alu_lanes": 45,
+     "trans_lanes": 0,
+     "isa": {
+      "valu": 24,
+      "trans": 0,
+      "salu": 63,
+      "vmem": 4,
+      "smem": 4,
+      "scratch": 0,
+      "branch": 4,
+      "total": 107,
+      "vgprs": 13,
+      "sgprs": 26,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 24
+     }
+    },
+    "E__AcuityPS": {
+     "tex": 26,
+     "alu": 486,
+     "total": 1195,
+     "alu_lanes": 758,
+     "trans_lanes": 58,
+     "isa": {
+      "valu": 552,
+      "trans": 58,
+      "salu": 125,
+      "vmem": 26,
+      "smem": 5,
+      "scratch": 0,
+      "branch": 1,
+      "total": 881,
+      "vgprs": 52,
+      "sgprs": 28,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 726
+     }
+    }
+   },
+   "dxbc normal": {
+    "F__AcuityStatsVS": {
+     "tex": 0,
+     "alu": 3,
+     "total": 6
+    },
+    "F__AcuityBlockPS": {
+     "tex": 28,
+     "alu": 426,
+     "total": 499
+    },
+    "F__AcuityCellPS": {
+     "tex": 64,
+     "alu": 553,
+     "total": 713
+    },
+    "F__AcuityScalePS": {
+     "tex": 9,
+     "alu": 35,
+     "total": 54
+    },
+    "F__AcuityVS": {
+     "tex": 0,
+     "alu": 21,
+     "total": 24
+    },
+    "F__AcuityPS": {
+     "tex": 26,
+     "alu": 395,
+     "total": 467
+    }
+   }
+  },
+  "HQ A1 PQ": {
+   "spirv perf gfx1100": {
+    "E__AcuityStatsVS": {
+     "tex": 0,
+     "alu": 6,
+     "total": 17,
+     "alu_lanes": 8,
+     "trans_lanes": 0,
+     "isa": {
+      "valu": 14,
+      "trans": 0,
+      "salu": 16,
+      "vmem": 2,
+      "smem": 1,
+      "scratch": 0,
+      "branch": 3,
+      "total": 52,
+      "vgprs": 9,
+      "sgprs": 14,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 14
+     }
+    },
+    "E__AcuityBlockPS": {
+     "tex": 8,
+     "alu": 173,
+     "total": 323,
+     "alu_lanes": 252,
+     "trans_lanes": 0,
+     "isa": {
+      "valu": 180,
+      "trans": 0,
+      "salu": 9,
+      "vmem": 8,
+      "smem": 2,
+      "scratch": 0,
+      "branch": 0,
+      "total": 220,
+      "vgprs": 42,
+      "sgprs": 16,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 180
+     }
+    },
+    "E__AcuityCellPS": {
+     "tex": 1,
+     "alu": 22,
+     "total": 88,
+     "alu_lanes": 26,
+     "trans_lanes": 2,
+     "isa": {
+      "valu": 706,
+      "trans": 65,
+      "salu": 139,
+      "vmem": 64,
+      "smem": 1,
+      "scratch": 0,
+      "branch": 0,
+      "total": 1045,
+      "vgprs": 221,
+      "sgprs": 106,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 901
+     }
+    },
+    "E__AcuityScalePS": {
+     "tex": 9,
+     "alu": 39,
+     "total": 127,
+     "alu_lanes": 44,
+     "trans_lanes": 0,
+     "isa": {
+      "valu": 35,
+      "trans": 0,
+      "salu": 3,
+      "vmem": 9,
+      "smem": 1,
+      "scratch": 0,
+      "branch": 0,
+      "total": 64,
+      "vgprs": 19,
+      "sgprs": 8,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 35
+     }
+    },
+    "E__AcuityVS": {
+     "tex": 0,
+     "alu": 6,
+     "total": 19,
+     "alu_lanes": 8,
+     "trans_lanes": 0,
+     "isa": {
+      "valu": 17,
+      "trans": 0,
+      "salu": 16,
+      "vmem": 4,
+      "smem": 1,
+      "scratch": 0,
+      "branch": 3,
+      "total": 58,
+      "vgprs": 14,
+      "sgprs": 14,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 17
+     }
+    },
+    "E__AcuityPS": {
+     "tex": 26,
+     "alu": 487,
+     "total": 839,
+     "alu_lanes": 669,
+     "trans_lanes": 71,
+     "isa": {
+      "valu": 533,
+      "trans": 50,
+      "salu": 22,
+      "vmem": 26,
+      "smem": 5,
+      "scratch": 0,
+      "branch": 2,
+      "total": 714,
+      "vgprs": 71,
+      "sgprs": 26,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 683
+     }
+    }
+   },
+   "spirv perf gfx1201": {
+    "E__AcuityStatsVS": {
+     "tex": 0,
+     "alu": 6,
+     "total": 17,
+     "alu_lanes": 8,
+     "trans_lanes": 0,
+     "isa": {
+      "valu": 14,
+      "trans": 0,
+      "salu": 26,
+      "vmem": 2,
+      "smem": 1,
+      "scratch": 0,
+      "branch": 4,
+      "total": 57,
+      "vgprs": 8,
+      "sgprs": 14,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 14
+     }
+    },
+    "E__AcuityBlockPS": {
+     "tex": 8,
+     "alu": 173,
+     "total": 323,
+     "alu_lanes": 252,
+     "trans_lanes": 0,
+     "isa": {
+      "valu": 180,
+      "trans": 0,
+      "salu": 25,
+      "vmem": 8,
+      "smem": 2,
+      "scratch": 0,
+      "branch": 0,
+      "total": 223,
+      "vgprs": 42,
+      "sgprs": 16,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 180
+     }
+    },
+    "E__AcuityCellPS": {
+     "tex": 1,
+     "alu": 22,
+     "total": 88,
+     "alu_lanes": 26,
+     "trans_lanes": 2,
+     "isa": {
+      "valu": 706,
+      "trans": 65,
+      "salu": 198,
+      "vmem": 64,
+      "smem": 1,
+      "scratch": 0,
+      "branch": 0,
+      "total": 1005,
+      "vgprs": 219,
+      "sgprs": 106,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 901
+     }
+    },
+    "E__AcuityScalePS": {
+     "tex": 9,
+     "alu": 39,
+     "total": 127,
+     "alu_lanes": 44,
+     "trans_lanes": 0,
+     "isa": {
+      "valu": 35,
+      "trans": 0,
+      "salu": 10,
+      "vmem": 9,
+      "smem": 1,
+      "scratch": 0,
+      "branch": 0,
+      "total": 65,
+      "vgprs": 19,
+      "sgprs": 8,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 35
+     }
+    },
+    "E__AcuityVS": {
+     "tex": 0,
+     "alu": 6,
+     "total": 19,
+     "alu_lanes": 8,
+     "trans_lanes": 0,
+     "isa": {
+      "valu": 17,
+      "trans": 0,
+      "salu": 26,
+      "vmem": 4,
+      "smem": 1,
+      "scratch": 0,
+      "branch": 4,
+      "total": 63,
+      "vgprs": 11,
+      "sgprs": 14,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 17
+     }
+    },
+    "E__AcuityPS": {
+     "tex": 26,
+     "alu": 487,
+     "total": 839,
+     "alu_lanes": 669,
+     "trans_lanes": 71,
+     "isa": {
+      "valu": 533,
+      "trans": 50,
+      "salu": 72,
+      "vmem": 26,
+      "smem": 5,
+      "scratch": 0,
+      "branch": 2,
+      "total": 716,
+      "vgprs": 71,
+      "sgprs": 26,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 683
+     }
+    }
+   },
+   "dxbc perf": {
+    "F__AcuityStatsVS": {
+     "tex": 0,
+     "alu": 3,
+     "total": 6
+    },
+    "F__AcuityBlockPS": {
+     "tex": 8,
+     "alu": 76,
+     "total": 97
+    },
+    "F__AcuityCellPS": {
+     "tex": 64,
+     "alu": 553,
+     "total": 713
+    },
+    "F__AcuityScalePS": {
+     "tex": 9,
+     "alu": 35,
+     "total": 54
+    },
+    "F__AcuityVS": {
+     "tex": 0,
+     "alu": 3,
+     "total": 8
+    },
+    "F__AcuityPS": {
+     "tex": 26,
+     "alu": 371,
+     "total": 465
+    }
+   },
+   "spirv normal gfx1100": {
+    "E__AcuityStatsVS": {
+     "tex": 0,
+     "alu": 6,
+     "total": 17,
+     "alu_lanes": 8,
+     "trans_lanes": 0,
+     "isa": {
+      "valu": 14,
+      "trans": 0,
+      "salu": 16,
+      "vmem": 2,
+      "smem": 1,
+      "scratch": 0,
+      "branch": 3,
+      "total": 52,
+      "vgprs": 9,
+      "sgprs": 14,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 14
+     }
+    },
+    "E__AcuityBlockPS": {
+     "tex": 8,
+     "alu": 173,
+     "total": 323,
+     "alu_lanes": 252,
+     "trans_lanes": 0,
+     "isa": {
+      "valu": 180,
+      "trans": 0,
+      "salu": 9,
+      "vmem": 8,
+      "smem": 2,
+      "scratch": 0,
+      "branch": 0,
+      "total": 220,
+      "vgprs": 42,
+      "sgprs": 16,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 180
+     }
+    },
+    "E__AcuityCellPS": {
+     "tex": 1,
+     "alu": 22,
+     "total": 88,
+     "alu_lanes": 26,
+     "trans_lanes": 2,
+     "isa": {
+      "valu": 706,
+      "trans": 65,
+      "salu": 139,
+      "vmem": 64,
+      "smem": 1,
+      "scratch": 0,
+      "branch": 0,
+      "total": 1045,
+      "vgprs": 221,
+      "sgprs": 106,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 901
+     }
+    },
+    "E__AcuityScalePS": {
+     "tex": 9,
+     "alu": 39,
+     "total": 127,
+     "alu_lanes": 44,
+     "trans_lanes": 0,
+     "isa": {
+      "valu": 35,
+      "trans": 0,
+      "salu": 3,
+      "vmem": 9,
+      "smem": 1,
+      "scratch": 0,
+      "branch": 0,
+      "total": 64,
+      "vgprs": 19,
+      "sgprs": 8,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 35
+     }
+    },
+    "E__AcuityVS": {
+     "tex": 0,
+     "alu": 20,
+     "total": 51,
+     "alu_lanes": 40,
+     "trans_lanes": 0,
+     "isa": {
+      "valu": 35,
+      "trans": 0,
+      "salu": 33,
+      "vmem": 4,
+      "smem": 4,
+      "scratch": 0,
+      "branch": 3,
+      "total": 101,
+      "vgprs": 14,
+      "sgprs": 32,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 35
+     }
+    },
+    "E__AcuityPS": {
+     "tex": 26,
+     "alu": 494,
+     "total": 848,
+     "alu_lanes": 679,
+     "trans_lanes": 71,
+     "isa": {
+      "valu": 538,
+      "trans": 50,
+      "salu": 27,
+      "vmem": 26,
+      "smem": 7,
+      "scratch": 0,
+      "branch": 2,
+      "total": 735,
+      "vgprs": 70,
+      "sgprs": 30,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 688
+     }
+    }
+   },
+   "spirv normal gfx1201": {
+    "E__AcuityStatsVS": {
+     "tex": 0,
+     "alu": 6,
+     "total": 17,
+     "alu_lanes": 8,
+     "trans_lanes": 0,
+     "isa": {
+      "valu": 14,
+      "trans": 0,
+      "salu": 26,
+      "vmem": 2,
+      "smem": 1,
+      "scratch": 0,
+      "branch": 4,
+      "total": 57,
+      "vgprs": 8,
+      "sgprs": 14,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 14
+     }
+    },
+    "E__AcuityBlockPS": {
+     "tex": 8,
+     "alu": 173,
+     "total": 323,
+     "alu_lanes": 252,
+     "trans_lanes": 0,
+     "isa": {
+      "valu": 180,
+      "trans": 0,
+      "salu": 25,
+      "vmem": 8,
+      "smem": 2,
+      "scratch": 0,
+      "branch": 0,
+      "total": 223,
+      "vgprs": 42,
+      "sgprs": 16,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 180
+     }
+    },
+    "E__AcuityCellPS": {
+     "tex": 1,
+     "alu": 22,
+     "total": 88,
+     "alu_lanes": 26,
+     "trans_lanes": 2,
+     "isa": {
+      "valu": 706,
+      "trans": 65,
+      "salu": 198,
+      "vmem": 64,
+      "smem": 1,
+      "scratch": 0,
+      "branch": 0,
+      "total": 1005,
+      "vgprs": 219,
+      "sgprs": 106,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 901
+     }
+    },
+    "E__AcuityScalePS": {
+     "tex": 9,
+     "alu": 39,
+     "total": 127,
+     "alu_lanes": 44,
+     "trans_lanes": 0,
+     "isa": {
+      "valu": 35,
+      "trans": 0,
+      "salu": 10,
+      "vmem": 9,
+      "smem": 1,
+      "scratch": 0,
+      "branch": 0,
+      "total": 65,
+      "vgprs": 19,
+      "sgprs": 8,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 35
+     }
+    },
+    "E__AcuityVS": {
+     "tex": 0,
+     "alu": 20,
+     "total": 51,
+     "alu_lanes": 40,
+     "trans_lanes": 0,
+     "isa": {
+      "valu": 20,
+      "trans": 0,
+      "salu": 63,
+      "vmem": 4,
+      "smem": 4,
+      "scratch": 0,
+      "branch": 4,
+      "total": 103,
+      "vgprs": 13,
+      "sgprs": 26,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 20
+     }
+    },
+    "E__AcuityPS": {
+     "tex": 26,
+     "alu": 494,
+     "total": 848,
+     "alu_lanes": 679,
+     "trans_lanes": 71,
+     "isa": {
+      "valu": 538,
+      "trans": 50,
+      "salu": 80,
+      "vmem": 26,
+      "smem": 7,
+      "scratch": 0,
+      "branch": 2,
+      "total": 729,
+      "vgprs": 71,
+      "sgprs": 30,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 688
+     }
+    }
+   },
+   "dxbc normal": {
+    "F__AcuityStatsVS": {
+     "tex": 0,
+     "alu": 3,
+     "total": 6
+    },
+    "F__AcuityBlockPS": {
+     "tex": 8,
+     "alu": 76,
+     "total": 97
+    },
+    "F__AcuityCellPS": {
+     "tex": 64,
+     "alu": 553,
+     "total": 713
+    },
+    "F__AcuityScalePS": {
+     "tex": 9,
+     "alu": 35,
+     "total": 54
+    },
+    "F__AcuityVS": {
+     "tex": 0,
+     "alu": 16,
+     "total": 19
+    },
+    "F__AcuityPS": {
+     "tex": 26,
+     "alu": 376,
+     "total": 471
+    }
+   }
+  },
+  "Lite A1 PQ": {
+   "spirv perf gfx1100": {
+    "E__AcuityStatsVS": {
+     "tex": 0,
+     "alu": 6,
+     "total": 17,
+     "alu_lanes": 8,
+     "trans_lanes": 0,
+     "isa": {
+      "valu": 14,
+      "trans": 0,
+      "salu": 16,
+      "vmem": 2,
+      "smem": 1,
+      "scratch": 0,
+      "branch": 3,
+      "total": 52,
+      "vgprs": 9,
+      "sgprs": 14,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 14
+     }
+    },
+    "E__AcuityBlockPS": {
+     "tex": 8,
+     "alu": 173,
+     "total": 323,
+     "alu_lanes": 252,
+     "trans_lanes": 0,
+     "isa": {
+      "valu": 180,
+      "trans": 0,
+      "salu": 9,
+      "vmem": 8,
+      "smem": 2,
+      "scratch": 0,
+      "branch": 0,
+      "total": 220,
+      "vgprs": 42,
+      "sgprs": 16,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 180
+     }
+    },
+    "E__AcuityCellPS": {
+     "tex": 1,
+     "alu": 22,
+     "total": 88,
+     "alu_lanes": 26,
+     "trans_lanes": 2,
+     "isa": {
+      "valu": 706,
+      "trans": 65,
+      "salu": 139,
+      "vmem": 64,
+      "smem": 1,
+      "scratch": 0,
+      "branch": 0,
+      "total": 1045,
+      "vgprs": 221,
+      "sgprs": 106,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 901
+     }
+    },
+    "E__AcuityScalePS": {
+     "tex": 9,
+     "alu": 39,
+     "total": 127,
+     "alu_lanes": 44,
+     "trans_lanes": 0,
+     "isa": {
+      "valu": 35,
+      "trans": 0,
+      "salu": 3,
+      "vmem": 9,
+      "smem": 1,
+      "scratch": 0,
+      "branch": 0,
+      "total": 64,
+      "vgprs": 19,
+      "sgprs": 8,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 35
+     }
+    },
+    "E__AcuityVS": {
+     "tex": 0,
+     "alu": 11,
+     "total": 38,
+     "alu_lanes": 13,
+     "trans_lanes": 0,
+     "isa": {
+      "valu": 17,
+      "trans": 0,
+      "salu": 16,
+      "vmem": 4,
+      "smem": 1,
+      "scratch": 0,
+      "branch": 3,
+      "total": 58,
+      "vgprs": 14,
+      "sgprs": 14,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 17
+     }
+    },
+    "E__AcuityPS": {
+     "tex": 14,
+     "alu": 193,
+     "total": 358,
+     "alu_lanes": 326,
+     "trans_lanes": 68,
+     "isa": {
+      "valu": 292,
+      "trans": 48,
+      "salu": 24,
+      "vmem": 14,
+      "smem": 5,
+      "scratch": 0,
+      "branch": 1,
+      "total": 432,
+      "vgprs": 45,
+      "sgprs": 26,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 436
+     }
+    }
+   },
+   "spirv perf gfx1201": {
+    "E__AcuityStatsVS": {
+     "tex": 0,
+     "alu": 6,
+     "total": 17,
+     "alu_lanes": 8,
+     "trans_lanes": 0,
+     "isa": {
+      "valu": 14,
+      "trans": 0,
+      "salu": 26,
+      "vmem": 2,
+      "smem": 1,
+      "scratch": 0,
+      "branch": 4,
+      "total": 57,
+      "vgprs": 8,
+      "sgprs": 14,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 14
+     }
+    },
+    "E__AcuityBlockPS": {
+     "tex": 8,
+     "alu": 173,
+     "total": 323,
+     "alu_lanes": 252,
+     "trans_lanes": 0,
+     "isa": {
+      "valu": 180,
+      "trans": 0,
+      "salu": 25,
+      "vmem": 8,
+      "smem": 2,
+      "scratch": 0,
+      "branch": 0,
+      "total": 223,
+      "vgprs": 42,
+      "sgprs": 16,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 180
+     }
+    },
+    "E__AcuityCellPS": {
+     "tex": 1,
+     "alu": 22,
+     "total": 88,
+     "alu_lanes": 26,
+     "trans_lanes": 2,
+     "isa": {
+      "valu": 706,
+      "trans": 65,
+      "salu": 198,
+      "vmem": 64,
+      "smem": 1,
+      "scratch": 0,
+      "branch": 0,
+      "total": 1005,
+      "vgprs": 219,
+      "sgprs": 106,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 901
+     }
+    },
+    "E__AcuityScalePS": {
+     "tex": 9,
+     "alu": 39,
+     "total": 127,
+     "alu_lanes": 44,
+     "trans_lanes": 0,
+     "isa": {
+      "valu": 35,
+      "trans": 0,
+      "salu": 10,
+      "vmem": 9,
+      "smem": 1,
+      "scratch": 0,
+      "branch": 0,
+      "total": 65,
+      "vgprs": 19,
+      "sgprs": 8,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 35
+     }
+    },
+    "E__AcuityVS": {
+     "tex": 0,
+     "alu": 11,
+     "total": 38,
+     "alu_lanes": 13,
+     "trans_lanes": 0,
+     "isa": {
+      "valu": 17,
+      "trans": 0,
+      "salu": 26,
+      "vmem": 4,
+      "smem": 1,
+      "scratch": 0,
+      "branch": 4,
+      "total": 63,
+      "vgprs": 11,
+      "sgprs": 14,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 17
+     }
+    },
+    "E__AcuityPS": {
+     "tex": 14,
+     "alu": 193,
+     "total": 358,
+     "alu_lanes": 326,
+     "trans_lanes": 68,
+     "isa": {
+      "valu": 292,
+      "trans": 48,
+      "salu": 50,
+      "vmem": 14,
+      "smem": 5,
+      "scratch": 0,
+      "branch": 1,
+      "total": 444,
+      "vgprs": 45,
+      "sgprs": 26,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 436
+     }
+    }
+   },
+   "dxbc perf": {
+    "F__AcuityStatsVS": {
+     "tex": 0,
+     "alu": 3,
+     "total": 6
+    },
+    "F__AcuityBlockPS": {
+     "tex": 8,
+     "alu": 76,
+     "total": 97
+    },
+    "F__AcuityCellPS": {
+     "tex": 64,
+     "alu": 553,
+     "total": 713
+    },
+    "F__AcuityScalePS": {
+     "tex": 9,
+     "alu": 35,
+     "total": 54
+    },
+    "F__AcuityVS": {
+     "tex": 0,
+     "alu": 3,
+     "total": 8
+    },
+    "F__AcuityPS": {
+     "tex": 14,
+     "alu": 153,
+     "total": 201
+    }
+   },
+   "spirv normal gfx1100": {
+    "E__AcuityStatsVS": {
+     "tex": 0,
+     "alu": 6,
+     "total": 17,
+     "alu_lanes": 8,
+     "trans_lanes": 0,
+     "isa": {
+      "valu": 14,
+      "trans": 0,
+      "salu": 16,
+      "vmem": 2,
+      "smem": 1,
+      "scratch": 0,
+      "branch": 3,
+      "total": 52,
+      "vgprs": 9,
+      "sgprs": 14,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 14
+     }
+    },
+    "E__AcuityBlockPS": {
+     "tex": 8,
+     "alu": 173,
+     "total": 323,
+     "alu_lanes": 252,
+     "trans_lanes": 0,
+     "isa": {
+      "valu": 180,
+      "trans": 0,
+      "salu": 9,
+      "vmem": 8,
+      "smem": 2,
+      "scratch": 0,
+      "branch": 0,
+      "total": 220,
+      "vgprs": 42,
+      "sgprs": 16,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 180
+     }
+    },
+    "E__AcuityCellPS": {
+     "tex": 1,
+     "alu": 22,
+     "total": 88,
+     "alu_lanes": 26,
+     "trans_lanes": 2,
+     "isa": {
+      "valu": 706,
+      "trans": 65,
+      "salu": 139,
+      "vmem": 64,
+      "smem": 1,
+      "scratch": 0,
+      "branch": 0,
+      "total": 1045,
+      "vgprs": 221,
+      "sgprs": 106,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 901
+     }
+    },
+    "E__AcuityScalePS": {
+     "tex": 9,
+     "alu": 39,
+     "total": 127,
+     "alu_lanes": 44,
+     "trans_lanes": 0,
+     "isa": {
+      "valu": 35,
+      "trans": 0,
+      "salu": 3,
+      "vmem": 9,
+      "smem": 1,
+      "scratch": 0,
+      "branch": 0,
+      "total": 64,
+      "vgprs": 19,
+      "sgprs": 8,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 35
+     }
+    },
+    "E__AcuityVS": {
+     "tex": 0,
+     "alu": 25,
+     "total": 70,
+     "alu_lanes": 45,
+     "trans_lanes": 0,
+     "isa": {
+      "valu": 39,
+      "trans": 0,
+      "salu": 33,
+      "vmem": 4,
+      "smem": 4,
+      "scratch": 0,
+      "branch": 3,
+      "total": 106,
+      "vgprs": 14,
+      "sgprs": 32,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 39
+     }
+    },
+    "E__AcuityPS": {
+     "tex": 14,
+     "alu": 200,
+     "total": 367,
+     "alu_lanes": 336,
+     "trans_lanes": 68,
+     "isa": {
+      "valu": 297,
+      "trans": 48,
+      "salu": 29,
+      "vmem": 14,
+      "smem": 7,
+      "scratch": 0,
+      "branch": 1,
+      "total": 445,
+      "vgprs": 45,
+      "sgprs": 30,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 441
+     }
+    }
+   },
+   "spirv normal gfx1201": {
+    "E__AcuityStatsVS": {
+     "tex": 0,
+     "alu": 6,
+     "total": 17,
+     "alu_lanes": 8,
+     "trans_lanes": 0,
+     "isa": {
+      "valu": 14,
+      "trans": 0,
+      "salu": 26,
+      "vmem": 2,
+      "smem": 1,
+      "scratch": 0,
+      "branch": 4,
+      "total": 57,
+      "vgprs": 8,
+      "sgprs": 14,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 14
+     }
+    },
+    "E__AcuityBlockPS": {
+     "tex": 8,
+     "alu": 173,
+     "total": 323,
+     "alu_lanes": 252,
+     "trans_lanes": 0,
+     "isa": {
+      "valu": 180,
+      "trans": 0,
+      "salu": 25,
+      "vmem": 8,
+      "smem": 2,
+      "scratch": 0,
+      "branch": 0,
+      "total": 223,
+      "vgprs": 42,
+      "sgprs": 16,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 180
+     }
+    },
+    "E__AcuityCellPS": {
+     "tex": 1,
+     "alu": 22,
+     "total": 88,
+     "alu_lanes": 26,
+     "trans_lanes": 2,
+     "isa": {
+      "valu": 706,
+      "trans": 65,
+      "salu": 198,
+      "vmem": 64,
+      "smem": 1,
+      "scratch": 0,
+      "branch": 0,
+      "total": 1005,
+      "vgprs": 219,
+      "sgprs": 106,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 901
+     }
+    },
+    "E__AcuityScalePS": {
+     "tex": 9,
+     "alu": 39,
+     "total": 127,
+     "alu_lanes": 44,
+     "trans_lanes": 0,
+     "isa": {
+      "valu": 35,
+      "trans": 0,
+      "salu": 10,
+      "vmem": 9,
+      "smem": 1,
+      "scratch": 0,
+      "branch": 0,
+      "total": 65,
+      "vgprs": 19,
+      "sgprs": 8,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 35
+     }
+    },
+    "E__AcuityVS": {
+     "tex": 0,
+     "alu": 25,
+     "total": 70,
+     "alu_lanes": 45,
+     "trans_lanes": 0,
+     "isa": {
+      "valu": 24,
+      "trans": 0,
+      "salu": 63,
+      "vmem": 4,
+      "smem": 4,
+      "scratch": 0,
+      "branch": 4,
+      "total": 107,
+      "vgprs": 13,
+      "sgprs": 26,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 24
+     }
+    },
+    "E__AcuityPS": {
+     "tex": 14,
+     "alu": 200,
+     "total": 367,
+     "alu_lanes": 336,
+     "trans_lanes": 68,
+     "isa": {
+      "valu": 297,
+      "trans": 48,
+      "salu": 57,
+      "vmem": 14,
+      "smem": 7,
+      "scratch": 0,
+      "branch": 1,
+      "total": 457,
+      "vgprs": 45,
+      "sgprs": 30,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 441
+     }
+    }
+   },
+   "dxbc normal": {
+    "F__AcuityStatsVS": {
+     "tex": 0,
+     "alu": 3,
+     "total": 6
+    },
+    "F__AcuityBlockPS": {
+     "tex": 8,
+     "alu": 76,
+     "total": 97
+    },
+    "F__AcuityCellPS": {
+     "tex": 64,
+     "alu": 553,
+     "total": 713
+    },
+    "F__AcuityScalePS": {
+     "tex": 9,
+     "alu": 35,
+     "total": 54
+    },
+    "F__AcuityVS": {
+     "tex": 0,
+     "alu": 21,
+     "total": 24
+    },
+    "F__AcuityPS": {
+     "tex": 14,
+     "alu": 158,
+     "total": 207
+    }
+   }
+  },
+  "HQ A1 HLG": {
+   "spirv perf gfx1100": {
+    "E__AcuityStatsVS": {
+     "tex": 0,
+     "alu": 6,
+     "total": 17,
+     "alu_lanes": 8,
+     "trans_lanes": 0,
+     "isa": {
+      "valu": 14,
+      "trans": 0,
+      "salu": 16,
+      "vmem": 2,
+      "smem": 1,
+      "scratch": 0,
+      "branch": 3,
+      "total": 52,
+      "vgprs": 9,
+      "sgprs": 14,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 14
+     }
+    },
+    "E__AcuityBlockPS": {
+     "tex": 8,
+     "alu": 173,
+     "total": 323,
+     "alu_lanes": 252,
+     "trans_lanes": 0,
+     "isa": {
+      "valu": 180,
+      "trans": 0,
+      "salu": 9,
+      "vmem": 8,
+      "smem": 2,
+      "scratch": 0,
+      "branch": 0,
+      "total": 220,
+      "vgprs": 42,
+      "sgprs": 16,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 180
+     }
+    },
+    "E__AcuityCellPS": {
+     "tex": 1,
+     "alu": 22,
+     "total": 88,
+     "alu_lanes": 26,
+     "trans_lanes": 2,
+     "isa": {
+      "valu": 706,
+      "trans": 65,
+      "salu": 139,
+      "vmem": 64,
+      "smem": 1,
+      "scratch": 0,
+      "branch": 0,
+      "total": 1045,
+      "vgprs": 221,
+      "sgprs": 106,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 901
+     }
+    },
+    "E__AcuityScalePS": {
+     "tex": 9,
+     "alu": 39,
+     "total": 127,
+     "alu_lanes": 44,
+     "trans_lanes": 0,
+     "isa": {
+      "valu": 35,
+      "trans": 0,
+      "salu": 3,
+      "vmem": 9,
+      "smem": 1,
+      "scratch": 0,
+      "branch": 0,
+      "total": 64,
+      "vgprs": 19,
+      "sgprs": 8,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 35
+     }
+    },
+    "E__AcuityVS": {
+     "tex": 0,
+     "alu": 6,
+     "total": 19,
+     "alu_lanes": 8,
+     "trans_lanes": 0,
+     "isa": {
+      "valu": 17,
+      "trans": 0,
+      "salu": 16,
+      "vmem": 4,
+      "smem": 1,
+      "scratch": 0,
+      "branch": 3,
+      "total": 58,
+      "vgprs": 14,
+      "sgprs": 14,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 17
+     }
+    },
+    "E__AcuityPS": {
+     "tex": 26,
+     "alu": 495,
+     "total": 847,
+     "alu_lanes": 693,
+     "trans_lanes": 29,
+     "isa": {
+      "valu": 511,
+      "trans": 22,
+      "salu": 25,
+      "vmem": 26,
+      "smem": 5,
+      "scratch": 0,
+      "branch": 2,
+      "total": 690,
+      "vgprs": 70,
+      "sgprs": 26,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 577
+     }
+    }
+   },
+   "spirv perf gfx1201": {
+    "E__AcuityStatsVS": {
+     "tex": 0,
+     "alu": 6,
+     "total": 17,
+     "alu_lanes": 8,
+     "trans_lanes": 0,
+     "isa": {
+      "valu": 14,
+      "trans": 0,
+      "salu": 26,
+      "vmem": 2,
+      "smem": 1,
+      "scratch": 0,
+      "branch": 4,
+      "total": 57,
+      "vgprs": 8,
+      "sgprs": 14,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 14
+     }
+    },
+    "E__AcuityBlockPS": {
+     "tex": 8,
+     "alu": 173,
+     "total": 323,
+     "alu_lanes": 252,
+     "trans_lanes": 0,
+     "isa": {
+      "valu": 180,
+      "trans": 0,
+      "salu": 25,
+      "vmem": 8,
+      "smem": 2,
+      "scratch": 0,
+      "branch": 0,
+      "total": 223,
+      "vgprs": 42,
+      "sgprs": 16,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 180
+     }
+    },
+    "E__AcuityCellPS": {
+     "tex": 1,
+     "alu": 22,
+     "total": 88,
+     "alu_lanes": 26,
+     "trans_lanes": 2,
+     "isa": {
+      "valu": 706,
+      "trans": 65,
+      "salu": 198,
+      "vmem": 64,
+      "smem": 1,
+      "scratch": 0,
+      "branch": 0,
+      "total": 1005,
+      "vgprs": 219,
+      "sgprs": 106,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 901
+     }
+    },
+    "E__AcuityScalePS": {
+     "tex": 9,
+     "alu": 39,
+     "total": 127,
+     "alu_lanes": 44,
+     "trans_lanes": 0,
+     "isa": {
+      "valu": 35,
+      "trans": 0,
+      "salu": 10,
+      "vmem": 9,
+      "smem": 1,
+      "scratch": 0,
+      "branch": 0,
+      "total": 65,
+      "vgprs": 19,
+      "sgprs": 8,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 35
+     }
+    },
+    "E__AcuityVS": {
+     "tex": 0,
+     "alu": 6,
+     "total": 19,
+     "alu_lanes": 8,
+     "trans_lanes": 0,
+     "isa": {
+      "valu": 17,
+      "trans": 0,
+      "salu": 26,
+      "vmem": 4,
+      "smem": 1,
+      "scratch": 0,
+      "branch": 4,
+      "total": 63,
+      "vgprs": 11,
+      "sgprs": 14,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 17
+     }
+    },
+    "E__AcuityPS": {
+     "tex": 26,
+     "alu": 495,
+     "total": 847,
+     "alu_lanes": 693,
+     "trans_lanes": 29,
+     "isa": {
+      "valu": 511,
+      "trans": 22,
+      "salu": 86,
+      "vmem": 26,
+      "smem": 5,
+      "scratch": 0,
+      "branch": 2,
+      "total": 684,
+      "vgprs": 71,
+      "sgprs": 26,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 577
+     }
+    }
+   },
+   "dxbc perf": {
+    "F__AcuityStatsVS": {
+     "tex": 0,
+     "alu": 3,
+     "total": 6
+    },
+    "F__AcuityBlockPS": {
+     "tex": 8,
+     "alu": 76,
+     "total": 97
+    },
+    "F__AcuityCellPS": {
+     "tex": 64,
+     "alu": 553,
+     "total": 713
+    },
+    "F__AcuityScalePS": {
+     "tex": 9,
+     "alu": 35,
+     "total": 54
+    },
+    "F__AcuityVS": {
+     "tex": 0,
+     "alu": 3,
+     "total": 8
+    },
+    "F__AcuityPS": {
+     "tex": 26,
+     "alu": 368,
+     "total": 462
+    }
+   },
+   "spirv normal gfx1100": {
+    "E__AcuityStatsVS": {
+     "tex": 0,
+     "alu": 6,
+     "total": 17,
+     "alu_lanes": 8,
+     "trans_lanes": 0,
+     "isa": {
+      "valu": 14,
+      "trans": 0,
+      "salu": 16,
+      "vmem": 2,
+      "smem": 1,
+      "scratch": 0,
+      "branch": 3,
+      "total": 52,
+      "vgprs": 9,
+      "sgprs": 14,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 14
+     }
+    },
+    "E__AcuityBlockPS": {
+     "tex": 8,
+     "alu": 173,
+     "total": 323,
+     "alu_lanes": 252,
+     "trans_lanes": 0,
+     "isa": {
+      "valu": 180,
+      "trans": 0,
+      "salu": 9,
+      "vmem": 8,
+      "smem": 2,
+      "scratch": 0,
+      "branch": 0,
+      "total": 220,
+      "vgprs": 42,
+      "sgprs": 16,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 180
+     }
+    },
+    "E__AcuityCellPS": {
+     "tex": 1,
+     "alu": 22,
+     "total": 88,
+     "alu_lanes": 26,
+     "trans_lanes": 2,
+     "isa": {
+      "valu": 706,
+      "trans": 65,
+      "salu": 139,
+      "vmem": 64,
+      "smem": 1,
+      "scratch": 0,
+      "branch": 0,
+      "total": 1045,
+      "vgprs": 221,
+      "sgprs": 106,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 901
+     }
+    },
+    "E__AcuityScalePS": {
+     "tex": 9,
+     "alu": 39,
+     "total": 127,
+     "alu_lanes": 44,
+     "trans_lanes": 0,
+     "isa": {
+      "valu": 35,
+      "trans": 0,
+      "salu": 3,
+      "vmem": 9,
+      "smem": 1,
+      "scratch": 0,
+      "branch": 0,
+      "total": 64,
+      "vgprs": 19,
+      "sgprs": 8,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 35
+     }
+    },
+    "E__AcuityVS": {
+     "tex": 0,
+     "alu": 20,
+     "total": 51,
+     "alu_lanes": 40,
+     "trans_lanes": 0,
+     "isa": {
+      "valu": 35,
+      "trans": 0,
+      "salu": 33,
+      "vmem": 4,
+      "smem": 4,
+      "scratch": 0,
+      "branch": 3,
+      "total": 101,
+      "vgprs": 14,
+      "sgprs": 32,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 35
+     }
+    },
+    "E__AcuityPS": {
+     "tex": 26,
+     "alu": 502,
+     "total": 856,
+     "alu_lanes": 703,
+     "trans_lanes": 29,
+     "isa": {
+      "valu": 516,
+      "trans": 22,
+      "salu": 30,
+      "vmem": 26,
+      "smem": 7,
+      "scratch": 0,
+      "branch": 2,
+      "total": 702,
+      "vgprs": 70,
+      "sgprs": 30,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 582
+     }
+    }
+   },
+   "spirv normal gfx1201": {
+    "E__AcuityStatsVS": {
+     "tex": 0,
+     "alu": 6,
+     "total": 17,
+     "alu_lanes": 8,
+     "trans_lanes": 0,
+     "isa": {
+      "valu": 14,
+      "trans": 0,
+      "salu": 26,
+      "vmem": 2,
+      "smem": 1,
+      "scratch": 0,
+      "branch": 4,
+      "total": 57,
+      "vgprs": 8,
+      "sgprs": 14,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 14
+     }
+    },
+    "E__AcuityBlockPS": {
+     "tex": 8,
+     "alu": 173,
+     "total": 323,
+     "alu_lanes": 252,
+     "trans_lanes": 0,
+     "isa": {
+      "valu": 180,
+      "trans": 0,
+      "salu": 25,
+      "vmem": 8,
+      "smem": 2,
+      "scratch": 0,
+      "branch": 0,
+      "total": 223,
+      "vgprs": 42,
+      "sgprs": 16,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 180
+     }
+    },
+    "E__AcuityCellPS": {
+     "tex": 1,
+     "alu": 22,
+     "total": 88,
+     "alu_lanes": 26,
+     "trans_lanes": 2,
+     "isa": {
+      "valu": 706,
+      "trans": 65,
+      "salu": 198,
+      "vmem": 64,
+      "smem": 1,
+      "scratch": 0,
+      "branch": 0,
+      "total": 1005,
+      "vgprs": 219,
+      "sgprs": 106,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 901
+     }
+    },
+    "E__AcuityScalePS": {
+     "tex": 9,
+     "alu": 39,
+     "total": 127,
+     "alu_lanes": 44,
+     "trans_lanes": 0,
+     "isa": {
+      "valu": 35,
+      "trans": 0,
+      "salu": 10,
+      "vmem": 9,
+      "smem": 1,
+      "scratch": 0,
+      "branch": 0,
+      "total": 65,
+      "vgprs": 19,
+      "sgprs": 8,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 35
+     }
+    },
+    "E__AcuityVS": {
+     "tex": 0,
+     "alu": 20,
+     "total": 51,
+     "alu_lanes": 40,
+     "trans_lanes": 0,
+     "isa": {
+      "valu": 20,
+      "trans": 0,
+      "salu": 63,
+      "vmem": 4,
+      "smem": 4,
+      "scratch": 0,
+      "branch": 4,
+      "total": 103,
+      "vgprs": 13,
+      "sgprs": 26,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 20
+     }
+    },
+    "E__AcuityPS": {
+     "tex": 26,
+     "alu": 502,
+     "total": 856,
+     "alu_lanes": 703,
+     "trans_lanes": 29,
+     "isa": {
+      "valu": 516,
+      "trans": 22,
+      "salu": 93,
+      "vmem": 26,
+      "smem": 7,
+      "scratch": 0,
+      "branch": 2,
+      "total": 696,
+      "vgprs": 71,
+      "sgprs": 30,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 582
+     }
+    }
+   },
+   "dxbc normal": {
+    "F__AcuityStatsVS": {
+     "tex": 0,
+     "alu": 3,
+     "total": 6
+    },
+    "F__AcuityBlockPS": {
+     "tex": 8,
+     "alu": 76,
+     "total": 97
+    },
+    "F__AcuityCellPS": {
+     "tex": 64,
+     "alu": 553,
+     "total": 713
+    },
+    "F__AcuityScalePS": {
+     "tex": 9,
+     "alu": 35,
+     "total": 54
+    },
+    "F__AcuityVS": {
+     "tex": 0,
+     "alu": 16,
+     "total": 19
+    },
+    "F__AcuityPS": {
+     "tex": 26,
+     "alu": 373,
+     "total": 468
+    }
+   }
+  },
+  "Lite A1 HLG": {
+   "spirv perf gfx1100": {
+    "E__AcuityStatsVS": {
+     "tex": 0,
+     "alu": 6,
+     "total": 17,
+     "alu_lanes": 8,
+     "trans_lanes": 0,
+     "isa": {
+      "valu": 14,
+      "trans": 0,
+      "salu": 16,
+      "vmem": 2,
+      "smem": 1,
+      "scratch": 0,
+      "branch": 3,
+      "total": 52,
+      "vgprs": 9,
+      "sgprs": 14,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 14
+     }
+    },
+    "E__AcuityBlockPS": {
+     "tex": 8,
+     "alu": 173,
+     "total": 323,
+     "alu_lanes": 252,
+     "trans_lanes": 0,
+     "isa": {
+      "valu": 180,
+      "trans": 0,
+      "salu": 9,
+      "vmem": 8,
+      "smem": 2,
+      "scratch": 0,
+      "branch": 0,
+      "total": 220,
+      "vgprs": 42,
+      "sgprs": 16,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 180
+     }
+    },
+    "E__AcuityCellPS": {
+     "tex": 1,
+     "alu": 22,
+     "total": 88,
+     "alu_lanes": 26,
+     "trans_lanes": 2,
+     "isa": {
+      "valu": 706,
+      "trans": 65,
+      "salu": 139,
+      "vmem": 64,
+      "smem": 1,
+      "scratch": 0,
+      "branch": 0,
+      "total": 1045,
+      "vgprs": 221,
+      "sgprs": 106,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 901
+     }
+    },
+    "E__AcuityScalePS": {
+     "tex": 9,
+     "alu": 39,
+     "total": 127,
+     "alu_lanes": 44,
+     "trans_lanes": 0,
+     "isa": {
+      "valu": 35,
+      "trans": 0,
+      "salu": 3,
+      "vmem": 9,
+      "smem": 1,
+      "scratch": 0,
+      "branch": 0,
+      "total": 64,
+      "vgprs": 19,
+      "sgprs": 8,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 35
+     }
+    },
+    "E__AcuityVS": {
+     "tex": 0,
+     "alu": 11,
+     "total": 38,
+     "alu_lanes": 13,
+     "trans_lanes": 0,
+     "isa": {
+      "valu": 17,
+      "trans": 0,
+      "salu": 16,
+      "vmem": 4,
+      "smem": 1,
+      "scratch": 0,
+      "branch": 3,
+      "total": 58,
+      "vgprs": 14,
+      "sgprs": 14,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 17
+     }
+    },
+    "E__AcuityPS": {
+     "tex": 14,
+     "alu": 201,
+     "total": 366,
+     "alu_lanes": 350,
+     "trans_lanes": 26,
+     "isa": {
+      "valu": 270,
+      "trans": 20,
+      "salu": 27,
+      "vmem": 14,
+      "smem": 5,
+      "scratch": 0,
+      "branch": 1,
+      "total": 396,
+      "vgprs": 48,
+      "sgprs": 26,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 330
+     }
+    }
+   },
+   "spirv perf gfx1201": {
+    "E__AcuityStatsVS": {
+     "tex": 0,
+     "alu": 6,
+     "total": 17,
+     "alu_lanes": 8,
+     "trans_lanes": 0,
+     "isa": {
+      "valu": 14,
+      "trans": 0,
+      "salu": 26,
+      "vmem": 2,
+      "smem": 1,
+      "scratch": 0,
+      "branch": 4,
+      "total": 57,
+      "vgprs": 8,
+      "sgprs": 14,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 14
+     }
+    },
+    "E__AcuityBlockPS": {
+     "tex": 8,
+     "alu": 173,
+     "total": 323,
+     "alu_lanes": 252,
+     "trans_lanes": 0,
+     "isa": {
+      "valu": 180,
+      "trans": 0,
+      "salu": 25,
+      "vmem": 8,
+      "smem": 2,
+      "scratch": 0,
+      "branch": 0,
+      "total": 223,
+      "vgprs": 42,
+      "sgprs": 16,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 180
+     }
+    },
+    "E__AcuityCellPS": {
+     "tex": 1,
+     "alu": 22,
+     "total": 88,
+     "alu_lanes": 26,
+     "trans_lanes": 2,
+     "isa": {
+      "valu": 706,
+      "trans": 65,
+      "salu": 198,
+      "vmem": 64,
+      "smem": 1,
+      "scratch": 0,
+      "branch": 0,
+      "total": 1005,
+      "vgprs": 219,
+      "sgprs": 106,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 901
+     }
+    },
+    "E__AcuityScalePS": {
+     "tex": 9,
+     "alu": 39,
+     "total": 127,
+     "alu_lanes": 44,
+     "trans_lanes": 0,
+     "isa": {
+      "valu": 35,
+      "trans": 0,
+      "salu": 10,
+      "vmem": 9,
+      "smem": 1,
+      "scratch": 0,
+      "branch": 0,
+      "total": 65,
+      "vgprs": 19,
+      "sgprs": 8,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 35
+     }
+    },
+    "E__AcuityVS": {
+     "tex": 0,
+     "alu": 11,
+     "total": 38,
+     "alu_lanes": 13,
+     "trans_lanes": 0,
+     "isa": {
+      "valu": 17,
+      "trans": 0,
+      "salu": 26,
+      "vmem": 4,
+      "smem": 1,
+      "scratch": 0,
+      "branch": 4,
+      "total": 63,
+      "vgprs": 11,
+      "sgprs": 14,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 17
+     }
+    },
+    "E__AcuityPS": {
+     "tex": 14,
+     "alu": 201,
+     "total": 366,
+     "alu_lanes": 350,
+     "trans_lanes": 26,
+     "isa": {
+      "valu": 270,
+      "trans": 20,
+      "salu": 63,
+      "vmem": 14,
+      "smem": 5,
+      "scratch": 0,
+      "branch": 1,
+      "total": 410,
+      "vgprs": 48,
+      "sgprs": 26,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 330
+     }
+    }
+   },
+   "dxbc perf": {
+    "F__AcuityStatsVS": {
+     "tex": 0,
+     "alu": 3,
+     "total": 6
+    },
+    "F__AcuityBlockPS": {
+     "tex": 8,
+     "alu": 76,
+     "total": 97
+    },
+    "F__AcuityCellPS": {
+     "tex": 64,
+     "alu": 553,
+     "total": 713
+    },
+    "F__AcuityScalePS": {
+     "tex": 9,
+     "alu": 35,
+     "total": 54
+    },
+    "F__AcuityVS": {
+     "tex": 0,
+     "alu": 3,
+     "total": 8
+    },
+    "F__AcuityPS": {
+     "tex": 14,
+     "alu": 150,
+     "total": 198
+    }
+   },
+   "spirv normal gfx1100": {
+    "E__AcuityStatsVS": {
+     "tex": 0,
+     "alu": 6,
+     "total": 17,
+     "alu_lanes": 8,
+     "trans_lanes": 0,
+     "isa": {
+      "valu": 14,
+      "trans": 0,
+      "salu": 16,
+      "vmem": 2,
+      "smem": 1,
+      "scratch": 0,
+      "branch": 3,
+      "total": 52,
+      "vgprs": 9,
+      "sgprs": 14,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 14
+     }
+    },
+    "E__AcuityBlockPS": {
+     "tex": 8,
+     "alu": 173,
+     "total": 323,
+     "alu_lanes": 252,
+     "trans_lanes": 0,
+     "isa": {
+      "valu": 180,
+      "trans": 0,
+      "salu": 9,
+      "vmem": 8,
+      "smem": 2,
+      "scratch": 0,
+      "branch": 0,
+      "total": 220,
+      "vgprs": 42,
+      "sgprs": 16,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 180
+     }
+    },
+    "E__AcuityCellPS": {
+     "tex": 1,
+     "alu": 22,
+     "total": 88,
+     "alu_lanes": 26,
+     "trans_lanes": 2,
+     "isa": {
+      "valu": 706,
+      "trans": 65,
+      "salu": 139,
+      "vmem": 64,
+      "smem": 1,
+      "scratch": 0,
+      "branch": 0,
+      "total": 1045,
+      "vgprs": 221,
+      "sgprs": 106,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 901
+     }
+    },
+    "E__AcuityScalePS": {
+     "tex": 9,
+     "alu": 39,
+     "total": 127,
+     "alu_lanes": 44,
+     "trans_lanes": 0,
+     "isa": {
+      "valu": 35,
+      "trans": 0,
+      "salu": 3,
+      "vmem": 9,
+      "smem": 1,
+      "scratch": 0,
+      "branch": 0,
+      "total": 64,
+      "vgprs": 19,
+      "sgprs": 8,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 35
+     }
+    },
+    "E__AcuityVS": {
+     "tex": 0,
+     "alu": 25,
+     "total": 70,
+     "alu_lanes": 45,
+     "trans_lanes": 0,
+     "isa": {
+      "valu": 39,
+      "trans": 0,
+      "salu": 33,
+      "vmem": 4,
+      "smem": 4,
+      "scratch": 0,
+      "branch": 3,
+      "total": 106,
+      "vgprs": 14,
+      "sgprs": 32,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 39
+     }
+    },
+    "E__AcuityPS": {
+     "tex": 14,
+     "alu": 208,
+     "total": 375,
+     "alu_lanes": 360,
+     "trans_lanes": 26,
+     "isa": {
+      "valu": 275,
+      "trans": 20,
+      "salu": 32,
+      "vmem": 14,
+      "smem": 7,
+      "scratch": 0,
+      "branch": 1,
+      "total": 408,
+      "vgprs": 48,
+      "sgprs": 30,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 335
+     }
+    }
+   },
+   "spirv normal gfx1201": {
+    "E__AcuityStatsVS": {
+     "tex": 0,
+     "alu": 6,
+     "total": 17,
+     "alu_lanes": 8,
+     "trans_lanes": 0,
+     "isa": {
+      "valu": 14,
+      "trans": 0,
+      "salu": 26,
+      "vmem": 2,
+      "smem": 1,
+      "scratch": 0,
+      "branch": 4,
+      "total": 57,
+      "vgprs": 8,
+      "sgprs": 14,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 14
+     }
+    },
+    "E__AcuityBlockPS": {
+     "tex": 8,
+     "alu": 173,
+     "total": 323,
+     "alu_lanes": 252,
+     "trans_lanes": 0,
+     "isa": {
+      "valu": 180,
+      "trans": 0,
+      "salu": 25,
+      "vmem": 8,
+      "smem": 2,
+      "scratch": 0,
+      "branch": 0,
+      "total": 223,
+      "vgprs": 42,
+      "sgprs": 16,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 180
+     }
+    },
+    "E__AcuityCellPS": {
+     "tex": 1,
+     "alu": 22,
+     "total": 88,
+     "alu_lanes": 26,
+     "trans_lanes": 2,
+     "isa": {
+      "valu": 706,
+      "trans": 65,
+      "salu": 198,
+      "vmem": 64,
+      "smem": 1,
+      "scratch": 0,
+      "branch": 0,
+      "total": 1005,
+      "vgprs": 219,
+      "sgprs": 106,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 901
+     }
+    },
+    "E__AcuityScalePS": {
+     "tex": 9,
+     "alu": 39,
+     "total": 127,
+     "alu_lanes": 44,
+     "trans_lanes": 0,
+     "isa": {
+      "valu": 35,
+      "trans": 0,
+      "salu": 10,
+      "vmem": 9,
+      "smem": 1,
+      "scratch": 0,
+      "branch": 0,
+      "total": 65,
+      "vgprs": 19,
+      "sgprs": 8,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 35
+     }
+    },
+    "E__AcuityVS": {
+     "tex": 0,
+     "alu": 25,
+     "total": 70,
+     "alu_lanes": 45,
+     "trans_lanes": 0,
+     "isa": {
+      "valu": 24,
+      "trans": 0,
+      "salu": 63,
+      "vmem": 4,
+      "smem": 4,
+      "scratch": 0,
+      "branch": 4,
+      "total": 107,
+      "vgprs": 13,
+      "sgprs": 26,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 24
+     }
+    },
+    "E__AcuityPS": {
+     "tex": 14,
+     "alu": 208,
+     "total": 375,
+     "alu_lanes": 360,
+     "trans_lanes": 26,
+     "isa": {
+      "valu": 275,
+      "trans": 20,
+      "salu": 70,
+      "vmem": 14,
+      "smem": 7,
+      "scratch": 0,
+      "branch": 1,
+      "total": 422,
+      "vgprs": 48,
+      "sgprs": 30,
+      "scratch_bytes": 0,
+      "vgpr_spills": 0,
+      "isa_bytes": 0,
+      "cost": 335
+     }
+    }
+   },
+   "dxbc normal": {
+    "F__AcuityStatsVS": {
+     "tex": 0,
+     "alu": 3,
+     "total": 6
+    },
+    "F__AcuityBlockPS": {
+     "tex": 8,
+     "alu": 76,
+     "total": 97
+    },
+    "F__AcuityCellPS": {
+     "tex": 64,
+     "alu": 553,
+     "total": 713
+    },
+    "F__AcuityScalePS": {
+     "tex": 9,
+     "alu": 35,
+     "total": 54
+    },
+    "F__AcuityVS": {
+     "tex": 0,
+     "alu": 21,
+     "total": 24
+    },
+    "F__AcuityPS": {
+     "tex": 14,
+     "alu": 155,
+     "total": 204
+    }
+   }
+  }
+ }
+}

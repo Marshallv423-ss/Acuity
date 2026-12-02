@@ -1,0 +1,17 @@
+{
+ "tier0 compute0 A0 S0.8 dbg0 preset0": 0.0,
+ "tier0 compute0 A1 S0.8 dbg0 preset0": 0.0,
+ "tier0 compute0 A2 S0.8 dbg0 preset0": 0.0,
+ "tier1 compute0 A0 S0.8 dbg0 preset0": 0.0,
+ "tier1 compute0 A1 S0.8 dbg0 preset0": 0.0,
+ "tier1 compute0 A2 S0.8 dbg0 preset0": 0.0,
+ "tier2 compute0 A0 S0.8 dbg0 preset0": 0.0,
+ "tier2 compute0 A1 S0.8 dbg0 preset0": 0.0,
+ "tier2 compute0 A2 S0.8 dbg0 preset0": 0.0,
+ "tier0 compute1 A1 S0.8 dbg0 preset0": 0.0,
+ "tier0 compute0 A1 S0.8 dbg1 preset0": 0.0,
+ "tier2 compute0 A1 S0.8 dbg2 preset0": 0.0,
+ "tier0 compute0 A1 S4.0 dbg0 preset0": 0.0,
+ "tier2 compute0 A1 S0.0 dbg0 preset0": 0.0,
+ "tier1 compute0 A1 S0.8 dbg0 preset3": 0.0
+}

@@ -1,0 +1,56 @@
+3840x2160 0.0621 ms  RCAS 0.2/False
+3840x2160 0.0748 ms  RCAS 1.0/True
+3840x2160 0.0770 ms  LumaSharpen 0.65/0.035/1/1.0
+3840x2160 0.0774 ms  LumaSharpen 0.65/0.035/3/1.0
+3840x2160 0.0811 ms  AMD CAS 0.0
+3840x2160 0.1018 ms  Original Acuity 1.0
+3840x2160 0.1119 ms  ReShade CAS 0.0/0.5
+3840x2160 0.1122 ms  ReShade CAS 0.0/1.0
+3840x2160 0.1187 ms  NIS 0.125
+3840x2160 0.1192 ms  NIS 0.5
+3840x2160 0.2498 ms  P11 Fast compute fixed
+3840x2160 0.2579 ms  P11 HQ compute fixed
+3840x2160 0.2598 ms  P15 Fast compute fixed
+3840x2160 0.2691 ms  P15 HQ compute fixed
+3840x2160 0.3307 ms  P11 Fast compute default
+3840x2160 0.3351 ms  P11 Fast temporal fixed
+3840x2160 0.3392 ms  P15 Fast compute default
+3840x2160 0.3407 ms  P15 Fast temporal fixed
+3840x2160 0.3561 ms  P11 HQ compute default
+3840x2160 0.3568 ms  P11 HQ temporal fixed
+3840x2160 0.3598 ms  P15 HQ temporal fixed
+3840x2160 0.3680 ms  P15 HQ compute default
+3840x2160 0.4158 ms  P11 Fast temporal default
+3840x2160 0.4211 ms  P15 Fast temporal default
+3840x2160 0.4449 ms  P11 HQ temporal default
+3840x2160 0.4559 ms  P15 HQ temporal default
+3840x2160 0.5735 ms  AdaptiveSharpen 0.25
+3840x2160 0.5775 ms  AdaptiveSharpen 1.0
+1920x1080 0.0153 ms  RCAS 0.2/False
+1920x1080 0.0184 ms  RCAS 1.0/True
+1920x1080 0.0189 ms  LumaSharpen 0.65/0.035/1/1.0
+1920x1080 0.0190 ms  LumaSharpen 0.65/0.035/3/1.0
+1920x1080 0.0201 ms  AMD CAS 0.0
+1920x1080 0.0250 ms  Original Acuity 1.0
+1920x1080 0.0274 ms  ReShade CAS 0.0/0.5
+1920x1080 0.0274 ms  ReShade CAS 0.0/1.0
+1920x1080 0.0289 ms  NIS 0.5
+1920x1080 0.0289 ms  NIS 0.125
+1920x1080 0.0521 ms  P11 Fast compute fixed
+1920x1080 0.0529 ms  P15 Fast compute fixed
+1920x1080 0.0542 ms  P11 HQ compute fixed
+1920x1080 0.0566 ms  P15 HQ compute fixed
+1920x1080 0.0679 ms  P11 Fast temporal fixed
+1920x1080 0.0686 ms  P15 Fast temporal fixed
+1920x1080 0.0716 ms  P11 HQ temporal fixed
+1920x1080 0.0731 ms  P15 HQ temporal fixed
+1920x1080 0.0734 ms  P11 Fast compute default
+1920x1080 0.0752 ms  P15 Fast compute default
+1920x1080 0.0798 ms  P11 HQ compute default
+1920x1080 0.0831 ms  P15 HQ compute default
+1920x1080 0.0895 ms  P11 Fast temporal default
+1920x1080 0.0911 ms  P15 Fast temporal default
+1920x1080 0.0949 ms  P11 HQ temporal default
+1920x1080 0.0974 ms  P15 HQ temporal default
+1920x1080 0.1353 ms  AdaptiveSharpen 0.25
+1920x1080 0.1355 ms  AdaptiveSharpen 1.0

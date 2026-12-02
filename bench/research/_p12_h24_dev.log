@@ -1,0 +1,156 @@
+C:\Users\mrytm\AppData\Local\Programs\Python\Python312\Lib\site-packages\torchvision\models\_utils.py:208: UserWarning: The parameter 'pretrained' is deprecated since 0.13 and may be removed in the future, please use 'weights' instead.
+  warnings.warn(
+C:\Users\mrytm\AppData\Local\Programs\Python\Python312\Lib\site-packages\torchvision\models\_utils.py:223: UserWarning: Arguments other than a weight enum or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior is equivalent to passing `weights=AlexNet_Weights.IMAGENET1K_V1`. You can also use `weights=AlexNet_Weights.DEFAULT` to get the most up-to-date weights.
+  warnings.warn(msg)
+xess_input_scale done
+xess_input_scale done
+xess_input_scale done
+xess_input_scale done
+xess_input_scale done
+xess_input_scale done
+xess_input_scale done
+xess_input_scale done
+xess_input_scale done
+xess_input_scale done
+xess_input_scale done
+xess_input_scale done
+nppd_spp done
+nppd_spp done
+nppd_spp done
+nppd_spp done
+alsarr_shading_budget done
+alsarr_shading_budget done
+alsarr_shading_budget done
+alsarr_shading_budget done
+== xess_input_scale
+Input                  gmid 1.000 ghf 1.000 det 14.34 lp 0.0693 psnr 34.16 chg 0.0 oor 1.07
+LumaSharpen 0.35       gmid 1.082 ghf 1.314 det 15.52 lp 0.0636 psnr 33.64 chg 5.1 oor 1.65
+H24 c0.1 Lite S0.8     gmid 1.091 ghf 1.303 det 15.66 lp 0.0639 psnr 33.57 chg 7.4 oor 1.32
+USM1.0 a0.25           gmid 1.097 ghf 1.237 det 15.28 lp 0.0633 psnr 33.65 chg 5.0 oor 1.65
+Ship HQ s0.4           gmid 1.099 ghf 1.226 det 15.27 lp 0.0632 psnr 33.62 chg 5.7 oor 1.42
+H24 c0.15 Lite S0.8    gmid 1.102 ghf 1.318 det 15.77 lp 0.0640 psnr 33.47 chg 7.9 oor 1.35
+H24 c0.1 HQ S0.8       gmid 1.108 ghf 1.353 det 15.83 lp 0.0627 psnr 33.50 chg 7.1 oor 1.60
+H24 c0.25 Lite S0.8    gmid 1.114 ghf 1.342 det 15.95 lp 0.0643 psnr 33.35 chg 8.6 oor 1.37
+H24 c0.15 HQ S0.8      gmid 1.125 ghf 1.367 det 15.96 lp 0.0628 psnr 33.37 chg 7.8 oor 1.66
+H24 c0.1 Lite S1.2     gmid 1.127 ghf 1.476 det 16.77 lp 0.0658 psnr 33.08 chg 10.5 oor 1.48
+Ship Lite S0.8         gmid 1.133 ghf 1.400 det 16.41 lp 0.0654 psnr 33.04 chg 9.9 oor 1.41
+Ship Lite s0.8         gmid 1.133 ghf 1.400 det 16.41 lp 0.0654 psnr 33.04 chg 9.9 oor 1.41
+H24 c0.15 Lite S1.2    gmid 1.140 ghf 1.500 det 16.98 lp 0.0663 psnr 32.92 chg 11.1 oor 1.51
+LumaSharpen 0.65       gmid 1.144 ghf 1.533 det 16.65 lp 0.0666 psnr 33.06 chg 8.6 oor 2.33
+H24 c0.25 HQ S0.8      gmid 1.145 ghf 1.392 det 16.18 lp 0.0633 psnr 33.18 chg 8.7 oor 1.73
+H24 c0.1 HQ S1.2       gmid 1.152 ghf 1.530 det 16.95 lp 0.0655 psnr 33.00 chg 10.3 oor 1.92
+H24 c0.1 Lite S1.6     gmid 1.155 ghf 1.631 det 17.89 lp 0.0690 psnr 32.61 chg 13.0 oor 1.63
+H24 c0.25 Lite S1.2    gmid 1.155 ghf 1.538 det 17.29 lp 0.0671 psnr 32.73 chg 12.0 oor 1.55
+H24 c0.15 Lite S1.6    gmid 1.169 ghf 1.661 det 18.18 lp 0.0698 psnr 32.42 chg 13.8 oor 1.67
+H24 c0.15 HQ S1.2      gmid 1.174 ghf 1.549 det 17.17 lp 0.0661 psnr 32.79 chg 11.1 oor 2.01
+Ship Lite s1.2         gmid 1.177 ghf 1.617 det 18.01 lp 0.0692 psnr 32.30 chg 13.7 oor 1.61
+Ship HQ s0.8           gmid 1.179 ghf 1.460 det 16.79 lp 0.0652 psnr 32.74 chg 10.7 oor 1.85
+H24 c0.25 Lite S1.6    gmid 1.184 ghf 1.704 det 18.58 lp 0.0710 psnr 32.19 chg 14.7 oor 1.72
+H24 c0.1 HQ S1.6       gmid 1.190 ghf 1.693 det 18.12 lp 0.0695 psnr 32.50 chg 13.0 oor 2.24
+H24 c0.1 Lite S2.4     gmid 1.191 ghf 1.865 det 19.78 lp 0.0756 psnr 31.88 chg 16.7 oor 1.87
+USM1.0 a0.5            gmid 1.194 ghf 1.472 det 16.73 lp 0.0663 psnr 32.73 chg 9.9 oor 2.58
+H24 c0.25 HQ S1.2      gmid 1.200 ghf 1.584 det 17.52 lp 0.0673 psnr 32.52 chg 12.3 oor 2.12
+H24 c0.15 Lite S2.4    gmid 1.205 ghf 1.897 det 20.14 lp 0.0767 psnr 31.68 chg 17.4 oor 1.93
+Ship Lite S1.6         gmid 1.206 ghf 1.789 det 19.43 lp 0.0736 psnr 31.73 chg 16.5 oor 1.79
+Ship Lite s1.6         gmid 1.206 ghf 1.789 det 19.43 lp 0.0736 psnr 31.73 chg 16.5 oor 1.79
+H24 c0.15 HQ S1.6      gmid 1.215 ghf 1.717 det 18.42 lp 0.0706 psnr 32.25 chg 14.0 oor 2.35
+H24 c0.25 Lite S2.4    gmid 1.220 ghf 1.941 det 20.61 lp 0.0783 psnr 31.43 chg 18.4 oor 1.99
+LumaSharpen 1.25       gmid 1.230 ghf 1.816 det 18.49 lp 0.0821 psnr 32.06 chg 13.4 oor 3.73
+Ship Lite s2.4         gmid 1.239 ghf 2.015 det 21.46 lp 0.0810 psnr 31.01 chg 20.0 oor 2.07
+Ship HQ s1.2           gmid 1.241 ghf 1.678 det 18.47 lp 0.0705 psnr 31.92 chg 14.9 oor 2.28
+H24 c0.25 HQ S1.6      gmid 1.244 ghf 1.759 det 18.90 lp 0.0725 psnr 31.92 chg 15.4 oor 2.48
+H24 c0.1 HQ S2.4       gmid 1.248 ghf 1.966 det 20.31 lp 0.0781 psnr 31.64 chg 17.5 oor 2.81
+H24 c0.15 HQ S2.4      gmid 1.275 ghf 1.993 det 20.73 lp 0.0798 psnr 31.35 chg 18.7 oor 2.95
+Ship HQ s1.6           gmid 1.287 ghf 1.866 det 20.08 lp 0.0766 psnr 31.25 chg 18.2 oor 2.68
+H24 c0.25 HQ S2.4      gmid 1.305 ghf 2.039 det 21.35 lp 0.0823 psnr 30.98 chg 20.2 oor 3.12
+Ship HQ s2.4           gmid 1.347 ghf 2.146 det 22.70 lp 0.0871 psnr 30.31 chg 23.1 oor 3.35
+USM1.0 a1.0            gmid 1.385 ghf 1.930 det 20.57 lp 0.0888 psnr 30.67 chg 19.5 oor 5.24
+Ship HQ s4.0           gmid 1.401 ghf 2.448 det 25.80 lp 0.1003 psnr 29.38 chg 28.1 oor 4.15
+== nppd_spp
+Input                  gmid 1.000 ghf 1.000 det 23.92 lp 0.1800 psnr 26.82 chg 0.0 oor 3.66
+H24 c0.1 Lite S0.8     gmid 1.056 ghf 1.067 det 24.30 lp 0.1735 psnr 26.76 chg 5.8 oor 3.92
+H24 c0.1 HQ S0.8       gmid 1.063 ghf 1.067 det 24.31 lp 0.1724 psnr 26.75 chg 5.6 oor 4.05
+H24 c0.15 Lite S0.8    gmid 1.069 ghf 1.076 det 24.39 lp 0.1730 psnr 26.73 chg 6.6 oor 3.97
+H24 c0.1 Lite S1.2     gmid 1.076 ghf 1.113 det 24.65 lp 0.1711 psnr 26.69 chg 8.0 oor 4.05
+LumaSharpen 0.35       gmid 1.078 ghf 1.275 det 24.81 lp 0.1728 psnr 26.68 chg 6.5 oor 4.38
+H24 c0.15 HQ S0.8      gmid 1.081 ghf 1.077 det 24.42 lp 0.1720 psnr 26.72 chg 6.7 oor 4.14
+H24 c0.1 HQ S1.2       gmid 1.085 ghf 1.107 det 24.62 lp 0.1702 psnr 26.69 chg 7.8 oor 4.23
+H24 c0.25 Lite S0.8    gmid 1.085 ghf 1.102 det 24.57 lp 0.1725 psnr 26.70 chg 7.9 oor 4.03
+H24 c0.15 Lite S1.2    gmid 1.091 ghf 1.131 det 24.83 lp 0.1706 psnr 26.65 chg 9.1 oor 4.12
+H24 c0.1 Lite S1.6     gmid 1.092 ghf 1.159 det 25.04 lp 0.1696 psnr 26.62 chg 9.9 oor 4.17
+USM1.0 a0.25           gmid 1.097 ghf 1.232 det 24.68 lp 0.1740 psnr 26.68 chg 6.7 oor 4.38
+Ship HQ s0.4           gmid 1.102 ghf 1.140 det 24.58 lp 0.1745 psnr 26.69 chg 7.7 oor 4.09
+H24 c0.1 HQ S1.6       gmid 1.103 ghf 1.147 det 24.96 lp 0.1690 psnr 26.63 chg 9.6 oor 4.39
+H24 c0.25 HQ S0.8      gmid 1.106 ghf 1.109 det 24.64 lp 0.1717 psnr 26.67 chg 8.3 oor 4.25
+H24 c0.15 HQ S1.2      gmid 1.108 ghf 1.126 det 24.83 lp 0.1701 psnr 26.64 chg 9.2 oor 4.35
+H24 c0.15 Lite S1.6    gmid 1.109 ghf 1.186 det 25.31 lp 0.1693 psnr 26.57 chg 11.2 oor 4.26
+H24 c0.25 Lite S1.2    gmid 1.111 ghf 1.174 det 25.16 lp 0.1703 psnr 26.59 chg 10.7 oor 4.20
+H24 c0.1 Lite S2.4     gmid 1.115 ghf 1.242 det 25.82 lp 0.1687 psnr 26.49 chg 12.9 oor 4.37
+LumaSharpen 0.65       gmid 1.118 ghf 1.388 det 25.65 lp 0.1708 psnr 26.54 chg 9.9 oor 5.03
+Ship Lite S0.8         gmid 1.122 ghf 1.231 det 25.36 lp 0.1722 psnr 26.56 chg 11.5 oor 4.13
+Ship Lite s0.8         gmid 1.122 ghf 1.231 det 25.36 lp 0.1722 psnr 26.56 chg 11.5 oor 4.13
+H24 c0.15 HQ S1.6      gmid 1.129 ghf 1.174 det 25.27 lp 0.1691 psnr 26.56 chg 11.3 oor 4.54
+H24 c0.25 Lite S1.6    gmid 1.131 ghf 1.241 det 25.77 lp 0.1694 psnr 26.48 chg 13.0 oor 4.35
+H24 c0.1 HQ S2.4       gmid 1.132 ghf 1.223 det 25.69 lp 0.1682 psnr 26.50 chg 12.6 oor 4.66
+H24 c0.15 Lite S2.4    gmid 1.135 ghf 1.281 det 26.23 lp 0.1689 psnr 26.41 chg 14.3 oor 4.47
+H24 c0.25 HQ S1.2      gmid 1.137 ghf 1.174 det 25.21 lp 0.1702 psnr 26.56 chg 11.2 oor 4.50
+Ship Lite s1.2         gmid 1.152 ghf 1.342 det 26.47 lp 0.1714 psnr 26.37 chg 15.2 oor 4.34
+H24 c0.25 Lite S2.4    gmid 1.157 ghf 1.350 det 26.89 lp 0.1699 psnr 26.30 chg 16.3 oor 4.58
+H24 c0.15 HQ S2.4      gmid 1.159 ghf 1.264 det 26.16 lp 0.1689 psnr 26.40 chg 14.5 oor 4.83
+LumaSharpen 1.25       gmid 1.159 ghf 1.497 det 27.02 lp 0.1723 psnr 26.29 chg 14.0 oor 6.19
+Ship HQ s0.8           gmid 1.159 ghf 1.265 det 25.67 lp 0.1721 psnr 26.47 chg 12.9 oor 4.45
+H24 c0.25 HQ S1.6      gmid 1.160 ghf 1.235 det 25.81 lp 0.1697 psnr 26.44 chg 13.5 oor 4.70
+Ship Lite S1.6         gmid 1.172 ghf 1.426 det 27.43 lp 0.1719 psnr 26.21 chg 17.8 oor 4.51
+Ship Lite s1.6         gmid 1.172 ghf 1.426 det 27.43 lp 0.1719 psnr 26.21 chg 17.8 oor 4.51
+USM1.0 a0.5            gmid 1.189 ghf 1.449 det 26.10 lp 0.1725 psnr 26.37 chg 12.9 oor 5.41
+H24 c0.25 HQ S2.4      gmid 1.191 ghf 1.343 det 26.94 lp 0.1704 psnr 26.24 chg 17.1 oor 5.01
+Ship Lite s2.4         gmid 1.193 ghf 1.532 det 28.83 lp 0.1742 psnr 25.98 chg 20.9 oor 4.74
+Ship HQ s1.2           gmid 1.195 ghf 1.371 det 26.82 lp 0.1719 psnr 26.26 chg 16.7 oor 4.73
+Ship HQ s1.6           gmid 1.218 ghf 1.455 det 27.85 lp 0.1729 psnr 26.08 chg 19.5 oor 4.95
+Ship HQ s2.4           gmid 1.244 ghf 1.571 det 29.43 lp 0.1759 psnr 25.82 chg 23.1 oor 5.27
+Ship HQ s4.0           gmid 1.265 ghf 1.688 det 31.21 lp 0.1810 psnr 25.53 chg 26.7 oor 5.62
+USM1.0 a1.0            gmid 1.360 ghf 1.841 det 30.05 lp 0.1821 psnr 25.51 chg 24.4 oor 8.07
+== alsarr_shading_budget
+Input                  gmid 1.000 ghf 1.000 det 21.49 lp 0.1366 psnr 29.92 chg 0.0 oor 1.61
+H24 c0.1 Lite S0.8     gmid 1.028 ghf 0.997 det 21.66 lp 0.1365 psnr 29.86 chg 2.5 oor 1.69
+H24 c0.1 HQ S0.8       gmid 1.033 ghf 0.994 det 21.64 lp 0.1359 psnr 29.86 chg 2.8 oor 1.70
+H24 c0.1 Lite S1.2     gmid 1.037 ghf 1.002 det 21.75 lp 0.1366 psnr 29.83 chg 3.3 oor 1.73
+H24 c0.15 Lite S0.8    gmid 1.037 ghf 1.008 det 21.76 lp 0.1368 psnr 29.83 chg 3.1 oor 1.72
+H24 c0.1 HQ S1.2       gmid 1.042 ghf 0.993 det 21.70 lp 0.1358 psnr 29.83 chg 3.6 oor 1.72
+H24 c0.1 Lite S1.6     gmid 1.043 ghf 1.004 det 21.82 lp 0.1367 psnr 29.80 chg 3.8 oor 1.75
+H24 c0.15 HQ S0.8      gmid 1.043 ghf 0.999 det 21.72 lp 0.1361 psnr 29.82 chg 3.5 oor 1.72
+H24 c0.15 Lite S1.2    gmid 1.047 ghf 1.011 det 21.87 lp 0.1369 psnr 29.78 chg 4.0 oor 1.75
+H24 c0.25 Lite S0.8    gmid 1.048 ghf 1.020 det 21.89 lp 0.1371 psnr 29.77 chg 4.0 oor 1.75
+H24 c0.1 HQ S1.6       gmid 1.049 ghf 0.993 det 21.77 lp 0.1360 psnr 29.80 chg 4.3 oor 1.75
+H24 c0.1 Lite S2.4     gmid 1.052 ghf 1.007 det 21.94 lp 0.1372 psnr 29.74 chg 4.8 oor 1.78
+H24 c0.15 HQ S1.2      gmid 1.054 ghf 1.000 det 21.83 lp 0.1362 psnr 29.77 chg 4.5 oor 1.75
+H24 c0.15 Lite S1.6    gmid 1.054 ghf 1.015 det 21.98 lp 0.1372 psnr 29.73 chg 4.8 oor 1.78
+H24 c0.25 HQ S0.8      gmid 1.057 ghf 1.010 det 21.87 lp 0.1365 psnr 29.76 chg 4.5 oor 1.75
+H24 c0.1 HQ S2.4       gmid 1.060 ghf 0.995 det 21.91 lp 0.1363 psnr 29.73 chg 5.3 oor 1.79
+H24 c0.25 Lite S1.2    gmid 1.061 ghf 1.027 det 22.07 lp 0.1375 psnr 29.69 chg 5.1 oor 1.79
+Ship HQ s0.4           gmid 1.062 ghf 1.034 det 21.96 lp 0.1371 psnr 29.71 chg 4.8 oor 1.74
+H24 c0.15 HQ S1.6      gmid 1.063 ghf 1.002 det 21.94 lp 0.1365 psnr 29.72 chg 5.4 oor 1.78
+H24 c0.15 Lite S2.4    gmid 1.066 ghf 1.022 det 22.17 lp 0.1378 psnr 29.65 chg 5.9 oor 1.83
+H24 c0.25 Lite S1.6    gmid 1.070 ghf 1.034 det 22.23 lp 0.1379 psnr 29.62 chg 6.1 oor 1.82
+H24 c0.25 HQ S1.2      gmid 1.071 ghf 1.014 det 22.06 lp 0.1368 psnr 29.67 chg 5.8 oor 1.79
+Ship Lite S0.8         gmid 1.073 ghf 1.058 det 22.32 lp 0.1380 psnr 29.58 chg 6.4 oor 1.81
+Ship Lite s0.8         gmid 1.073 ghf 1.058 det 22.32 lp 0.1380 psnr 29.58 chg 6.4 oor 1.81
+LumaSharpen 0.35       gmid 1.075 ghf 1.246 det 23.68 lp 0.1481 psnr 29.33 chg 6.3 oor 2.44
+H24 c0.15 HQ S2.4      gmid 1.076 ghf 1.007 det 22.15 lp 0.1371 psnr 29.62 chg 6.7 oor 1.84
+H24 c0.25 HQ S1.6      gmid 1.082 ghf 1.020 det 22.23 lp 0.1373 psnr 29.58 chg 6.9 oor 1.83
+H24 c0.25 Lite S2.4    gmid 1.083 ghf 1.045 det 22.50 lp 0.1387 psnr 29.51 chg 7.4 oor 1.87
+Ship Lite s1.2         gmid 1.087 ghf 1.074 det 22.69 lp 0.1387 psnr 29.43 chg 8.1 oor 1.86
+Ship HQ s0.8           gmid 1.090 ghf 1.052 det 22.45 lp 0.1377 psnr 29.48 chg 7.6 oor 1.82
+Ship Lite S1.6         gmid 1.096 ghf 1.085 det 22.99 lp 0.1393 psnr 29.31 chg 9.2 oor 1.90
+Ship Lite s1.6         gmid 1.096 ghf 1.085 det 22.99 lp 0.1393 psnr 29.31 chg 9.2 oor 1.90
+H24 c0.25 HQ S2.4      gmid 1.097 ghf 1.029 det 22.55 lp 0.1381 psnr 29.44 chg 8.4 oor 1.89
+USM1.0 a0.25           gmid 1.099 ghf 1.215 det 23.50 lp 0.1460 psnr 29.35 chg 6.4 oor 2.42
+LumaSharpen 0.65       gmid 1.104 ghf 1.336 det 24.99 lp 0.1569 psnr 28.99 chg 9.0 oor 3.08
+Ship HQ s1.2           gmid 1.107 ghf 1.066 det 22.90 lp 0.1385 psnr 29.30 chg 9.5 oor 1.88
+Ship Lite s2.4         gmid 1.108 ghf 1.099 det 23.39 lp 0.1404 psnr 29.16 chg 10.6 oor 1.95
+Ship HQ s1.6           gmid 1.118 ghf 1.077 det 23.27 lp 0.1392 psnr 29.15 chg 10.9 oor 1.93
+LumaSharpen 1.25       gmid 1.128 ghf 1.418 det 26.53 lp 0.1724 psnr 28.59 chg 12.1 oor 4.06
+Ship HQ s2.4           gmid 1.132 ghf 1.092 det 23.81 lp 0.1403 psnr 28.95 chg 12.6 oor 2.00
+Ship HQ s4.0           gmid 1.145 ghf 1.109 det 24.46 lp 0.1417 psnr 28.72 chg 14.5 oor 2.08
+USM1.0 a0.5            gmid 1.195 ghf 1.416 det 26.03 lp 0.1581 psnr 28.59 chg 12.4 oor 3.59
+USM1.0 a1.0            gmid 1.376 ghf 1.782 det 31.71 lp 0.1889 psnr 27.01 chg 23.5 oor 6.38

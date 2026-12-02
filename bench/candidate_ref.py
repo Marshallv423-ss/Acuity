@@ -95,6 +95,7 @@ def band_highpass(y, q):
     c = t(0, 0)
     return c - ((1 - 2 * q) ** 2 * c + a * axis + o * off)
 BAND_SIGMA = None  # H23: Gaussian band kernel sigma (None = shipping q kernel)
+LITE_KERNEL = None  # H25 (W17): 5x5 blur weights (rows y, cols x, centre [2][2]) for Lite's band term; None = shipping
 QUIET_POOL = 1  # H2: blocks pooled k x k before the regional minimum (1 = shipping)
 SUPPORT_CURV = 0.0  # H1: weight of the 4-neighbour Laplacian in the grain-support structure energy
 GAMUT = "clamp"  # SDR out-of-cube handling: "clamp" (limit the luma shift; P7) or "compress" (chroma toward the target; P6 and earlier)
@@ -148,6 +149,7 @@ GATE_OPEN = (0.5, 0.5)  # H22: HQ/Fast band/pixel switch w = clamp((m - m0) / ta
 LIMIT_POOL = 0      # H21: limiter attenuation pooled over a (2k+1)^2 neighbourhood; 0 = per-pixel (shipping)
 LIMIT_MODE = "max"  # "max" (neighbourhood max ratio, then per-pixel) or "rms"
 LIMIT_GAIN = 1.0    # H21: extra pre-limit gain so the pooled limiter can be compared at matched intensity
+BAND_CONTRAST = None  # H24 (W1): band gain x 1 / (1 + (span / c0)^p) with (c0, p); None = shipping (no contrast taper)
 USE_PEAK_GATE = True    # False reproduces the Codex frozen candidate
 HQ_GREEN_CUE = True     # False reproduces the Codex frozen candidate
 HQ_TRIPLETS = [((-1, -1), (0, -1), (1, -1)), ((-1, 0), (0, 0), (1, 0)), ((-1, 1), (0, 1), (1, 1)),
@@ -292,6 +294,7 @@ def analyze(rgb, controls=Controls(), fast=False, space=1):
         edge = 0.25 * ((e - w).abs() + (s - n).abs())
         band2 = grain_adjust * grain_adjust + (BAND[1] * NOISE_GAIN * quiet).square()
         ub = BAND[0] * (strength * m) * (1 - stability * nyquist) * band_highpass(y, BAND[2]) * (edge.square() + 1e-12) / (edge.square() + band2 + 1e-12)
+        if BAND_CONTRAST: ub = ub / (1 + (span / BAND_CONTRAST[0]) ** BAND_CONTRAST[1])
         amount = torch.where(wgt < 1, amount * wgt + ub * (1 - wgt), amount)
     extra = (margin + margin_adjust) * span
     if controls.preset == 0:
@@ -325,7 +328,10 @@ def analyze(rgb, controls=Controls(), fast=False, space=1):
             return c, amount, confidence, span, (n, s, w, e), upper, lower
         ratio = amount / torch.where(amount >= 0, upper, lower)
     normalized = ratio.square()
-    delta = amount * torch.rsqrt((1 + normalized.square()).sqrt())
+    attenuation = torch.rsqrt((1 + normalized.square()).sqrt())
+    global LAST_CLIP
+    LAST_CLIP = 1 - attenuation  # debug view 5
+    delta = amount * attenuation
     return c, delta, confidence, span, (n, s, w, e), upper, lower
 
 
@@ -356,15 +362,43 @@ def lite_delta(rgb, controls=Controls(), space=1):
         wgt = ((mreg - 0.5) / 0.5).clamp(0, 1)
         edge = 0.25 * ((e - w).abs() + (s - n).abs())
         band2 = grain_adjust * grain_adjust + (BAND[1] * NOISE_GAIN * quiet).square()
-        ub = (BAND[0] * strength * m) * (1 - min(max(stability + 0.17, 0.0), 1.0) * nyquist) * band_highpass(y, BAND[2])
+        hp = band_highpass(y, BAND[2]) if LITE_KERNEL is None or space == 2 else (lambda t2: t2(0, 0) - sum(float(LITE_KERNEL[j + 2][i + 2]) * t2(i, j) for i in range(-2, 3) for j in range(-2, 3) if LITE_KERNEL[j + 2][i + 2]))(taps(y, 2))
+        ub = (BAND[0] * strength * m) * (1 - min(max(stability + 0.17, 0.0), 1.0) * nyquist) * hp
         ub = ub * (edge.square() + 1e-12) / (edge.square() + band2 + 1e-12)
+        if BAND_CONTRAST: ub = ub / (1 + (span / BAND_CONTRAST[0]) ** BAND_CONTRAST[1])
         delta = torch.where(wgt < 1, delta * wgt + ub * (1 - wgt), delta)
     extra = (0.015 + margin_adjust) * span
     if controls.preset == 0:
         extra = extra + min(max(controls.floor, 0.0), 0.05)
     limit = torch.where(delta > 0, hi - c, c - lo) + extra + EPS
     normalized = (delta / limit).square()
-    return c, delta * torch.rsqrt((1 + normalized.square()).sqrt())
+    attenuation = torch.rsqrt((1 + normalized.square()).sqrt())
+    global LAST_CLIP
+    LAST_CLIP = 1 - attenuation  # debug view 5
+    return c, delta * attenuation
+
+
+LAST_CLIP = None  # limiter attenuation 1 - |limited| / |raw| of the last analyze / lite_delta call (debug view 5)
+
+
+def softness_gate(rgb, space=1):
+    """Debug view 3 (P13): the regional softness gate w = saturate(2m - 1); 1 without the regional passes."""
+    if BAND is None or not ADAPTIVE:
+        return torch.ones_like(rgb[:, :1])
+    return ((regional(rgb, space)[0] - 0.5) / 0.5).clamp(0, 1)
+
+
+def debug_value(rgb, confidence, debug, space=1):
+    """Debug views 3-5 (P14): softness gate, regional noise floor (white = 8 codes), limiter attenuation."""
+    if debug == 3:
+        return softness_gate(rgb, space)
+    if debug == 4:
+        if not ADAPTIVE:
+            return torch.zeros_like(rgb[:, :1])
+        return (32 * NOISE_GAIN * regional(rgb, space)[1]).clamp(0, 1)
+    if debug == 5:
+        return LAST_CLIP
+    return confidence
 
 
 def spatial(image, controls=Controls(), fast=False, space=1):
@@ -376,9 +410,10 @@ def spatial(image, controls=Controls(), fast=False, space=1):
                 delta = torch.minimum(torch.maximum(delta, -rgb.amin(1, keepdim=True)), 1 - rgb.amax(1, keepdim=True))
             out = torch.where(delta.abs() < 1e-8, rgb, (rgb + delta).clamp(0, 1))
         else:
-            out = apply(image[:, :3], c, delta, torch.ones_like(c), space, controls.debug)
+            out = apply(image[:, :3], c, delta, debug_value(image[:, :3], torch.ones_like(c), controls.debug, space), space, controls.debug)
         return torch.cat((out, image[:, 3:]), dim=1)
     c, delta, confidence, *_ = analyze(image[:, :3], controls, fast, space)
+    confidence = debug_value(image[:, :3], confidence, controls.debug, space)
     out = apply(image[:, :3], c, delta, confidence, space, controls.debug)
     return torch.cat((out, image[:, 3:]), dim=1)
 
@@ -408,7 +443,7 @@ def sequence(frames, settings, fast=False, space=1):
             weight = torch.exp2(-min(max(ms, 1.0), 160.0) / half_life)
             radius = (0.0015 + 0.16 * span).clamp(max=0.032)
             delta = (delta + weight * (prev_delta - delta).clamp(-radius, radius)).clamp(-lower, upper)
-        payload = confidence if controls.debug == 2 else delta
+        payload = debug_value(image[:, :3], confidence, controls.debug, space) if controls.debug >= 2 else delta
         prev_luma, prev_delta = half_toward_zero(c), half_toward_zero(payload)
         out = apply(image[:, :3], c, prev_delta, prev_delta, space, controls.debug)
         output.append(torch.cat((out, image[:, 3:]), dim=1))

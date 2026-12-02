@@ -1,0 +1,9 @@
+3840x2160 HQ   fixed 0.1913  stats passes +0.0320  regional+band in main +0.0530  default 0.2762 ms
+3840x2160 Fast fixed 0.1517  stats passes +0.0306  regional+band in main +0.0516  default 0.2340 ms
+3840x2160 Lite fixed 0.0579  stats passes +0.0315  regional+band in main +0.0793  default 0.1687 ms
+2560x1440 HQ   fixed 0.0847  stats passes +0.0173  regional+band in main +0.0223  default 0.1242 ms
+2560x1440 Fast fixed 0.0670  stats passes +0.0168  regional+band in main +0.0224  default 0.1061 ms
+2560x1440 Lite fixed 0.0255  stats passes +0.0172  regional+band in main +0.0340  default 0.0768 ms
+1920x1080 HQ   fixed 0.0470  stats passes +0.0128  regional+band in main +0.0126  default 0.0723 ms
+1920x1080 Fast fixed 0.0372  stats passes +0.0123  regional+band in main +0.0125  default 0.0620 ms
+1920x1080 Lite fixed 0.0144  stats passes +0.0135  regional+band in main +0.0180  default 0.0459 ms

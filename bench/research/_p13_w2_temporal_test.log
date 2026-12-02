@@ -1,0 +1,32 @@
+Clip_05_0
+Clip_05_69
+Clip_05_138
+Clip_06_0
+Clip_06_69
+Clip_06_138
+Clip_08_0
+Clip_08_69
+Clip_08_138
+AMD CAS 0.25             g 1.142 tg 1.132 tg_hf 1.605 cflick 1.248
+AMD CAS 0.5              g 1.172 tg 1.166 tg_hf 1.746 cflick 1.250
+AdaptiveSharpen 0.5      g 1.245 tg 1.162 tg_hf 1.525 cflick 1.150
+AdaptiveSharpen 1.0      g 1.377 tg 1.268 tg_hf 1.847 cflick 1.162
+LumaSharpen 0.65         g 1.143 tg 1.110 tg_hf 1.470 cflick 1.235
+LumaSharpen 1.25         g 1.235 tg 1.195 tg_hf 1.786 cflick 1.234
+NIS 0.25                 g 1.157 tg 1.142 tg_hf 1.625 cflick 1.278
+NIS 0.5                  g 1.308 tg 1.310 tg_hf 2.263 cflick 1.275
+P11 HQ S0.4              g 1.129 tg 1.069 tg_hf 1.190 cflick 1.168
+P11 HQ S0.8              g 1.213 tg 1.124 tg_hf 1.372 cflick 1.191
+P11 HQ S1.6              g 1.300 tg 1.197 tg_hf 1.652 cflick 1.225
+P11 HQ temporal S0.4     g 1.126 tg 1.067 tg_hf 1.185 cflick 1.158
+P11 HQ temporal S0.8     g 1.208 tg 1.121 tg_hf 1.361 cflick 1.183
+P11 HQ temporal S1.6     g 1.293 tg 1.193 tg_hf 1.634 cflick 1.221
+P11 Lite S0.4            g 1.093 tg 1.049 tg_hf 1.133 cflick 1.219
+P11 Lite S0.8            g 1.163 tg 1.096 tg_hf 1.299 cflick 1.231
+P11 Lite S1.6            g 1.236 tg 1.161 tg_hf 1.561 cflick 1.256
+P8 HQ S1.6               g 1.146 tg 1.129 tg_hf 1.662 cflick 1.307
+P8 HQ S4.0               g 1.203 tg 1.236 tg_hf 2.174 cflick 1.330
+RCAS 0.5                 g 1.155 tg 1.160 tg_hf 1.723 cflick 1.278
+RCAS 1.0                 g 1.087 tg 1.082 tg_hf 1.390 cflick 1.282
+USM1.0 a0.25             g 1.092 tg 1.059 tg_hf 1.214 cflick 1.170
+USM1.0 a0.5              g 1.187 tg 1.124 tg_hf 1.435 cflick 1.162

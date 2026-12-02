@@ -1,0 +1,105 @@
+C:\Users\mrytm\AppData\Local\Programs\Python\Python312\Lib\site-packages\torchvision\models\_utils.py:208: UserWarning: The parameter 'pretrained' is deprecated since 0.13 and may be removed in the future, please use 'weights' instead.
+  warnings.warn(
+C:\Users\mrytm\AppData\Local\Programs\Python\Python312\Lib\site-packages\torchvision\models\_utils.py:223: UserWarning: Arguments other than a weight enum or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior is equivalent to passing `weights=AlexNet_Weights.IMAGENET1K_V1`. You can also use `weights=AlexNet_Weights.DEFAULT` to get the most up-to-date weights.
+  warnings.warn(msg)
+bsds_sharp done
+bsds_blur done
+bsds_blur done
+bsds_blur done
+bsds_blur done
+bsds_blur done
+bsds_blur done
+bsds_blur done
+bsds_taa done
+bsds_upscale done
+bsds_upscale done
+bsds_upscale done
+bsds_upscale done
+bsds_upscale done
+bsds_upscale done
+bsds_noise done
+bsds_noise done
+bsds_noise done
+bsds_noise done
+bsds_noise done
+bsds_noise done
+bsds_noise done
+bsds_alias done
+== bsds_sharp
+H25 pin125 Lite S0.4   gmid 1.064 ghf 1.098 det 6.58 lp 0.0052 psnr 41.56 chg 8.7 oor 0.13
+H25 pin125 Lite S0.8   gmid 1.115 ghf 1.219 det 12.44 lp 0.0179 psnr 36.12 chg 16.3 oor 0.17
+Ship Lite S0.8         gmid 1.120 ghf 1.216 det 12.45 lp 0.0174 psnr 36.04 chg 16.5 oor 0.17
+Ship Lite s0.8         gmid 1.120 ghf 1.216 det 12.45 lp 0.0174 psnr 36.04 chg 16.5 oor 0.17
+H25 pin125 Lite S1.2   gmid 1.154 ghf 1.339 det 17.23 lp 0.0329 psnr 33.34 chg 22.5 oor 0.21
+Ship Lite s1.2         gmid 1.160 ghf 1.336 det 17.23 lp 0.0320 psnr 33.28 chg 22.6 oor 0.21
+H25 pin125 Lite S1.6   gmid 1.182 ghf 1.439 det 20.94 lp 0.0465 psnr 31.69 chg 27.2 oor 0.24
+Ship Lite S1.6         gmid 1.188 ghf 1.436 det 20.91 lp 0.0453 psnr 31.65 chg 27.3 oor 0.25
+Ship Lite s1.6         gmid 1.188 ghf 1.436 det 20.91 lp 0.0453 psnr 31.65 chg 27.3 oor 0.25
+H25 pin125 Lite S2.4   gmid 1.215 ghf 1.578 det 25.82 lp 0.0658 psnr 29.92 chg 33.3 oor 0.32
+Ship Lite s2.4         gmid 1.222 ghf 1.574 det 25.77 lp 0.0640 psnr 29.89 chg 33.4 oor 0.32
+H25 pin125 Lite S4.0   gmid 1.244 ghf 1.713 det 30.57 lp 0.0847 psnr 28.51 chg 39.2 oor 0.47
+== bsds_blur
+H25 pin125 Lite S0.4   gmid 1.067 ghf 1.736 det 23.67 lp 0.1573 psnr 30.95 chg 6.0 oor 0.01
+H25 pin125 Lite S0.8   gmid 1.130 ghf 2.631 det 23.60 lp 0.1354 psnr 31.05 chg 11.6 oor 0.01
+Ship Lite S0.8         gmid 1.131 ghf 2.630 det 23.61 lp 0.1356 psnr 31.04 chg 11.7 oor 0.01
+Ship Lite s0.8         gmid 1.131 ghf 2.630 det 23.61 lp 0.1356 psnr 31.04 chg 11.7 oor 0.01
+H25 pin125 Lite S1.2   gmid 1.182 ghf 3.487 det 24.23 lp 0.1215 psnr 30.84 chg 16.4 oor 0.02
+Ship Lite s1.2         gmid 1.184 ghf 3.487 det 24.24 lp 0.1216 psnr 30.83 chg 16.4 oor 0.02
+H25 pin125 Lite S1.6   gmid 1.222 ghf 4.218 det 25.10 lp 0.1142 psnr 30.53 chg 20.2 oor 0.02
+Ship Lite S1.6         gmid 1.224 ghf 4.218 det 25.11 lp 0.1143 psnr 30.52 chg 20.2 oor 0.02
+Ship Lite s1.6         gmid 1.224 ghf 4.218 det 25.11 lp 0.1143 psnr 30.52 chg 20.2 oor 0.02
+H25 pin125 Lite S2.4   gmid 1.271 ghf 5.256 det 26.73 lp 0.1095 psnr 29.98 chg 25.1 oor 0.04
+Ship Lite s2.4         gmid 1.273 ghf 5.255 det 26.73 lp 0.1096 psnr 29.97 chg 25.1 oor 0.04
+H25 pin125 Lite S4.0   gmid 1.310 ghf 6.327 det 28.75 lp 0.1110 psnr 29.33 chg 29.6 oor 0.06
+== bsds_taa
+H25 pin125 Lite S0.4   gmid 1.062 ghf 1.325 det 14.00 lp 0.0405 psnr 36.35 chg 7.7 oor 0.00
+H25 pin125 Lite S0.8   gmid 1.117 ghf 1.723 det 14.97 lp 0.0354 psnr 35.66 chg 14.7 oor 0.01
+Ship Lite S0.8         gmid 1.120 ghf 1.724 det 15.01 lp 0.0360 psnr 35.63 chg 14.8 oor 0.01
+Ship Lite s0.8         gmid 1.120 ghf 1.724 det 15.01 lp 0.0360 psnr 35.63 chg 14.8 oor 0.01
+H25 pin125 Lite S1.2   gmid 1.161 ghf 2.091 det 17.29 lp 0.0381 psnr 34.13 chg 20.6 oor 0.02
+Ship Lite s1.2         gmid 1.164 ghf 2.093 det 17.34 lp 0.0387 psnr 34.09 chg 20.7 oor 0.02
+H25 pin125 Lite S1.6   gmid 1.193 ghf 2.380 det 19.68 lp 0.0437 psnr 32.83 chg 25.1 oor 0.03
+Ship Lite S1.6         gmid 1.196 ghf 2.381 det 19.73 lp 0.0443 psnr 32.80 chg 25.2 oor 0.03
+Ship Lite s1.6         gmid 1.196 ghf 2.381 det 19.73 lp 0.0443 psnr 32.80 chg 25.2 oor 0.03
+H25 pin125 Lite S2.4   gmid 1.230 ghf 2.751 det 23.20 lp 0.0541 psnr 31.26 chg 30.8 oor 0.05
+Ship Lite s2.4         gmid 1.234 ghf 2.752 det 23.24 lp 0.0546 psnr 31.24 chg 30.9 oor 0.05
+H25 pin125 Lite S4.0   gmid 1.259 ghf 3.084 det 26.70 lp 0.0658 psnr 29.97 chg 35.9 oor 0.09
+== bsds_upscale
+H25 pin125 Lite S0.4   gmid 1.064 ghf 1.576 det 23.86 lp 0.1191 psnr 31.61 chg 6.9 oor 0.08
+H25 pin125 Lite S0.8   gmid 1.124 ghf 2.300 det 24.22 lp 0.1000 psnr 31.38 chg 13.3 oor 0.10
+Ship Lite S0.8         gmid 1.125 ghf 2.300 det 24.23 lp 0.1001 psnr 31.37 chg 13.4 oor 0.10
+Ship Lite s0.8         gmid 1.125 ghf 2.300 det 24.23 lp 0.1001 psnr 31.37 chg 13.4 oor 0.10
+H25 pin125 Lite S1.2   gmid 1.175 ghf 2.982 det 25.43 lp 0.0903 psnr 30.76 chg 18.9 oor 0.13
+Ship Lite s1.2         gmid 1.176 ghf 2.983 det 25.44 lp 0.0904 psnr 30.76 chg 19.0 oor 0.13
+H25 pin125 Lite S1.6   gmid 1.214 ghf 3.530 det 26.86 lp 0.0875 psnr 30.15 chg 23.3 oor 0.17
+Ship Lite S1.6         gmid 1.215 ghf 3.531 det 26.88 lp 0.0876 psnr 30.14 chg 23.3 oor 0.17
+Ship Lite s1.6         gmid 1.215 ghf 3.531 det 26.88 lp 0.0876 psnr 30.14 chg 23.3 oor 0.17
+H25 pin125 Lite S2.4   gmid 1.261 ghf 4.234 det 29.24 lp 0.0897 psnr 29.26 chg 28.9 oor 0.25
+Ship Lite s2.4         gmid 1.263 ghf 4.235 det 29.25 lp 0.0897 psnr 29.25 chg 29.0 oor 0.25
+H25 pin125 Lite S4.0   gmid 1.298 ghf 4.866 det 31.82 lp 0.0972 psnr 28.42 chg 33.9 oor 0.35
+== bsds_noise
+H25 pin125 Lite S0.4   gmid 1.061 ghf 1.242 det 27.43 lp 0.1778 psnr 28.98 chg 5.9 oor 1.70
+H25 pin125 Lite S0.8   gmid 1.119 ghf 1.580 det 27.15 lp 0.1626 psnr 29.22 chg 11.4 oor 1.75
+Ship Lite S0.8         gmid 1.122 ghf 1.583 det 27.21 lp 0.1628 psnr 29.21 chg 11.5 oor 1.75
+Ship Lite s0.8         gmid 1.122 ghf 1.583 det 27.21 lp 0.1628 psnr 29.21 chg 11.5 oor 1.75
+H25 pin125 Lite S1.2   gmid 1.166 ghf 1.908 det 27.49 lp 0.1545 psnr 29.22 chg 16.1 oor 1.81
+Ship Lite s1.2         gmid 1.169 ghf 1.913 det 27.58 lp 0.1548 psnr 29.20 chg 16.2 oor 1.81
+H25 pin125 Lite S1.6   gmid 1.201 ghf 2.176 det 28.15 lp 0.1514 psnr 29.09 chg 19.7 oor 1.87
+Ship Lite S1.6         gmid 1.205 ghf 2.180 det 28.26 lp 0.1518 psnr 29.06 chg 19.8 oor 1.87
+Ship Lite s1.6         gmid 1.205 ghf 2.180 det 28.26 lp 0.1518 psnr 29.06 chg 19.8 oor 1.87
+H25 pin125 Lite S2.4   gmid 1.246 ghf 2.538 det 29.56 lp 0.1514 psnr 28.74 chg 24.5 oor 2.00
+Ship Lite s2.4         gmid 1.250 ghf 2.540 det 29.68 lp 0.1518 psnr 28.71 chg 24.6 oor 1.99
+H25 pin125 Lite S4.0   gmid 1.286 ghf 2.892 det 31.52 lp 0.1562 psnr 28.23 chg 29.2 oor 2.21
+== bsds_alias
+H25 pin125 Lite S0.4   gmid 1.062 ghf 1.592 det 35.76 lp 0.1852 psnr 24.77 chg 7.9 oor 0.89
+H25 pin125 Lite S0.8   gmid 1.121 ghf 2.648 det 37.44 lp 0.1668 psnr 24.43 chg 15.4 oor 1.08
+Ship Lite S0.8         gmid 1.121 ghf 2.648 det 37.44 lp 0.1668 psnr 24.43 chg 15.4 oor 1.08
+Ship Lite s0.8         gmid 1.121 ghf 2.648 det 37.44 lp 0.1668 psnr 24.43 chg 15.4 oor 1.08
+H25 pin125 Lite S1.2   gmid 1.172 ghf 3.672 det 39.50 lp 0.1585 psnr 24.06 chg 22.0 oor 1.36
+Ship Lite s1.2         gmid 1.172 ghf 3.672 det 39.50 lp 0.1585 psnr 24.06 chg 22.0 oor 1.36
+H25 pin125 Lite S1.6   gmid 1.211 ghf 4.483 det 41.44 lp 0.1576 psnr 23.73 chg 27.1 oor 1.74
+Ship Lite S1.6         gmid 1.211 ghf 4.483 det 41.44 lp 0.1576 psnr 23.73 chg 27.1 oor 1.74
+Ship Lite s1.6         gmid 1.211 ghf 4.483 det 41.44 lp 0.1576 psnr 23.73 chg 27.1 oor 1.74
+H25 pin125 Lite S2.4   gmid 1.259 ghf 5.516 det 44.22 lp 0.1622 psnr 23.29 chg 33.5 oor 2.48
+Ship Lite s2.4         gmid 1.259 ghf 5.517 det 44.22 lp 0.1622 psnr 23.29 chg 33.5 oor 2.48
+H25 pin125 Lite S4.0   gmid 1.295 ghf 6.424 det 46.81 lp 0.1697 psnr 22.91 chg 38.9 oor 3.25

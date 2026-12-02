@@ -1,0 +1,64 @@
+C:\Users\mrytm\AppData\Local\Programs\Python\Python312\Lib\site-packages\torchvision\models\_utils.py:208: UserWarning: The parameter 'pretrained' is deprecated since 0.13 and may be removed in the future, please use 'weights' instead.
+  warnings.warn(
+C:\Users\mrytm\AppData\Local\Programs\Python\Python312\Lib\site-packages\torchvision\models\_utils.py:223: UserWarning: Arguments other than a weight enum or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior is equivalent to passing `weights=AlexNet_Weights.IMAGENET1K_V1`. You can also use `weights=AlexNet_Weights.DEFAULT` to get the most up-to-date weights.
+  warnings.warn(msg)
+Clip_01 done
+Clip_02 done
+Clip_03 done
+== Clip_01
+Input                  gmid 1.000 ghf 1.000 det 14.46 lp 0.1475 psnr 30.55 chg 0.0 oor 2.28
+USM1.0 a0.25           gmid 1.091 ghf 1.238 det 15.31 lp 0.1455 psnr 30.22 chg 3.1 oor 2.65
+Ship HQ s0.4           gmid 1.127 ghf 1.188 det 14.99 lp 0.1442 psnr 30.34 chg 4.6 oor 2.54
+H24 c0.25 HQ S0.8      gmid 1.156 ghf 1.249 det 15.28 lp 0.1455 psnr 30.24 chg 6.2 oor 2.71
+H24 c0.35 HQ S0.8      gmid 1.173 ghf 1.299 det 15.42 lp 0.1461 psnr 30.19 chg 6.8 oor 2.74
+USM1.0 a0.5            gmid 1.184 ghf 1.484 det 16.38 lp 0.1502 psnr 29.78 chg 6.2 oor 3.25
+H24 c0.25 HQ S1.2      gmid 1.201 ghf 1.410 det 15.81 lp 0.1492 psnr 30.06 chg 8.2 oor 2.89
+Ship HQ s0.8           gmid 1.208 ghf 1.457 det 15.74 lp 0.1479 psnr 30.07 chg 8.0 oor 2.79
+H24 c0.35 HQ S1.2      gmid 1.221 ghf 1.491 det 16.03 lp 0.1507 psnr 29.99 chg 9.0 oor 2.93
+H24 c0.25 HQ S1.6      gmid 1.233 ghf 1.567 det 16.33 lp 0.1536 psnr 29.90 chg 9.9 oor 3.04
+H24 c0.35 HQ S1.6      gmid 1.254 ghf 1.670 det 16.62 lp 0.1556 psnr 29.81 chg 10.7 oor 3.09
+Ship HQ s1.2           gmid 1.257 ghf 1.720 det 16.54 lp 0.1540 psnr 29.82 chg 10.5 oor 3.00
+H24 c0.25 HQ S2.4      gmid 1.275 ghf 1.832 det 17.25 lp 0.1619 psnr 29.63 chg 12.2 oor 3.27
+Ship HQ s1.6           gmid 1.288 ghf 1.937 det 17.25 lp 0.1597 psnr 29.62 chg 12.2 oor 3.16
+H24 c0.35 HQ S2.4      gmid 1.294 ghf 1.957 det 17.62 lp 0.1645 psnr 29.53 chg 13.1 oor 3.32
+Ship HQ s2.4           gmid 1.323 ghf 2.237 det 18.32 lp 0.1693 psnr 29.33 chg 14.5 oor 3.39
+Ship HQ s4.0           gmid 1.351 ghf 2.541 det 19.52 lp 0.1810 psnr 29.02 chg 16.7 oor 3.65
+USM1.0 a1.0            gmid 1.366 ghf 1.956 det 18.85 lp 0.1696 psnr 28.84 chg 12.3 oor 4.81
+== Clip_02
+Input                  gmid 1.000 ghf 1.000 det 14.02 lp 0.1372 psnr 30.12 chg 0.0 oor 2.71
+USM1.0 a0.25           gmid 1.096 ghf 1.238 det 14.93 lp 0.1359 psnr 29.78 chg 3.3 oor 3.11
+Ship HQ s0.4           gmid 1.130 ghf 1.161 det 14.64 lp 0.1332 psnr 29.87 chg 4.9 oor 3.02
+H24 c0.25 HQ S0.8      gmid 1.162 ghf 1.244 det 14.97 lp 0.1344 psnr 29.76 chg 6.4 oor 3.19
+H24 c0.35 HQ S0.8      gmid 1.180 ghf 1.288 det 15.13 lp 0.1349 psnr 29.70 chg 7.0 oor 3.23
+USM1.0 a0.5            gmid 1.194 ghf 1.486 det 16.08 lp 0.1417 psnr 29.35 chg 6.5 oor 3.75
+H24 c0.25 HQ S1.2      gmid 1.210 ghf 1.405 det 15.56 lp 0.1377 psnr 29.57 chg 8.5 oor 3.40
+Ship HQ s0.8           gmid 1.214 ghf 1.409 det 15.52 lp 0.1363 psnr 29.58 chg 8.4 oor 3.30
+H24 c0.35 HQ S1.2      gmid 1.231 ghf 1.475 det 15.82 lp 0.1390 psnr 29.49 chg 9.4 oor 3.45
+H24 c0.25 HQ S1.6      gmid 1.245 ghf 1.558 det 16.14 lp 0.1417 psnr 29.41 chg 10.2 oor 3.56
+H24 c0.35 HQ S1.6      gmid 1.265 ghf 1.647 det 16.48 lp 0.1436 psnr 29.31 chg 11.1 oor 3.62
+Ship HQ s1.2           gmid 1.266 ghf 1.653 det 16.42 lp 0.1419 psnr 29.32 chg 11.0 oor 3.53
+H24 c0.25 HQ S2.4      gmid 1.290 ghf 1.812 det 17.16 lp 0.1495 psnr 29.14 chg 12.6 oor 3.82
+Ship HQ s1.6           gmid 1.299 ghf 1.854 det 17.21 lp 0.1474 psnr 29.12 chg 12.8 oor 3.71
+H24 c0.35 HQ S2.4      gmid 1.308 ghf 1.916 det 17.58 lp 0.1520 psnr 29.03 chg 13.6 oor 3.88
+Ship HQ s2.4           gmid 1.337 ghf 2.131 det 18.39 lp 0.1566 psnr 28.84 chg 15.2 oor 3.96
+Ship HQ s4.0           gmid 1.367 ghf 2.413 det 19.72 lp 0.1679 psnr 28.54 chg 17.6 oor 4.25
+USM1.0 a1.0            gmid 1.387 ghf 1.962 det 18.73 lp 0.1630 psnr 28.43 chg 12.7 oor 5.38
+== Clip_03
+Input                  gmid 1.000 ghf 1.000 det 14.80 lp 0.1539 psnr 30.37 chg 0.0 oor 2.59
+USM1.0 a0.25           gmid 1.092 ghf 1.240 det 15.53 lp 0.1497 psnr 30.11 chg 3.3 oor 2.95
+Ship HQ s0.4           gmid 1.127 ghf 1.225 det 15.29 lp 0.1488 psnr 30.19 chg 4.8 oor 2.84
+H24 c0.25 HQ S0.8      gmid 1.149 ghf 1.281 det 15.61 lp 0.1498 psnr 30.08 chg 6.3 oor 3.02
+H24 c0.35 HQ S0.8      gmid 1.169 ghf 1.338 det 15.73 lp 0.1502 psnr 30.04 chg 7.0 oor 3.05
+USM1.0 a0.5            gmid 1.187 ghf 1.489 det 16.52 lp 0.1526 psnr 29.74 chg 6.6 oor 3.58
+H24 c0.25 HQ S1.2      gmid 1.194 ghf 1.457 det 16.16 lp 0.1529 psnr 29.91 chg 8.6 oor 3.21
+Ship HQ s0.8           gmid 1.210 ghf 1.536 det 16.08 lp 0.1517 psnr 29.92 chg 8.5 oor 3.09
+H24 c0.35 HQ S1.2      gmid 1.217 ghf 1.552 det 16.38 lp 0.1541 psnr 29.83 chg 9.4 oor 3.24
+H24 c0.25 HQ S1.6      gmid 1.228 ghf 1.631 det 16.74 lp 0.1570 psnr 29.74 chg 10.4 oor 3.36
+H24 c0.35 HQ S1.6      gmid 1.252 ghf 1.752 det 17.03 lp 0.1588 psnr 29.65 chg 11.3 oor 3.40
+Ship HQ s1.2           gmid 1.261 ghf 1.831 det 16.97 lp 0.1573 psnr 29.66 chg 11.2 oor 3.30
+H24 c0.25 HQ S2.4      gmid 1.272 ghf 1.931 det 17.80 lp 0.1651 psnr 29.45 chg 13.0 oor 3.60
+Ship HQ s1.6           gmid 1.293 ghf 2.071 det 17.78 lp 0.1631 psnr 29.44 chg 13.2 oor 3.46
+H24 c0.35 HQ S2.4      gmid 1.294 ghf 2.077 det 18.19 lp 0.1677 psnr 29.34 chg 14.0 oor 3.64
+Ship HQ s2.4           gmid 1.329 ghf 2.399 det 19.05 lp 0.1728 psnr 29.12 chg 15.8 oor 3.70
+Ship HQ s4.0           gmid 1.357 ghf 2.727 det 20.49 lp 0.1847 psnr 28.77 chg 18.4 oor 3.97
+USM1.0 a1.0            gmid 1.376 ghf 1.971 det 18.94 lp 0.1696 psnr 28.86 chg 13.1 oor 5.21
