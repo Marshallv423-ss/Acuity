@@ -1,0 +1,66 @@
+C:\Users\mrytm\AppData\Local\Programs\Python\Python312\Lib\site-packages\torchvision\models\_utils.py:208: UserWarning: The parameter 'pretrained' is deprecated since 0.13 and may be removed in the future, please use 'weights' instead.
+  warnings.warn(
+C:\Users\mrytm\AppData\Local\Programs\Python\Python312\Lib\site-packages\torchvision\models\_utils.py:223: UserWarning: Arguments other than a weight enum or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior is equivalent to passing `weights=AlexNet_Weights.IMAGENET1K_V1`. You can also use `weights=AlexNet_Weights.DEFAULT` to get the most up-to-date weights.
+  warnings.warn(msg)
+C:\Users\mrytm\AppData\Local\Programs\Python\Python312\Lib\site-packages\torchvision\models\_utils.py:223: UserWarning: Arguments other than a weight enum or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior is equivalent to passing `weights=VGG16_Weights.IMAGENET1K_V1`. You can also use `weights=VGG16_Weights.DEFAULT` to get the most up-to-date weights.
+  warnings.warn(msg)
+SciFifacility/0000 e_in 1.75 P16:amp 1.276 lp 0.2348 d 0.00 T0:amp 1.273 lp 0.2352 d 0.01 T1:amp 1.274 lp 0.2353 d 0.02 TH a:amp 1.277 lp 0.2355 d 0.03 TH b:amp 1.289 lp 0.2352 d 0.05
+SciFifacility/0004 e_in 2.13 P16:amp 1.196 lp 0.2175 d 0.00 T0:amp 1.195 lp 0.2177 d 0.00 T1:amp 1.195 lp 0.2177 d 0.01 TH a:amp 1.196 lp 0.2178 d 0.01 TH b:amp 1.199 lp 0.2177 d 0.02
+SciFifacility/0008 e_in 1.81 P16:amp 1.253 lp 0.1732 d 0.00 T0:amp 1.253 lp 0.1733 d 0.01 T1:amp 1.253 lp 0.1733 d 0.01 TH a:amp 1.254 lp 0.1734 d 0.01 TH b:amp 1.257 lp 0.1733 d 0.03
+SciFifacility/0012 e_in 2.04 P16:amp 1.314 lp 0.2279 d 0.00 T0:amp 1.312 lp 0.2282 d 0.02 T1:amp 1.312 lp 0.2283 d 0.02 TH a:amp 1.315 lp 0.2286 d 0.03 TH b:amp 1.326 lp 0.2282 d 0.06
+SciFifacility/0016 e_in 1.51 P16:amp 1.284 lp 0.1539 d 0.00 T0:amp 1.283 lp 0.1542 d 0.02 T1:amp 1.284 lp 0.1543 d 0.02 TH a:amp 1.288 lp 0.1545 d 0.03 TH b:amp 1.301 lp 0.1543 d 0.06
+SciFifacility/0020 e_in 1.64 P16:amp 1.235 lp 0.1570 d 0.00 T0:amp 1.230 lp 0.1573 d 0.02 T1:amp 1.230 lp 0.1575 d 0.02 TH a:amp 1.232 lp 0.1578 d 0.04 TH b:amp 1.257 lp 0.1577 d 0.07
+FloodedGrounds/0000 e_in 1.43 P16:amp 1.381 lp 0.2546 d 0.00 T0:amp 1.371 lp 0.2555 d 0.03 T1:amp 1.370 lp 0.2558 d 0.04 TH a:amp 1.375 lp 0.2566 d 0.07 TH b:amp 1.403 lp 0.2558 d 0.14
+FloodedGrounds/0004 e_in 1.56 P16:amp 1.254 lp 0.2493 d 0.00 T0:amp 1.250 lp 0.2496 d 0.00 T1:amp 1.250 lp 0.2496 d 0.01 TH a:amp 1.252 lp 0.2497 d 0.01 TH b:amp 1.264 lp 0.2496 d 0.03
+FloodedGrounds/0008 e_in 1.40 P16:amp 1.265 lp 0.2013 d 0.00 T0:amp 1.263 lp 0.2016 d 0.00 T1:amp 1.263 lp 0.2017 d 0.01 TH a:amp 1.264 lp 0.2019 d 0.01 TH b:amp 1.267 lp 0.2017 d 0.03
+FloodedGrounds/0012 e_in 1.34 P16:amp 1.322 lp 0.2461 d 0.00 T0:amp 1.321 lp 0.2464 d 0.01 T1:amp 1.321 lp 0.2465 d 0.01 TH a:amp 1.325 lp 0.2467 d 0.01 TH b:amp 1.335 lp 0.2465 d 0.04
+FloodedGrounds/0016 e_in 1.35 P16:amp 1.301 lp 0.2248 d 0.00 T0:amp 1.275 lp 0.2256 d 0.04 T1:amp 1.271 lp 0.2260 d 0.05 TH a:amp 1.270 lp 0.2269 d 0.09 TH b:amp 1.309 lp 0.2258 d 0.13
+FloodedGrounds/0020 e_in 1.38 P16:amp 1.340 lp 0.3482 d 0.00 T0:amp 1.335 lp 0.3486 d 0.01 T1:amp 1.335 lp 0.3487 d 0.01 TH a:amp 1.340 lp 0.3490 d 0.02 TH b:amp 1.357 lp 0.3488 d 0.05
+CBApocalypse/0000 e_in 1.16 P16:amp 1.296 lp 0.1893 d 0.00 T0:amp 1.287 lp 0.1903 d 0.02 T1:amp 1.286 lp 0.1906 d 0.03 TH a:amp 1.290 lp 0.1913 d 0.05 TH b:amp 1.328 lp 0.1901 d 0.08
+CBApocalypse/0006 e_in 1.28 P16:amp 1.244 lp 0.2627 d 0.00 T0:amp 1.242 lp 0.2631 d 0.01 T1:amp 1.243 lp 0.2632 d 0.01 TH a:amp 1.245 lp 0.2635 d 0.01 TH b:amp 1.252 lp 0.2634 d 0.04
+CBApocalypse/0012 e_in 1.55 P16:amp 1.249 lp 0.2860 d 0.00 T0:amp 1.247 lp 0.2867 d 0.02 T1:amp 1.248 lp 0.2870 d 0.02 TH a:amp 1.252 lp 0.2873 d 0.04 TH b:amp 1.265 lp 0.2870 d 0.08
+CBApocalypse/0017 e_in 1.09 P16:amp 1.374 lp 0.1844 d 0.00 T0:amp 1.349 lp 0.1863 d 0.04 T1:amp 1.346 lp 0.1868 d 0.06 TH a:amp 1.349 lp 0.1882 d 0.09 TH b:amp 1.431 lp 0.1856 d 0.14
+CBApocalypse/0023 e_in 1.40 P16:amp 1.254 lp 0.2405 d 0.00 T0:amp 1.243 lp 0.2418 d 0.04 T1:amp 1.243 lp 0.2422 d 0.05 TH a:amp 1.247 lp 0.2432 d 0.08 TH b:amp 1.277 lp 0.2418 d 0.12
+CBApocalypse/0029 e_in 1.42 P16:amp 1.280 lp 0.2752 d 0.00 T0:amp 1.271 lp 0.2757 d 0.01 T1:amp 1.270 lp 0.2759 d 0.01 TH a:amp 1.274 lp 0.2762 d 0.02 TH b:amp 1.300 lp 0.2760 d 0.05
+FloodedGroundsBridges/0000 e_in 1.54 P16:amp 1.356 lp 0.2293 d 0.00 T0:amp 1.350 lp 0.2299 d 0.03 T1:amp 1.350 lp 0.2301 d 0.04 TH a:amp 1.354 lp 0.2305 d 0.06 TH b:amp 1.374 lp 0.2299 d 0.12
+FloodedGroundsBridges/0004 e_in 1.64 P16:amp 1.305 lp 0.2126 d 0.00 T0:amp 1.296 lp 0.2128 d 0.01 T1:amp 1.295 lp 0.2129 d 0.01 TH a:amp 1.300 lp 0.2131 d 0.02 TH b:amp 1.317 lp 0.2130 d 0.05
+FloodedGroundsBridges/0008 e_in 1.79 P16:amp 1.365 lp 0.2774 d 0.00 T0:amp 1.353 lp 0.2780 d 0.04 T1:amp 1.352 lp 0.2783 d 0.05 TH a:amp 1.354 lp 0.2788 d 0.09 TH b:amp 1.383 lp 0.2783 d 0.14
+FloodedGroundsBridges/0011 e_in 1.75 P16:amp 1.402 lp 0.2864 d 0.00 T0:amp 1.387 lp 0.2875 d 0.07 T1:amp 1.386 lp 0.2879 d 0.09 TH a:amp 1.391 lp 0.2888 d 0.15 TH b:amp 1.420 lp 0.2877 d 0.20
+FloodedGroundsBridges/0015 e_in 1.80 P16:amp 1.399 lp 0.2979 d 0.00 T0:amp 1.393 lp 0.2983 d 0.02 T1:amp 1.393 lp 0.2984 d 0.03 TH a:amp 1.398 lp 0.2988 d 0.05 TH b:amp 1.413 lp 0.2984 d 0.10
+FloodedGroundsBridges/0019 e_in 1.70 P16:amp 1.479 lp 0.2739 d 0.00 T0:amp 1.451 lp 0.2788 d 0.27 T1:amp 1.447 lp 0.2795 d 0.33 TH a:amp 1.441 lp 0.2810 d 0.45 TH b:amp 1.461 lp 0.2804 d 0.48
+ScifiBase/0000 e_in 1.57 P16:amp 1.373 lp 0.2641 d 0.00 T0:amp 1.369 lp 0.2645 d 0.02 T1:amp 1.370 lp 0.2647 d 0.03 TH a:amp 1.378 lp 0.2650 d 0.04 TH b:amp 1.414 lp 0.2645 d 0.09
+ScifiBase/0008 e_in 1.23 P16:amp 1.373 lp 0.2429 d 0.00 T0:amp 1.372 lp 0.2437 d 0.02 T1:amp 1.373 lp 0.2439 d 0.02 TH a:amp 1.379 lp 0.2444 d 0.04 TH b:amp 1.399 lp 0.2436 d 0.08
+ScifiBase/0016 e_in 1.54 P16:amp 1.344 lp 0.2702 d 0.00 T0:amp 1.338 lp 0.2706 d 0.03 T1:amp 1.338 lp 0.2708 d 0.03 TH a:amp 1.342 lp 0.2711 d 0.05 TH b:amp 1.359 lp 0.2707 d 0.10
+ScifiBase/0024 e_in 1.28 P16:amp 1.316 lp 0.3089 d 0.00 T0:amp 1.313 lp 0.3093 d 0.01 T1:amp 1.313 lp 0.3095 d 0.02 TH a:amp 1.316 lp 0.3099 d 0.03 TH b:amp 1.328 lp 0.3095 d 0.06
+ScifiBase/0032 e_in 1.47 P16:amp 1.316 lp 0.2556 d 0.00 T0:amp 1.314 lp 0.2558 d 0.01 T1:amp 1.314 lp 0.2559 d 0.01 TH a:amp 1.318 lp 0.2561 d 0.02 TH b:amp 1.330 lp 0.2559 d 0.04
+ScifiBase/0040 e_in 1.50 P16:amp 1.306 lp 0.2838 d 0.00 T0:amp 1.301 lp 0.2846 d 0.03 T1:amp 1.301 lp 0.2849 d 0.04 TH a:amp 1.307 lp 0.2854 d 0.06 TH b:amp 1.330 lp 0.2847 d 0.11
+ScifiBaseNightStartStop/0000 e_in 1.05 P16:amp 1.351 lp 0.1830 d 0.00 T0:amp 1.348 lp 0.1834 d 0.00 T1:amp 1.348 lp 0.1835 d 0.00 TH a:amp 1.350 lp 0.1837 d 0.01 TH b:amp 1.360 lp 0.1833 d 0.02
+ScifiBaseNightStartStop/0004 e_in 1.11 P16:amp 1.303 lp 0.1835 d 0.00 T0:amp 1.302 lp 0.1838 d 0.00 T1:amp 1.302 lp 0.1839 d 0.00 TH a:amp 1.303 lp 0.1840 d 0.01 TH b:amp 1.308 lp 0.1840 d 0.02
+ScifiBaseNightStartStop/0008 e_in 0.79 P16:amp 1.337 lp 0.1531 d 0.00 T0:amp 1.336 lp 0.1534 d 0.00 T1:amp 1.336 lp 0.1535 d 0.00 TH a:amp 1.337 lp 0.1537 d 0.00 TH b:amp 1.344 lp 0.1535 d 0.01
+ScifiBaseNightStartStop/0011 e_in 1.75 P16:amp 1.079 lp 0.1415 d 0.00 T0:amp 1.078 lp 0.1416 d 0.00 T1:amp 1.078 lp 0.1416 d 0.00 TH a:amp 1.079 lp 0.1417 d 0.00 TH b:amp 1.079 lp 0.1416 d 0.01
+ScifiBaseNightStartStop/0015 e_in 0.96 P16:amp 1.293 lp 0.1771 d 0.00 T0:amp 1.287 lp 0.1789 d 0.02 T1:amp 1.286 lp 0.1794 d 0.03 TH a:amp 1.287 lp 0.1803 d 0.04 TH b:amp 1.296 lp 0.1788 d 0.05
+ScifiBaseNightStartStop/0019 e_in 1.24 P16:amp 1.134 lp 0.1540 d 0.00 T0:amp 1.133 lp 0.1544 d 0.00 T1:amp 1.133 lp 0.1545 d 0.00 TH a:amp 1.134 lp 0.1547 d 0.01 TH b:amp 1.135 lp 0.1543 d 0.01
+ScifiBaseStartStop/0000 e_in 1.19 P16:amp 1.360 lp 0.1925 d 0.00 T0:amp 1.286 lp 0.1928 d 0.01 T1:amp 1.280 lp 0.1929 d 0.01 TH a:amp 1.279 lp 0.1931 d 0.02 TH b:amp 1.304 lp 0.1931 d 0.04
+ScifiBaseStartStop/0004 e_in 1.50 P16:amp 1.262 lp 0.1780 d 0.00 T0:amp 1.149 lp 0.1816 d 0.22 T1:amp 1.136 lp 0.1830 d 0.28 TH a:amp 1.115 lp 0.1863 d 0.41 TH b:amp 1.174 lp 0.1830 d 0.43
+ScifiBaseStartStop/0008 e_in 1.36 P16:amp 1.299 lp 0.1943 d 0.00 T0:amp 1.298 lp 0.1945 d 0.00 T1:amp 1.299 lp 0.1945 d 0.01 TH a:amp 1.302 lp 0.1947 d 0.01 TH b:amp 1.310 lp 0.1946 d 0.02
+ScifiBaseStartStop/0012 e_in 1.37 P16:amp 1.341 lp 0.1920 d 0.00 T0:amp 1.214 lp 0.1923 d 0.01 T1:amp 1.204 lp 0.1924 d 0.02 TH a:amp 1.196 lp 0.1926 d 0.03 TH b:amp 1.236 lp 0.1925 d 0.06
+ScifiBaseStartStop/0016 e_in 1.50 P16:amp 1.329 lp 0.1908 d 0.00 T0:amp 1.245 lp 0.1947 d 0.26 T1:amp 1.236 lp 0.1961 d 0.33 TH a:amp 1.222 lp 0.1989 d 0.48 TH b:amp 1.266 lp 0.1973 d 0.49
+ScifiBaseStartStop/0020 e_in 1.84 P16:amp 1.247 lp 0.2500 d 0.00 T0:amp 1.243 lp 0.2502 d 0.01 T1:amp 1.244 lp 0.2503 d 0.02 TH a:amp 1.251 lp 0.2505 d 0.03 TH b:amp 1.261 lp 0.2505 d 0.06
+SunTemple/0000 e_in 1.34 P16:amp 1.348 lp 0.2108 d 0.00 T0:amp 1.347 lp 0.2111 d 0.01 T1:amp 1.347 lp 0.2113 d 0.01 TH a:amp 1.351 lp 0.2116 d 0.02 TH b:amp 1.361 lp 0.2115 d 0.06
+SunTemple/0007 e_in 1.38 P16:amp 1.178 lp 0.2206 d 0.00 T0:amp 1.177 lp 0.2211 d 0.01 T1:amp 1.177 lp 0.2212 d 0.01 TH a:amp 1.180 lp 0.2214 d 0.02 TH b:amp 1.189 lp 0.2212 d 0.04
+SunTemple/0014 e_in 1.22 P16:amp 1.265 lp 0.1875 d 0.00 T0:amp 1.236 lp 0.1878 d 0.08 T1:amp 1.234 lp 0.1882 d 0.09 TH a:amp 1.236 lp 0.1888 d 0.12 TH b:amp 1.262 lp 0.1884 d 0.16
+SunTemple/0021 e_in 1.90 P16:amp 1.256 lp 0.3323 d 0.00 T0:amp 1.252 lp 0.3342 d 0.03 T1:amp 1.252 lp 0.3346 d 0.04 TH a:amp 1.253 lp 0.3355 d 0.06 TH b:amp 1.257 lp 0.3343 d 0.10
+SunTemple/0028 e_in 0.44 P16:amp 1.233 lp 0.0725 d 0.00 T0:amp 1.215 lp 0.0728 d 0.00 T1:amp 1.213 lp 0.0728 d 0.00 TH a:amp 1.212 lp 0.0729 d 0.00 TH b:amp 1.220 lp 0.0728 d 0.01
+SunTemple/0035 e_in 0.47 P16:amp 1.437 lp 0.1124 d 0.00 T0:amp 1.334 lp 0.1215 d 0.08 T1:amp 1.323 lp 0.1232 d 0.10 TH a:amp 1.307 lp 0.1251 d 0.13 TH b:amp 1.335 lp 0.1251 d 0.14
+SunTempleBush/0000 e_in 1.35 P16:amp 1.380 lp 0.2768 d 0.00 T0:amp 1.364 lp 0.2775 d 0.09 T1:amp 1.363 lp 0.2778 d 0.10 TH a:amp 1.366 lp 0.2784 d 0.14 TH b:amp 1.386 lp 0.2781 d 0.19
+SunTempleBush/0002 e_in 2.23 P16:amp 1.423 lp 0.3605 d 0.00 T0:amp 1.421 lp 0.3606 d 0.01 T1:amp 1.420 lp 0.3606 d 0.01 TH a:amp 1.420 lp 0.3608 d 0.02 TH b:amp 1.422 lp 0.3608 d 0.05
+SunTempleBush/0004 e_in 1.78 P16:amp 1.332 lp 0.2722 d 0.00 T0:amp 1.320 lp 0.2724 d 0.01 T1:amp 1.319 lp 0.2724 d 0.02 TH a:amp 1.322 lp 0.2726 d 0.03 TH b:amp 1.335 lp 0.2727 d 0.07
+SunTempleBush/0006 e_in 1.76 P16:amp 1.329 lp 0.2922 d 0.00 T0:amp 1.326 lp 0.2925 d 0.02 T1:amp 1.326 lp 0.2926 d 0.02 TH a:amp 1.329 lp 0.2929 d 0.03 TH b:amp 1.342 lp 0.2928 d 0.08
+SunTempleBush/0008 e_in 1.99 P16:amp 1.415 lp 0.3434 d 0.00 T0:amp 1.408 lp 0.3436 d 0.01 T1:amp 1.407 lp 0.3437 d 0.01 TH a:amp 1.407 lp 0.3439 d 0.03 TH b:amp 1.413 lp 0.3439 d 0.06
+SunTempleBush/0010 e_in 2.39 P16:amp 1.468 lp 0.3631 d 0.00 T0:amp 1.465 lp 0.3632 d 0.01 T1:amp 1.465 lp 0.3633 d 0.01 TH a:amp 1.464 lp 0.3635 d 0.03 TH b:amp 1.466 lp 0.3633 d 0.05
+SunTempleLamps/0000 e_in 0.76 P16:amp 1.380 lp 0.1378 d 0.00 T0:amp 1.242 lp 0.1382 d 0.00 T1:amp 1.227 lp 0.1383 d 0.00 TH a:amp 1.210 lp 0.1386 d 0.01 TH b:amp 1.250 lp 0.1383 d 0.02
+SunTempleLamps/0004 e_in 1.10 P16:amp 1.329 lp 0.1740 d 0.00 T0:amp 1.321 lp 0.1746 d 0.01 T1:amp 1.321 lp 0.1747 d 0.01 TH a:amp 1.324 lp 0.1751 d 0.02 TH b:amp 1.337 lp 0.1749 d 0.04
+SunTempleLamps/0008 e_in 1.44 P16:amp 1.252 lp 0.1562 d 0.00 T0:amp 1.250 lp 0.1564 d 0.00 T1:amp 1.250 lp 0.1564 d 0.01 TH a:amp 1.252 lp 0.1565 d 0.01 TH b:amp 1.259 lp 0.1565 d 0.02
+SunTempleLamps/0012 e_in 1.33 P16:amp 1.173 lp 0.1881 d 0.00 T0:amp 1.170 lp 0.1884 d 0.01 T1:amp 1.170 lp 0.1885 d 0.02 TH a:amp 1.171 lp 0.1888 d 0.03 TH b:amp 1.177 lp 0.1887 d 0.04
+SunTempleLamps/0016 e_in 1.43 P16:amp 1.165 lp 0.1918 d 0.00 T0:amp 1.164 lp 0.1921 d 0.01 T1:amp 1.164 lp 0.1923 d 0.01 TH a:amp 1.165 lp 0.1925 d 0.01 TH b:amp 1.167 lp 0.1923 d 0.03
+SunTempleLamps/0020 e_in 1.05 P16:amp 1.292 lp 0.1849 d 0.00 T0:amp 1.290 lp 0.1853 d 0.01 T1:amp 1.291 lp 0.1854 d 0.01 TH a:amp 1.293 lp 0.1856 d 0.01 TH b:amp 1.302 lp 0.1854 d 0.03

@@ -9,6 +9,11 @@ Usage (from anywhere inside the repository):
 Exit status 1 means a blocking problem: a file of 100 MiB or more, a likely secret, or a generated
 artifact about to be committed or pushed. Files over 10 MiB only warn. The script never modifies the
 repository; it only runs read-only git commands.
+
+File lists never go on a git command line (Windows limits it to 32,767 characters: a large commit failed
+with WinError 206). The index and object lists are read whole and filtered here, object ids go to git on
+stdin, paths are NUL-separated (-z) and decoded as UTF-8 with surrogateescape, so spaces, newlines,
+Unicode and long paths are handled.
 """
 import argparse
 import fnmatch
@@ -16,6 +21,7 @@ import os
 import re
 import subprocess
 import sys
+import threading
 
 WARN = int(float(os.environ.get("ACUITY_AUDIT_WARN_MIB", 10)) * 1024 * 1024)  # overrides exist only for self-tests
 BLOCK = int(float(os.environ.get("ACUITY_AUDIT_BLOCK_MIB", 100)) * 1024 * 1024)
@@ -45,14 +51,74 @@ SECRETS = [
 
 
 def git(*args, data=None, check=True):
-    r = subprocess.run(["git", *args], input=data, capture_output=True, check=False)
+    """Run git with a fixed, short argument list (never a list of paths); data goes to stdin."""
+    try:
+        r = subprocess.run(["git", *args], input=data, capture_output=True, check=False)
+    except OSError as e:  # git missing from PATH, or the OS refused the command line
+        sys.exit(f"repo_audit: cannot run git {' '.join(args[:2])}: {e}")
     if check and r.returncode:
-        sys.exit(f"repo_audit: git {' '.join(args)} failed: {r.stderr.decode(errors='replace').strip()}")
+        sys.exit(f"repo_audit: git {' '.join(args[:4])} failed: {r.stderr.decode(errors='replace').strip()}")
     return r.stdout
 
 
 def lines(out):
     return [l for l in out.decode("utf-8", errors="replace").split("\n") if l]
+
+
+def zpaths(out):
+    """NUL-separated git output (-z) -> str; surrogateescape keeps any byte sequence round-trippable."""
+    return [p.decode("utf-8", errors="surrogateescape") for p in out.split(b"\0") if p]
+
+
+def index_entries():
+    """{path: object id} for every stage-0 (or, if conflicted, first) entry of the index, from one ls-files."""
+    idx = {}
+    for rec in zpaths(git("ls-files", "-s", "-z")):
+        meta, _, path = rec.partition("\t")
+        parts = meta.split()
+        if len(parts) == 3 and (path not in idx or parts[2] == "0"):
+            idx[path] = parts[1]
+    return idx
+
+
+def show(path):
+    """Printable form of a path (undecodable bytes shown escaped)."""
+    return path.encode("utf-8", errors="surrogateescape").decode("utf-8", errors="backslashreplace")
+
+
+def read_blobs(objects):
+    """{object id: content} for the blob objects among `objects`, via one `git cat-file --batch` (ids on stdin)."""
+    objects = list(dict.fromkeys(objects))
+    if not objects:
+        return {}
+    try:
+        p = subprocess.Popen(["git", "cat-file", "--batch"], stdin=subprocess.PIPE, stdout=subprocess.PIPE,
+                             stderr=subprocess.DEVNULL)
+    except OSError as e:
+        sys.exit(f"repo_audit: cannot run git cat-file: {e}")
+
+    def feed():  # writer thread: stdout is read concurrently, so neither pipe can fill and deadlock
+        try:
+            p.stdin.write("".join(o + "\n" for o in objects).encode())
+        finally:
+            p.stdin.close()
+    t = threading.Thread(target=feed, daemon=True)
+    t.start()
+    out = {}
+    for _ in objects:
+        head = p.stdout.readline().split()
+        if len(head) == 3:  # "<id> <type> <size>", then <size> bytes and a newline
+            size = int(head[2])
+            data = p.stdout.read(size)
+            p.stdout.read(1)
+            if head[1] == b"blob":
+                out[head[0].decode()] = data
+        elif not head:  # git stopped early
+            break
+    t.join()
+    p.stdout.close()
+    p.wait()
+    return out
 
 
 def mib(n):
@@ -101,33 +167,41 @@ class Report:
 def check_entries(rep, entries, read):
     """entries: [(path, size, object or None)]; read(path, object) -> bytes."""
     for path, size, obj in entries:
+        name = show(path)
         if size >= BLOCK:
-            rep.block.append(f"{path} is {mib(size)} (limit {mib(BLOCK)})")
+            rep.block.append(f"{name} is {mib(size)} (limit {mib(BLOCK)})")
         elif size > WARN:
-            rep.warn.append(f"{path} is {mib(size)} (over {mib(WARN)})")
+            rep.warn.append(f"{name} is {mib(size)} (over {mib(WARN)})")
         if generated(path):
-            rep.block.append(f"{path} looks like a generated or local-only file")
+            rep.block.append(f"{name} looks like a generated or local-only file")
         if size <= SCAN_LIMIT:
             hits = scan_secret(read(path, obj))
             if hits:
-                rep.block.append(f"{path}: possible {', '.join(hits)}")
+                rep.block.append(f"{name}: possible {', '.join(hits)}")
+
+
+def check_blobs(rep, entries):
+    """check_entries for index / history objects; the scanned contents come from one cat-file batch."""
+    contents = read_blobs([o for _, s, o in entries if o and s <= SCAN_LIMIT])
+    check_entries(rep, entries, lambda p, o: contents.get(o, b""))
+
+
+def ignored_but_tracked(rep, note):
+    for p in zpaths(git("ls-files", "-ci", "--exclude-standard", "-z")):
+        rep.warn.append(f"{show(p)} is tracked but matches .gitignore{note}")
 
 
 def staged():
     rep = Report()
     entries = []
-    raw =git("diff", "--cached", "--name-only", "--no-renames", "-z", "--diff-filter=ACMRT").split(b"\0")
-    paths = [p.decode("utf-8", errors="replace") for p in raw if p]
+    paths = zpaths(git("diff", "--cached", "--name-only", "--no-renames", "-z", "--diff-filter=ACMRT"))
     if paths:
-        idx = {}
-        for l in lines(git("ls-files", "-s", "-z", "--", *paths).replace(b"\0", b"\n")):
-            meta, path = l.split("\t", 1)
-            idx[path] = meta.split()[1]
-        sizes = blob_sizes(list(idx.values()))
-        entries = [(p, sizes.get(idx.get(p, ""), 0), idx.get(p)) for p in paths if p in idx]
-    check_entries(rep, entries, lambda p, o: git("cat-file", "blob", o))
-    for p in lines(git("ls-files", "-ci", "--exclude-standard")):
-        rep.warn.append(f"{p} is tracked but matches .gitignore (not untracked automatically)")
+        idx = index_entries()  # the whole index in one call, filtered here (no path list on the command line)
+        sizes = blob_sizes(list(set(idx[p] for p in paths if p in idx)))
+        # gitlinks (submodule commits) and other non-blobs have no size entry: size 0, nothing to scan
+        entries = [(p, sizes.get(idx[p], 0), idx[p] if idx[p] in sizes else None) for p in paths if p in idx]
+    check_blobs(rep, entries)
+    ignored_but_tracked(rep, " (not untracked automatically)")
     return rep.finish(f"pre-commit audit of {len(entries)} staged files")
 
 
@@ -146,16 +220,18 @@ def push():
             if path and oid not in seen:
                 objs[oid] = path
         seen.update(objs)
-        for oid, size in blob_sizes(list(objs)).items():
-            path = objs[oid]
+        sizes = blob_sizes(list(objs))
+        contents = read_blobs([o for o, s in sizes.items() if s <= SCAN_LIMIT])
+        for oid, size in sizes.items():
+            path = show(objs[oid])
             if size >= BLOCK:
                 rep.block.append(f"{path} ({oid[:10]}) is {mib(size)} in the pushed commits (limit {mib(BLOCK)})")
             elif size > WARN:
                 rep.warn.append(f"{path} ({oid[:10]}) is {mib(size)} in the pushed commits")
-            if generated(path):
+            if generated(objs[oid]):
                 rep.block.append(f"{path} ({oid[:10]}) looks like a generated or local-only file")
             if size <= SCAN_LIMIT:
-                hits = scan_secret(git("cat-file", "blob", oid))
+                hits = scan_secret(contents.get(oid, b""))
                 if hits:
                     rep.block.append(f"{path} ({oid[:10]}): possible {', '.join(hits)}")
     return rep.finish(f"pre-push audit of {len(seen)} new objects")
@@ -164,21 +240,30 @@ def push():
 def full(deep):
     rep = Report()
     top = git("rev-parse", "--show-toplevel").decode().strip()
-    tracked = []
-    for l in lines(git("ls-files", "-s", "-z").replace(b"\0", b"\n")):
-        meta, path = l.split("\t", 1)
-        tracked.append((path, meta.split()[1]))
-    sizes = blob_sizes([o for _, o in tracked])
-    entries = [(p, sizes.get(o, 0), o) for p, o in tracked]
-    check_entries(rep, entries, lambda p, o: git("cat-file", "blob", o))
-    untracked = [p for p in lines(git("ls-files", "-o", "--exclude-standard", "-z").replace(b"\0", b"\n"))]
+    tracked = list(index_entries().items())
+    sizes = blob_sizes(list(set(o for _, o in tracked)))
+    entries = [(p, sizes.get(o, 0), o if o in sizes else None) for p, o in tracked]
+    check_blobs(rep, entries)
+    untracked = zpaths(git("ls-files", "-o", "--exclude-standard", "-z"))
+
+    def fs(p):  # Windows paths over MAX_PATH need the extended-length prefix unless long paths are enabled
+        full = os.path.abspath(os.path.join(top, p))
+        return "\\\\?\\" + full.replace("/", "\\") if os.name == "nt" and len(full) >= 240 and not full.startswith("\\\\") else full
+
     def read_file(p, _):
-        with open(os.path.join(top, p), "rb") as f:
-            return f.read(SCAN_LIMIT + 1)
-    loose = [(p, os.path.getsize(os.path.join(top, p)), None) for p in untracked]
+        try:
+            with open(fs(p), "rb") as f:
+                return f.read(SCAN_LIMIT + 1)
+        except OSError:
+            return b""
+    loose = []
+    for p in untracked:
+        try:
+            loose.append((p, os.path.getsize(fs(p)), None))
+        except OSError as e:  # removed or unreadable since the listing
+            rep.warn.append(f"{show(p)} could not be read ({e.__class__.__name__}); not scanned")
     check_entries(rep, loose, read_file)
-    for p in lines(git("ls-files", "-ci", "--exclude-standard")):
-        rep.warn.append(f"{p} is tracked but matches .gitignore; remediation needs `git rm --cached` by the owner")
+    ignored_but_tracked(rep, "; remediation needs `git rm --cached` by the owner")
     total = sum(s for _, s, _ in entries)
     print(f"Tracked: {len(entries)} files, {mib(total)} (budget {mib(TREE_BUDGET)})")
     if total > TREE_BUDGET:
@@ -207,7 +292,10 @@ def main():
     g.add_argument("--push", action="store_true")
     g.add_argument("--deep", action="store_true")
     a = ap.parse_args()
-    os.chdir(git("rev-parse", "--show-toplevel").decode().strip())
+    for stream in (sys.stdout, sys.stderr):  # hook output goes to a pipe (cp1252 by default on Windows): write
+        if hasattr(stream, "reconfigure"):    # UTF-8 like git itself, and never crash on an unencodable path
+            stream.reconfigure(encoding="utf-8", errors="backslashreplace")
+    os.chdir(git("rev-parse", "--show-toplevel").decode("utf-8", errors="surrogateescape").strip())
     sys.exit(staged() if a.staged else push() if a.push else full(a.deep))
 
 

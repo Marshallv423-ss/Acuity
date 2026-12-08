@@ -35,6 +35,10 @@ supplement, never replace, real D3D11 timing on the RTX 5070.
 ```
 bench\build_rti.bat
 python bench\_rti_baseline.py                       # -> research/claude_rti_baseline_p11.json
+python bench\_rti_baseline.py out.json shader.fx --jobs 4 --timeout 600 [--seed old.json ...]
+#   cached by generated SPIR-V (bench/ext/rti-cache/rga.json), incremental and resumable; see the docstring
+#   parallel RGA measured (4 identical runs, machine not idle): 297 s with 1 job, 192 s with 2, 157 s with 4.
+#   Other CPU or GPU jobs slow it a lot: the 44-run P17d + cap sweep took 2277 s alongside other work.
 python bench\_time_breakdown.py research\claude_timing_breakdown_p11.json
 set ACUITY_PERF_MODE=1 & python bench\_time_perfmode.py research\claude_timing_perfmode_p11.json
 ```

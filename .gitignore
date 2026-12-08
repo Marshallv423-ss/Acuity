@@ -112,3 +112,8 @@ desktop.ini
 *.dmp
 *.log
 !/bench/research/**/*.log
+
+# Model weights (regenerable: bench/_p17_alloc.py)
+*.pt
+*.pth
+*.ckpt

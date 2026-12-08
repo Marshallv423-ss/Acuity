@@ -1,0 +1,43 @@
+C:\Users\mrytm\AppData\Local\Programs\Python\Python312\Lib\site-packages\torchvision\models\_utils.py:208: UserWarning: The parameter 'pretrained' is deprecated since 0.13 and may be removed in the future, please use 'weights' instead.
+  warnings.warn(
+C:\Users\mrytm\AppData\Local\Programs\Python\Python312\Lib\site-packages\torchvision\models\_utils.py:223: UserWarning: Arguments other than a weight enum or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior is equivalent to passing `weights=AlexNet_Weights.IMAGENET1K_V1`. You can also use `weights=AlexNet_Weights.DEFAULT` to get the most up-to-date weights.
+  warnings.warn(msg)
+C:\Users\mrytm\AppData\Local\Programs\Python\Python312\Lib\site-packages\torchvision\models\_utils.py:223: UserWarning: Arguments other than a weight enum or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior is equivalent to passing `weights=VGG16_Weights.IMAGENET1K_V1`. You can also use `weights=VGG16_Weights.DEFAULT` to get the most up-to-date weights.
+  warnings.warn(msg)
+dynamic_town05#0 done 380s
+Traceback (most recent call last):
+  File "E:\sharpening\Acuity\bench\native_baselines.py", line 171, in draw
+    run_checked([RUNNER, src, inp, w, h, out, *args], env=runner_env(options))
+  File "E:\sharpening\Acuity\bench\native_baselines.py", line 65, in run_checked
+    return subprocess.run([str(a) for a in args], check=True, text=True, capture_output=True, **kwargs).stdout
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\mrytm\AppData\Local\Programs\Python\Python312\Lib\subprocess.py", line 571, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['E:\\sharpening\\Acuity\\bench\\gpu\\gpurun.exe', 'E:\\sharpening\\Acuity\\bench\\research\\native\\LumaSharpen_LumaSharpenPass_1056x1056_.hlsl', 'C:\\Users\\mrytm\\AppData\\Local\\Temp\\tmpo2tmgeeb\\in.f32', '1056', '1056', 'C:\\Users\\mrytm\\AppData\\Local\\Temp\\tmpo2tmgeeb\\out.f32', '0.65', '0.035', 'i1', '1.0', 'i0']' returned non-zero exit status 1.
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "E:\sharpening\Acuity\bench\ext\p17builds\ng_eval_v2.py", line 8, in <module>
+    runpy.run_path(str(B / "_ng_eval.py"), run_name="__main__")
+  File "<frozen runpy>", line 287, in run_path
+  File "<frozen runpy>", line 98, in _run_module_code
+  File "<frozen runpy>", line 88, in _run_code
+  File "E:\sharpening\Acuity\bench\_ng_eval.py", line 56, in <module>
+    main(sys.argv[1], sys.argv[2], sys.argv[3], sys.argv[4:] or None)
+  File "C:\Users\mrytm\AppData\Local\Programs\Python\Python312\Lib\site-packages\torch\utils\_contextlib.py", line 124, in decorate_context
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "E:\sharpening\Acuity\bench\_ng_eval.py", line 37, in main
+    y = torch.cat([q8(fn(x[j:j + CHUNK])[:, :3].clamp(0, 1)) for j in range(0, x.shape[0], CHUNK)])
+                      ^^^^^^^^^^^^^^^^^^
+  File "E:\sharpening\Acuity\bench\_p9_pareto.py", line 22, in <lambda>
+    def native(name, vals): return lambda x: batch(Setting(name, vals), torch.cat((x, torch.ones_like(x[:, :1])), 1)).to(x.device)[:, :3]
+                                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\sharpening\Acuity\bench\native_baselines.py", line 234, in batch
+    out = draw(setting, atlas)[:c]
+          ^^^^^^^^^^^^^^^^^^^^
+  File "E:\sharpening\Acuity\bench\native_baselines.py", line 173, in draw
+    raise RuntimeError(f"{setting.name}: {exc.stderr}") from exc
+RuntimeError: LumaSharpen 0.65/0.035/1/1.0: FAILED D3D11CreateDevice(nullptr, D3D_DRIVER_TYPE_HARDWARE, nullptr, 0, &fl, 1, D3D11_SDK_VERSION, &dev, nullptr, &ctx) (0x8876017c) line 70
+

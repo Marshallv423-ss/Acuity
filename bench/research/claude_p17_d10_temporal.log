@@ -1,0 +1,27 @@
+Clip_01_0
+Clip_01_69
+Clip_01_138
+Clip_02_0
+Clip_02_69
+Clip_02_138
+Clip_03_0
+Clip_03_69
+Clip_03_138
+D7+D8 soft S0.4          g 1.122 tg 1.067 tg_hf 1.151 cflick 1.177
+D7+D8 soft S0.8          g 1.199 tg 1.121 tg_hf 1.302 cflick 1.195
+D7+D8 soft S1.2          g 1.247 tg 1.161 tg_hf 1.432 cflick 1.212
+D7+D8 soft S1.6          g 1.277 tg 1.191 tg_hf 1.537 cflick 1.225
+D7+D8 soft S2.4          g 1.312 tg 1.232 tg_hf 1.688 cflick 1.243
+D7+D8 soft S3.2          g 1.331 tg 1.258 tg_hf 1.787 cflick 1.254
+P16 HQ S0.4              g 1.130 tg 1.076 tg_hf 1.188 cflick 1.191
+P16 HQ S0.8              g 1.212 tg 1.136 tg_hf 1.369 cflick 1.212
+P16 HQ S1.2              g 1.262 tg 1.181 tg_hf 1.523 cflick 1.230
+P16 HQ S1.6              g 1.293 tg 1.214 tg_hf 1.645 cflick 1.243
+P16 HQ S2.4              g 1.327 tg 1.259 tg_hf 1.815 cflick 1.261
+P16 HQ S3.2              g 1.345 tg 1.287 tg_hf 1.921 cflick 1.272
+local D7+D8 soft S0.4    g 1.119 tg 1.065 tg_hf 1.145 cflick 1.174
+local D7+D8 soft S0.8    g 1.195 tg 1.117 tg_hf 1.290 cflick 1.192
+local D7+D8 soft S1.2    g 1.242 tg 1.156 tg_hf 1.416 cflick 1.209
+local D7+D8 soft S1.6    g 1.272 tg 1.185 tg_hf 1.520 cflick 1.223
+local D7+D8 soft S2.4    g 1.306 tg 1.226 tg_hf 1.669 cflick 1.241
+local D7+D8 soft S3.2    g 1.326 tg 1.252 tg_hf 1.768 cflick 1.252

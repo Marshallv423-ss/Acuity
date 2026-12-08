@@ -1,7 +1,7 @@
 """GPU output equivalence of an optimization candidate against the production shader (skill section 3).
 Renders real 8-bit game frames (FH6 FSR 4 dev crops, Dawnwalker DLSS captures) through gpurun with both shaders in
 every tier, adaptive modes 0/1/2, the compute path and the debug views, and reports the max |difference| in 8-bit
-codes. usage: python _equiv_gpu.py candidate.fx [out.json]"""
+codes. usage: python _equiv_gpu.py candidate.fx [out.json] [compute]"""
 import json, sys, tempfile
 from pathlib import Path
 import numpy as np, torch
@@ -38,6 +38,8 @@ if __name__ == "__main__":
     cases = [(f, False, a, Controls()) for f in (0, 1, 2) for a in (0, 1, 2)]
     cases += [(0, True, 1, Controls()), (f, False, 1, Controls(debug=1)) if (f := 0) == 0 else None, (2, False, 1, Controls(debug=2)),
               (0, False, 1, Controls(strength=4.0)), (2, False, 1, Controls(strength=0.0)), (1, False, 1, Controls(preset=3))]
+    if len(sys.argv) > 3 and sys.argv[3] == "compute":  # compute path only: HQ/Fast x adaptive 0/1/2 x debug views 0-5
+        cases = [(f, True, a, Controls(debug=v)) for f in (0, 1) for a in (0, 1, 2) for v in range(6)]
     res = {}
     for i, img in enumerate(frames()):
         img = (img.clamp(0, 1) * 255).round() / 255

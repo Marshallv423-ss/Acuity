@@ -1,0 +1,88 @@
+18 configs, 72 RGA runs: 4 from cache, 68 to run with 6 jobs (DXBC and keys 18.7 s)
+[1/68] HQ A0 | spirv normal gfx1100: ok (112 s, ETA 7535 s)
+[2/68] HQ A0 | spirv perf gfx1201: ok (113 s, ETA 3721 s)
+[3/68] HQ A0 | spirv perf gfx1100: ok (113 s, ETA 2443 s)
+[4/68] HQ A0 | spirv normal gfx1201: ok (113 s, ETA 1805 s)
+[5/68] HQ A1 | spirv perf gfx1201: ok (386 s, ETA 4865 s)
+[6/68] HQ A1 | spirv perf gfx1100: ok (386 s, ETA 3992 s)
+[7/68] HQ A1 | spirv normal gfx1100: ok (487 s, ETA 4241 s)
+[8/68] HQ A2 | spirv perf gfx1201: ok (487 s, ETA 3656 s)
+[9/68] HQ A2 | spirv perf gfx1100: ok (489 s, ETA 3203 s)
+[10/68] HQ A1 | spirv normal gfx1201: ok (489 s, ETA 2835 s)
+[11/68] Fast A0 | spirv perf gfx1100: ok (589 s, ETA 3051 s)
+[12/68] Fast A0 | spirv perf gfx1201: ok (590 s, ETA 2755 s)
+[13/68] Fast A0 | spirv normal gfx1201: ok (592 s, ETA 2503 s)
+[14/68] Fast A0 | spirv normal gfx1100: ok (592 s, ETA 2282 s)
+[15/68] HQ A2 | spirv normal gfx1100: ok (733 s, ETA 2590 s)
+[16/68] HQ A2 | spirv normal gfx1201: ok (733 s, ETA 2382 s)
+[17/68] Fast A1 | spirv perf gfx1100: ok (865 s, ETA 2594 s)
+[18/68] Fast A1 | spirv perf gfx1201: ok (867 s, ETA 2409 s)
+[19/68] Fast A1 | spirv normal gfx1201: ok (870 s, ETA 2243 s)
+[20/68] Fast A1 | spirv normal gfx1100: ok (870 s, ETA 2087 s)
+[21/68] Fast A2 | spirv perf gfx1100: ok (1027 s, ETA 2298 s)
+[22/68] Fast A2 | spirv perf gfx1201: ok (1029 s, ETA 2151 s)
+[23/68] Fast A2 | spirv normal gfx1201: ok (1175 s, ETA 2298 s)
+[24/68] Fast A2 | spirv normal gfx1100: ok (1175 s, ETA 2153 s)
+[25/68] Lite A1 | spirv perf gfx1201: ok (1178 s, ETA 2027 s)
+[26/68] Lite A1 | spirv perf gfx1100: ok (1178 s, ETA 1903 s)
+[27/68] Lite A1 | spirv normal gfx1100: ok (1324 s, ETA 2010 s)
+[28/68] Lite A1 | spirv normal gfx1201: ok (1327 s, ETA 1895 s)
+[29/68] Lite A2 | spirv perf gfx1201: ok (1464 s, ETA 1969 s)
+[30/68] Lite A2 | spirv perf gfx1100: ok (1464 s, ETA 1855 s)
+[31/68] Lite A2 | spirv normal gfx1201: ok (1471 s, ETA 1756 s)
+[32/68] Lite A2 | spirv normal gfx1100: ok (1471 s, ETA 1655 s)
+[33/68] HQ A1 compute | spirv perf gfx1100: ok (1660 s, ETA 1761 s)
+[34/68] HQ A1 compute | spirv perf gfx1201: ok (1666 s, ETA 1666 s)
+[35/68] HQ A1 compute | spirv normal gfx1100: ok (1804 s, ETA 1701 s)
+[36/68] HQ A1 compute | spirv normal gfx1201: ok (1804 s, ETA 1604 s)
+[37/68] HQ A1 temporal | spirv perf gfx1100: ok (1810 s, ETA 1517 s)
+[38/68] HQ A1 temporal | spirv perf gfx1201: ok (1810 s, ETA 1429 s)
+[39/68] HQ A1 temporal | spirv normal gfx1100: ok (1997 s, ETA 1485 s)
+[40/68] HQ A1 temporal | spirv normal gfx1201: ok (2003 s, ETA 1402 s)
+[41/68] Lite A1 temporal | spirv perf gfx1100: ok (2095 s, ETA 1380 s)
+[42/68] Lite A1 temporal | spirv perf gfx1201: ok (2095 s, ETA 1297 s)
+[43/68] Lite A1 temporal | spirv normal gfx1100: ok (2101 s, ETA 1221 s)
+[44/68] Lite A1 temporal | spirv normal gfx1201: ok (2101 s, ETA 1146 s)
+[45/68] HQ A1 scRGB | spirv perf gfx1201: ok (2187 s, ETA 1118 s)
+[46/68] HQ A1 scRGB | spirv perf gfx1100: ok (2187 s, ETA 1046 s)
+[47/68] Lite A1 scRGB | spirv perf gfx1201: ok (2187 s, ETA 977 s)
+[48/68] Lite A1 scRGB | spirv perf gfx1100: ok (2187 s, ETA 911 s)
+[49/68] HQ A1 scRGB | spirv normal gfx1100: ok (2187 s, ETA 848 s)
+[50/68] HQ A1 scRGB | spirv normal gfx1201: ok (2187 s, ETA 787 s)
+[51/68] Lite A1 scRGB | spirv normal gfx1100: ok (2187 s, ETA 729 s)
+[52/68] Lite A1 scRGB | spirv normal gfx1201: ok (2187 s, ETA 673 s)
+[53/68] HQ A1 PQ | spirv perf gfx1100: ok (2187 s, ETA 619 s)
+[54/68] HQ A1 PQ | spirv normal gfx1100: ok (2187 s, ETA 567 s)
+[55/68] HQ A1 PQ | spirv perf gfx1201: ok (2187 s, ETA 517 s)
+[56/68] HQ A1 PQ | spirv normal gfx1201: ok (2187 s, ETA 469 s)
+[57/68] Lite A1 PQ | spirv perf gfx1100: ok (2187 s, ETA 422 s)
+[58/68] Lite A1 PQ | spirv perf gfx1201: ok (2187 s, ETA 377 s)
+[59/68] HQ A1 HLG | spirv normal gfx1100: ERROR  (2187 s, ETA 334 s)
+[60/68] HQ A1 HLG | spirv normal gfx1201: ERROR  (2187 s, ETA 292 s)
+[61/68] Lite A1 PQ | spirv normal gfx1100: ok (2187 s, ETA 251 s)
+[62/68] Lite A1 HLG | spirv perf gfx1100: ERROR  (2187 s, ETA 212 s)
+[63/68] Lite A1 PQ | spirv normal gfx1201: ok (2187 s, ETA 174 s)
+[64/68] Lite A1 HLG | spirv perf gfx1201: ERROR  (2188 s, ETA 137 s)
+[65/68] Lite A1 HLG | spirv normal gfx1201: ERROR  (2188 s, ETA 101 s)
+[66/68] Lite A1 HLG | spirv normal gfx1100: ERROR  (2188 s, ETA 66 s)
+[67/68] HQ A1 HLG | spirv perf gfx1201: ok (2188 s, ETA 33 s)
+[68/68] HQ A1 HLG | spirv perf gfx1100: ok (2188 s, ETA 0 s)
+HQ A0 {'E__AcuityPS': (339, 21, 80)}
+HQ A1 {'E__AcuityBlockPS': (152, 8, 38), 'E__AcuityCellPS': (901, 64, 221), 'E__AcuityScalePS': (35, 9, 19), 'E__AcuityGradientPS': (408, 25, 59), 'E__AcuityPS': (559, 30, 113)}
+HQ A2 {'E__AcuityBlockPS': (152, 8, 38), 'E__AcuityCellPS': (901, 64, 221), 'E__AcuityScalePS': (35, 9, 19), 'E__AcuityGradientPS': (408, 25, 59), 'E__AcuityPS': (560, 30, 113)}
+Fast A0 {'E__AcuityPS': (284, 13, 49)}
+Fast A1 {'E__AcuityBlockPS': (152, 8, 38), 'E__AcuityCellPS': (901, 64, 221), 'E__AcuityScalePS': (35, 9, 19), 'E__AcuityPS': (338, 18, 54)}
+Fast A2 {'E__AcuityBlockPS': (152, 8, 38), 'E__AcuityCellPS': (901, 64, 221), 'E__AcuityScalePS': (35, 9, 19), 'E__AcuityPS': (339, 18, 55)}
+Lite A0 {'E__AcuityPS': (106, 5, 25)}
+Lite A1 {'E__AcuityBlockPS': (152, 8, 38), 'E__AcuityCellPS': (901, 64, 221), 'E__AcuityScalePS': (35, 9, 19), 'E__AcuityPS': (170, 14, 45)}
+Lite A2 {'E__AcuityBlockPS': (152, 8, 38), 'E__AcuityCellPS': (901, 64, 221), 'E__AcuityScalePS': (35, 9, 19), 'E__AcuityPS': (171, 14, 48)}
+HQ A1 compute {'E__AcuityBlockPS': (152, 8, 38), 'E__AcuityCellPS': (901, 64, 221), 'E__AcuityScalePS': (35, 9, 19), 'E__AcuityCS_16_16_1': (254, 3, 47), 'E__AcuityApplyPS': (14, 2, 7)}
+HQ A1 temporal {'E__AcuityBlockPS': (152, 8, 38), 'E__AcuityCellPS': (901, 64, 221), 'E__AcuityScalePS': (35, 9, 19), 'E__AcuityCS_16_16_1': (313, 10, 47), 'E__AcuityApplyPS': (14, 2, 7)}
+Lite A1 temporal {'E__AcuityBlockPS': (152, 8, 38), 'E__AcuityCellPS': (901, 64, 221), 'E__AcuityScalePS': (35, 9, 19), 'E__AcuityPS': (170, 14, 45)}
+Traceback (most recent call last):
+  File "E:\sharpening\Acuity\bench\_rti_baseline.py", line 166, in <module>
+    main()
+  File "E:\sharpening\Acuity\bench\_rti_baseline.py", line 159, in main
+    print(name, {k: (v["isa"]["cost"], v["isa"]["vmem"], v["isa"]["vgprs"]) if isinstance(v, dict) and "isa" in v else v for k, v in main.items()}, flush=True)
+                     ~~~~~~~~^^^^^^^^
+KeyError: 'cost'

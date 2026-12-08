@@ -1,0 +1,12 @@
+  [20/216 configurations, 127 entries, 3 s]
+  [40/216 configurations, 255 entries, 5 s]
+  [60/216 configurations, 382 entries, 7 s]
+  [80/216 configurations, 506 entries, 8 s]
+  [100/216 configurations, 618 entries, 9 s]
+  [120/216 configurations, 737 entries, 12 s]
+  [140/216 configurations, 869 entries, 14 s]
+  [160/216 configurations, 992 entries, 15 s]
+  [180/216 configurations, 1124 entries, 17 s]
+  [200/216 configurations, 1232 entries, 18 s]
+  [216/216 configurations, 1324 entries, 20 s]
+1324 D3DCompile entry compiles, 0 with warnings or errors

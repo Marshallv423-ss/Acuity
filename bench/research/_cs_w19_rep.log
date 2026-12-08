@@ -1,0 +1,40 @@
+3840x2160 0.0625 ms  RCAS 0.2/False
+3840x2160 0.0750 ms  RCAS 1.0/True
+3840x2160 0.0775 ms  LumaSharpen 0.65/0.035/1/1.0
+3840x2160 0.0779 ms  LumaSharpen 0.65/0.035/3/1.0
+3840x2160 0.0818 ms  AMD CAS 0.0
+3840x2160 0.1020 ms  Original Acuity 1.0
+3840x2160 0.1121 ms  ReShade CAS 0.0/0.5
+3840x2160 0.1122 ms  ReShade CAS 0.0/1.0
+3840x2160 0.1190 ms  NIS 0.125
+3840x2160 0.1193 ms  NIS 0.5
+3840x2160 0.3408 ms  CSab Fast compute default
+3840x2160 0.3487 ms  P15 Fast compute default
+3840x2160 0.3653 ms  CSab HQ compute default
+3840x2160 0.3756 ms  P15 HQ compute default
+3840x2160 0.4254 ms  CSab Fast temporal default
+3840x2160 0.4334 ms  P15 Fast temporal default
+3840x2160 0.4599 ms  CSab HQ temporal default
+3840x2160 0.4658 ms  P15 HQ temporal default
+3840x2160 0.5872 ms  AdaptiveSharpen 0.25
+3840x2160 0.5906 ms  AdaptiveSharpen 1.0
+1920x1080 0.0153 ms  RCAS 0.2/False
+1920x1080 0.0184 ms  RCAS 1.0/True
+1920x1080 0.0189 ms  LumaSharpen 0.65/0.035/1/1.0
+1920x1080 0.0190 ms  LumaSharpen 0.65/0.035/3/1.0
+1920x1080 0.0201 ms  AMD CAS 0.0
+1920x1080 0.0250 ms  Original Acuity 1.0
+1920x1080 0.0274 ms  ReShade CAS 0.0/0.5
+1920x1080 0.0274 ms  ReShade CAS 0.0/1.0
+1920x1080 0.0290 ms  NIS 0.5
+1920x1080 0.0290 ms  NIS 0.125
+1920x1080 0.0744 ms  CSab Fast compute default
+1920x1080 0.0761 ms  P15 Fast compute default
+1920x1080 0.0803 ms  CSab HQ compute default
+1920x1080 0.0839 ms  P15 HQ compute default
+1920x1080 0.0899 ms  CSab Fast temporal default
+1920x1080 0.0919 ms  P15 Fast temporal default
+1920x1080 0.0978 ms  CSab HQ temporal default
+1920x1080 0.0983 ms  P15 HQ temporal default
+1920x1080 0.1355 ms  AdaptiveSharpen 0.25
+1920x1080 0.1426 ms  AdaptiveSharpen 1.0

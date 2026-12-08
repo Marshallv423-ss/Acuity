@@ -95,9 +95,11 @@ def band_highpass(y, q):
     c = t(0, 0)
     return c - ((1 - 2 * q) ** 2 * c + a * axis + o * off)
 BAND_SIGMA = None  # H23: Gaussian band kernel sigma (None = shipping q kernel)
+BAND_HP = None  # NG (2026-12-02) research toggle: callable(y) -> replacement for band_highpass(y, q) in every tier; None = shipping
 LITE_KERNEL = None  # H25 (W17): 5x5 blur weights (rows y, cols x, centre [2][2]) for Lite's band term; None = shipping
 QUIET_POOL = 1  # H2: blocks pooled k x k before the regional minimum (1 = shipping)
 SUPPORT_CURV = 0.0  # H1: weight of the 4-neighbour Laplacian in the grain-support structure energy
+SCRGB_GAIN = True  # P19: scRGB luma change as a capped luminance gain; False = P18 and earlier (equal shift of R, G, B)
 GAMUT = "clamp"  # SDR out-of-cube handling: "clamp" (limit the luma shift; P7) or "compress" (chroma toward the target; P6 and earlier)
 
 
@@ -120,7 +122,12 @@ def apply(rgb, luma, delta, confidence, space=1, debug=0):
         root1 = target / (1 - target)
         limit = 0.6 * root0.square() + 0.018
         shift = ((root1 - root0) * (root1 + root0)).clamp(-limit, limit)
-        out = (rgb + shift).clamp(-65504, 65504)
+        if SCRGB_GAIN:  # P19: luminance gain (keeps chromaticity), at most 2x; the rest added equally
+            lum = root0.square()
+            gain = torch.where(lum > 0, ((lum + shift) / lum.clamp_min(1e-30)).clamp(0, 2), torch.ones_like(lum))
+            out = (rgb * gain + (lum + shift - gain * lum).clamp_min(0)).clamp(-65504, 65504)
+        else:
+            out = (rgb + shift).clamp(-65504, 65504)
     elif space in (3, 4):
         linear = decode_hdr(rgb, space)
         center = dot_luma(linear, REC2020)
@@ -149,6 +156,9 @@ GATE_OPEN = (0.5, 0.5)  # H22: HQ/Fast band/pixel switch w = clamp((m - m0) / ta
 LIMIT_POOL = 0      # H21: limiter attenuation pooled over a (2k+1)^2 neighbourhood; 0 = per-pixel (shipping)
 LIMIT_MODE = "max"  # "max" (neighbourhood max ratio, then per-pixel) or "rms"
 LIMIT_GAIN = 1.0    # H21: extra pre-limit gain so the pooled limiter can be compared at matched intensity
+LIMIT_SP = None     # P17-SM: (S0, p) scales the limiter allowance by (Strength / S0)^p above S0; None = shipping
+DETAIL_HP = None    # P17-D8: callable(y, detail) -> replacement pixel-scale detail map (HQ/Fast analyze); None = shipping
+LIMIT_R5 = 0.0      # P17-SL: blend the band term's limit range toward the 5x5 extremes by LIMIT_R5 x (1 - gate); 0 = shipping
 BAND_CONTRAST = None  # H24 (W1): band gain x 1 / (1 + (span / c0)^p) with (c0, p); None = shipping (no contrast taper)
 USE_PEAK_GATE = True    # False reproduces the Codex frozen candidate
 HQ_GREEN_CUE = True     # False reproduces the Codex frozen candidate
@@ -287,13 +297,15 @@ def analyze(rgb, controls=Controls(), fast=False, space=1):
             edge = (edge.square() + (SUPPORT_CURV * (c - 0.25 * ((n + s) + (w + e)))).square()).sqrt()
         threshold2 = torch.as_tensor(threshold2, device=y.device, dtype=y.dtype)
         support = support * torch.where(threshold2 > 0, (edge.square() + 1e-12) / (edge.square() + threshold2 + 1e-12), torch.ones_like(edge))
-    amount = gain * support * (k1 * near + k2 * diag + k3 * far)
+    detail = k1 * near + k2 * diag + k3 * far
+    if DETAIL_HP is not None: detail = DETAIL_HP(y, detail)  # P17-D8 research toggle
+    amount = gain * support * detail
     if BAND is not None and ADAPTIVE:  # P9: band term where the region reads sharp (w < 1)
         mreg, quiet = regional(rgb, space)
         wgt = ((mreg - GATE_OPEN[0]) / GATE_OPEN[1]).clamp(0, 1)
         edge = 0.25 * ((e - w).abs() + (s - n).abs())
         band2 = grain_adjust * grain_adjust + (BAND[1] * NOISE_GAIN * quiet).square()
-        ub = BAND[0] * (strength * m) * (1 - stability * nyquist) * band_highpass(y, BAND[2]) * (edge.square() + 1e-12) / (edge.square() + band2 + 1e-12)
+        ub = BAND[0] * (strength * m) * (1 - stability * nyquist) * (BAND_HP(y) if BAND_HP else band_highpass(y, BAND[2])) * (edge.square() + 1e-12) / (edge.square() + band2 + 1e-12)
         if BAND_CONTRAST: ub = ub / (1 + (span / BAND_CONTRAST[0]) ** BAND_CONTRAST[1])
         amount = torch.where(wgt < 1, amount * wgt + ub * (1 - wgt), amount)
     extra = (margin + margin_adjust) * span
@@ -314,8 +326,21 @@ def analyze(rgb, controls=Controls(), fast=False, space=1):
         allowance = allowance * ((regional(rgb, space)[0] - PEAK_REGIONAL[0]) / PEAK_REGIONAL[1]).clamp(0, 1)
     gate_up = (peak_up * scale).clamp(0, 1) if USE_PEAK_GATE else 1.0
     gate_dn = (peak_dn * scale).clamp(0, 1) if USE_PEAK_GATE else 1.0
+    if LIMIT_R5 and BAND is not None and ADAPTIVE:  # P17-SL research toggle: band-term pixels limited by the 5x5 range
+        import torch.nn.functional as F
+        yp = F.pad(y, (2, 2, 2, 2), mode="replicate")
+        hi5, lo5 = F.max_pool2d(yp, 5, 1), -F.max_pool2d(-yp, 5, 1)
+        f = LIMIT_R5 * (1 - wgt)
+        hi, lo = hi + f * (hi5 - hi), lo + f * (lo5 - lo)
     upper = (hi - c) + extra + allowance * gate_up + EPS
     lower = (c - lo) + extra + allowance * gate_dn + EPS
+    if LIMIT_SP is not None and strength > LIMIT_SP[0]:  # P17-SM research toggle: allowance x (S / S0)^p above S0
+        f = (strength / LIMIT_SP[0]) ** LIMIT_SP[1]
+        if len(LIMIT_SP) > 2 and LIMIT_SP[2]:  # structure-aware: only peaks/ridges (peak gate) get the extra allowance
+            gu = (peak_up * scale).clamp(0, 1); gd = (peak_dn * scale).clamp(0, 1)
+            upper, lower = upper * (1 + (f - 1) * gu), lower * (1 + (f - 1) * gd)
+        else:
+            upper, lower = upper * f, lower * f
     ratio = amount / torch.where(amount >= 0, upper, lower)
     if LIMIT_POOL:  # H21 research toggle: share the limiter's attenuation over a neighbourhood (0 = shipping per-pixel)
         import torch.nn.functional as F
@@ -362,7 +387,7 @@ def lite_delta(rgb, controls=Controls(), space=1):
         wgt = ((mreg - 0.5) / 0.5).clamp(0, 1)
         edge = 0.25 * ((e - w).abs() + (s - n).abs())
         band2 = grain_adjust * grain_adjust + (BAND[1] * NOISE_GAIN * quiet).square()
-        hp = band_highpass(y, BAND[2]) if LITE_KERNEL is None or space == 2 else (lambda t2: t2(0, 0) - sum(float(LITE_KERNEL[j + 2][i + 2]) * t2(i, j) for i in range(-2, 3) for j in range(-2, 3) if LITE_KERNEL[j + 2][i + 2]))(taps(y, 2))
+        hp = BAND_HP(y) if BAND_HP else band_highpass(y, BAND[2]) if LITE_KERNEL is None or space == 2 else (lambda t2: t2(0, 0) - sum(float(LITE_KERNEL[j + 2][i + 2]) * t2(i, j) for i in range(-2, 3) for j in range(-2, 3) if LITE_KERNEL[j + 2][i + 2]))(taps(y, 2))
         ub = (BAND[0] * strength * m) * (1 - min(max(stability + 0.17, 0.0), 1.0) * nyquist) * hp
         ub = ub * (edge.square() + 1e-12) / (edge.square() + band2 + 1e-12)
         if BAND_CONTRAST: ub = ub / (1 + (span / BAND_CONTRAST[0]) ** BAND_CONTRAST[1])

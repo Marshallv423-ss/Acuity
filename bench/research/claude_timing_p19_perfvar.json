@@ -1,0 +1,278 @@
+{
+ "3840x2160": {
+  "P16 pixel": {
+   "median": 0.274192,
+   "min": 0.267664,
+   "max": 0.282451
+  },
+  "P16 compute": {
+   "median": 0.357817,
+   "min": 0.354571,
+   "max": 0.358326
+  },
+  "P16 temporal": {
+   "median": 0.387609,
+   "min": 0.386243,
+   "max": 0.390464
+  },
+  "P17 pixel": {
+   "median": 0.658405,
+   "min": 0.64987,
+   "max": 0.669269
+  },
+  "P17 compute": {
+   "median": 0.357955,
+   "min": 0.355158,
+   "max": 0.359391
+  },
+  "P17 temporal": {
+   "median": 0.386997,
+   "min": 0.385944,
+   "max": 0.388549
+  },
+  "P18 pixel": {
+   "median": 0.654607,
+   "min": 0.647757,
+   "max": 0.666947
+  },
+  "P18 compute": {
+   "median": 0.70231,
+   "min": 0.693049,
+   "max": 0.711436
+  },
+  "P18 temporal": {
+   "median": 0.739499,
+   "min": 0.728582,
+   "max": 0.746281
+  },
+  "Acuity pixel": {
+   "median": 0.681777,
+   "min": 0.662676,
+   "max": 0.695128
+  },
+  "Acuity compute": {
+   "median": 0.706082,
+   "min": 0.696821,
+   "max": 0.711218
+  },
+  "Acuity temporal": {
+   "median": 0.742554,
+   "min": 0.738467,
+   "max": 0.760296
+  },
+  "AcuityP19v_nosup pixel": {
+   "median": 0.657008,
+   "min": 0.649615,
+   "max": 0.660895
+  },
+  "AcuityP19v_nosup compute": {
+   "median": 0.700567,
+   "min": 0.694631,
+   "max": 0.707129
+  },
+  "AcuityP19v_nosup temporal": {
+   "median": 0.73879,
+   "min": 0.733704,
+   "max": 0.750834
+  },
+  "AcuityP19v_recompute pixel": {
+   "median": 0.680749,
+   "min": 0.674794,
+   "max": 0.690166
+  },
+  "AcuityP19v_recompute compute": {
+   "median": 0.708033,
+   "min": 0.701697,
+   "max": 0.713366
+  },
+  "AcuityP19v_recompute temporal": {
+   "median": 0.739046,
+   "min": 0.735339,
+   "max": 0.757324
+  }
+ },
+ "2560x1440": {
+  "P16 pixel": {
+   "median": 0.119766,
+   "min": 0.118332,
+   "max": 0.125282
+  },
+  "P16 compute": {
+   "median": 0.131738,
+   "min": 0.130849,
+   "max": 0.137181
+  },
+  "P16 temporal": {
+   "median": 0.145216,
+   "min": 0.144224,
+   "max": 0.154585
+  },
+  "P17 pixel": {
+   "median": 0.267535,
+   "min": 0.263852,
+   "max": 0.272996
+  },
+  "P17 compute": {
+   "median": 0.131796,
+   "min": 0.130629,
+   "max": 0.139746
+  },
+  "P17 temporal": {
+   "median": 0.147674,
+   "min": 0.144623,
+   "max": 0.151402
+  },
+  "P18 pixel": {
+   "median": 0.268911,
+   "min": 0.264287,
+   "max": 0.277894
+  },
+  "P18 compute": {
+   "median": 0.273664,
+   "min": 0.271765,
+   "max": 0.278914
+  },
+  "P18 temporal": {
+   "median": 0.288981,
+   "min": 0.286348,
+   "max": 0.293506
+  },
+  "Acuity pixel": {
+   "median": 0.27006,
+   "min": 0.264783,
+   "max": 0.277521
+  },
+  "Acuity compute": {
+   "median": 0.273755,
+   "min": 0.271123,
+   "max": 0.280255
+  },
+  "Acuity temporal": {
+   "median": 0.290218,
+   "min": 0.289478,
+   "max": 0.292293
+  },
+  "AcuityP19v_nosup pixel": {
+   "median": 0.269462,
+   "min": 0.263937,
+   "max": 0.276282
+  },
+  "AcuityP19v_nosup compute": {
+   "median": 0.273406,
+   "min": 0.271301,
+   "max": 0.276674
+  },
+  "AcuityP19v_nosup temporal": {
+   "median": 0.293166,
+   "min": 0.286373,
+   "max": 0.295964
+  },
+  "AcuityP19v_recompute pixel": {
+   "median": 0.268486,
+   "min": 0.264061,
+   "max": 0.273077
+  },
+  "AcuityP19v_recompute compute": {
+   "median": 0.276152,
+   "min": 0.274007,
+   "max": 0.281269
+  },
+  "AcuityP19v_recompute temporal": {
+   "median": 0.290921,
+   "min": 0.287826,
+   "max": 0.303
+  }
+ },
+ "1920x1080": {
+  "P16 pixel": {
+   "median": 0.068556,
+   "min": 0.068455,
+   "max": 0.069743
+  },
+  "P16 compute": {
+   "median": 0.078395,
+   "min": 0.077704,
+   "max": 0.07849
+  },
+  "P16 temporal": {
+   "median": 0.086716,
+   "min": 0.086042,
+   "max": 0.087053
+  },
+  "P17 pixel": {
+   "median": 0.145611,
+   "min": 0.144547,
+   "max": 0.150146
+  },
+  "P17 compute": {
+   "median": 0.078382,
+   "min": 0.077699,
+   "max": 0.079446
+  },
+  "P17 temporal": {
+   "median": 0.086705,
+   "min": 0.085766,
+   "max": 0.093515
+  },
+  "P18 pixel": {
+   "median": 0.145931,
+   "min": 0.144857,
+   "max": 0.153611
+  },
+  "P18 compute": {
+   "median": 0.154533,
+   "min": 0.150858,
+   "max": 0.157842
+  },
+  "P18 temporal": {
+   "median": 0.160725,
+   "min": 0.15842,
+   "max": 0.16645
+  },
+  "Acuity pixel": {
+   "median": 0.145849,
+   "min": 0.144773,
+   "max": 0.150363
+  },
+  "Acuity compute": {
+   "median": 0.154244,
+   "min": 0.150699,
+   "max": 0.172674
+  },
+  "Acuity temporal": {
+   "median": 0.164575,
+   "min": 0.15863,
+   "max": 0.17868
+  },
+  "AcuityP19v_nosup pixel": {
+   "median": 0.147666,
+   "min": 0.144618,
+   "max": 0.155461
+  },
+  "AcuityP19v_nosup compute": {
+   "median": 0.151131,
+   "min": 0.150402,
+   "max": 0.155874
+  },
+  "AcuityP19v_nosup temporal": {
+   "median": 0.160048,
+   "min": 0.157915,
+   "max": 0.165496
+  },
+  "AcuityP19v_recompute pixel": {
+   "median": 0.1492,
+   "min": 0.145044,
+   "max": 0.151673
+  },
+  "AcuityP19v_recompute compute": {
+   "median": 0.155586,
+   "min": 0.150765,
+   "max": 0.159536
+  },
+  "AcuityP19v_recompute temporal": {
+   "median": 0.161267,
+   "min": 0.158217,
+   "max": 0.16913
+  }
+ }
+}

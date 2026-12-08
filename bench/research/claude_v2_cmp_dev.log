@@ -1,0 +1,26 @@
+C:\Users\mrytm\AppData\Local\Programs\Python\Python312\Lib\site-packages\torchvision\models\_utils.py:208: UserWarning: The parameter 'pretrained' is deprecated since 0.13 and may be removed in the future, please use 'weights' instead.
+  warnings.warn(
+C:\Users\mrytm\AppData\Local\Programs\Python\Python312\Lib\site-packages\torchvision\models\_utils.py:223: UserWarning: Arguments other than a weight enum or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior is equivalent to passing `weights=AlexNet_Weights.IMAGENET1K_V1`. You can also use `weights=AlexNet_Weights.DEFAULT` to get the most up-to-date weights.
+  warnings.warn(msg)
+C:\Users\mrytm\AppData\Local\Programs\Python\Python312\Lib\site-packages\torchvision\models\_utils.py:223: UserWarning: Arguments other than a weight enum or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior is equivalent to passing `weights=VGG16_Weights.IMAGENET1K_V1`. You can also use `weights=VGG16_Weights.DEFAULT` to get the most up-to-date weights.
+  warnings.warn(msg)
+xess_input_scale#0 done 28s
+xess_input_scale#1 done 51s
+xess_input_scale#2 done 77s
+xess_input_scale#3 done 106s
+xess_input_scale#4 done 135s
+xess_input_scale#5 done 165s
+xess_input_scale#6 done 197s
+xess_input_scale#7 done 231s
+xess_input_scale#8 done 260s
+xess_input_scale#9 done 292s
+xess_input_scale#10 done 331s
+xess_input_scale#11 done 366s
+nppd_spp#12 done 395s
+nppd_spp#13 done 425s
+nppd_spp#14 done 455s
+nppd_spp#15 done 486s
+alsarr_shading_budget#16 done 515s
+alsarr_shading_budget#17 done 543s
+alsarr_shading_budget#18 done 577s
+alsarr_shading_budget#19 done 609s

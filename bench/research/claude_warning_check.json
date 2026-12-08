@@ -61,6 +61,17 @@
   "compute": 0,
   "space": 1,
   "adaptive": 1,
+  "entry": "F__AcuityGradientPS",
+  "exit_code": 0,
+  "warnings": []
+ },
+ {
+  "api": "D3D11",
+  "fast": 0,
+  "temporal": 0,
+  "compute": 0,
+  "space": 1,
+  "adaptive": 1,
   "entry": "F__AcuityPS",
   "exit_code": 0,
   "warnings": []
@@ -149,6 +160,17 @@
   "compute": 0,
   "space": 1,
   "adaptive": 2,
+  "entry": "F__AcuityGradientPS",
+  "exit_code": 0,
+  "warnings": []
+ },
+ {
+  "api": "D3D11",
+  "fast": 0,
+  "temporal": 0,
+  "compute": 0,
+  "space": 1,
+  "adaptive": 2,
   "entry": "F__AcuityPS",
   "exit_code": 0,
   "warnings": []
@@ -215,6 +237,17 @@
   "compute": 0,
   "space": 2,
   "adaptive": 1,
+  "entry": "F__AcuityGradientPS",
+  "exit_code": 0,
+  "warnings": []
+ },
+ {
+  "api": "D3D11",
+  "fast": 0,
+  "temporal": 0,
+  "compute": 0,
+  "space": 2,
+  "adaptive": 1,
   "entry": "F__AcuityPS",
   "exit_code": 0,
   "warnings": []
@@ -281,6 +314,17 @@
   "compute": 0,
   "space": 2,
   "adaptive": 2,
+  "entry": "F__AcuityGradientPS",
+  "exit_code": 0,
+  "warnings": []
+ },
+ {
+  "api": "D3D11",
+  "fast": 0,
+  "temporal": 0,
+  "compute": 0,
+  "space": 2,
+  "adaptive": 2,
   "entry": "F__AcuityPS",
   "exit_code": 0,
   "warnings": []
@@ -347,6 +391,17 @@
   "compute": 0,
   "space": 3,
   "adaptive": 1,
+  "entry": "F__AcuityGradientPS",
+  "exit_code": 0,
+  "warnings": []
+ },
+ {
+  "api": "D3D11",
+  "fast": 0,
+  "temporal": 0,
+  "compute": 0,
+  "space": 3,
+  "adaptive": 1,
   "entry": "F__AcuityPS",
   "exit_code": 0,
   "warnings": []
@@ -413,6 +468,17 @@
   "compute": 0,
   "space": 3,
   "adaptive": 2,
+  "entry": "F__AcuityGradientPS",
+  "exit_code": 0,
+  "warnings": []
+ },
+ {
+  "api": "D3D11",
+  "fast": 0,
+  "temporal": 0,
+  "compute": 0,
+  "space": 3,
+  "adaptive": 2,
   "entry": "F__AcuityPS",
   "exit_code": 0,
   "warnings": []
@@ -479,6 +545,17 @@
   "compute": 0,
   "space": 4,
   "adaptive": 1,
+  "entry": "F__AcuityGradientPS",
+  "exit_code": 0,
+  "warnings": []
+ },
+ {
+  "api": "D3D11",
+  "fast": 0,
+  "temporal": 0,
+  "compute": 0,
+  "space": 4,
+  "adaptive": 1,
   "entry": "F__AcuityPS",
   "exit_code": 0,
   "warnings": []
@@ -535,6 +612,17 @@
   "space": 4,
   "adaptive": 2,
   "entry": "F__AcuityScalePS",
+  "exit_code": 0,
+  "warnings": []
+ },
+ {
+  "api": "D3D11",
+  "fast": 0,
+  "temporal": 0,
+  "compute": 0,
+  "space": 4,
+  "adaptive": 2,
+  "entry": "F__AcuityGradientPS",
   "exit_code": 0,
   "warnings": []
  },
@@ -601,6 +689,17 @@
   "space": 1,
   "adaptive": 1,
   "entry": "F__AcuityScalePS",
+  "exit_code": 0,
+  "warnings": []
+ },
+ {
+  "api": "D3D11",
+  "fast": 0,
+  "temporal": 0,
+  "compute": 1,
+  "space": 1,
+  "adaptive": 1,
+  "entry": "F__AcuityGradientPS",
   "exit_code": 0,
   "warnings": []
  },
@@ -721,6 +820,17 @@
   "compute": 1,
   "space": 1,
   "adaptive": 2,
+  "entry": "F__AcuityGradientPS",
+  "exit_code": 0,
+  "warnings": []
+ },
+ {
+  "api": "D3D11",
+  "fast": 0,
+  "temporal": 0,
+  "compute": 1,
+  "space": 1,
+  "adaptive": 2,
   "entry": "E__AcuityCS_16_16_1",
   "exit_code": 0,
   "warnings": []
@@ -798,6 +908,17 @@
   "compute": 1,
   "space": 2,
   "adaptive": 1,
+  "entry": "F__AcuityGradientPS",
+  "exit_code": 0,
+  "warnings": []
+ },
+ {
+  "api": "D3D11",
+  "fast": 0,
+  "temporal": 0,
+  "compute": 1,
+  "space": 2,
+  "adaptive": 1,
   "entry": "E__AcuityCS_16_16_1",
   "exit_code": 0,
   "warnings": []
@@ -875,6 +996,17 @@
   "compute": 1,
   "space": 2,
   "adaptive": 2,
+  "entry": "F__AcuityGradientPS",
+  "exit_code": 0,
+  "warnings": []
+ },
+ {
+  "api": "D3D11",
+  "fast": 0,
+  "temporal": 0,
+  "compute": 1,
+  "space": 2,
+  "adaptive": 2,
   "entry": "E__AcuityCS_16_16_1",
   "exit_code": 0,
   "warnings": []
@@ -952,6 +1084,17 @@
   "compute": 1,
   "space": 3,
   "adaptive": 1,
+  "entry": "F__AcuityGradientPS",
+  "exit_code": 0,
+  "warnings": []
+ },
+ {
+  "api": "D3D11",
+  "fast": 0,
+  "temporal": 0,
+  "compute": 1,
+  "space": 3,
+  "adaptive": 1,
   "entry": "E__AcuityCS_16_16_1",
   "exit_code": 0,
   "warnings": []
@@ -1029,6 +1172,17 @@
   "compute": 1,
   "space": 3,
   "adaptive": 2,
+  "entry": "F__AcuityGradientPS",
+  "exit_code": 0,
+  "warnings": []
+ },
+ {
+  "api": "D3D11",
+  "fast": 0,
+  "temporal": 0,
+  "compute": 1,
+  "space": 3,
+  "adaptive": 2,
   "entry": "E__AcuityCS_16_16_1",
   "exit_code": 0,
   "warnings": []
@@ -1106,6 +1260,17 @@
   "compute": 1,
   "space": 4,
   "adaptive": 1,
+  "entry": "F__AcuityGradientPS",
+  "exit_code": 0,
+  "warnings": []
+ },
+ {
+  "api": "D3D11",
+  "fast": 0,
+  "temporal": 0,
+  "compute": 1,
+  "space": 4,
+  "adaptive": 1,
   "entry": "E__AcuityCS_16_16_1",
   "exit_code": 0,
   "warnings": []
@@ -1173,6 +1338,17 @@
   "space": 4,
   "adaptive": 2,
   "entry": "F__AcuityScalePS",
+  "exit_code": 0,
+  "warnings": []
+ },
+ {
+  "api": "D3D11",
+  "fast": 0,
+  "temporal": 0,
+  "compute": 1,
+  "space": 4,
+  "adaptive": 2,
+  "entry": "F__AcuityGradientPS",
   "exit_code": 0,
   "warnings": []
  },
@@ -1250,6 +1426,17 @@
   "space": 1,
   "adaptive": 1,
   "entry": "F__AcuityScalePS",
+  "exit_code": 0,
+  "warnings": []
+ },
+ {
+  "api": "D3D11",
+  "fast": 0,
+  "temporal": 1,
+  "compute": 0,
+  "space": 1,
+  "adaptive": 1,
+  "entry": "F__AcuityGradientPS",
   "exit_code": 0,
   "warnings": []
  },
@@ -1370,6 +1557,17 @@
   "compute": 0,
   "space": 1,
   "adaptive": 2,
+  "entry": "F__AcuityGradientPS",
+  "exit_code": 0,
+  "warnings": []
+ },
+ {
+  "api": "D3D11",
+  "fast": 0,
+  "temporal": 1,
+  "compute": 0,
+  "space": 1,
+  "adaptive": 2,
   "entry": "E__AcuityCS_16_16_1",
   "exit_code": 0,
   "warnings": []
@@ -1447,6 +1645,17 @@
   "compute": 0,
   "space": 2,
   "adaptive": 1,
+  "entry": "F__AcuityGradientPS",
+  "exit_code": 0,
+  "warnings": []
+ },
+ {
+  "api": "D3D11",
+  "fast": 0,
+  "temporal": 1,
+  "compute": 0,
+  "space": 2,
+  "adaptive": 1,
   "entry": "E__AcuityCS_16_16_1",
   "exit_code": 0,
   "warnings": []
@@ -1524,6 +1733,17 @@
   "compute": 0,
   "space": 2,
   "adaptive": 2,
+  "entry": "F__AcuityGradientPS",
+  "exit_code": 0,
+  "warnings": []
+ },
+ {
+  "api": "D3D11",
+  "fast": 0,
+  "temporal": 1,
+  "compute": 0,
+  "space": 2,
+  "adaptive": 2,
   "entry": "E__AcuityCS_16_16_1",
   "exit_code": 0,
   "warnings": []
@@ -1601,6 +1821,17 @@
   "compute": 0,
   "space": 3,
   "adaptive": 1,
+  "entry": "F__AcuityGradientPS",
+  "exit_code": 0,
+  "warnings": []
+ },
+ {
+  "api": "D3D11",
+  "fast": 0,
+  "temporal": 1,
+  "compute": 0,
+  "space": 3,
+  "adaptive": 1,
   "entry": "E__AcuityCS_16_16_1",
   "exit_code": 0,
   "warnings": []
@@ -1678,6 +1909,17 @@
   "compute": 0,
   "space": 3,
   "adaptive": 2,
+  "entry": "F__AcuityGradientPS",
+  "exit_code": 0,
+  "warnings": []
+ },
+ {
+  "api": "D3D11",
+  "fast": 0,
+  "temporal": 1,
+  "compute": 0,
+  "space": 3,
+  "adaptive": 2,
   "entry": "E__AcuityCS_16_16_1",
   "exit_code": 0,
   "warnings": []
@@ -1755,6 +1997,17 @@
   "compute": 0,
   "space": 4,
   "adaptive": 1,
+  "entry": "F__AcuityGradientPS",
+  "exit_code": 0,
+  "warnings": []
+ },
+ {
+  "api": "D3D11",
+  "fast": 0,
+  "temporal": 1,
+  "compute": 0,
+  "space": 4,
+  "adaptive": 1,
   "entry": "E__AcuityCS_16_16_1",
   "exit_code": 0,
   "warnings": []
@@ -1822,6 +2075,17 @@
   "space": 4,
   "adaptive": 2,
   "entry": "F__AcuityScalePS",
+  "exit_code": 0,
+  "warnings": []
+ },
+ {
+  "api": "D3D11",
+  "fast": 0,
+  "temporal": 1,
+  "compute": 0,
+  "space": 4,
+  "adaptive": 2,
+  "entry": "F__AcuityGradientPS",
   "exit_code": 0,
   "warnings": []
  },
@@ -1899,6 +2163,17 @@
   "space": 1,
   "adaptive": 1,
   "entry": "F__AcuityScalePS",
+  "exit_code": 0,
+  "warnings": []
+ },
+ {
+  "api": "D3D11",
+  "fast": 0,
+  "temporal": 1,
+  "compute": 1,
+  "space": 1,
+  "adaptive": 1,
+  "entry": "F__AcuityGradientPS",
   "exit_code": 0,
   "warnings": []
  },
@@ -2019,6 +2294,17 @@
   "compute": 1,
   "space": 1,
   "adaptive": 2,
+  "entry": "F__AcuityGradientPS",
+  "exit_code": 0,
+  "warnings": []
+ },
+ {
+  "api": "D3D11",
+  "fast": 0,
+  "temporal": 1,
+  "compute": 1,
+  "space": 1,
+  "adaptive": 2,
   "entry": "E__AcuityCS_16_16_1",
   "exit_code": 0,
   "warnings": []
@@ -2096,6 +2382,17 @@
   "compute": 1,
   "space": 2,
   "adaptive": 1,
+  "entry": "F__AcuityGradientPS",
+  "exit_code": 0,
+  "warnings": []
+ },
+ {
+  "api": "D3D11",
+  "fast": 0,
+  "temporal": 1,
+  "compute": 1,
+  "space": 2,
+  "adaptive": 1,
   "entry": "E__AcuityCS_16_16_1",
   "exit_code": 0,
   "warnings": []
@@ -2173,6 +2470,17 @@
   "compute": 1,
   "space": 2,
   "adaptive": 2,
+  "entry": "F__AcuityGradientPS",
+  "exit_code": 0,
+  "warnings": []
+ },
+ {
+  "api": "D3D11",
+  "fast": 0,
+  "temporal": 1,
+  "compute": 1,
+  "space": 2,
+  "adaptive": 2,
   "entry": "E__AcuityCS_16_16_1",
   "exit_code": 0,
   "warnings": []
@@ -2250,6 +2558,17 @@
   "compute": 1,
   "space": 3,
   "adaptive": 1,
+  "entry": "F__AcuityGradientPS",
+  "exit_code": 0,
+  "warnings": []
+ },
+ {
+  "api": "D3D11",
+  "fast": 0,
+  "temporal": 1,
+  "compute": 1,
+  "space": 3,
+  "adaptive": 1,
   "entry": "E__AcuityCS_16_16_1",
   "exit_code": 0,
   "warnings": []
@@ -2327,6 +2646,17 @@
   "compute": 1,
   "space": 3,
   "adaptive": 2,
+  "entry": "F__AcuityGradientPS",
+  "exit_code": 0,
+  "warnings": []
+ },
+ {
+  "api": "D3D11",
+  "fast": 0,
+  "temporal": 1,
+  "compute": 1,
+  "space": 3,
+  "adaptive": 2,
   "entry": "E__AcuityCS_16_16_1",
   "exit_code": 0,
   "warnings": []
@@ -2404,6 +2734,17 @@
   "compute": 1,
   "space": 4,
   "adaptive": 1,
+  "entry": "F__AcuityGradientPS",
+  "exit_code": 0,
+  "warnings": []
+ },
+ {
+  "api": "D3D11",
+  "fast": 0,
+  "temporal": 1,
+  "compute": 1,
+  "space": 4,
+  "adaptive": 1,
   "entry": "E__AcuityCS_16_16_1",
   "exit_code": 0,
   "warnings": []
@@ -2471,6 +2812,17 @@
   "space": 4,
   "adaptive": 2,
   "entry": "F__AcuityScalePS",
+  "exit_code": 0,
+  "warnings": []
+ },
+ {
+  "api": "D3D11",
+  "fast": 0,
+  "temporal": 1,
+  "compute": 1,
+  "space": 4,
+  "adaptive": 2,
+  "entry": "F__AcuityGradientPS",
   "exit_code": 0,
   "warnings": []
  },
@@ -7255,6 +7607,17 @@
   "compute": 0,
   "space": 1,
   "adaptive": 1,
+  "entry": "F__AcuityGradientPS",
+  "exit_code": 0,
+  "warnings": []
+ },
+ {
+  "api": "D3D12",
+  "fast": 0,
+  "temporal": 0,
+  "compute": 0,
+  "space": 1,
+  "adaptive": 1,
   "entry": "F__AcuityPS",
   "exit_code": 0,
   "warnings": []
@@ -7343,6 +7706,17 @@
   "compute": 0,
   "space": 1,
   "adaptive": 2,
+  "entry": "F__AcuityGradientPS",
+  "exit_code": 0,
+  "warnings": []
+ },
+ {
+  "api": "D3D12",
+  "fast": 0,
+  "temporal": 0,
+  "compute": 0,
+  "space": 1,
+  "adaptive": 2,
   "entry": "F__AcuityPS",
   "exit_code": 0,
   "warnings": []
@@ -7409,6 +7783,17 @@
   "compute": 0,
   "space": 2,
   "adaptive": 1,
+  "entry": "F__AcuityGradientPS",
+  "exit_code": 0,
+  "warnings": []
+ },
+ {
+  "api": "D3D12",
+  "fast": 0,
+  "temporal": 0,
+  "compute": 0,
+  "space": 2,
+  "adaptive": 1,
   "entry": "F__AcuityPS",
   "exit_code": 0,
   "warnings": []
@@ -7475,6 +7860,17 @@
   "compute": 0,
   "space": 2,
   "adaptive": 2,
+  "entry": "F__AcuityGradientPS",
+  "exit_code": 0,
+  "warnings": []
+ },
+ {
+  "api": "D3D12",
+  "fast": 0,
+  "temporal": 0,
+  "compute": 0,
+  "space": 2,
+  "adaptive": 2,
   "entry": "F__AcuityPS",
   "exit_code": 0,
   "warnings": []
@@ -7541,6 +7937,17 @@
   "compute": 0,
   "space": 3,
   "adaptive": 1,
+  "entry": "F__AcuityGradientPS",
+  "exit_code": 0,
+  "warnings": []
+ },
+ {
+  "api": "D3D12",
+  "fast": 0,
+  "temporal": 0,
+  "compute": 0,
+  "space": 3,
+  "adaptive": 1,
   "entry": "F__AcuityPS",
   "exit_code": 0,
   "warnings": []
@@ -7607,6 +8014,17 @@
   "compute": 0,
   "space": 3,
   "adaptive": 2,
+  "entry": "F__AcuityGradientPS",
+  "exit_code": 0,
+  "warnings": []
+ },
+ {
+  "api": "D3D12",
+  "fast": 0,
+  "temporal": 0,
+  "compute": 0,
+  "space": 3,
+  "adaptive": 2,
   "entry": "F__AcuityPS",
   "exit_code": 0,
   "warnings": []
@@ -7673,6 +8091,17 @@
   "compute": 0,
   "space": 4,
   "adaptive": 1,
+  "entry": "F__AcuityGradientPS",
+  "exit_code": 0,
+  "warnings": []
+ },
+ {
+  "api": "D3D12",
+  "fast": 0,
+  "temporal": 0,
+  "compute": 0,
+  "space": 4,
+  "adaptive": 1,
   "entry": "F__AcuityPS",
   "exit_code": 0,
   "warnings": []
@@ -7739,6 +8168,17 @@
   "compute": 0,
   "space": 4,
   "adaptive": 2,
+  "entry": "F__AcuityGradientPS",
+  "exit_code": 0,
+  "warnings": []
+ },
+ {
+  "api": "D3D12",
+  "fast": 0,
+  "temporal": 0,
+  "compute": 0,
+  "space": 4,
+  "adaptive": 2,
   "entry": "F__AcuityPS",
   "exit_code": 0,
   "warnings": []
@@ -7805,6 +8245,17 @@
   "compute": 1,
   "space": 1,
   "adaptive": 1,
+  "entry": "F__AcuityGradientPS",
+  "exit_code": 0,
+  "warnings": []
+ },
+ {
+  "api": "D3D12",
+  "fast": 0,
+  "temporal": 0,
+  "compute": 1,
+  "space": 1,
+  "adaptive": 1,
   "entry": "E__AcuityCS_16_16_1",
   "exit_code": 0,
   "warnings": []
@@ -7915,6 +8366,17 @@
   "compute": 1,
   "space": 1,
   "adaptive": 2,
+  "entry": "F__AcuityGradientPS",
+  "exit_code": 0,
+  "warnings": []
+ },
+ {
+  "api": "D3D12",
+  "fast": 0,
+  "temporal": 0,
+  "compute": 1,
+  "space": 1,
+  "adaptive": 2,
   "entry": "E__AcuityCS_16_16_1",
   "exit_code": 0,
   "warnings": []
@@ -7992,6 +8454,17 @@
   "compute": 1,
   "space": 2,
   "adaptive": 1,
+  "entry": "F__AcuityGradientPS",
+  "exit_code": 0,
+  "warnings": []
+ },
+ {
+  "api": "D3D12",
+  "fast": 0,
+  "temporal": 0,
+  "compute": 1,
+  "space": 2,
+  "adaptive": 1,
   "entry": "E__AcuityCS_16_16_1",
   "exit_code": 0,
   "warnings": []
@@ -8069,6 +8542,17 @@
   "compute": 1,
   "space": 2,
   "adaptive": 2,
+  "entry": "F__AcuityGradientPS",
+  "exit_code": 0,
+  "warnings": []
+ },
+ {
+  "api": "D3D12",
+  "fast": 0,
+  "temporal": 0,
+  "compute": 1,
+  "space": 2,
+  "adaptive": 2,
   "entry": "E__AcuityCS_16_16_1",
   "exit_code": 0,
   "warnings": []
@@ -8146,6 +8630,17 @@
   "compute": 1,
   "space": 3,
   "adaptive": 1,
+  "entry": "F__AcuityGradientPS",
+  "exit_code": 0,
+  "warnings": []
+ },
+ {
+  "api": "D3D12",
+  "fast": 0,
+  "temporal": 0,
+  "compute": 1,
+  "space": 3,
+  "adaptive": 1,
   "entry": "E__AcuityCS_16_16_1",
   "exit_code": 0,
   "warnings": []
@@ -8223,6 +8718,17 @@
   "compute": 1,
   "space": 3,
   "adaptive": 2,
+  "entry": "F__AcuityGradientPS",
+  "exit_code": 0,
+  "warnings": []
+ },
+ {
+  "api": "D3D12",
+  "fast": 0,
+  "temporal": 0,
+  "compute": 1,
+  "space": 3,
+  "adaptive": 2,
   "entry": "E__AcuityCS_16_16_1",
   "exit_code": 0,
   "warnings": []
@@ -8300,6 +8806,17 @@
   "compute": 1,
   "space": 4,
   "adaptive": 1,
+  "entry": "F__AcuityGradientPS",
+  "exit_code": 0,
+  "warnings": []
+ },
+ {
+  "api": "D3D12",
+  "fast": 0,
+  "temporal": 0,
+  "compute": 1,
+  "space": 4,
+  "adaptive": 1,
   "entry": "E__AcuityCS_16_16_1",
   "exit_code": 0,
   "warnings": []
@@ -8367,6 +8884,17 @@
   "space": 4,
   "adaptive": 2,
   "entry": "F__AcuityScalePS",
+  "exit_code": 0,
+  "warnings": []
+ },
+ {
+  "api": "D3D12",
+  "fast": 0,
+  "temporal": 0,
+  "compute": 1,
+  "space": 4,
+  "adaptive": 2,
+  "entry": "F__AcuityGradientPS",
   "exit_code": 0,
   "warnings": []
  },
@@ -8444,6 +8972,17 @@
   "space": 1,
   "adaptive": 1,
   "entry": "F__AcuityScalePS",
+  "exit_code": 0,
+  "warnings": []
+ },
+ {
+  "api": "D3D12",
+  "fast": 0,
+  "temporal": 1,
+  "compute": 0,
+  "space": 1,
+  "adaptive": 1,
+  "entry": "F__AcuityGradientPS",
   "exit_code": 0,
   "warnings": []
  },
@@ -8564,6 +9103,17 @@
   "compute": 0,
   "space": 1,
   "adaptive": 2,
+  "entry": "F__AcuityGradientPS",
+  "exit_code": 0,
+  "warnings": []
+ },
+ {
+  "api": "D3D12",
+  "fast": 0,
+  "temporal": 1,
+  "compute": 0,
+  "space": 1,
+  "adaptive": 2,
   "entry": "E__AcuityCS_16_16_1",
   "exit_code": 0,
   "warnings": []
@@ -8641,6 +9191,17 @@
   "compute": 0,
   "space": 2,
   "adaptive": 1,
+  "entry": "F__AcuityGradientPS",
+  "exit_code": 0,
+  "warnings": []
+ },
+ {
+  "api": "D3D12",
+  "fast": 0,
+  "temporal": 1,
+  "compute": 0,
+  "space": 2,
+  "adaptive": 1,
   "entry": "E__AcuityCS_16_16_1",
   "exit_code": 0,
   "warnings": []
@@ -8718,6 +9279,17 @@
   "compute": 0,
   "space": 2,
   "adaptive": 2,
+  "entry": "F__AcuityGradientPS",
+  "exit_code": 0,
+  "warnings": []
+ },
+ {
+  "api": "D3D12",
+  "fast": 0,
+  "temporal": 1,
+  "compute": 0,
+  "space": 2,
+  "adaptive": 2,
   "entry": "E__AcuityCS_16_16_1",
   "exit_code": 0,
   "warnings": []
@@ -8795,6 +9367,17 @@
   "compute": 0,
   "space": 3,
   "adaptive": 1,
+  "entry": "F__AcuityGradientPS",
+  "exit_code": 0,
+  "warnings": []
+ },
+ {
+  "api": "D3D12",
+  "fast": 0,
+  "temporal": 1,
+  "compute": 0,
+  "space": 3,
+  "adaptive": 1,
   "entry": "E__AcuityCS_16_16_1",
   "exit_code": 0,
   "warnings": []
@@ -8872,6 +9455,17 @@
   "compute": 0,
   "space": 3,
   "adaptive": 2,
+  "entry": "F__AcuityGradientPS",
+  "exit_code": 0,
+  "warnings": []
+ },
+ {
+  "api": "D3D12",
+  "fast": 0,
+  "temporal": 1,
+  "compute": 0,
+  "space": 3,
+  "adaptive": 2,
   "entry": "E__AcuityCS_16_16_1",
   "exit_code": 0,
   "warnings": []
@@ -8949,6 +9543,17 @@
   "compute": 0,
   "space": 4,
   "adaptive": 1,
+  "entry": "F__AcuityGradientPS",
+  "exit_code": 0,
+  "warnings": []
+ },
+ {
+  "api": "D3D12",
+  "fast": 0,
+  "temporal": 1,
+  "compute": 0,
+  "space": 4,
+  "adaptive": 1,
   "entry": "E__AcuityCS_16_16_1",
   "exit_code": 0,
   "warnings": []
@@ -9016,6 +9621,17 @@
   "space": 4,
   "adaptive": 2,
   "entry": "F__AcuityScalePS",
+  "exit_code": 0,
+  "warnings": []
+ },
+ {
+  "api": "D3D12",
+  "fast": 0,
+  "temporal": 1,
+  "compute": 0,
+  "space": 4,
+  "adaptive": 2,
+  "entry": "F__AcuityGradientPS",
   "exit_code": 0,
   "warnings": []
  },
@@ -9093,6 +9709,17 @@
   "space": 1,
   "adaptive": 1,
   "entry": "F__AcuityScalePS",
+  "exit_code": 0,
+  "warnings": []
+ },
+ {
+  "api": "D3D12",
+  "fast": 0,
+  "temporal": 1,
+  "compute": 1,
+  "space": 1,
+  "adaptive": 1,
+  "entry": "F__AcuityGradientPS",
   "exit_code": 0,
   "warnings": []
  },
@@ -9213,6 +9840,17 @@
   "compute": 1,
   "space": 1,
   "adaptive": 2,
+  "entry": "F__AcuityGradientPS",
+  "exit_code": 0,
+  "warnings": []
+ },
+ {
+  "api": "D3D12",
+  "fast": 0,
+  "temporal": 1,
+  "compute": 1,
+  "space": 1,
+  "adaptive": 2,
   "entry": "E__AcuityCS_16_16_1",
   "exit_code": 0,
   "warnings": []
@@ -9290,6 +9928,17 @@
   "compute": 1,
   "space": 2,
   "adaptive": 1,
+  "entry": "F__AcuityGradientPS",
+  "exit_code": 0,
+  "warnings": []
+ },
+ {
+  "api": "D3D12",
+  "fast": 0,
+  "temporal": 1,
+  "compute": 1,
+  "space": 2,
+  "adaptive": 1,
   "entry": "E__AcuityCS_16_16_1",
   "exit_code": 0,
   "warnings": []
@@ -9367,6 +10016,17 @@
   "compute": 1,
   "space": 2,
   "adaptive": 2,
+  "entry": "F__AcuityGradientPS",
+  "exit_code": 0,
+  "warnings": []
+ },
+ {
+  "api": "D3D12",
+  "fast": 0,
+  "temporal": 1,
+  "compute": 1,
+  "space": 2,
+  "adaptive": 2,
   "entry": "E__AcuityCS_16_16_1",
   "exit_code": 0,
   "warnings": []
@@ -9444,6 +10104,17 @@
   "compute": 1,
   "space": 3,
   "adaptive": 1,
+  "entry": "F__AcuityGradientPS",
+  "exit_code": 0,
+  "warnings": []
+ },
+ {
+  "api": "D3D12",
+  "fast": 0,
+  "temporal": 1,
+  "compute": 1,
+  "space": 3,
+  "adaptive": 1,
   "entry": "E__AcuityCS_16_16_1",
   "exit_code": 0,
   "warnings": []
@@ -9521,6 +10192,17 @@
   "compute": 1,
   "space": 3,
   "adaptive": 2,
+  "entry": "F__AcuityGradientPS",
+  "exit_code": 0,
+  "warnings": []
+ },
+ {
+  "api": "D3D12",
+  "fast": 0,
+  "temporal": 1,
+  "compute": 1,
+  "space": 3,
+  "adaptive": 2,
   "entry": "E__AcuityCS_16_16_1",
   "exit_code": 0,
   "warnings": []
@@ -9598,6 +10280,17 @@
   "compute": 1,
   "space": 4,
   "adaptive": 1,
+  "entry": "F__AcuityGradientPS",
+  "exit_code": 0,
+  "warnings": []
+ },
+ {
+  "api": "D3D12",
+  "fast": 0,
+  "temporal": 1,
+  "compute": 1,
+  "space": 4,
+  "adaptive": 1,
   "entry": "E__AcuityCS_16_16_1",
   "exit_code": 0,
   "warnings": []
@@ -9665,6 +10358,17 @@
   "space": 4,
   "adaptive": 2,
   "entry": "F__AcuityScalePS",
+  "exit_code": 0,
+  "warnings": []
+ },
+ {
+  "api": "D3D12",
+  "fast": 0,
+  "temporal": 1,
+  "compute": 1,
+  "space": 4,
+  "adaptive": 2,
+  "entry": "F__AcuityGradientPS",
   "exit_code": 0,
   "warnings": []
  },

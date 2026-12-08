@@ -34,10 +34,67 @@ def program(w, h, fast=False, compute=True, temporal=False, space=1, shader=SHAD
         vs["GPURUN_STATS"] = str(stats)
         vs["GPURUN_STATS_PASSES"] = "3" if regional else "2"
     if not cs_path:
-        return ps, vs
+        return ps, {**vs, **fullres_options(ps, source)}
     cs = ps.with_name(ps.stem + "_cs.hlsl")
     cs.write_text(source + CS_WRAP, encoding="utf-8")
-    return ps, {**vs, "GPURUN_ACUITY_CS": str(cs), "GPURUN_CS_GROUP": "16"}
+    return ps, {**vs, "GPURUN_ACUITY_CS": str(cs), "GPURUN_CS_GROUP": "16", **cs_fullres_options(ps, source)}
+
+
+def cs_fullres_options(ps, source):
+    """P18: the edge-directed pre-pass also runs on the compute path. Binds its output for the compute pass, moves the
+    history to the slot ReShade assigned and binds the filtered backbuffer (chroma term) for the apply pass.
+    Needs gpu/gpurun built from the P18 source (GPURUN_HISTORY_SLOT, GPURUN_LINEAR_INPUT_SLOT). {} for earlier shaders."""
+    full = fullres_options(ps, source)
+    if not full:
+        return {}
+    import re
+    history = re.search(r"__V__AcuityHistoryRead0_t : register\(t(\d+)\)", source)
+    linear = re.search(r"__V__AcuityBackBufferLinear_t : register\(t(\d+)\)", source)
+    if not history:
+        raise RuntimeError("Unexpected compute-path resource layout")
+    full["GPURUN_HISTORY_SLOT"] = history.group(1)
+    if linear:
+        full["GPURUN_LINEAR_INPUT_SLOT"] = linear.group(1)
+    return full
+
+
+FULLRES_WRAP = """
+float4 full0_main(float4 pos : SV_Position, float2 uv : TEXCOORD0) : SV_Target { return F__AcuityGradientPS(pos, uv); }
+float4 full1_main(float4 pos : SV_Position, float2 uv : TEXCOORD0) : SV_Target { return F__AcuityTensorPS(pos, uv); }
+"""
+
+FULLRES_CS_WRAP = """
+[numthreads(16, 16, 1)]
+void full0_main(uint3 id : SV_DispatchThreadID, uint3 group : SV_GroupID, uint index : SV_GroupIndex) { F__AcuityGradientCS(id, group, index); }
+"""
+
+
+def fullres_options(ps, source):
+    """P17c research shader (bench/experimental/AcuityP17c.fx): Gradient and Tensor full-resolution pre-passes.
+    Returns the gpurun options binding their outputs to the t-slots ReShade assigned; {} for other shaders."""
+    if "F__AcuityGradientPS" not in source:
+        return {}
+    import re
+    slot = {name: re.search(rf"__V__{name}_t : register\(t(\d+)\)", source) for name in ("AcuityGradient", "AcuityTensor", "AcuityTensorLinear", "AcuityGradientLinear")}
+    if not slot["AcuityGradient"]:
+        raise RuntimeError("Unexpected full-resolution pass resource layout")
+    if "F__AcuityGradientCS" in source:  # P17h ACUITY_TANGENT_CS: the packed pre-pass as a compute shader (u0, t0)
+        full = ps.with_name(ps.stem + "_full.hlsl")
+        full.write_text(source + FULLRES_CS_WRAP, encoding="utf-8")
+        return {"GPURUN_FULLRES": str(full), "GPURUN_FULLRES_CS": "1",
+                "GPURUN_FULLRES_SLOTS": slot["AcuityGradient"].group(1) + "," + slot["AcuityGradientLinear"].group(1)}
+    if "F__AcuityTensorPS" not in source:  # D10 (ACUITY_TANGENT_LOCAL): gradient pass only
+        full = ps.with_name(ps.stem + "_full.hlsl")
+        full.write_text(source + FULLRES_WRAP.split("float4 full1_main")[0], encoding="utf-8")
+        return {"GPURUN_FULLRES": str(full), "GPURUN_FULLRES_SLOTS": slot["AcuityGradient"].group(1) + "," + slot["AcuityGradientLinear"].group(1)}
+    if not slot["AcuityTensor"]:
+        raise RuntimeError("Unexpected full-resolution pass resource layout")
+    gradient = slot["AcuityGradient"].group(1) + ("," + slot["AcuityGradientLinear"].group(1) if slot["AcuityGradientLinear"] else "")  # D8 (ACUITY_TANGENT_DETAIL)
+    slot = {k: v.group(1) if v else slot["AcuityTensor"].group(1) for k, v in slot.items()}
+    full = ps.with_name(ps.stem + "_full.hlsl")
+    full.write_text(source + FULLRES_WRAP, encoding="utf-8")
+    return {"GPURUN_FULLRES": str(full),
+            "GPURUN_FULLRES_SLOTS": f"{gradient}:{slot['AcuityTensor']},{slot['AcuityTensorLinear']}"}
 
 
 STATS_WRAP = """

@@ -1,0 +1,33 @@
+Clip_01_0
+Clip_01_69
+Clip_01_138
+Clip_02_0
+Clip_02_69
+Clip_02_138
+Clip_03_0
+Clip_03_69
+Clip_03_138
+D2 t0.33 S0.4            g 1.135 tg 1.072 tg_hf 1.150 cflick 1.179
+D2 t0.33 S0.8            g 1.217 tg 1.130 tg_hf 1.304 cflick 1.197
+D2 t0.33 S1.2            g 1.267 tg 1.172 tg_hf 1.437 cflick 1.213
+D2 t0.33 S1.6            g 1.299 tg 1.203 tg_hf 1.542 cflick 1.225
+D2 t0.33 S2.4            g 1.337 tg 1.245 tg_hf 1.690 cflick 1.242
+D2 t0.33 S3.2            g 1.357 tg 1.271 tg_hf 1.785 cflick 1.252
+P16 HQ S0.4              g 1.130 tg 1.076 tg_hf 1.188 cflick 1.191
+P16 HQ S0.8              g 1.212 tg 1.136 tg_hf 1.369 cflick 1.212
+P16 HQ S1.2              g 1.262 tg 1.181 tg_hf 1.523 cflick 1.230
+P16 HQ S1.6              g 1.293 tg 1.214 tg_hf 1.645 cflick 1.243
+P16 HQ S2.4              g 1.327 tg 1.259 tg_hf 1.815 cflick 1.261
+P16 HQ S3.2              g 1.345 tg 1.287 tg_hf 1.921 cflick 1.272
+SP0.5 S0.4               g 1.130 tg 1.076 tg_hf 1.188 cflick 1.191
+SP0.5 S0.8               g 1.212 tg 1.136 tg_hf 1.369 cflick 1.212
+SP0.5 S1.2               g 1.294 tg 1.200 tg_hf 1.567 cflick 1.219
+SP0.5 S1.6               g 1.367 tg 1.264 tg_hf 1.765 cflick 1.226
+SP0.5 S2.4               g 1.495 tg 1.384 tg_hf 2.142 cflick 1.235
+SP0.5 S3.2               g 1.603 tg 1.497 tg_hf 2.489 cflick 1.242
+SP1.0 S0.4               g 1.130 tg 1.076 tg_hf 1.188 cflick 1.191
+SP1.0 S0.8               g 1.212 tg 1.136 tg_hf 1.369 cflick 1.212
+SP1.0 S1.2               g 1.324 tg 1.218 tg_hf 1.605 cflick 1.210
+SP1.0 S1.6               g 1.436 tg 1.305 tg_hf 1.856 cflick 1.210
+SP1.0 S2.4               g 1.656 tg 1.490 tg_hf 2.371 cflick 1.209
+SP1.0 S3.2               g 1.864 tg 1.676 tg_hf 2.877 cflick 1.208

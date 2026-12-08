@@ -1,0 +1,83 @@
+C:\Users\mrytm\AppData\Local\Programs\Python\Python312\Lib\site-packages\torchvision\models\_utils.py:208: UserWarning: The parameter 'pretrained' is deprecated since 0.13 and may be removed in the future, please use 'weights' instead.
+  warnings.warn(
+C:\Users\mrytm\AppData\Local\Programs\Python\Python312\Lib\site-packages\torchvision\models\_utils.py:223: UserWarning: Arguments other than a weight enum or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior is equivalent to passing `weights=AlexNet_Weights.IMAGENET1K_V1`. You can also use `weights=AlexNet_Weights.DEFAULT` to get the most up-to-date weights.
+  warnings.warn(msg)
+qrisp_test AbandonedSchool_DLSS2 tiles 17
+qrisp_test AbandonedSchool_FSR tiles 13
+qrisp_test SpaceShipDemo_DLSS2 tiles 19
+qrisp_test SpaceShipDemo_FSR tiles 20
+qrisp_test SeaPort_DLSS2 tiles 15
+qrisp_test SeaPort_FSR tiles 17
+arm_nss bistro_nss tiles 22
+val xess_synthetic tiles 2
+val xess_synthetic tiles 2
+val xess_synthetic tiles 2
+val xess_synthetic tiles 2
+val xess_synthetic tiles 2
+val xess_synthetic tiles 2
+dev xess_input_scale tiles 2
+dev xess_input_scale tiles 2
+dev xess_input_scale tiles 2
+dev xess_input_scale tiles 2
+dev xess_input_scale tiles 2
+dev xess_input_scale tiles 2
+dev xess_input_scale tiles 2
+dev xess_input_scale tiles 2
+dev xess_input_scale tiles 2
+dev xess_input_scale tiles 2
+dev xess_input_scale tiles 2
+dev xess_input_scale tiles 2
+dev nppd_spp tiles 2
+dev nppd_spp tiles 2
+dev nppd_spp tiles 2
+dev nppd_spp tiles 2
+dev alsarr_shading_budget tiles 2
+dev alsarr_shading_budget tiles 2
+dev alsarr_shading_budget tiles 2
+dev alsarr_shading_budget tiles 2
+fh6_dev Clip_01 tiles 8
+fh6_dev Clip_02 tiles 8
+fh6_dev Clip_03 tiles 8
+bsds_val bsds_sharp tiles 16
+bsds_val bsds_blur tiles 16
+bsds_val bsds_blur tiles 16
+bsds_val bsds_blur tiles 16
+bsds_val bsds_blur tiles 16
+bsds_val bsds_blur tiles 16
+bsds_val bsds_blur tiles 16
+bsds_val bsds_blur tiles 16
+bsds_val bsds_taa tiles 16
+bsds_val bsds_upscale tiles 16
+bsds_val bsds_upscale tiles 16
+bsds_val bsds_upscale tiles 16
+bsds_val bsds_upscale tiles 16
+bsds_val bsds_upscale tiles 16
+bsds_val bsds_upscale tiles 16
+bsds_val bsds_noise tiles 16
+bsds_val bsds_noise tiles 16
+bsds_val bsds_noise tiles 16
+bsds_val bsds_noise tiles 16
+bsds_val bsds_noise tiles 16
+bsds_val bsds_noise tiles 16
+bsds_val bsds_noise tiles 16
+bsds_val bsds_alias tiles 16
+== g_mid 1.15
+  qrisp_test n  101 D7 -0.29% oracle -0.63% wins 0.64 r_m -0.06 r_coh -0.15 r_slope +0.36
+  arm_nss    n   22 D7 +0.22% oracle -0.12% wins 0.32 r_m +0.68 r_coh +0.27 r_slope -0.62
+  val        n   12 D7 -2.04% oracle -2.04% wins 1.00 r_m +0.45 r_coh -0.33 r_slope +0.03
+  dev        n   40 D7 -0.44% oracle -0.68% wins 0.72 r_m -0.09 r_coh -0.23 r_slope +0.01
+  fh6_dev    n   24 D7 -1.89% oracle -1.89% wins 1.00 r_m +0.03 r_coh -0.18 r_slope +0.16
+  bsds_val   n  368 D7 -0.25% oracle -0.52% wins 0.57 r_m +0.21 r_coh +0.12 r_slope -0.26
+  LOSO m     qrisp_test:-0.29 arm_nss:+0.22 val:-2.04 dev:-0.44 fh6_dev:-1.89 bsds_val:-0.24
+  LOSO coh   qrisp_test:-0.18 arm_nss:+0.17 val:-2.04 dev:-0.44 fh6_dev:-1.89 bsds_val:-0.25
+  LOSO slope qrisp_test:-0.29 arm_nss:+0.22 val:-2.04 dev:-0.44 fh6_dev:-1.89 bsds_val:-0.22
+== g_mid 1.25
+  qrisp_test n  101 D7 -0.41% oracle -0.95% wins 0.61 r_m +0.21 r_coh -0.16 r_slope +0.27
+  arm_nss    n   22 D7 +0.95% oracle -0.52% wins 0.36 r_m +0.93 r_coh +0.37 r_slope -0.72
+  val        n   12 D7 -2.05% oracle -2.05% wins 1.00 r_m +0.50 r_coh -0.36 r_slope +0.06
+  dev        n   40 D7 -1.21% oracle -1.31% wins 0.68 r_m -0.03 r_coh -0.54 r_slope -0.31
+  fh6_dev    n   24 D7 -3.61% oracle -3.61% wins 1.00 r_m +0.20 r_coh -0.01 r_slope -0.00
+  bsds_val   n  368 D7 -0.06% oracle -0.77% wins 0.44 r_m +0.25 r_coh +0.27 r_slope -0.17
+  LOSO m     qrisp_test:-0.58 arm_nss:-0.29 val:-1.91 dev:-1.19 fh6_dev:-3.61 bsds_val:-0.44
+  LOSO coh   qrisp_test:-0.10 arm_nss:+0.78 val:-2.05 dev:-0.69 fh6_dev:+0.00 bsds_val:+0.33
+  LOSO slope qrisp_test:-0.35 arm_nss:+0.23 val:-2.05 dev:-1.21 fh6_dev:-3.00 bsds_val:-0.15

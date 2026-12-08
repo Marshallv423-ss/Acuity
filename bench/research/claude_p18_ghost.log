@@ -1,0 +1,12 @@
+fh6 cut S0.8 P17 T: mean 0.002 p99 0.00 max 5.2 first 0.003 P18 T: mean 0.002 p99 0.00 max 5.0 first 0.003
+fh6 cut S2.0 P17 T: mean 0.003 p99 0.00 max 5.4 first 0.004 P18 T: mean 0.002 p99 0.00 max 5.4 first 0.004
+fh6 disocclusion S0.8 P17 T: mean 0.104 p99 1.63 max 6.3 first 0.090 P18 T: mean 0.136 p99 1.76 max 6.3 first 0.107
+fh6 disocclusion S2.0 P17 T: mean 0.114 p99 1.84 max 6.3 first 0.104 P18 T: mean 0.165 p99 2.24 max 6.4 first 0.134
+fh6 pan S0.8 P17 T: mean 0.247 p99 2.98 max 6.2 first 0.273 P18 T: mean 0.236 p99 2.83 max 6.2 first 0.262
+fh6 pan S2.0 P17 T: mean 0.337 p99 3.91 max 6.3 first 0.353 P18 T: mean 0.331 p99 3.83 max 6.3 first 0.350
+dawnwalker cut S0.8 P17 T: mean 0.001 p99 0.00 max 4.8 first 0.002 P18 T: mean 0.001 p99 0.00 max 4.8 first 0.001
+dawnwalker cut S2.0 P17 T: mean 0.001 p99 0.00 max 4.9 first 0.002 P18 T: mean 0.001 p99 0.00 max 4.8 first 0.002
+dawnwalker disocclusion S0.8 P17 T: mean 0.075 p99 1.10 max 5.1 first 0.073 P18 T: mean 0.086 p99 1.21 max 5.2 first 0.085
+dawnwalker disocclusion S2.0 P17 T: mean 0.088 p99 1.34 max 6.3 first 0.082 P18 T: mean 0.108 p99 1.53 max 5.4 first 0.103
+dawnwalker pan S0.8 P17 T: mean 0.313 p99 2.77 max 6.2 first 0.352 P18 T: mean 0.287 p99 2.57 max 6.2 first 0.324
+dawnwalker pan S2.0 P17 T: mean 0.440 p99 3.37 max 6.2 first 0.496 P18 T: mean 0.431 p99 3.32 max 6.3 first 0.486

@@ -1,0 +1,36 @@
+SciFifacility 0000
+SciFifacility 0010
+SciFifacility 0020
+FloodedGrounds 0000
+FloodedGrounds 0010
+FloodedGrounds 0020
+CBApocalypse 0000
+CBApocalypse 0014
+CBApocalypse 0029
+FloodedGroundsBridges 0000
+FloodedGroundsBridges 0010
+FloodedGroundsBridges 0019
+ScifiBase 0000
+ScifiBase 0020
+ScifiBase 0040
+ScifiBaseNightStartStop 0000
+ScifiBaseNightStartStop 0010
+ScifiBaseNightStartStop 0019
+ScifiBaseStartStop 0000
+ScifiBaseStartStop 0010
+ScifiBaseStartStop 0020
+SunTemple 0000
+SunTemple 0018
+SunTemple 0035
+SunTempleBush 0000
+SunTempleBush 0005
+SunTempleBush 0010
+SunTempleLamps 0000
+SunTempleLamps 0010
+SunTempleLamps 0020
+grad  rho +0.246  share of added error energy in top10% 0.65  top25% 0.84
+span  rho +0.249  share of added error energy in top10% 0.69  top25% 0.86
+nyq   rho -0.037  share of added error energy in top10% 0.12  top25% 0.21
+hp    rho +0.203  share of added error energy in top10% 0.67  top25% 0.84
+coh   rho +0.064  share of added error energy in top10% 0.15  top25% 0.30
+corr  rho +0.209  share of added error energy in top10% 0.62  top25% 0.78

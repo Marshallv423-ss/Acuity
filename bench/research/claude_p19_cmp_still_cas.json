@@ -1,0 +1,50 @@
+{
+ "ScifiBaseStartStop/0011 CAS max g_mid 1.092": {
+  "P17 HQ": 1.208,
+  "ReShade CAS": 1.186,
+  "LumaSharpen": 1.119,
+  "AdaptiveSharpen": null,
+  "Acuity CS": 1.205,
+  "Acuity T": 1.097
+ },
+ "ScifiBaseStartStop/0011 CAS mid g_mid 1.046": {
+  "P17 HQ": 1.08,
+  "ReShade CAS": 1.086,
+  "LumaSharpen": 1.052,
+  "AdaptiveSharpen": null,
+  "Acuity CS": 1.079,
+  "Acuity T": 1.031
+ },
+ "SunTemple/0032 CAS max g_mid 1.101": {
+  "P17 HQ": 1.369,
+  "ReShade CAS": 1.555,
+  "LumaSharpen": 1.29,
+  "AdaptiveSharpen": null,
+  "Acuity CS": 1.367,
+  "Acuity T": 1.13
+ },
+ "SunTemple/0032 CAS mid g_mid 1.051": {
+  "P17 HQ": 1.143,
+  "ReShade CAS": 1.214,
+  "LumaSharpen": 1.107,
+  "AdaptiveSharpen": null,
+  "Acuity CS": 1.143,
+  "Acuity T": 1.048
+ },
+ "SunTemple/0012 CAS max g_mid 1.140": {
+  "P17 HQ": 1.238,
+  "ReShade CAS": 1.339,
+  "LumaSharpen": 1.267,
+  "AdaptiveSharpen": null,
+  "Acuity CS": 1.237,
+  "Acuity T": 1.116
+ },
+ "SunTemple/0012 CAS mid g_mid 1.070": {
+  "P17 HQ": 1.1,
+  "ReShade CAS": 1.169,
+  "LumaSharpen": 1.129,
+  "AdaptiveSharpen": null,
+  "Acuity CS": 1.1,
+  "Acuity T": 1.042
+ }
+}

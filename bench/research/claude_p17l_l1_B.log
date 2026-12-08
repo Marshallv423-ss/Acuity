@@ -1,0 +1,32 @@
+C:\Users\mrytm\AppData\Local\Programs\Python\Python312\Lib\site-packages\torchvision\models\_utils.py:208: UserWarning: The parameter 'pretrained' is deprecated since 0.13 and may be removed in the future, please use 'weights' instead.
+  warnings.warn(
+C:\Users\mrytm\AppData\Local\Programs\Python\Python312\Lib\site-packages\torchvision\models\_utils.py:223: UserWarning: Arguments other than a weight enum or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior is equivalent to passing `weights=AlexNet_Weights.IMAGENET1K_V1`. You can also use `weights=AlexNet_Weights.DEFAULT` to get the most up-to-date weights.
+  warnings.warn(msg)
+E:\sharpening\Acuity\bench\_p17l_learn.py:69: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\pytorch\torch\csrc\autograd\generated\python_variable_methods.cpp:837.)
+  log.append((it, float(lp), float(g))); print(f"{fold} {it:4d} lpips {float(lp):.4f} g_mid {float(g):.3f}", flush=True)
+B    0 lpips 0.0746 g_mid 1.220
+B   25 lpips 0.0549 g_mid 1.195
+B   50 lpips 0.0839 g_mid 1.222
+B   75 lpips 0.0748 g_mid 1.201
+B  100 lpips 0.0909 g_mid 1.203
+B  125 lpips 0.0802 g_mid 1.199
+B  150 lpips 0.1291 g_mid 1.196
+B  175 lpips 0.0692 g_mid 1.210
+B  200 lpips 0.0657 g_mid 1.197
+B  225 lpips 0.0597 g_mid 1.207
+B  250 lpips 0.0728 g_mid 1.202
+B  275 lpips 0.0891 g_mid 1.207
+B  300 lpips 0.0725 g_mid 1.211
+B  325 lpips 0.0821 g_mid 1.188
+B  350 lpips 0.0777 g_mid 1.174
+B  375 lpips 0.0725 g_mid 1.195
+B  400 lpips 0.0624 g_mid 1.160
+B  425 lpips 0.0677 g_mid 1.183
+B  450 lpips 0.1090 g_mid 1.181
+B  475 lpips 0.0985 g_mid 1.196
+B  500 lpips 0.0671 g_mid 1.191
+B  525 lpips 0.0791 g_mid 1.171
+B  550 lpips 0.1300 g_mid 1.182
+B  575 lpips 0.0739 g_mid 1.214
+B  599 lpips 0.0761 g_mid 1.184

@@ -1,0 +1,27 @@
+C:\Users\mrytm\AppData\Local\Programs\Python\Python312\Lib\site-packages\torchvision\models\_utils.py:208: UserWarning: The parameter 'pretrained' is deprecated since 0.13 and may be removed in the future, please use 'weights' instead.
+  warnings.warn(
+C:\Users\mrytm\AppData\Local\Programs\Python\Python312\Lib\site-packages\torchvision\models\_utils.py:223: UserWarning: Arguments other than a weight enum or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior is equivalent to passing `weights=AlexNet_Weights.IMAGENET1K_V1`. You can also use `weights=AlexNet_Weights.DEFAULT` to get the most up-to-date weights.
+  warnings.warn(msg)
+bsds_sharp#0 done 4s
+bsds_blur#1 done 5s
+bsds_blur#2 done 7s
+bsds_blur#3 done 8s
+bsds_blur#4 done 9s
+bsds_blur#5 done 11s
+bsds_blur#6 done 12s
+bsds_blur#7 done 13s
+bsds_taa#8 done 14s
+bsds_upscale#9 done 15s
+bsds_upscale#10 done 17s
+bsds_upscale#11 done 18s
+bsds_upscale#12 done 19s
+bsds_upscale#13 done 21s
+bsds_upscale#14 done 22s
+bsds_noise#15 done 23s
+bsds_noise#16 done 25s
+bsds_noise#17 done 26s
+bsds_noise#18 done 27s
+bsds_noise#19 done 28s
+bsds_noise#20 done 30s
+bsds_noise#21 done 31s
+bsds_alias#22 done 32s

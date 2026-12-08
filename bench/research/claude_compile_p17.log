@@ -1,0 +1,31 @@
+  [25/648 configurations, 185 compiles, 9 s]
+  [50/648 configurations, 358 compiles, 16 s]
+  [75/648 configurations, 521 compiles, 31 s]
+  [100/648 configurations, 688 compiles, 43 s]
+  [125/648 configurations, 849 compiles, 43 s]
+  [150/648 configurations, 1004 compiles, 44 s]
+  [175/648 configurations, 1142 compiles, 46 s]
+  [200/648 configurations, 1280 compiles, 47 s]
+  [225/648 configurations, 1430 compiles, 48 s]
+  [250/648 configurations, 1593 compiles, 50 s]
+  [275/648 configurations, 1747 compiles, 52 s]
+  [300/648 configurations, 1898 compiles, 53 s]
+  [325/648 configurations, 2041 compiles, 55 s]
+  [350/648 configurations, 2203 compiles, 56 s]
+  [375/648 configurations, 2357 compiles, 58 s]
+  [400/648 configurations, 2516 compiles, 60 s]
+  [425/648 configurations, 2654 compiles, 61 s]
+  [450/648 configurations, 2813 compiles, 62 s]
+  [475/648 configurations, 2969 compiles, 63 s]
+  [500/648 configurations, 3130 compiles, 64 s]
+  [525/648 configurations, 3272 compiles, 65 s]
+  [550/648 configurations, 3423 compiles, 65 s]
+  [575/648 configurations, 3586 compiles, 66 s]
+  [600/648 configurations, 3740 compiles, 67 s]
+  [625/648 configurations, 3890 compiles, 68 s]
+  [648/648 configurations, 4020 compiles, 68 s]
+4020 compiles, 0 with errors or diagnostics
+D3D9 ps_3_0 slots, colour space 1: max 730
+D3D9 ps_3_0 slots, colour space 2: max 730
+D3D9 ps_3_0 slots, colour space 3: max 730
+D3D9 ps_3_0 slots, colour space 4: max 730

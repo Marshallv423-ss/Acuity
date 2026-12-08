@@ -1,0 +1,64 @@
+3840x2160 0.0624 ms  RCAS 0.2/False
+3840x2160 0.0750 ms  RCAS 1.0/True
+3840x2160 0.0775 ms  LumaSharpen 0.65/0.035/1/1.0
+3840x2160 0.0779 ms  LumaSharpen 0.65/0.035/3/1.0
+3840x2160 0.0818 ms  AMD CAS 0.0
+3840x2160 0.1020 ms  Original Acuity 1.0
+3840x2160 0.1122 ms  ReShade CAS 0.0/0.5
+3840x2160 0.1124 ms  ReShade CAS 0.0/1.0
+3840x2160 0.1210 ms  NIS 0.5
+3840x2160 0.1241 ms  NIS 0.125
+3840x2160 0.3393 ms  P11 Fast compute default
+3840x2160 0.3409 ms  CSab Fast compute default
+3840x2160 0.3438 ms  CSa Fast compute default
+3840x2160 0.3446 ms  CSb Fast compute default
+3840x2160 0.3473 ms  P15 Fast compute default
+3840x2160 0.3633 ms  CSab HQ compute default
+3840x2160 0.3642 ms  P11 HQ compute default
+3840x2160 0.3654 ms  CSa HQ compute default
+3840x2160 0.3749 ms  CSb HQ compute default
+3840x2160 0.3770 ms  P15 HQ compute default
+3840x2160 0.4264 ms  P11 Fast temporal default
+3840x2160 0.4277 ms  CSab Fast temporal default
+3840x2160 0.4324 ms  CSa Fast temporal default
+3840x2160 0.4326 ms  CSb Fast temporal default
+3840x2160 0.4340 ms  P15 Fast temporal default
+3840x2160 0.4569 ms  P11 HQ temporal default
+3840x2160 0.4609 ms  CSab HQ temporal default
+3840x2160 0.4625 ms  CSa HQ temporal default
+3840x2160 0.4641 ms  CSb HQ temporal default
+3840x2160 0.4679 ms  P15 HQ temporal default
+3840x2160 0.5880 ms  AdaptiveSharpen 0.25
+3840x2160 0.5906 ms  AdaptiveSharpen 1.0
+1920x1080 0.0153 ms  RCAS 0.2/False
+1920x1080 0.0184 ms  RCAS 1.0/True
+1920x1080 0.0189 ms  LumaSharpen 0.65/0.035/1/1.0
+1920x1080 0.0190 ms  LumaSharpen 0.65/0.035/3/1.0
+1920x1080 0.0201 ms  AMD CAS 0.0
+1920x1080 0.0250 ms  Original Acuity 1.0
+1920x1080 0.0274 ms  ReShade CAS 0.0/0.5
+1920x1080 0.0274 ms  ReShade CAS 0.0/1.0
+1920x1080 0.0290 ms  NIS 0.5
+1920x1080 0.0290 ms  NIS 0.125
+1920x1080 0.0742 ms  P11 Fast compute default
+1920x1080 0.0744 ms  CSab Fast compute default
+1920x1080 0.0751 ms  CSa Fast compute default
+1920x1080 0.0755 ms  CSb Fast compute default
+1920x1080 0.0760 ms  P15 Fast compute default
+1920x1080 0.0803 ms  CSab HQ compute default
+1920x1080 0.0806 ms  P11 HQ compute default
+1920x1080 0.0808 ms  CSa HQ compute default
+1920x1080 0.0832 ms  CSb HQ compute default
+1920x1080 0.0838 ms  P15 HQ compute default
+1920x1080 0.0897 ms  CSab Fast temporal default
+1920x1080 0.0897 ms  P11 Fast temporal default
+1920x1080 0.0904 ms  CSb Fast temporal default
+1920x1080 0.0906 ms  CSa Fast temporal default
+1920x1080 0.0917 ms  P15 Fast temporal default
+1920x1080 0.0960 ms  P11 HQ temporal default
+1920x1080 0.0966 ms  CSab HQ temporal default
+1920x1080 0.0972 ms  CSa HQ temporal default
+1920x1080 0.0976 ms  CSb HQ temporal default
+1920x1080 0.0981 ms  P15 HQ temporal default
+1920x1080 0.1358 ms  AdaptiveSharpen 1.0
+1920x1080 0.1421 ms  AdaptiveSharpen 0.25

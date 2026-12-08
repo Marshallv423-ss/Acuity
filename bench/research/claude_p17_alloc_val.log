@@ -1,0 +1,10 @@
+C:\Users\mrytm\AppData\Local\Programs\Python\Python312\Lib\site-packages\torchvision\models\_utils.py:208: UserWarning: The parameter 'pretrained' is deprecated since 0.13 and may be removed in the future, please use 'weights' instead.
+  warnings.warn(
+C:\Users\mrytm\AppData\Local\Programs\Python\Python312\Lib\site-packages\torchvision\models\_utils.py:223: UserWarning: Arguments other than a weight enum or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior is equivalent to passing `weights=AlexNet_Weights.IMAGENET1K_V1`. You can also use `weights=AlexNet_Weights.DEFAULT` to get the most up-to-date weights.
+  warnings.warn(msg)
+xess_synthetic#0 G mean 0.97 std 0.05
+xess_synthetic#1 G mean 0.97 std 0.05
+xess_synthetic#2 G mean 0.97 std 0.05
+xess_synthetic#3 G mean 0.98 std 0.03
+xess_synthetic#4 G mean 0.99 std 0.02
+xess_synthetic#5 G mean 1.00 std 0.02

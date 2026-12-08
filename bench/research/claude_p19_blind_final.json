@@ -1,0 +1,362 @@
+{
+ "fh6 S0.8": {
+  "P19final": {
+   "d1": {
+    "n": 128457,
+    "spatial_change_mean": 0.693909227848053,
+    "error_mean": 0.0012470585061237216,
+    "error_p99": 0.0,
+    "kept_where_change_gt_half_code": 0.0016541213262826204
+   },
+   "kn": {
+    "n": 236900,
+    "spatial_change_mean": 0.21051055192947388,
+    "error_mean": 0.10468944907188416,
+    "error_p99": 1.2762451171875,
+    "kept_where_change_gt_half_code": 0.4874090552330017
+   },
+   "d2": {
+    "n": 109093,
+    "spatial_change_mean": 0.1777806580066681,
+    "error_mean": 0.0880817174911499,
+    "error_p99": 1.0408401489257812,
+    "kept_where_change_gt_half_code": 0.48374706506729126
+   },
+   "x3": {
+    "n": 103235,
+    "spatial_change_mean": 0.24086220562458038,
+    "error_mean": 0.0001858009200077504,
+    "error_p99": 0.0,
+    "kept_where_change_gt_half_code": 0.0009343946003355086
+   },
+   "r3": {
+    "n": 440929,
+    "spatial_change_mean": 0.09020338952541351,
+    "error_mean": 0.05491210147738457,
+    "error_p99": 0.8944416046142578,
+    "kept_where_change_gt_half_code": 0.5164677500724792
+   },
+   "none": {
+    "n": 1431442,
+    "spatial_change_mean": 0.02641509659588337,
+    "error_mean": 0.02606366015970707,
+    "error_p99": 0.3647804260253906,
+    "kept_where_change_gt_half_code": 0.5329839587211609
+   }
+  },
+  "M4": {
+   "d1": {
+    "n": 128457,
+    "spatial_change_mean": 0.693909227848053,
+    "error_mean": 0.0012470585061237216,
+    "error_p99": 0.0,
+    "kept_where_change_gt_half_code": 0.0016541213262826204
+   },
+   "kn": {
+    "n": 236900,
+    "spatial_change_mean": 0.21051055192947388,
+    "error_mean": 0.10468944907188416,
+    "error_p99": 1.2762451171875,
+    "kept_where_change_gt_half_code": 0.4874090552330017
+   },
+   "d2": {
+    "n": 109093,
+    "spatial_change_mean": 0.1777806580066681,
+    "error_mean": 0.0880817174911499,
+    "error_p99": 1.0408401489257812,
+    "kept_where_change_gt_half_code": 0.48374706506729126
+   },
+   "x3": {
+    "n": 103235,
+    "spatial_change_mean": 0.24086220562458038,
+    "error_mean": 0.0001858009200077504,
+    "error_p99": 0.0,
+    "kept_where_change_gt_half_code": 0.0009343946003355086
+   },
+   "r3": {
+    "n": 440929,
+    "spatial_change_mean": 0.09020338952541351,
+    "error_mean": 0.05491210147738457,
+    "error_p99": 0.8944416046142578,
+    "kept_where_change_gt_half_code": 0.5164677500724792
+   },
+   "none": {
+    "n": 1431442,
+    "spatial_change_mean": 0.02641509659588337,
+    "error_mean": 0.02606366015970707,
+    "error_p99": 0.3647804260253906,
+    "kept_where_change_gt_half_code": 0.5329839587211609
+   }
+  }
+ },
+ "fh6 S2.0": {
+  "P19final": {
+   "d1": {
+    "n": 128457,
+    "spatial_change_mean": 1.4911450147628784,
+    "error_mean": 0.0015178010798990726,
+    "error_p99": 0.0,
+    "kept_where_change_gt_half_code": 0.0012063172180205584
+   },
+   "kn": {
+    "n": 236900,
+    "spatial_change_mean": 0.3539746403694153,
+    "error_mean": 0.16794821619987488,
+    "error_p99": 2.4600889682769775,
+    "kept_where_change_gt_half_code": 0.4866804778575897
+   },
+   "d2": {
+    "n": 109093,
+    "spatial_change_mean": 0.30035606026649475,
+    "error_mean": 0.1422254890203476,
+    "error_p99": 1.9651062488555908,
+    "kept_where_change_gt_half_code": 0.4859355390071869
+   },
+   "x3": {
+    "n": 103235,
+    "spatial_change_mean": 0.4216885268688202,
+    "error_mean": 0.0002709126565605402,
+    "error_p99": 0.0,
+    "kept_where_change_gt_half_code": 0.0005928575992584229
+   },
+   "r3": {
+    "n": 440929,
+    "spatial_change_mean": 0.14539311826229095,
+    "error_mean": 0.0838550254702568,
+    "error_p99": 1.5085957050323486,
+    "kept_where_change_gt_half_code": 0.5213459134101868
+   },
+   "none": {
+    "n": 1431442,
+    "spatial_change_mean": 0.03688177093863487,
+    "error_mean": 0.04049636796116829,
+    "error_p99": 0.6604957580566406,
+    "kept_where_change_gt_half_code": 0.5662378668785095
+   }
+  },
+  "M4": {
+   "d1": {
+    "n": 128457,
+    "spatial_change_mean": 1.4911450147628784,
+    "error_mean": 0.0015178010798990726,
+    "error_p99": 0.0,
+    "kept_where_change_gt_half_code": 0.0012063172180205584
+   },
+   "kn": {
+    "n": 236900,
+    "spatial_change_mean": 0.3539746403694153,
+    "error_mean": 0.16794821619987488,
+    "error_p99": 2.4600889682769775,
+    "kept_where_change_gt_half_code": 0.4866804778575897
+   },
+   "d2": {
+    "n": 109093,
+    "spatial_change_mean": 0.30035606026649475,
+    "error_mean": 0.1422254890203476,
+    "error_p99": 1.9651062488555908,
+    "kept_where_change_gt_half_code": 0.4859355390071869
+   },
+   "x3": {
+    "n": 103235,
+    "spatial_change_mean": 0.4216885268688202,
+    "error_mean": 0.0002709126565605402,
+    "error_p99": 0.0,
+    "kept_where_change_gt_half_code": 0.0005928575992584229
+   },
+   "r3": {
+    "n": 440929,
+    "spatial_change_mean": 0.14539311826229095,
+    "error_mean": 0.0838550254702568,
+    "error_p99": 1.5085957050323486,
+    "kept_where_change_gt_half_code": 0.5213459134101868
+   },
+   "none": {
+    "n": 1431442,
+    "spatial_change_mean": 0.03688177093863487,
+    "error_mean": 0.04049636796116829,
+    "error_p99": 0.6604957580566406,
+    "kept_where_change_gt_half_code": 0.5662378668785095
+   }
+  }
+ },
+ "dawnwalker S0.8": {
+  "P19final": {
+   "d1": {
+    "n": 168317,
+    "spatial_change_mean": 0.6327680945396423,
+    "error_mean": 0.0014258588198572397,
+    "error_p99": 0.0,
+    "kept_where_change_gt_half_code": 0.0021584630012512207
+   },
+   "kn": {
+    "n": 310839,
+    "spatial_change_mean": 0.1762704849243164,
+    "error_mean": 0.0912439227104187,
+    "error_p99": 0.957183837890625,
+    "kept_where_change_gt_half_code": 0.4858981966972351
+   },
+   "d2": {
+    "n": 143359,
+    "spatial_change_mean": 0.14759311079978943,
+    "error_mean": 0.07643687725067139,
+    "error_p99": 0.7743072509765625,
+    "kept_where_change_gt_half_code": 0.4790495038032532
+   },
+   "x3": {
+    "n": 136479,
+    "spatial_change_mean": 0.0824710801243782,
+    "error_mean": 9.152486018138006e-05,
+    "error_p99": 0.0,
+    "kept_where_change_gt_half_code": 0.0009480962762609124
+   },
+   "r3": {
+    "n": 582246,
+    "spatial_change_mean": 0.058266688138246536,
+    "error_mean": 0.04025805741548538,
+    "error_p99": 0.5252838134765625,
+    "kept_where_change_gt_half_code": 0.5127211809158325
+   },
+   "none": {
+    "n": 1930421,
+    "spatial_change_mean": 0.030745605006814003,
+    "error_mean": 0.027995824813842773,
+    "error_p99": 0.3774261474609375,
+    "kept_where_change_gt_half_code": 0.5161921381950378
+   }
+  },
+  "M4": {
+   "d1": {
+    "n": 168317,
+    "spatial_change_mean": 0.6327680945396423,
+    "error_mean": 0.0014258588198572397,
+    "error_p99": 0.0,
+    "kept_where_change_gt_half_code": 0.0021584630012512207
+   },
+   "kn": {
+    "n": 310839,
+    "spatial_change_mean": 0.1762704849243164,
+    "error_mean": 0.0912439227104187,
+    "error_p99": 0.957183837890625,
+    "kept_where_change_gt_half_code": 0.4858981966972351
+   },
+   "d2": {
+    "n": 143359,
+    "spatial_change_mean": 0.14759311079978943,
+    "error_mean": 0.07643687725067139,
+    "error_p99": 0.7743072509765625,
+    "kept_where_change_gt_half_code": 0.4790495038032532
+   },
+   "x3": {
+    "n": 136479,
+    "spatial_change_mean": 0.0824710801243782,
+    "error_mean": 9.152486018138006e-05,
+    "error_p99": 0.0,
+    "kept_where_change_gt_half_code": 0.0009480962762609124
+   },
+   "r3": {
+    "n": 582246,
+    "spatial_change_mean": 0.058266688138246536,
+    "error_mean": 0.04025805741548538,
+    "error_p99": 0.5252838134765625,
+    "kept_where_change_gt_half_code": 0.5127211809158325
+   },
+   "none": {
+    "n": 1930421,
+    "spatial_change_mean": 0.030745605006814003,
+    "error_mean": 0.027995824813842773,
+    "error_p99": 0.3774261474609375,
+    "kept_where_change_gt_half_code": 0.5161921381950378
+   }
+  }
+ },
+ "dawnwalker S2.0": {
+  "P19final": {
+   "d1": {
+    "n": 168317,
+    "spatial_change_mean": 1.3668392896652222,
+    "error_mean": 0.002595016499981284,
+    "error_p99": 0.0,
+    "kept_where_change_gt_half_code": 0.002052496885880828
+   },
+   "kn": {
+    "n": 310839,
+    "spatial_change_mean": 0.2995591461658478,
+    "error_mean": 0.15162880718708038,
+    "error_p99": 1.8560028076171875,
+    "kept_where_change_gt_half_code": 0.4899190664291382
+   },
+   "d2": {
+    "n": 143359,
+    "spatial_change_mean": 0.25267383456230164,
+    "error_mean": 0.12832264602184296,
+    "error_p99": 1.486358642578125,
+    "kept_where_change_gt_half_code": 0.4893375337123871
+   },
+   "x3": {
+    "n": 136479,
+    "spatial_change_mean": 0.14046423137187958,
+    "error_mean": 0.0001333298278041184,
+    "error_p99": 0.0,
+    "kept_where_change_gt_half_code": 0.0007733005913905799
+   },
+   "r3": {
+    "n": 582246,
+    "spatial_change_mean": 0.09445510059595108,
+    "error_mean": 0.06420711427927017,
+    "error_p99": 0.9142735004425049,
+    "kept_where_change_gt_half_code": 0.5220526456832886
+   },
+   "none": {
+    "n": 1930421,
+    "spatial_change_mean": 0.04504101723432541,
+    "error_mean": 0.04341144114732742,
+    "error_p99": 0.62255859375,
+    "kept_where_change_gt_half_code": 0.5357997417449951
+   }
+  },
+  "M4": {
+   "d1": {
+    "n": 168317,
+    "spatial_change_mean": 1.3668392896652222,
+    "error_mean": 0.002595016499981284,
+    "error_p99": 0.0,
+    "kept_where_change_gt_half_code": 0.002052496885880828
+   },
+   "kn": {
+    "n": 310839,
+    "spatial_change_mean": 0.2995591461658478,
+    "error_mean": 0.15162880718708038,
+    "error_p99": 1.8560028076171875,
+    "kept_where_change_gt_half_code": 0.4899190664291382
+   },
+   "d2": {
+    "n": 143359,
+    "spatial_change_mean": 0.25267383456230164,
+    "error_mean": 0.12832264602184296,
+    "error_p99": 1.486358642578125,
+    "kept_where_change_gt_half_code": 0.4893375337123871
+   },
+   "x3": {
+    "n": 136479,
+    "spatial_change_mean": 0.14046423137187958,
+    "error_mean": 0.0001333298278041184,
+    "error_p99": 0.0,
+    "kept_where_change_gt_half_code": 0.0007733005913905799
+   },
+   "r3": {
+    "n": 582246,
+    "spatial_change_mean": 0.09445510059595108,
+    "error_mean": 0.06420711427927017,
+    "error_p99": 0.9142735004425049,
+    "kept_where_change_gt_half_code": 0.5220526456832886
+   },
+   "none": {
+    "n": 1930421,
+    "spatial_change_mean": 0.04504101723432541,
+    "error_mean": 0.04341144114732742,
+    "error_p99": 0.62255859375,
+    "kept_where_change_gt_half_code": 0.5357997417449951
+   }
+  }
+ }
+}

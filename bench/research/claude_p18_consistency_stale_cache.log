@@ -1,0 +1,41 @@
+frame 0
+frame 1
+frame 2
+frame 3
+frame 4
+S0.8 | P18 PS vs P17 PS                       max 0.0000 mean 0.00000 >0.5 0.00e+00
+S0.8 | P18 CS vs P18 PS                       max 45.1739 mean 0.12208 >0.5 5.78e-02
+S0.8 | P16 CS vs P16 PS                       max 0.0309 mean 0.00030 >0.5 0.00e+00
+S0.8 | P18 CS T0 vs P16 CS                    max 0.0000 mean 0.00000 >0.5 0.00e+00
+S0.8 | P18 temporal Stab0 vs P18 CS           max 45.1666 mean 0.19112 >0.5 9.13e-02
+S1.6 | P18 PS vs P17 PS                       max 0.0000 mean 0.00000 >0.5 0.00e+00
+S1.6 | P18 CS vs P18 PS                       max 85.9975 mean 0.26797 >0.5 9.98e-02
+S1.6 | P16 CS vs P16 PS                       max 0.0311 mean 0.00046 >0.5 0.00e+00
+S1.6 | P18 CS T0 vs P16 CS                    max 0.0000 mean 0.00000 >0.5 0.00e+00
+S1.6 | P18 temporal Stab0 vs P18 CS           max 85.9753 mean 0.26807 >0.5 9.97e-02
+S2.4 | P18 PS vs P17 PS                       max 0.0000 mean 0.00000 >0.5 0.00e+00
+S2.4 | P18 CS vs P18 PS                       max 111.9095 mean 0.31722 >0.5 9.78e-02
+S2.4 | P16 CS vs P16 PS                       max 0.0418 mean 0.00056 >0.5 0.00e+00
+S2.4 | P18 CS T0 vs P16 CS                    max 0.0000 mean 0.00000 >0.5 0.00e+00
+S2.4 | P18 temporal Stab0 vs P18 CS           max 111.8738 mean 0.31732 >0.5 9.78e-02
+S4.0 | P18 PS vs P17 PS                       max 0.0000 mean 0.00000 >0.5 0.00e+00
+S4.0 | P18 CS vs P18 PS                       max 132.4784 mean 0.37246 >0.5 9.00e-02
+S4.0 | P16 CS vs P16 PS                       max 0.0564 mean 0.00066 >0.5 0.00e+00
+S4.0 | P18 CS T0 vs P16 CS                    max 0.0000 mean 0.00000 >0.5 0.00e+00
+S4.0 | P18 temporal Stab0 vs P18 CS           max 132.4182 mean 0.37251 >0.5 8.99e-02
+S0 | P18 PS vs P17 PS                         max 0.0000 mean 0.00000 >0.5 0.00e+00
+S0 | P18 CS vs P18 PS                         max 0.0000 mean 0.00000 >0.5 0.00e+00
+S0 | P16 CS vs P16 PS                         max 0.0000 mean 0.00000 >0.5 0.00e+00
+S0 | P18 CS T0 vs P16 CS                      max 0.0000 mean 0.00000 >0.5 0.00e+00
+S0 | P18 temporal Stab0 vs P18 CS             max 0.0000 mean 0.00000 >0.5 0.00e+00
+S0 | P18 CS S0 vs input                       max 0.0000 mean 0.00000 >0.5 0.00e+00
+dbg1 | P18 PS vs P17 PS                       max 0.0000 mean 0.00000 >0.5 0.00e+00
+dbg1 | P18 CS vs P18 PS                       max 180.6957 mean 0.76878 >0.5 2.21e-01
+dbg1 | P16 CS vs P16 PS                       max 0.0622 mean 0.00122 >0.5 0.00e+00
+dbg1 | P18 CS T0 vs P16 CS                    max 0.0000 mean 0.00000 >0.5 0.00e+00
+dbg1 | P18 temporal Stab0 vs P18 CS           max 180.6665 mean 0.76909 >0.5 2.21e-01
+preset3 | P18 PS vs P17 PS                    max 0.0000 mean 0.00000 >0.5 0.00e+00
+preset3 | P18 CS vs P18 PS                    max 50.7509 mean 0.22038 >0.5 1.03e-01
+preset3 | P16 CS vs P16 PS                    max 0.0308 mean 0.00035 >0.5 0.00e+00
+preset3 | P18 CS T0 vs P16 CS                 max 0.0000 mean 0.00000 >0.5 0.00e+00
+preset3 | P18 temporal Stab0 vs P18 CS        max 50.7230 mean 0.22048 >0.5 1.03e-01

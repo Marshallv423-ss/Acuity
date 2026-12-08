@@ -1,0 +1,24 @@
+C:\Users\mrytm\AppData\Local\Programs\Python\Python312\Lib\site-packages\torchvision\models\_utils.py:208: UserWarning: The parameter 'pretrained' is deprecated since 0.13 and may be removed in the future, please use 'weights' instead.
+  warnings.warn(
+C:\Users\mrytm\AppData\Local\Programs\Python\Python312\Lib\site-packages\torchvision\models\_utils.py:223: UserWarning: Arguments other than a weight enum or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior is equivalent to passing `weights=AlexNet_Weights.IMAGENET1K_V1`. You can also use `weights=AlexNet_Weights.DEFAULT` to get the most up-to-date weights.
+  warnings.warn(msg)
+xess_input_scale#0 done 4s G32 mean 0.33 std 0.49
+xess_input_scale#1 done 5s G32 mean 0.49 std 0.54
+xess_input_scale#2 done 6s G32 mean 0.51 std 0.59
+xess_input_scale#3 done 7s G32 mean 0.54 std 0.56
+xess_input_scale#4 done 9s G32 mean 0.71 std 0.42
+xess_input_scale#5 done 10s G32 mean 1.19 std 0.69
+xess_input_scale#6 done 11s G32 mean 1.18 std 0.69
+xess_input_scale#7 done 13s G32 mean 1.49 std 0.83
+xess_input_scale#8 done 14s G32 mean 0.55 std 0.31
+xess_input_scale#9 done 15s G32 mean 0.83 std 0.43
+xess_input_scale#10 done 17s G32 mean 0.74 std 0.38
+xess_input_scale#11 done 18s G32 mean 0.84 std 0.51
+nppd_spp#12 done 19s G32 mean 1.11 std 0.87
+nppd_spp#13 done 21s G32 mean 1.04 std 0.84
+nppd_spp#14 done 22s G32 mean 2.20 std 1.33
+nppd_spp#15 done 24s G32 mean 1.98 std 1.34
+alsarr_shading_budget#16 done 25s G32 mean 2.55 std 1.40
+alsarr_shading_budget#17 done 26s G32 mean 1.73 std 1.28
+alsarr_shading_budget#18 done 27s G32 mean 1.21 std 1.30
+alsarr_shading_budget#19 done 28s G32 mean 0.47 std 0.68

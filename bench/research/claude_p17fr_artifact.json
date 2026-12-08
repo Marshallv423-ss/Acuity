@@ -1,0 +1,326 @@
+{
+ "gameir_train": {
+  "P17h": {
+   "oor@1.15": {
+    "dynamic_town01": {
+     "g_mid_gain_pct": 0.26885948488186706,
+     "rel_lpips_pct": 0.3922582772554639,
+     "clips": 1
+    },
+    "dynamic_town02": {
+     "g_mid_gain_pct": 0.28684616236189786,
+     "rel_lpips_pct": 0.25260205003267977,
+     "clips": 1
+    },
+    "dynamic_town03": {
+     "g_mid_gain_pct": 0.2768150812364034,
+     "rel_lpips_pct": -0.24552164190808634,
+     "clips": 1
+    },
+    "dynamic_town04": {
+     "g_mid_gain_pct": 0.3170582223537499,
+     "rel_lpips_pct": -0.18757168638992017,
+     "clips": 1
+    }
+   },
+   "g_hf@1.15": {
+    "dynamic_town01": {
+     "g_mid_gain_pct": 0.7400379575710936,
+     "rel_lpips_pct": 0.008544665970755538,
+     "clips": 1
+    },
+    "dynamic_town02": {
+     "g_mid_gain_pct": 0.5216903162663433,
+     "rel_lpips_pct": 0.08428905182473745,
+     "clips": 1
+    },
+    "dynamic_town03": {
+     "g_mid_gain_pct": 0.7006692231344092,
+     "rel_lpips_pct": -0.5996176378426088,
+     "clips": 1
+    },
+    "dynamic_town04": {
+     "g_mid_gain_pct": 0.6430673255868768,
+     "rel_lpips_pct": -0.5703417333820848,
+     "clips": 1
+    }
+   },
+   "oor@1.25": {
+    "dynamic_town01": {
+     "g_mid_gain_pct": 0.3354416463469345,
+     "rel_lpips_pct": -0.13814736683624984,
+     "clips": 1
+    },
+    "dynamic_town02": {
+     "g_mid_gain_pct": 0.36810598944148065,
+     "rel_lpips_pct": -0.15609177890912873,
+     "clips": 1
+    },
+    "dynamic_town03": {
+     "g_mid_gain_pct": 0.3061365564525742,
+     "rel_lpips_pct": -0.8571785665347553,
+     "clips": 1
+    },
+    "dynamic_town04": {
+     "g_mid_gain_pct": 0.29953931556150337,
+     "rel_lpips_pct": -0.5221399301928442,
+     "clips": 1
+    }
+   },
+   "g_hf@1.25": {
+    "dynamic_town01": {
+     "g_mid_gain_pct": 1.0484939379472147,
+     "rel_lpips_pct": -0.4781780418652737,
+     "clips": 1
+    },
+    "dynamic_town02": {
+     "g_mid_gain_pct": 0.7073668075690431,
+     "rel_lpips_pct": -0.28669382622106276,
+     "clips": 1
+    },
+    "dynamic_town03": {
+     "g_mid_gain_pct": 0.9500055759755321,
+     "rel_lpips_pct": -1.2289920162242396,
+     "clips": 1
+    },
+    "dynamic_town04": {
+     "g_mid_gain_pct": 0.8620403737355398,
+     "rel_lpips_pct": -0.7405061953137282,
+     "clips": 1
+    }
+   }
+  },
+  "P17s c": {
+   "oor@1.15": {
+    "dynamic_town01": {
+     "g_mid_gain_pct": 0.01631611039654146,
+     "rel_lpips_pct": -0.013061355496313265,
+     "clips": 1
+    },
+    "dynamic_town02": {
+     "g_mid_gain_pct": 0.017620177860266928,
+     "rel_lpips_pct": -0.07377857483646943,
+     "clips": 1
+    },
+    "dynamic_town03": {
+     "g_mid_gain_pct": 0.02484152090442837,
+     "rel_lpips_pct": -0.19004816785199719,
+     "clips": 1
+    },
+    "dynamic_town04": {
+     "g_mid_gain_pct": 0.043397416805879274,
+     "rel_lpips_pct": -0.24721701989208755,
+     "clips": 1
+    }
+   },
+   "g_hf@1.15": {
+    "dynamic_town01": {
+     "g_mid_gain_pct": 0.004155115794790554,
+     "rel_lpips_pct": 0.001725730072466014,
+     "clips": 1
+    },
+    "dynamic_town02": {
+     "g_mid_gain_pct": 0.0017546333020979077,
+     "rel_lpips_pct": -0.05572392113184499,
+     "clips": 1
+    },
+    "dynamic_town03": {
+     "g_mid_gain_pct": 0.02336851259949757,
+     "rel_lpips_pct": -0.18834441873790686,
+     "clips": 1
+    },
+    "dynamic_town04": {
+     "g_mid_gain_pct": 0.0065550482776455254,
+     "rel_lpips_pct": -0.20232125129112655,
+     "clips": 1
+    }
+   },
+   "oor@1.25": {
+    "dynamic_town01": {
+     "g_mid_gain_pct": 0.014953968670128326,
+     "rel_lpips_pct": -0.02456687411473979,
+     "clips": 1
+    },
+    "dynamic_town02": {
+     "g_mid_gain_pct": 0.015657070221131164,
+     "rel_lpips_pct": -0.10598187343704435,
+     "clips": 1
+    },
+    "dynamic_town03": {
+     "g_mid_gain_pct": 0.022718102803431783,
+     "rel_lpips_pct": -0.33490940472226116,
+     "clips": 1
+    },
+    "dynamic_town04": {
+     "g_mid_gain_pct": 0.04426824880483515,
+     "rel_lpips_pct": -0.42008689704226,
+     "clips": 1
+    }
+   },
+   "g_hf@1.25": {
+    "dynamic_town01": {
+     "g_mid_gain_pct": 0.006831888621805504,
+     "rel_lpips_pct": -0.0216933160500421,
+     "clips": 1
+    },
+    "dynamic_town02": {
+     "g_mid_gain_pct": 0.003151467436279809,
+     "rel_lpips_pct": -0.10242817630322643,
+     "clips": 1
+    },
+    "dynamic_town03": {
+     "g_mid_gain_pct": 0.03756042444318375,
+     "rel_lpips_pct": -0.34151796437730253,
+     "clips": 1
+    },
+    "dynamic_town04": {
+     "g_mid_gain_pct": 0.014806096539166091,
+     "rel_lpips_pct": -0.4122898403796982,
+     "clips": 1
+    }
+   }
+  }
+ },
+ "qrisp_train": {
+  "P17h": {
+   "oor@1.15": {
+    "SciFifacility": {
+     "g_mid_gain_pct": 1.288661844199157,
+     "rel_lpips_pct": -0.5522782958553463,
+     "clips": 1
+    },
+    "FloodedGrounds": {
+     "g_mid_gain_pct": 1.402206211815571,
+     "rel_lpips_pct": -1.080495543608495,
+     "clips": 1
+    },
+    "CBApocalypse": {
+     "g_mid_gain_pct": 1.3507628047988218,
+     "rel_lpips_pct": -0.3067444330633995,
+     "clips": 1
+    }
+   },
+   "g_hf@1.15": {
+    "SciFifacility": {
+     "g_mid_gain_pct": 0.8353877256312536,
+     "rel_lpips_pct": -0.36076302845665653,
+     "clips": 1
+    },
+    "FloodedGrounds": {
+     "g_mid_gain_pct": 0.5567251841675835,
+     "rel_lpips_pct": 0.0733082538169727,
+     "clips": 1
+    },
+    "CBApocalypse": {
+     "g_mid_gain_pct": 1.0341047669564674,
+     "rel_lpips_pct": 0.26133665181191645,
+     "clips": 1
+    }
+   },
+   "oor@1.25": {
+    "SciFifacility": {
+     "g_mid_gain_pct": 1.5903176031083932,
+     "rel_lpips_pct": -1.5752189586294096,
+     "clips": 1
+    },
+    "FloodedGrounds": {
+     "g_mid_gain_pct": 1.594806542504057,
+     "rel_lpips_pct": -1.0202365115686507,
+     "clips": 1
+    },
+    "CBApocalypse": {
+     "g_mid_gain_pct": 1.2331528104451372,
+     "rel_lpips_pct": 0.8220063048394621,
+     "clips": 1
+    }
+   },
+   "g_hf@1.25": {
+    "SciFifacility": {
+     "g_mid_gain_pct": 1.121812636242736,
+     "rel_lpips_pct": -1.046916092267991,
+     "clips": 1
+    },
+    "FloodedGrounds": {
+     "g_mid_gain_pct": 0.9658084307638815,
+     "rel_lpips_pct": -0.3481459062674719,
+     "clips": 1
+    },
+    "CBApocalypse": {
+     "g_mid_gain_pct": 1.4715594160098266,
+     "rel_lpips_pct": 0.5296390580299626,
+     "clips": 1
+    }
+   }
+  },
+  "P17s c": {
+   "oor@1.15": {
+    "SciFifacility": {
+     "g_mid_gain_pct": 0.13822118936368533,
+     "rel_lpips_pct": -0.20156590960249687,
+     "clips": 1
+    },
+    "FloodedGrounds": {
+     "g_mid_gain_pct": 0.2950699519841615,
+     "rel_lpips_pct": -1.1948632670767623,
+     "clips": 1
+    },
+    "CBApocalypse": {
+     "g_mid_gain_pct": 0.06582888860453551,
+     "rel_lpips_pct": -0.33776838447112656,
+     "clips": 1
+    }
+   },
+   "g_hf@1.15": {
+    "SciFifacility": {
+     "g_mid_gain_pct": -0.010047658454293007,
+     "rel_lpips_pct": 0.08929128131880404,
+     "clips": 1
+    },
+    "FloodedGrounds": {
+     "g_mid_gain_pct": -0.5146383636039253,
+     "rel_lpips_pct": -0.07451663584222556,
+     "clips": 1
+    },
+    "CBApocalypse": {
+     "g_mid_gain_pct": -0.12983318572342695,
+     "rel_lpips_pct": 0.018438429345368768,
+     "clips": 1
+    }
+   },
+   "oor@1.25": {
+    "SciFifacility": {
+     "g_mid_gain_pct": 0.8464267740964093,
+     "rel_lpips_pct": -1.0879560770167052,
+     "clips": 1
+    },
+    "FloodedGrounds": {
+     "g_mid_gain_pct": 0.43802967833119766,
+     "rel_lpips_pct": -1.3220828915218474,
+     "clips": 1
+    },
+    "CBApocalypse": {
+     "g_mid_gain_pct": 0.12434954688069766,
+     "rel_lpips_pct": -0.15388861068788007,
+     "clips": 1
+    }
+   },
+   "g_hf@1.25": {
+    "SciFifacility": {
+     "g_mid_gain_pct": 0.4501642255591687,
+     "rel_lpips_pct": -0.684193684803891,
+     "clips": 1
+    },
+    "FloodedGrounds": {
+     "g_mid_gain_pct": -0.5557103238857941,
+     "rel_lpips_pct": -0.2849700254301979,
+     "clips": 1
+    },
+    "CBApocalypse": {
+     "g_mid_gain_pct": -0.049925049932719734,
+     "rel_lpips_pct": -0.00874333876743627,
+     "clips": 1
+    }
+   }
+  }
+ }
+}

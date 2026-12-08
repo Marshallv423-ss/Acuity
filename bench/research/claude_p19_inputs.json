@@ -1,0 +1,122 @@
+{
+ "fh6 S0.8": {
+  "coherence": {
+   "pixels": 273991,
+   "spatial_change_mean": 0.17688414454460144,
+   "spatial_change_p99": 1.8764305114746094,
+   "error_mean": 0.09521061182022095,
+   "error_p99": 1.1527061462402344
+  },
+  "shock_side": {
+   "pixels": 91128,
+   "spatial_change_mean": 0.1615452617406845,
+   "spatial_change_p99": 2.2854321002960205,
+   "error_mean": 0.08446519076824188,
+   "error_p99": 1.2402534484863281
+  },
+  "confidence": {
+   "pixels": 75183,
+   "spatial_change_mean": 0.37294837832450867,
+   "spatial_change_p99": 2.8132741451263428,
+   "error_mean": 0.2002018243074417,
+   "error_p99": 1.677586317062378
+  },
+  "none": {
+   "pixels": 1906917,
+   "spatial_change_mean": 0.04516337811946869,
+   "spatial_change_p99": 0.7745504379272461,
+   "error_mean": 0.034794844686985016,
+   "error_p99": 0.5223655700683594
+  }
+ },
+ "fh6 S2.0": {
+  "coherence": {
+   "pixels": 273991,
+   "spatial_change_mean": 0.29975828528404236,
+   "spatial_change_p99": 3.867791175842285,
+   "error_mean": 0.1542544960975647,
+   "error_p99": 2.129879951477051
+  },
+  "shock_side": {
+   "pixels": 91128,
+   "spatial_change_mean": 0.34303754568099976,
+   "spatial_change_p99": 5.054678916931152,
+   "error_mean": 0.16689087450504303,
+   "error_p99": 2.5875091552734375
+  },
+  "confidence": {
+   "pixels": 75183,
+   "spatial_change_mean": 0.614185631275177,
+   "spatial_change_p99": 6.0787787437438965,
+   "error_mean": 0.3125145435333252,
+   "error_p99": 3.1129679679870605
+  },
+  "none": {
+   "pixels": 1906917,
+   "spatial_change_mean": 0.06815323233604431,
+   "spatial_change_p99": 1.268463134765625,
+   "error_mean": 0.05354924499988556,
+   "error_p99": 0.9299468994140625
+  }
+ },
+ "dawnwalker S0.8": {
+  "coherence": {
+   "pixels": 334799,
+   "spatial_change_mean": 0.16175591945648193,
+   "spatial_change_p99": 1.486358642578125,
+   "error_mean": 0.08812092244625092,
+   "error_p99": 0.9202194213867188
+  },
+  "shock_side": {
+   "pixels": 92329,
+   "spatial_change_mean": 0.18304459750652313,
+   "spatial_change_p99": 1.6404030323028564,
+   "error_mean": 0.09636418521404266,
+   "error_p99": 0.9610748291015625
+  },
+  "confidence": {
+   "pixels": 109625,
+   "spatial_change_mean": 0.23946942389011383,
+   "spatial_change_p99": 1.9812538623809814,
+   "error_mean": 0.131554514169693,
+   "error_p99": 1.2118103504180908
+  },
+  "none": {
+   "pixels": 2575329,
+   "spatial_change_mean": 0.040016476064920425,
+   "spatial_change_p99": 0.6420135498046875,
+   "error_mean": 0.03229010850191116,
+   "error_p99": 0.4289817810058594
+  }
+ },
+ "dawnwalker S2.0": {
+  "coherence": {
+   "pixels": 334799,
+   "spatial_change_mean": 0.2757229506969452,
+   "spatial_change_p99": 2.9819681644439697,
+   "error_mean": 0.14712998270988464,
+   "error_p99": 1.7563059329986572
+  },
+  "shock_side": {
+   "pixels": 92329,
+   "spatial_change_mean": 0.3548933267593384,
+   "spatial_change_p99": 3.473548650741577,
+   "error_mean": 0.1823349893093109,
+   "error_p99": 2.014307737350464
+  },
+  "confidence": {
+   "pixels": 109625,
+   "spatial_change_mean": 0.4020027220249176,
+   "spatial_change_p99": 4.024209022521973,
+   "error_mean": 0.2154221087694168,
+   "error_p99": 2.355435848236084
+  },
+  "none": {
+   "pixels": 2575329,
+   "spatial_change_mean": 0.06126854196190834,
+   "spatial_change_p99": 1.04278564453125,
+   "error_mean": 0.050584834069013596,
+   "error_p99": 0.7276153564453125
+  }
+ }
+}

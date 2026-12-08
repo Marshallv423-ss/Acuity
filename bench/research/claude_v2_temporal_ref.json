@@ -1,0 +1,15 @@
+{
+ "per_scene": {
+  "SciFifacility": 4.533112645149231,
+  "FloodedGrounds": 6.920680681864421,
+  "CBApocalypse": 6.080922285715739,
+  "FloodedGroundsBridges": 7.961927493413289,
+  "ScifiBase": 6.375603040059407,
+  "ScifiBaseNightStartStop": 4.28607992331187,
+  "ScifiBaseStartStop": 4.586104313532512,
+  "SunTemple": 4.616081992785136,
+  "SunTempleBush": 8.497468789418539,
+  "SunTempleLamps": 4.723885973294576
+ },
+ "mean": 5.816749405860901
+}

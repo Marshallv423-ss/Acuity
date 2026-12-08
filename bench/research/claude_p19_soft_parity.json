@@ -1,0 +1,242 @@
+[
+ {
+  "tile": "srgd/SubwaySequencer#0",
+  "strength": 0.8,
+  "grain": 0.0,
+  "m_max": 1.883315086364746,
+  "max_abs": 3.2298266887664795e-06,
+  "mean_abs": 1.5349858273339123e-08,
+  "allowed": 6.839553475379944e-05,
+  "support_effect_max": 0.00020166393369436264
+ },
+ {
+  "tile": "srgd/SubwaySequencer#0",
+  "strength": 2.4,
+  "grain": 0.0,
+  "m_max": 1.883315086364746,
+  "max_abs": 1.6905367374420166e-05,
+  "mean_abs": 1.0709901943073419e-07,
+  "allowed": 0.0001486641263961792,
+  "support_effect_max": 0.0003930516541004181
+ },
+ {
+  "tile": "srgd/SubwaySequencer#0",
+  "strength": 2.4,
+  "grain": 0.05,
+  "m_max": 1.883315086364746,
+  "max_abs": 4.246830940246582e-07,
+  "mean_abs": 3.816631732878051e-10,
+  "allowed": 4.902846574783325e-05,
+  "support_effect_max": 0.015875443816184998
+ },
+ {
+  "tile": "srgd/SubwaySequencer#7",
+  "strength": 0.8,
+  "grain": 0.0,
+  "m_max": 2.0,
+  "max_abs": 9.360272088088095e-06,
+  "mean_abs": 9.538291934063636e-09,
+  "allowed": 9.367866277694702e-05,
+  "support_effect_max": 0.0008690878748893738
+ },
+ {
+  "tile": "srgd/SubwaySequencer#7",
+  "strength": 2.4,
+  "grain": 0.0,
+  "m_max": 2.0,
+  "max_abs": 5.48658863408491e-06,
+  "mean_abs": 2.238495255824091e-08,
+  "allowed": 0.00023010164707899095,
+  "support_effect_max": 0.0026072636246681213
+ },
+ {
+  "tile": "srgd/SubwaySequencer#7",
+  "strength": 2.4,
+  "grain": 0.05,
+  "m_max": 2.0,
+  "max_abs": 1.4901161193847656e-07,
+  "mean_abs": 4.709632683841392e-10,
+  "allowed": 0.00013401222437620162,
+  "support_effect_max": 0.021526694297790527
+ },
+ {
+  "tile": "srgd/RealisticRendering#0",
+  "strength": 0.8,
+  "grain": 0.0,
+  "m_max": 2.0,
+  "max_abs": 5.21540641784668e-06,
+  "mean_abs": 2.0095001218578545e-08,
+  "allowed": 0.00012196345090866088,
+  "support_effect_max": 0.00020360946655273438
+ },
+ {
+  "tile": "srgd/RealisticRendering#0",
+  "strength": 2.4,
+  "grain": 0.0,
+  "m_max": 2.0,
+  "max_abs": 8.502602577209473e-05,
+  "mean_abs": 1.792752755136462e-07,
+  "allowed": 0.00027374304294586183,
+  "support_effect_max": 0.0003712177276611328
+ },
+ {
+  "tile": "srgd/RealisticRendering#0",
+  "strength": 2.4,
+  "grain": 0.05,
+  "m_max": 2.0,
+  "max_abs": 6.41942024230957e-05,
+  "mean_abs": 3.8331830154447744e-08,
+  "allowed": 0.00019885898590087892,
+  "support_effect_max": 0.011754155158996582
+ },
+ {
+  "tile": "srgd/RealisticRendering#11",
+  "strength": 0.8,
+  "grain": 0.0,
+  "m_max": 2.0,
+  "max_abs": 1.3709068298339844e-06,
+  "mean_abs": 1.8329030737618268e-08,
+  "allowed": 0.00016764781832695008,
+  "support_effect_max": 0.0002770423889160156
+ },
+ {
+  "tile": "srgd/RealisticRendering#11",
+  "strength": 2.4,
+  "grain": 0.0,
+  "m_max": 2.0,
+  "max_abs": 3.933906555175781e-06,
+  "mean_abs": 4.328714098278397e-08,
+  "allowed": 0.0003853539621829987,
+  "support_effect_max": 0.00061798095703125
+ },
+ {
+  "tile": "srgd/RealisticRendering#11",
+  "strength": 2.4,
+  "grain": 0.05,
+  "m_max": 2.0,
+  "max_abs": 2.980232238769531e-07,
+  "mean_abs": 8.616826696616897e-10,
+  "allowed": 0.00034469113707542425,
+  "support_effect_max": 0.0088873952627182
+ },
+ {
+  "tile": "srgd/SunTemple#0",
+  "strength": 0.8,
+  "grain": 0.0,
+  "m_max": 1.9998347759246826,
+  "max_abs": 1.0952353477478027e-06,
+  "mean_abs": 1.2943207394755518e-08,
+  "allowed": 8.222402095794678e-05,
+  "support_effect_max": 0.0003879964351654053
+ },
+ {
+  "tile": "srgd/SunTemple#0",
+  "strength": 2.4,
+  "grain": 0.0,
+  "m_max": 1.9998347759246826,
+  "max_abs": 3.2186508178710938e-06,
+  "mean_abs": 3.1078716489219005e-08,
+  "allowed": 0.0002040014958381653,
+  "support_effect_max": 0.0006699562072753906
+ },
+ {
+  "tile": "srgd/SunTemple#0",
+  "strength": 2.4,
+  "grain": 0.05,
+  "m_max": 1.9998347759246826,
+  "max_abs": 1.1920928955078125e-07,
+  "mean_abs": 4.855750246335333e-10,
+  "allowed": 9.266961574554444e-05,
+  "support_effect_max": 0.013557493686676025
+ },
+ {
+  "tile": "srgd/SunTemple#12",
+  "strength": 0.8,
+  "grain": 0.0,
+  "m_max": 1.7788417339324951,
+  "max_abs": 8.940696716308594e-07,
+  "mean_abs": 2.1645291781169362e-08,
+  "allowed": 5.728028178215027e-05,
+  "support_effect_max": 0.0006261467933654785
+ },
+ {
+  "tile": "srgd/SunTemple#12",
+  "strength": 2.4,
+  "grain": 0.0,
+  "m_max": 1.7788417339324951,
+  "max_abs": 2.682209014892578e-06,
+  "mean_abs": 5.3700052404792586e-08,
+  "allowed": 0.000137856969833374,
+  "support_effect_max": 0.0009385645389556885
+ },
+ {
+  "tile": "srgd/SunTemple#12",
+  "strength": 2.4,
+  "grain": 0.05,
+  "m_max": 1.7788417339324951,
+  "max_abs": 1.1920928955078125e-07,
+  "mean_abs": 7.987637218320742e-10,
+  "allowed": 5.259714484214783e-05,
+  "support_effect_max": 0.007023721933364868
+ },
+ {
+  "tile": "srgd/ASCTeuthisan#0",
+  "strength": 0.8,
+  "grain": 0.0,
+  "m_max": 1.0867640972137451,
+  "max_abs": 1.3560056686401367e-06,
+  "mean_abs": 1.872369104205518e-08,
+  "allowed": 1.6196416914463045e-05,
+  "support_effect_max": 5.6430697441101074e-05
+ },
+ {
+  "tile": "srgd/ASCTeuthisan#0",
+  "strength": 2.4,
+  "grain": 0.0,
+  "m_max": 1.0867640972137451,
+  "max_abs": 9.745359420776367e-06,
+  "mean_abs": 2.3530628823209554e-07,
+  "allowed": 2.7159543931484227e-05,
+  "support_effect_max": 0.00011613965034484863
+ },
+ {
+  "tile": "srgd/ASCTeuthisan#0",
+  "strength": 2.4,
+  "grain": 0.05,
+  "m_max": 1.0867640972137451,
+  "max_abs": 7.450580596923828e-08,
+  "mean_abs": 1.9201706891180947e-10,
+  "allowed": 1.0175774097442629e-05,
+  "support_effect_max": 0.0006278753280639648
+ },
+ {
+  "tile": "srgd/ASCTeuthisan#10",
+  "strength": 0.8,
+  "grain": 0.0,
+  "m_max": 1.3750700950622559,
+  "max_abs": 5.066394805908203e-07,
+  "mean_abs": 1.9354274627403356e-08,
+  "allowed": 1.8529290556907654e-05,
+  "support_effect_max": 0.0002330988645553589
+ },
+ {
+  "tile": "srgd/ASCTeuthisan#10",
+  "strength": 2.4,
+  "grain": 0.0,
+  "m_max": 1.3750700950622559,
+  "max_abs": 1.4990568161010742e-05,
+  "mean_abs": 3.159599089030962e-07,
+  "allowed": 3.331402897834778e-05,
+  "support_effect_max": 0.0006543844938278198
+ },
+ {
+  "tile": "srgd/ASCTeuthisan#10",
+  "strength": 2.4,
+  "grain": 0.05,
+  "m_max": 1.3750700950622559,
+  "max_abs": 2.980232238769531e-07,
+  "mean_abs": 6.414969111467883e-10,
+  "allowed": 1.0347301363945008e-05,
+  "support_effect_max": 0.0033083558082580566
+ }
+]

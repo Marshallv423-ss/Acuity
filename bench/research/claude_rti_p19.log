@@ -1,0 +1,44 @@
+18 configs, 72 RGA runs: 48 from cache, 24 to run with 4 jobs (DXBC and keys 14.5 s)
+[1/24] HQ A1 | spirv perf gfx1201: ok (232 s, ETA 5347 s)
+[2/24] HQ A1 | spirv perf gfx1100: ok (233 s, ETA 2558 s)
+[3/24] HQ A1 | spirv normal gfx1201: ok (233 s, ETA 1630 s)
+[4/24] HQ A1 | spirv normal gfx1100: ok (233 s, ETA 1164 s)
+[5/24] HQ A2 | spirv perf gfx1201: ok (464 s, ETA 1763 s)
+[6/24] HQ A2 | spirv perf gfx1100: ok (464 s, ETA 1392 s)
+[7/24] HQ A2 | spirv normal gfx1201: ok (464 s, ETA 1128 s)
+[8/24] HQ A2 | spirv normal gfx1100: ok (464 s, ETA 929 s)
+[9/24] HQ A1 compute | spirv perf gfx1100: ok (734 s, ETA 1223 s)
+[10/24] HQ A1 compute | spirv perf gfx1201: ok (734 s, ETA 1027 s)
+[11/24] HQ A1 compute | spirv normal gfx1100: ok (734 s, ETA 867 s)
+[12/24] HQ A1 compute | spirv normal gfx1201: ok (734 s, ETA 734 s)
+[13/24] HQ A1 temporal | spirv perf gfx1201: ok (1001 s, ETA 847 s)
+[14/24] HQ A1 temporal | spirv perf gfx1100: ok (1001 s, ETA 715 s)
+[15/24] HQ A1 temporal | spirv normal gfx1201: ok (1001 s, ETA 601 s)
+[16/24] HQ A1 temporal | spirv normal gfx1100: ok (1001 s, ETA 501 s)
+[17/24] HQ A1 scRGB | spirv perf gfx1100: ok (1237 s, ETA 509 s)
+[18/24] HQ A1 scRGB | spirv perf gfx1201: ok (1242 s, ETA 414 s)
+[19/24] HQ A1 scRGB | spirv normal gfx1100: ok (1242 s, ETA 327 s)
+[20/24] HQ A1 scRGB | spirv normal gfx1201: ok (1242 s, ETA 248 s)
+[21/24] Lite A1 scRGB | spirv perf gfx1100: ok (1447 s, ETA 207 s)
+[22/24] Lite A1 scRGB | spirv perf gfx1201: ok (1450 s, ETA 132 s)
+[23/24] Lite A1 scRGB | spirv normal gfx1100: ok (1450 s, ETA 63 s)
+[24/24] Lite A1 scRGB | spirv normal gfx1201: ok (1450 s, ETA 0 s)
+HQ A0 {'E__AcuityPS': (339, 21, 80)}
+HQ A1 {'E__AcuityBlockPS': (152, 8, 38), 'E__AcuityCellPS': (901, 64, 221), 'E__AcuityScalePS': (35, 9, 19), 'E__AcuityGradientPS': (408, 25, 59), 'E__AcuityPS': (580, 30, 113)}
+HQ A2 {'E__AcuityBlockPS': (152, 8, 38), 'E__AcuityCellPS': (901, 64, 221), 'E__AcuityScalePS': (35, 9, 19), 'E__AcuityGradientPS': (408, 25, 59), 'E__AcuityPS': (581, 30, 113)}
+Fast A0 {'E__AcuityPS': (284, 13, 49)}
+Fast A1 {'E__AcuityBlockPS': (152, 8, 38), 'E__AcuityCellPS': (901, 64, 221), 'E__AcuityScalePS': (35, 9, 19), 'E__AcuityPS': (338, 18, 54)}
+Fast A2 {'E__AcuityBlockPS': (152, 8, 38), 'E__AcuityCellPS': (901, 64, 221), 'E__AcuityScalePS': (35, 9, 19), 'E__AcuityPS': (339, 18, 55)}
+Lite A0 {'E__AcuityPS': (106, 5, 25)}
+Lite A1 {'E__AcuityBlockPS': (152, 8, 38), 'E__AcuityCellPS': (901, 64, 221), 'E__AcuityScalePS': (35, 9, 19), 'E__AcuityPS': (170, 14, 45)}
+Lite A2 {'E__AcuityBlockPS': (152, 8, 38), 'E__AcuityCellPS': (901, 64, 221), 'E__AcuityScalePS': (35, 9, 19), 'E__AcuityPS': (171, 14, 48)}
+HQ A1 compute {'E__AcuityBlockPS': (152, 8, 38), 'E__AcuityCellPS': (901, 64, 221), 'E__AcuityScalePS': (35, 9, 19), 'E__AcuityGradientPS': (408, 25, 59), 'E__AcuityCS_16_16_1': (281, 6, 53), 'E__AcuityApplyPS': (219, 20, 60)}
+HQ A1 temporal {'E__AcuityBlockPS': (152, 8, 38), 'E__AcuityCellPS': (901, 64, 221), 'E__AcuityScalePS': (35, 9, 19), 'E__AcuityGradientPS': (408, 25, 59), 'E__AcuityCS_16_16_1': (337, 9, 54), 'E__AcuityApplyPS': (219, 20, 60)}
+Lite A1 temporal {'E__AcuityBlockPS': (152, 8, 38), 'E__AcuityCellPS': (901, 64, 221), 'E__AcuityScalePS': (35, 9, 19), 'E__AcuityPS': (170, 14, 45)}
+HQ A1 scRGB {'E__AcuityBlockPS': (777, 28, 38), 'E__AcuityCellPS': (901, 64, 221), 'E__AcuityScalePS': (35, 9, 19), 'E__AcuityGradientPS': (897, 25, 86), 'E__AcuityPS': (887, 25, 93)}
+Lite A1 scRGB {'E__AcuityBlockPS': (777, 28, 38), 'E__AcuityCellPS': (901, 64, 221), 'E__AcuityScalePS': (35, 9, 19), 'E__AcuityPS': (732, 26, 52)}
+HQ A1 PQ {'E__AcuityBlockPS': (152, 8, 38), 'E__AcuityCellPS': (901, 64, 221), 'E__AcuityScalePS': (35, 9, 19), 'E__AcuityGradientPS': (408, 25, 59), 'E__AcuityPS': (647, 25, 81)}
+Lite A1 PQ {'E__AcuityBlockPS': (152, 8, 38), 'E__AcuityCellPS': (901, 64, 221), 'E__AcuityScalePS': (35, 9, 19), 'E__AcuityPS': (397, 14, 45)}
+HQ A1 HLG {'E__AcuityBlockPS': (152, 8, 38), 'E__AcuityCellPS': (901, 64, 221), 'E__AcuityScalePS': (35, 9, 19), 'E__AcuityGradientPS': (408, 25, 59), 'E__AcuityPS': (541, 25, 81)}
+Lite A1 HLG {'E__AcuityBlockPS': (152, 8, 38), 'E__AcuityCellPS': (901, 64, 221), 'E__AcuityScalePS': (35, 9, 19), 'E__AcuityPS': (291, 14, 45)}
+done in 1464.7 s; 48 cached, 24 run, 0 errors

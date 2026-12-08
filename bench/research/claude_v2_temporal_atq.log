@@ -1,0 +1,68 @@
+SciFifacility 0000 e_in 1.75 codes
+SciFifacility 0004 e_in 2.13 codes
+SciFifacility 0008 e_in 1.81 codes
+SciFifacility 0012 e_in 2.04 codes
+SciFifacility 0016 e_in 1.51 codes
+SciFifacility 0020 e_in 1.64 codes
+FloodedGrounds 0000 e_in 1.43 codes
+FloodedGrounds 0004 e_in 1.56 codes
+FloodedGrounds 0008 e_in 1.40 codes
+FloodedGrounds 0012 e_in 1.34 codes
+FloodedGrounds 0016 e_in 1.35 codes
+FloodedGrounds 0020 e_in 1.38 codes
+CBApocalypse 0000 e_in 1.16 codes
+CBApocalypse 0006 e_in 1.28 codes
+CBApocalypse 0012 e_in 1.55 codes
+CBApocalypse 0017 e_in 1.09 codes
+CBApocalypse 0023 e_in 1.40 codes
+CBApocalypse 0029 e_in 1.42 codes
+FloodedGroundsBridges 0000 e_in 1.54 codes
+FloodedGroundsBridges 0004 e_in 1.64 codes
+FloodedGroundsBridges 0008 e_in 1.79 codes
+FloodedGroundsBridges 0011 e_in 1.75 codes
+FloodedGroundsBridges 0015 e_in 1.80 codes
+FloodedGroundsBridges 0019 e_in 1.70 codes
+ScifiBase 0000 e_in 1.57 codes
+ScifiBase 0008 e_in 1.23 codes
+ScifiBase 0016 e_in 1.54 codes
+ScifiBase 0024 e_in 1.28 codes
+ScifiBase 0032 e_in 1.47 codes
+ScifiBase 0040 e_in 1.50 codes
+ScifiBaseNightStartStop 0000 e_in 1.05 codes
+ScifiBaseNightStartStop 0004 e_in 1.11 codes
+ScifiBaseNightStartStop 0008 e_in 0.79 codes
+ScifiBaseNightStartStop 0011 e_in 1.75 codes
+ScifiBaseNightStartStop 0015 e_in 0.96 codes
+ScifiBaseNightStartStop 0019 e_in 1.24 codes
+ScifiBaseStartStop 0000 e_in 1.19 codes
+ScifiBaseStartStop 0004 e_in 1.50 codes
+ScifiBaseStartStop 0008 e_in 1.36 codes
+ScifiBaseStartStop 0012 e_in 1.37 codes
+ScifiBaseStartStop 0016 e_in 1.50 codes
+ScifiBaseStartStop 0020 e_in 1.84 codes
+SunTemple 0000 e_in 1.34 codes
+SunTemple 0007 e_in 1.38 codes
+SunTemple 0014 e_in 1.22 codes
+SunTemple 0021 e_in 1.90 codes
+SunTemple 0028 e_in 0.44 codes
+SunTemple 0035 e_in 0.47 codes
+SunTempleBush 0000 e_in 1.35 codes
+SunTempleBush 0002 e_in 2.23 codes
+SunTempleBush 0004 e_in 1.78 codes
+SunTempleBush 0006 e_in 1.76 codes
+SunTempleBush 0008 e_in 1.99 codes
+SunTempleBush 0010 e_in 2.39 codes
+SunTempleLamps 0000 e_in 0.76 codes
+SunTempleLamps 0004 e_in 1.10 codes
+SunTempleLamps 0008 e_in 1.44 codes
+SunTempleLamps 0012 e_in 1.33 codes
+SunTempleLamps 0016 e_in 1.43 codes
+SunTempleLamps 0020 e_in 1.05 codes
+P15 HQ     g_mid 1.15: amplification 1.3526
+ATQ a      g_mid 1.15: amplification 1.2930
+ATQ b      g_mid 1.15: amplification 1.2677
+ATQ c      g_mid 1.15: amplification 1.3999
+P15 HQ     g_mid 1.25: amplification 1.7780
+ATQ a      g_mid 1.25: amplification 1.5846
+ATQ b      g_mid 1.25: amplification 1.5289
+ATQ c      g_mid 1.25: amplification 1.8136

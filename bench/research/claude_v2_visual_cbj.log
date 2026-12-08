@@ -1,0 +1,19 @@
+E:\sharpening\Acuity\bench\common.py:10: UserWarning: expandable_segments not supported on this platform (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\pytorch\c10/cuda/CUDAAllocatorConfig.h:39.)
+  LUMA = torch.tensor([0.2126, 0.7152, 0.0722], device=DEV).view(1, 3, 1, 1)
+saved E:\sharpening\Acuity\bench\ext\v2_visual\qrisp_test_0_SeaPort_FSR.png
+saved E:\sharpening\Acuity\bench\ext\v2_visual\qrisp_test_1_AbandonedSchool_DLSS2.png
+saved E:\sharpening\Acuity\bench\ext\v2_visual\qrisp_test_2_AbandonedSchool_FSR.png
+saved E:\sharpening\Acuity\bench\ext\v2_visual\qrisp_train_0_SciFifacility.png
+saved E:\sharpening\Acuity\bench\ext\v2_visual\qrisp_train_1_SciFifacility.png
+saved E:\sharpening\Acuity\bench\ext\v2_visual\qrisp_train_2_CBApocalypse.png
+saved E:\sharpening\Acuity\bench\ext\v2_visual\qrisp_train2_0_ScifiBaseStartStop.png
+saved E:\sharpening\Acuity\bench\ext\v2_visual\qrisp_train2_1_ScifiBaseStartStop.png
+saved E:\sharpening\Acuity\bench\ext\v2_visual\qrisp_train2_2_ScifiBaseStartStop.png
+arm_nss bistro_nss 1.25 out of range [1.0213704109191895, 1.0421512126922607, 1.0788123607635498, 1.107113242149353, 1.127808690071106, 1.154259443283081, 1.1691958904266357] [1.0212979316711426, 1.0420020818710327, 1.0785918235778809, 1.1067990064620972, 1.1294893026351929, 1.1611464023590088, 1.179308295249939]
+saved E:\sharpening\Acuity\bench\ext\v2_visual\arm_nss_0_bistro_nss.png
+arm_nss bistro_nss 1.25 out of range [1.0217210054397583, 1.0433558225631714, 1.0822982788085938, 1.1132183074951172, 1.1363552808761597, 1.1660830974578857, 1.1833597421646118] [1.0217088460922241, 1.0433355569839478, 1.0822858810424805, 1.1131854057312012, 1.1376763582229614, 1.1714340448379517, 1.1915802955627441]
+saved E:\sharpening\Acuity\bench\ext\v2_visual\arm_nss_1_bistro_nss.png
+saved E:\sharpening\Acuity\bench\ext\v2_visual\arm_nss_2_bistro_nss.png
+saved E:\sharpening\Acuity\bench\ext\v2_visual\fh6_dev_0_Clip_03.png
+saved E:\sharpening\Acuity\bench\ext\v2_visual\fh6_dev_1_Clip_03.png
+saved E:\sharpening\Acuity\bench\ext\v2_visual\fh6_dev_2_Clip_02.png

@@ -132,6 +132,40 @@ sampler AcuityBackBuffer
 #define _ACUITY_LITE_MARGIN 0.015
 // Rise of the centre above both neighbours, as a fraction of local contrast, that fully opens the peak allowance.
 #define _ACUITY_PEAK_GATE 0.3
+// Edge-directed terms (P17; since P18 also on the compute and temporal paths; HQ with ACUITY_ADAPTIVE >= 1). One full-resolution pre-pass holds, per pixel,
+// the band term, the pixel-scale detail term and the tangent frame of the binomial-3x3-windowed structure tensor of
+// Sobel luma gradients, computed from its own 5x5 luma window. Then:
+// - Tangent band: the band term is averaged along the local edge tangent (taps at +-3 px, weight 0.33 each side),
+//   capped at 1.25 x |own band term|, and blended with the own band term by the squared coherence.
+// - Shock step: on coherent edges the band term moves by 0.5 x coherence^2 x (s - own band term) toward one explicit
+//   shock-filter step s = (3x3 max - luma) where the second derivative along the gradient of the binomial-3x3-blurred
+//   luma is negative, (3x3 min - luma) where it is positive; |s| <= 1.25 |own band term|, inside the 3x3 range.
+// - Tangent detail: the pixel-scale detail term is averaged along the tangent (taps at +-2 px, weight 0.2,
+//   coherence^4), faded out with regional softness 1.2 -> 1.6 and weighted by clamp((Strength - 1.2) / 0.8, 0, 1),
+//   so it is off at Strength <= 1.2.
+// - Chroma (SDR): each colour difference C = RGB - luma gets 0.5 x Strength x its band high-pass, limited to C's
+//   3x3 range, weighted by regional softness clamp((m - 1.0) / 0.4, 0, 1) and by the luma term's grain support (P19);
+//   added after the luma correction.
+// ACUITY_TANGENT=0 removes the pre-pass and all four terms and gives P16's output exactly.
+#ifndef ACUITY_TANGENT
+    #define ACUITY_TANGENT 1 // HQ: 1 edge-directed terms (P17); 0 P16 (one pass fewer, about 0.3 ms faster at 4K)
+#endif
+#define _ACUITY_TANGENT (ACUITY_TANGENT && ACUITY_ADAPTIVE && !_ACUITY_LITE && !_ACUITY_SPARSE)
+#define _ACUITY_TANGENT_REACH 3.0
+#define _ACUITY_TANGENT_WEIGHT 0.33
+#define _ACUITY_TANGENT_CAP 1.25
+#define _ACUITY_TANGENT_DETAIL_REACH 2.0
+#define _ACUITY_TANGENT_DETAIL_WEIGHT 0.2
+#define _ACUITY_DETAIL_FADE_START 1.2
+#define _ACUITY_DETAIL_FADE_END 1.6
+#define _ACUITY_DETAIL_RAMP_START 1.2
+#define _ACUITY_DETAIL_RAMP_END 2.0
+#define _ACUITY_SHOCK_LAMBDA 0.5
+#define _ACUITY_SHOCK_CAP 1.25
+#define _ACUITY_CHROMA (_ACUITY_TANGENT && _ACUITY_REGIONAL && BUFFER_COLOR_SPACE <= 1)
+#define _ACUITY_CHROMA_LAMBDA 0.5
+#define _ACUITY_CHROMA_START 1.0
+#define _ACUITY_CHROMA_END 1.4
 // Band term (HQ/Fast, regional modes). Where the region reads sharp (softness gate g < 1) the correction
 // blends toward gain x Strength x (1 - Stability x Nyquist) x (luma - blur), a mid-band boost that shares the
 // pixel-scale term's fine-pattern protection and has its own grain support at 3x the noise floor:
@@ -258,9 +292,9 @@ texture AcuityCellTex { Width = _ACUITY_CELLS_X; Height = _ACUITY_CELLS_Y; Forma
 sampler AcuityCells { Texture = AcuityCellTex; MinFilter = POINT; MagFilter = POINT; MipFilter = POINT; AddressU = CLAMP; AddressV = CLAMP; };
 texture AcuityScaleTex { Width = _ACUITY_CELLS_X; Height = _ACUITY_CELLS_Y; Format = RG32F; };
 sampler AcuityScaleLinear { Texture = AcuityScaleTex; MinFilter = LINEAR; MagFilter = LINEAR; MipFilter = POINT; AddressU = CLAMP; AddressV = CLAMP; };
-#if !_ACUITY_CS && BUFFER_COLOR_SPACE != 2
-// Filtered backbuffer for the band term's off-axis quadrants (pixel-shader path; declared after the statistics
-// textures so their bindings keep their order).
+#if (!_ACUITY_CS || _ACUITY_CHROMA) && BUFFER_COLOR_SPACE != 2
+// Filtered backbuffer for the band term's off-axis quadrants (pixel-shader path) and the chroma term's quadrants
+// (both paths; declared after the statistics textures so their bindings keep their order).
 sampler AcuityBackBufferLinear
 {
     Texture = AcuityBackBufferTex;
@@ -380,6 +414,12 @@ float4 AcuityRegional(float4 settings, int2 pix, out float2 gate)
 #endif
     return settings;
 }
+// Regional softness m at this pixel (the same lookup as above), for the tangent-detail fade and the chroma weight.
+float AcuityRegionSoftness(int2 pix)
+{
+    float2 texel = (float2(pix) + 0.5) * (1.0 / 64.0) + (1.0 / 1024.0);
+    return tex2Dlod(AcuityScaleLinear, float4(texel / float2(_ACUITY_CELLS_X, _ACUITY_CELLS_Y), 0.0, 0.0)).x;
+}
 #else
 float4 AcuityRegional(float4 settings, int2 pix, out float2 gate)
 {
@@ -393,6 +433,164 @@ float AcuityBand(float c, float axis, float off)
 {
     return c - (_ACUITY_BAND_CENTER * c + _ACUITY_BAND_AXIS * axis + _ACUITY_BAND_OFF * off);
 }
+
+#if _ACUITY_TANGENT
+// Pre-pass texture: band term, detail term, and the tangent frame as the coherence-weighted doubled angle
+// coherence x (cos 2a, sin 2a); the frame length carries +2 where the shock step takes the 3x3 maximum.
+texture AcuityGradientTex { Width = BUFFER_WIDTH; Height = BUFFER_HEIGHT; Format = RGBA16F; };
+sampler AcuityGradient { Texture = AcuityGradientTex; MinFilter = POINT; MagFilter = POINT; MipFilter = POINT; AddressU = CLAMP; AddressV = CLAMP; };
+sampler AcuityGradientLinear { Texture = AcuityGradientTex; MinFilter = LINEAR; MagFilter = LINEAR; MipFilter = POINT; AddressU = CLAMP; AddressV = CLAMP; };
+
+// Pre-pass from the pixel's own 5x5 luma window. Sobel gradients of the 3x3 centre texels that lie beyond the image
+// border replicate the border texel's gradient.
+float4 AcuityGradientPS(float4 position : SV_Position, float2 uv : TEXCOORD0) : SV_Target
+{
+    int2 pix = int2(position.xy);
+    float L[25]; // L[5 * row + column], offsets -2..2
+    [unroll] for (int y = 0; y < 5; y++)
+        [unroll] for (int x = 0; x < 5; x++)
+            L[5 * y + x] = _ACUITY_SAMPLE(x - 2, y - 2);
+    float c = L[12];
+    float n = L[7], s = L[17], w = L[11], e = L[13];
+    float nw = L[6], ne = L[8], sw = L[16], se = L[18];
+    float nn = L[2], ss = L[22], ww = L[10], ee = L[14];
+    float axis = ((n + s) + (w + e)) + ((nn + ss) + (ww + ee));
+    float off = ((nw + ne) + (sw + se)) + ((L[5] + L[9]) + (L[15] + L[19])) +
+                ((L[1] + L[21]) + (L[3] + L[23])) + ((L[0] + L[4]) + (L[20] + L[24]));
+    float gx[9], gy[9]; // Sobel at the 3x3 centre texels, [3 * row + column]
+    [unroll] for (int j = 0; j < 3; j++)
+        [unroll] for (int i = 0; i < 3; i++)
+        {
+            int o = 5 * j + i;
+            gx[3 * j + i] = ((L[o + 2] - L[o]) + 2.0 * (L[o + 7] - L[o + 5])) + (L[o + 12] - L[o + 10]);
+            gy[3 * j + i] = ((L[o + 10] - L[o]) + 2.0 * (L[o + 11] - L[o + 1])) + (L[o + 12] - L[o + 2]);
+        }
+    bool left = pix.x == 0, right = pix.x == _ACUITY_LAST_PIXEL.x, top = pix.y == 0, bottom = pix.y == _ACUITY_LAST_PIXEL.y;
+    [unroll] for (int k = 0; k < 3; k++)
+    {
+        if (left) { gx[3 * k] = gx[3 * k + 1]; gy[3 * k] = gy[3 * k + 1]; }
+        if (right) { gx[3 * k + 2] = gx[3 * k + 1]; gy[3 * k + 2] = gy[3 * k + 1]; }
+    }
+    [unroll] for (int k2 = 0; k2 < 3; k2++)
+    {
+        if (top) { gx[k2] = gx[3 + k2]; gy[k2] = gy[3 + k2]; }
+        if (bottom) { gx[6 + k2] = gx[3 + k2]; gy[6 + k2] = gy[3 + k2]; }
+    }
+    float3 t = 0.0;
+    [unroll] for (int m = 0; m < 9; m++)
+    {
+        int row = m / 3, col = m - 3 * row;
+        t += ((2 - abs(col - 1)) * (2 - abs(row - 1)) * 0.0625) * float3(gx[m] * gx[m], gy[m] * gy[m], gx[m] * gy[m]);
+    }
+    float split = t.x - t.y;
+    float d = sqrt(split * split + 4.0 * t.z * t.z);
+    float coherence = d / (t.x + t.y + 1e-10);
+    coherence *= coherence;
+    float2 angle = d > 0.0 ? float2(split, 2.0 * t.z) / d : float2(1.0, 0.0);
+    float near = 0.25 * (((c - w) + (c - e)) + ((c - n) + (c - s)));
+    float diag = 0.25 * (((c - nw) + (c - ne)) + ((c - sw) + (c - se)));
+    float far = 0.25 * (((c - ww) + (c - ee)) + ((c - nn) + (c - ss)));
+    float detail = _ACUITY_CROSS * near + _ACUITY_DIAGONAL * diag + _ACUITY_OUTER * far;
+    // Shock side: binomial [1, 2, 1] / 4 blur at the 3x3 centre texels (texels beyond the border replicate the
+    // border's blurred value), then the second derivative along its gradient.
+    // A negative value is stored as +2 on the frame length (coherence^2 <= 1).
+    float b[9];
+    [unroll] for (int bj = 0; bj < 3; bj++)
+        [unroll] for (int bi = 0; bi < 3; bi++)
+        {
+            int o = 5 * bj + bi;
+            b[3 * bj + bi] = 0.0625 * (((L[o] + L[o + 2]) + (L[o + 10] + L[o + 12])) +
+                                       2.0 * ((L[o + 1] + L[o + 11]) + (L[o + 5] + L[o + 7])) + 4.0 * L[o + 6]);
+        }
+    [unroll] for (int bk = 0; bk < 3; bk++)
+    {
+        if (left) b[3 * bk] = b[3 * bk + 1];
+        if (right) b[3 * bk + 2] = b[3 * bk + 1];
+    }
+    [unroll] for (int bk2 = 0; bk2 < 3; bk2++)
+    {
+        if (top) b[bk2] = b[3 + bk2];
+        if (bottom) b[6 + bk2] = b[3 + bk2];
+    }
+    float sx = 0.5 * (b[5] - b[3]), sy = 0.5 * (b[7] - b[1]);
+    float sxx = (b[5] - 2.0 * b[4]) + b[3], syy = (b[7] - 2.0 * b[4]) + b[1];
+    float sxy = 0.25 * ((b[8] - b[6]) - (b[2] - b[0]));
+    float lnn = (sx * sx) * sxx + 2.0 * (sx * sy) * sxy + (sy * sy) * syy;
+    coherence += lnn < 0.0 ? 2.0 : 0.0;
+    return float4(AcuityBand(c, axis, off), detail, coherence * angle);
+}
+
+// Unit edge tangent (xy) and coherence ((l1 - l2) / (l1 + l2))^2 (z) of the windowed structure tensor.
+float3 AcuityTangentFrame(int2 pix)
+{
+    // The pre-pass stored coherence x (cos 2a, sin 2a) of the edge normal angle a; the tangent is the normal turned
+    // 90 degrees. The length carries the shock-side flag (+2), so cos 2a uses the full length and the flag is removed
+    // from the coherence afterwards.
+    float2 stored = tex2Dfetch(AcuityGradient, pix).zw;
+    float strength = length(stored);
+    float cos2p = strength > 0.0 ? stored.x / strength : 1.0;
+    float nxp = sqrt(saturate(0.5 + 0.5 * cos2p));
+    float nyp = (stored.y < 0.0 ? -1.0 : 1.0) * sqrt(saturate(0.5 - 0.5 * cos2p));
+    strength -= strength > 1.5 ? 2.0 : 0.0;
+    return float3(-nyp, nxp, strength);
+}
+
+// Tangent detail: blend weight coherence^4 (x) and the two tangent taps of the detail term at +-2 px (y).
+float2 AcuityTangentDetail(int2 pix, float3 frame)
+{
+    float blend = frame.z * frame.z;
+    blend *= blend;
+    float2 size = float2(BUFFER_WIDTH, BUFFER_HEIGHT);
+    float2 center = (float2(pix) + 0.5) / size;
+    float2 reach = (_ACUITY_TANGENT_DETAIL_REACH * frame.xy) / size;
+    float sides = tex2Dlod(AcuityGradientLinear, float4(center + reach, 0.0, 0.0)).y +
+                  tex2Dlod(AcuityGradientLinear, float4(center - reach, 0.0, 0.0)).y;
+    return float2(blend, sides);
+}
+
+// True where the pre-pass found a negative second derivative along the gradient (shock toward the 3x3 maximum).
+bool AcuityShockConcave(int2 pix)
+{
+    return length(tex2Dfetch(AcuityGradient, pix).zw) > 1.5;
+}
+
+// Band term averaged along the tangent, blended by coherence^2 and capped at 1.25 x |own band term|, so the
+// smoothed term may cancel noise but not concentrate energy onto a stroke (HUD text peaks).
+float AcuityTangentBand(int2 pix, float band, float3 frame)
+{
+    float blend = frame.z * frame.z;
+    float2 size = float2(BUFFER_WIDTH, BUFFER_HEIGHT);
+    float2 center = (float2(pix) + 0.5) / size;
+    float2 reach = (_ACUITY_TANGENT_REACH * frame.xy) / size;
+    float sides = tex2Dlod(AcuityGradientLinear, float4(center + reach, 0.0, 0.0)).x +
+                  tex2Dlod(AcuityGradientLinear, float4(center - reach, 0.0, 0.0)).x;
+    float smooth = (1.0 - 2.0 * _ACUITY_TANGENT_WEIGHT) * band + _ACUITY_TANGENT_WEIGHT * sides;
+    float cap = _ACUITY_TANGENT_CAP * abs(band);
+    return clamp(lerp(band, smooth, blend), -cap, cap);
+}
+
+// Tangent detail term (weight x, tap sum y). It fades out where the region reads very soft (m 1.2 -> 1.6): there the
+// pixel-scale term restores genuine blur (e.g. spatial upscaling) and tangent smoothing would remove real detail. It
+// ramps in with the user Strength (off at <= 1.2, full from 2.0). Shared by the pixel and compute paths.
+float2 AcuityTangentDetailTerm(int2 pix, float3 frame)
+{
+    float2 tangentDetail = AcuityTangentDetail(pix, frame);
+    tangentDetail.x *= saturate((_ACUITY_DETAIL_FADE_END - AcuityRegionSoftness(pix)) * (1.0 / (_ACUITY_DETAIL_FADE_END - _ACUITY_DETAIL_FADE_START)));
+    tangentDetail.x *= saturate((AcuitySettings().x - _ACUITY_DETAIL_RAMP_START) * (1.0 / (_ACUITY_DETAIL_RAMP_END - _ACUITY_DETAIL_RAMP_START)));
+    return tangentDetail;
+}
+
+// Band term of the edge-directed path: the pre-pass band term (16-bit float), averaged along the tangent, plus the
+// shock step toward the 3x3 maximum (top) or minimum (bottom) of luma. Shared by the pixel and compute paths.
+float AcuityEdgeBand(int2 pix, float3 frame, float c, float top, float bottom)
+{
+    float own = tex2Dfetch(AcuityGradient, pix).x;
+    float band = AcuityTangentBand(pix, own, frame);
+    float limit = _ACUITY_SHOCK_CAP * abs(own);
+    float shock = clamp((AcuityShockConcave(pix) ? top : bottom) - c, -limit, limit);
+    return band + (_ACUITY_SHOCK_LAMBDA * (frame.z * frame.z)) * (shock - own);
+}
+#endif
 
 // Fast estimator: x is the overlap of successive same-signed slopes, y their total variation.
 float2 AcuityEvidence(float left, float c, float right)
@@ -418,7 +616,7 @@ struct AcuityProbe
 // Correction from the 13-texel luma neighbourhood and the slope-overlap ratio.
 AcuityProbe AcuityResolve(float c, float n, float s, float w, float e, float nw, float ne, float sw, float se,
                           float nn, float ss, float ww, float ee, float ratio, float signal, float4 settings, float minimum,
-                          float band, float2 gate)
+                          float band, float2 gate, float2 tangentDetail)
 {
     AcuityProbe probe;
     probe.center = c;
@@ -446,6 +644,9 @@ AcuityProbe AcuityResolve(float c, float n, float s, float w, float e, float nw,
     }
 
     float detail = _ACUITY_CROSS * near + _ACUITY_DIAGONAL * diag + _ACUITY_OUTER * far;
+#if _ACUITY_TANGENT
+    detail = lerp(detail, (1.0 - 2.0 * _ACUITY_TANGENT_DETAIL_WEIGHT) * detail + _ACUITY_TANGENT_DETAIL_WEIGHT * tangentDetail.y, tangentDetail.x);
+#endif
     float amount = gain * support * detail;
     // Band term where the region reads sharp (see _ACUITY_BAND_GAIN); the caller passes band = 0 when gate.x = 1.
     [branch] if (gate.x < 1.0)
@@ -464,8 +665,9 @@ AcuityProbe AcuityResolve(float c, float n, float s, float w, float e, float nw,
     float peakDown = max(max(min(w, e) - c, min(n, s) - c), max(min(nw, se) - c, min(ne, sw) - c));
     float peakScale = 1.0 / (_ACUITY_PEAK_GATE * probe.contrast + _ACUITY_EPS);
     float peakAllowance = _ACUITY_PEAK * peak * probe.confidence * support * abs(far);
-    probe.upper = (high - c) + extra + peakAllowance * saturate(peakUp * peakScale) + _ACUITY_EPS;
-    probe.lower = (c - low) + extra + peakAllowance * saturate(peakDown * peakScale) + _ACUITY_EPS;
+    float openUp = saturate(peakUp * peakScale), openDown = saturate(peakDown * peakScale);
+    probe.upper = (high - c) + extra + peakAllowance * openUp + _ACUITY_EPS;
+    probe.lower = (c - low) + extra + peakAllowance * openDown + _ACUITY_EPS;
     float normalized = amount / (amount >= 0.0 ? probe.upper : probe.lower);
     normalized *= normalized;
     float attenuation = rsqrt(sqrt(1.0 + normalized * normalized));
@@ -511,9 +713,20 @@ AcuityProbe AcuityAnalyze(int2 pix, float3 color, float4 settings, float minimum
     float ratio = 2.0 * evidence.x / (evidence.y + 9.0 * _ACUITY_EPS);
     float signal = 0.0;
 #endif
+#if _ACUITY_TANGENT
+    float3 frame = AcuityTangentFrame(pix);
+    float2 tangentDetail = AcuityTangentDetailTerm(pix, frame);
+#else
+    float2 tangentDetail = 0.0;
+#endif
     float band = 0.0;
     [branch] if (gate.x < 1.0)
     {
+#if _ACUITY_TANGENT
+        float top = max(max(c, max(max(n, s), max(w, e))), max(max(nw, ne), max(sw, se)));
+        float bottom = min(min(c, min(min(n, s), min(w, e))), min(min(nw, ne), min(sw, se)));
+        band = AcuityEdgeBand(pix, frame, c, top, bottom);
+#else
         float axis = ((n + s) + (w + e)) + ((nn + ss) + (ww + ee));
 #ifndef _ACUITY_QUAD
         float off = ((nw + ne) + (sw + se)) +
@@ -526,8 +739,9 @@ AcuityProbe AcuityAnalyze(int2 pix, float3 color, float4 settings, float minimum
         float off = 4.0 * ((_ACUITY_QUAD(-1.5, -1.5) + _ACUITY_QUAD(1.5, -1.5)) + (_ACUITY_QUAD(-1.5, 1.5) + _ACUITY_QUAD(1.5, 1.5)));
 #endif
         band = AcuityBand(c, axis, off);
+#endif
     }
-    return AcuityResolve(c, n, s, w, e, nw, ne, sw, se, nn, ss, ww, ee, ratio, signal, settings, minimum, band, gate);
+    return AcuityResolve(c, n, s, w, e, nw, ne, sw, se, nn, ss, ww, ee, ratio, signal, settings, minimum, band, gate, tangentDetail);
 }
 
 #endif
@@ -646,7 +860,11 @@ float4 AcuityApply(float4 color, float c, float delta, float confidence)
     float shift = (newRoot - oldRoot) * (newRoot + oldRoot);
     float limit = 0.6 * (oldRoot * oldRoot) + 0.018;
     shift = clamp(shift, -limit, limit);
-    color.rgb = clamp(color.rgb + shift, -65504.0, 65504.0);
+    // Luminance gain (keeps chromaticity; an equal shift of R, G, B pushed channels of saturated colours below 0), at
+    // most 2x; the rest of the luminance change (near-black pixels) is added equally to R, G, B (P19).
+    float luminance = oldRoot * oldRoot;
+    float gain = luminance > 0.0 ? clamp((luminance + shift) / luminance, 0.0, 2.0) : 1.0;
+    color.rgb = clamp(color.rgb * gain + max(luminance + shift - gain * luminance, 0.0), -65504.0, 65504.0);
 #elif BUFFER_COLOR_SPACE == 3 || BUFFER_COLOR_SPACE == 4
     float3 light = AcuityDecode(color.rgb);
     float y = dot(light, float3(0.2627, 0.6780, 0.0593));
@@ -671,6 +889,47 @@ float4 AcuityApply(float4 color, float c, float delta, float confidence)
     return color;
 }
 
+#if _ACUITY_CHROMA
+// Chroma term: change of the colour differences C = RGB - luma (lambda x Strength x band high-pass of C,
+// limited to C's 3x3 range). C is linear in RGB, so the band high-pass is taken on RGB and the luma of the result is
+// removed; the 16 off-axis texels are the means of four 2x2 quadrants, one bilinear fetch each (as the luma band term).
+float3 AcuityChroma(int2 pix, float3 center, float threshold)
+{
+    float3 cc = center - AcuityLuma(center);
+    float3 lo = cc, hi = cc, axis = 0.0, slopeX = 0.0, slopeY = 0.0;
+    static const int2 ring[8] = { int2(-1, -1), int2(0, -1), int2(1, -1), int2(-1, 0), int2(1, 0), int2(-1, 1), int2(0, 1), int2(1, 1) };
+    [unroll] for (int k = 0; k < 8; k++)
+    {
+        float3 rgb = AcuityFinite(_ACUITY_FETCH(ring[k].x, ring[k].y));
+        float3 d = rgb - AcuityLuma(rgb);
+        lo = min(lo, d); hi = max(hi, d);
+        if (ring[k].x == 0 || ring[k].y == 0) axis += d;
+        if (ring[k].y == 0) slopeX += ring[k].x * d;  // e - w
+        if (ring[k].x == 0) slopeY += ring[k].y * d;  // s - n
+    }
+    [unroll] for (int a = 0; a < 4; a++)
+    {
+        int2 o = a == 0 ? int2(0, -2) : a == 1 ? int2(0, 2) : a == 2 ? int2(-2, 0) : int2(2, 0);
+        float3 rgb = AcuityFinite(_ACUITY_FETCH(o.x, o.y));
+        axis += rgb - AcuityLuma(rgb);
+    }
+    float2 size = float2(BUFFER_WIDTH, BUFFER_HEIGHT), base = float2(pix) + 0.5;
+    float3 quads = (tex2Dlod(AcuityBackBufferLinear, float4((base + float2(-1.5, -1.5)) / size, 0.0, 0.0)).rgb +
+                    tex2Dlod(AcuityBackBufferLinear, float4((base + float2(1.5, -1.5)) / size, 0.0, 0.0)).rgb) +
+                   (tex2Dlod(AcuityBackBufferLinear, float4((base + float2(-1.5, 1.5)) / size, 0.0, 0.0)).rgb +
+                    tex2Dlod(AcuityBackBufferLinear, float4((base + float2(1.5, 1.5)) / size, 0.0, 0.0)).rgb);
+    float3 off = 4.0 * (quads - AcuityLuma(quads));
+    float3 band = cc - (_ACUITY_BAND_CENTER * cc + _ACUITY_BAND_AXIS * axis + _ACUITY_BAND_OFF * off);
+    // Grain support as the luma term's: edge^2 / (edge^2 + threshold^2), threshold = Grain protection raised to the
+    // regional noise floor (the caller's AcuityRegional settings.z), edge = (|e - w| + |s - n|) / 4 of the colour
+    // differences, largest channel (P19).
+    float3 slope = (abs(slopeX) + abs(slopeY)) * 0.25;
+    float edge = max(slope.x, max(slope.y, slope.z));
+    float support = (edge * edge + 1e-12) / (edge * edge + threshold * threshold + 1e-12);
+    return clamp(cc + (support * _ACUITY_CHROMA_LAMBDA * AcuitySettings().x) * band, lo, hi) - cc;
+}
+#endif
+
 #if !_ACUITY_CS
 float4 AcuityPS(float4 position : SV_Position, float2 uv : TEXCOORD0,
                nointerpolation float4 settings : TEXCOORD1, nointerpolation float minimum : TEXCOORD2) : SV_Target
@@ -686,7 +945,15 @@ float4 AcuityPS(float4 position : SV_Position, float2 uv : TEXCOORD0,
     return AcuityApply(color, c, delta, AcuityDebugValue(1.0, gate, clip));
 #else
     AcuityProbe probe = AcuityAnalyze(pix, color.rgb, settings, minimum, gate);
+#if _ACUITY_CHROMA
+    float4 result = AcuityApply(color, probe.center, probe.delta, AcuityDebugValue(probe.confidence, gate, probe.clip));
+    float chromaWeight = saturate((AcuityRegionSoftness(pix) - _ACUITY_CHROMA_START) * (1.0 / (_ACUITY_CHROMA_END - _ACUITY_CHROMA_START)));
+    [branch] if (chromaWeight > 0.0 && DebugView == 0)
+        result.rgb = saturate(result.rgb + chromaWeight * AcuityChroma(pix, AcuityFinite(color.rgb), settings.z));
+    return result;
+#else
     return AcuityApply(color, probe.center, probe.delta, AcuityDebugValue(probe.confidence, gate, probe.clip));
+#endif
 #endif
 }
 #else
@@ -710,6 +977,11 @@ storage2D<uint> AcuityHistoryWrite1 { Texture = AcuityHistory1; };
 storage2D<uint> AcuityTagWrite { Texture = AcuityTileTags; };
 sampler2D<uint> AcuityHistoryRead1 { Texture = AcuityHistory1; MinFilter = POINT; MagFilter = POINT; MipFilter = POINT; };
 groupshared uint AcuityPreviousTag;
+#if _ACUITY_TANGENT
+// The previous history words of the 20x20 tile, loaded once per group: the match reads 9 per pixel with the
+// edge-directed terms (bit-exact with per-pixel loads; 4-6% faster temporal on the RTX 5070).
+groupshared uint AcuityTileHistory[_ACUITY_SPAN * _ACUITY_SPAN];
+#endif
 #endif
 
 groupshared float AcuityTileLuma[_ACUITY_SPAN * _ACUITY_SPAN];
@@ -769,8 +1041,15 @@ void AcuityCS(uint3 dispatchID : SV_DispatchThreadID, uint3 groupID : SV_GroupID
     {
         int2 pix = clamp(origin + int2(i % uint(_ACUITY_SPAN), i / uint(_ACUITY_SPAN)), int2(0, 0), _ACUITY_LAST_PIXEL);
         float3 rgb = tex2Dfetch(AcuityBackBuffer, pix).rgb;
+#if BUFFER_COLOR_SPACE != 2
+        // Identity on UNORM buffers (bit-exact), but 1-4% faster on the compute path on the RTX 5070 (W19).
+        rgb = saturate(rgb);
+#endif
         AcuityTileLuma[i] = AcuityLuma(rgb);
         AcuityTileCue[i] = AcuityCue(rgb);
+#if _ACUITY_HISTORY && _ACUITY_TANGENT
+        AcuityTileHistory[i] = AcuityLoadHistory(pix, (AcuityFrame & 1u) == 0u);
+#endif
     }
     barrier();
 #if _ACUITY_SPARSE
@@ -814,9 +1093,22 @@ void AcuityCS(uint3 dispatchID : SV_DispatchThreadID, uint3 groupID : SV_GroupID
 #endif
     float2 gate;
     float4 local = AcuityRegional(settings, pix, gate);
+#if _ACUITY_TANGENT
+    // Edge-directed terms (P18: the same pre-pass and per-pixel terms as the pixel path, so the correction that
+    // enters the history already holds them).
+    float3 frame = AcuityTangentFrame(pix);
+    float2 tangentDetail = AcuityTangentDetailTerm(pix, frame);
+#else
+    float2 tangentDetail = 0.0;
+#endif
     float band = 0.0;
     [branch] if (gate.x < 1.0)
     {
+#if _ACUITY_TANGENT
+        float top = max(max(c, max(max(n, s), max(w, e))), max(max(nw, ne), max(sw, se)));
+        float bottom = min(min(c, min(min(n, s), min(w, e))), min(min(nw, ne), min(sw, se)));
+        band = AcuityEdgeBand(pix, frame, c, top, bottom);
+#else
         const int r = _ACUITY_SPAN;
         float axis = ((n + s) + (w + e)) + ((nn + ss) + (ww + ee));
         float off = ((nw + ne) + (sw + se)) +
@@ -824,8 +1116,9 @@ void AcuityCS(uint3 dispatchID : SV_DispatchThreadID, uint3 groupID : SV_GroupID
                     ((AcuityTileLuma[k - 2 * r - 1] + AcuityTileLuma[k - 2 * r + 1]) + (AcuityTileLuma[k + 2 * r - 1] + AcuityTileLuma[k + 2 * r + 1])) +
                     ((AcuityTileLuma[k - 2 * r - 2] + AcuityTileLuma[k - 2 * r + 2]) + (AcuityTileLuma[k + 2 * r - 2] + AcuityTileLuma[k + 2 * r + 2]));
         band = AcuityBand(c, axis, off);
+#endif
     }
-    AcuityProbe probe = AcuityResolve(c, n, s, w, e, nw, ne, sw, se, nn, ss, ww, ee, ratio, signal, local, AcuityMinimum(), band, gate);
+    AcuityProbe probe = AcuityResolve(c, n, s, w, e, nw, ne, sw, se, nn, ss, ww, ee, ratio, signal, local, AcuityMinimum(), band, gate, tangentDetail);
     float delta = probe.delta;
 
 #if _ACUITY_HISTORY
@@ -834,12 +1127,41 @@ void AcuityCS(uint3 dispatchID : SV_DispatchThreadID, uint3 groupID : SV_GroupID
     [branch] if (TemporalStability > 0.0 && settings.x > 0.0 && DebugView < 2 &&
                  AcuityPreviousTag != 0u && AcuityPreviousTag == expected)
     {
+#if _ACUITY_TANGENT
+        uint word = AcuityTileHistory[k];
+        float change = abs(probe.center - f16tof32(word & 65535u));
+        float4 previous = float4(f16tof32(AcuityTileHistory[k - _ACUITY_SPAN] & 65535u), f16tof32(AcuityTileHistory[k + _ACUITY_SPAN] & 65535u),
+                                 f16tof32(AcuityTileHistory[k - 1] & 65535u), f16tof32(AcuityTileHistory[k + 1] & 65535u));
+        float4 difference = abs(previous - probe.cross);
+        change = max(change, max(max(difference.x, difference.y), max(difference.z, difference.w)));
+        // The edge-directed terms read up to 4 px away (tangent taps at +-3 px on the pre-pass), so a luma change on
+        // the 2 px cross also means the correction changed: test it too (halves disocclusion trails). P19: also the
+        // 1 px diagonals and the 3 px cross (from the back buffer and the history, beyond the tile apron); without
+        // them a change there (a moving particle, a thin line) left the previous correction in place.
+        float4 previous2 = float4(f16tof32(AcuityTileHistory[k - 2 * _ACUITY_SPAN] & 65535u), f16tof32(AcuityTileHistory[k + 2 * _ACUITY_SPAN] & 65535u),
+                                  f16tof32(AcuityTileHistory[k - 2] & 65535u), f16tof32(AcuityTileHistory[k + 2] & 65535u));
+        float4 difference2 = abs(previous2 - float4(nn, ss, ww, ee));
+        change = max(change, max(max(difference2.x, difference2.y), max(difference2.z, difference2.w)));
+        float4 previousD = float4(f16tof32(AcuityTileHistory[k - _ACUITY_SPAN - 1] & 65535u), f16tof32(AcuityTileHistory[k - _ACUITY_SPAN + 1] & 65535u),
+                                  f16tof32(AcuityTileHistory[k + _ACUITY_SPAN - 1] & 65535u), f16tof32(AcuityTileHistory[k + _ACUITY_SPAN + 1] & 65535u));
+        float4 differenceD = abs(previousD - float4(nw, ne, sw, se));
+        change = max(change, max(max(differenceD.x, differenceD.y), max(differenceD.z, differenceD.w)));
+        float4 now3 = float4(AcuityLuma(AcuityFinite(tex2Dfetch(AcuityBackBuffer, clamp(pix + int2(0, -3), int2(0, 0), _ACUITY_LAST_PIXEL)).rgb)),
+                             AcuityLuma(AcuityFinite(tex2Dfetch(AcuityBackBuffer, clamp(pix + int2(0, 3), int2(0, 0), _ACUITY_LAST_PIXEL)).rgb)),
+                             AcuityLuma(AcuityFinite(tex2Dfetch(AcuityBackBuffer, clamp(pix + int2(-3, 0), int2(0, 0), _ACUITY_LAST_PIXEL)).rgb)),
+                             AcuityLuma(AcuityFinite(tex2Dfetch(AcuityBackBuffer, clamp(pix + int2(3, 0), int2(0, 0), _ACUITY_LAST_PIXEL)).rgb)));
+        float4 previous3 = float4(AcuityLoadLuma(pix + int2(0, -3), even), AcuityLoadLuma(pix + int2(0, 3), even),
+                                  AcuityLoadLuma(pix + int2(-3, 0), even), AcuityLoadLuma(pix + int2(3, 0), even));
+        float4 difference3 = abs(previous3 - now3);
+        change = max(change, max(max(difference3.x, difference3.y), max(difference3.z, difference3.w)));
+#else
         uint word = AcuityLoadHistory(pix, even);
         float change = abs(probe.center - f16tof32(word & 65535u));
         float4 previous = float4(AcuityLoadLuma(pix + int2(0, -1), even), AcuityLoadLuma(pix + int2(0, 1), even),
                                  AcuityLoadLuma(pix + int2(-1, 0), even), AcuityLoadLuma(pix + int2(1, 0), even));
         float4 difference = abs(previous - probe.cross);
         change = max(change, max(max(difference.x, difference.y), max(difference.z, difference.w)));
+#endif
         float tolerance = min(0.002 + 0.35 * probe.contrast, 0.07);
         float match = saturate(1.0 - change / tolerance);
         float halfLife = 70.77 * saturate(TemporalStability) * match;
@@ -850,7 +1172,9 @@ void AcuityCS(uint3 dispatchID : SV_DispatchThreadID, uint3 groupID : SV_GroupID
             delta = clamp(delta + weight * clamp(history - delta, -radius, radius), -probe.lower, probe.upper);
     }
 #endif
-    float value = DebugView >= 2 ? AcuityDebugValue(probe.confidence, gate, probe.clip) : delta;
+    float value = delta;
+    [branch] if (DebugView >= 2)  // uniform branch: the debug value costs nothing when off
+        value = AcuityDebugValue(probe.confidence, gate, probe.clip);
     uint state = (f32tof16(value) << 16u) | f32tof16(probe.center);
 #if _ACUITY_HISTORY
     [branch] if (even)
@@ -876,7 +1200,20 @@ float4 AcuityApplyPS(float4 position : SV_Position, float2 uv : TEXCOORD0) : SV_
 #endif
     float value = f16tof32(state >> 16u);
     float4 color = tex2Dfetch(AcuityBackBuffer, pix);
+#if _ACUITY_CHROMA
+    // The chroma term is spatial and added after the luma correction, as in the pixel path.
+    float4 result = AcuityApply(color, AcuityLuma(color.rgb), value, value);
+    float chromaWeight = saturate((AcuityRegionSoftness(pix) - _ACUITY_CHROMA_START) * (1.0 / (_ACUITY_CHROMA_END - _ACUITY_CHROMA_START)));
+    [branch] if (chromaWeight > 0.0 && DebugView == 0)
+    {
+        float2 unusedGate;
+        float threshold = AcuityRegional(AcuitySettings(), pix, unusedGate).z;
+        result.rgb = saturate(result.rgb + chromaWeight * AcuityChroma(pix, AcuityFinite(color.rgb), threshold));
+    }
+    return result;
+#else
     return AcuityApply(color, AcuityLuma(color.rgb), value, value);
+#endif
 }
 #endif
 
@@ -903,6 +1240,14 @@ technique Acuity <
         VertexShader = AcuityStatsVS;
         PixelShader = AcuityScalePS;
         RenderTarget = AcuityScaleTex;
+    }
+#endif
+#if _ACUITY_TANGENT
+    pass Gradient
+    {
+        VertexShader = AcuityStatsVS;
+        PixelShader = AcuityGradientPS;
+        RenderTarget = AcuityGradientTex;
     }
 #endif
 #if _ACUITY_CS

@@ -42,7 +42,8 @@ def compile_program(w, h, fast, space, temporal=False, adaptive=None):
         options["GPURUN_STATS"] = str(stats)
         options["GPURUN_STATS_PASSES"] = "3" if regional else "2"
     if not temporal:
-        return ps, options
+        from acuity_gpu import fullres_options
+        return ps, {**options, **fullres_options(ps, source)}
     compute = ps.with_name(ps.stem + "_compute.hlsl")
     if "uint V__AcuityFrame;" not in source or "register(u2)" not in source:
         raise RuntimeError("Unexpected temporal shader resource or uniform layout")
@@ -54,6 +55,8 @@ void main(uint3 id : SV_DispatchThreadID, uint3 group : SV_GroupID, uint3 thread
 }
 """, encoding="utf-8")
     options.update({"GPURUN_ACUITY_CS": str(compute), "GPURUN_CS_GROUP": "16"})
+    from acuity_gpu import cs_fullres_options  # P18: edge-directed pre-pass on the compute path
+    options.update(cs_fullres_options(ps, source))
     return ps, options
 
 

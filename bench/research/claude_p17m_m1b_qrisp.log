@@ -1,0 +1,9 @@
+AbandonedSchool_DLSS2 17 w 0.64 1.0: +3.36% det +0.001 | 1.15: -0.01% det +0.064 | 1.25: -0.50% det +0.101
+AbandonedSchool_FSR 13 w 0.61 1.0: +0.33% det -0.006 | 1.15: -1.69% det +0.027 | 1.25: -1.20% det +0.024
+SpaceShipDemo_DLSS2 19 w 0.74 1.0: +4.70% det +0.007 | 1.15: -0.69% det +0.009 | 1.25: -0.90% det +0.010
+SpaceShipDemo_FSR 20 w 0.56 1.0: -0.29% det -0.017 | 1.15: -2.45% det +0.005 | 1.25: -1.19% det +0.025
+SeaPort_DLSS2 15 w 0.69 1.15: -0.01% det +0.005 | 1.25: -2.69% det +0.002
+SeaPort_FSR 17 w 0.58 1.0: +1.79% det +0.001 | 1.15: +0.72% det +0.027 | 1.25: -0.63% det +0.038
+mean g_mid 1.0: +1.98% over 5 families
+mean g_mid 1.15: -0.69% over 6 families
+mean g_mid 1.25: -1.19% over 6 families

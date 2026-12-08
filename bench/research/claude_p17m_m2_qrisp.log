@@ -1,0 +1,10 @@
+AbandonedSchool_DLSS2 17 temporal 0.65 1.15: +0.12% det +0.000 | temporal 0.65 1.25: +0.05% det +0.004 | temporal 1.0 1.15: +0.14% det +0.001 | temporal 1.0 1.25: +0.05% det +0.006
+AbandonedSchool_FSR 13 temporal 0.65 1.15: -0.06% det +0.001 | temporal 0.65 1.25: -0.03% det +0.002 | temporal 1.0 1.15: -0.08% det +0.001 | temporal 1.0 1.25: -0.06% det +0.003
+SpaceShipDemo_DLSS2 19 temporal 0.65 1.15: +0.10% det +0.001 | temporal 0.65 1.25: -0.19% det +0.003 | temporal 1.0 1.15: +0.16% det +0.003 | temporal 1.0 1.25: -0.16% det +0.005
+SpaceShipDemo_FSR 20 temporal 0.65 1.15: -0.26% det +0.001 | temporal 0.65 1.25: -0.23% det +0.009 | temporal 1.0 1.15: -0.36% det +0.001 | temporal 1.0 1.25: -0.29% det +0.012
+SeaPort_DLSS2 15 temporal 0.65 1.15: +0.37% det +0.000 | temporal 0.65 1.25: +0.35% det +0.003 | temporal 1.0 1.15: +0.43% det +0.001 | temporal 1.0 1.25: +0.45% det +0.004
+SeaPort_FSR 17 temporal 0.65 1.15: -0.07% det +0.002 | temporal 0.65 1.25: +0.00% det +0.007 | temporal 1.0 1.15: -0.08% det +0.003 | temporal 1.0 1.25: +0.01% det +0.009
+mean temporal 0.65 g_mid 1.15: +0.04%
+mean temporal 0.65 g_mid 1.25: -0.01%
+mean temporal 1.0 g_mid 1.15: +0.03%
+mean temporal 1.0 g_mid 1.25: -0.00%

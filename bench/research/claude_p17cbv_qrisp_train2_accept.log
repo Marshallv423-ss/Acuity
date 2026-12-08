@@ -1,0 +1,14 @@
+qrisp_train2/FloodedGroundsBridges (2, 3, 512, 512)
+qrisp_train2/ScifiBase (18, 3, 512, 512)
+qrisp_train2/ScifiBaseNightStartStop (20, 3, 512, 512)
+qrisp_train2/ScifiBaseStartStop (18, 3, 512, 512)
+qrisp_train2/SunTemple (29, 3, 512, 512)
+qrisp_train2/SunTempleBush (8, 3, 512, 512)
+qrisp_train2/SunTempleLamps (24, 3, 512, 512)
+FloodedGroundsBridges 2/36 lp median 8.61
+ScifiBase 18/36 lp median 5.99
+ScifiBaseNightStartStop 20/36 lp median 5.33
+ScifiBaseStartStop 18/36 lp median 6.12
+SunTemple 29/36 lp median 4.28
+SunTempleBush 8/33 lp median 8.45
+SunTempleLamps 24/36 lp median 5.06

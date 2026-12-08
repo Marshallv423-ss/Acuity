@@ -1,12 +1,13 @@
 # Acuity: ReShade detail-restoration shader
 
-The deliverable is [Acuity.fx](Acuity.fx), a single ReShade FX effect with three tiers: HQ (default), Fast (`ACUITY_FAST=1`) and Lite (`ACUITY_FAST=2`), plus optional compute-based temporal history and regional strength and noise floor (`ACUITY_ADAPTIVE`, default 1; `=0` gives fixed strength). Everything else is research and benchmark infrastructure under `bench/`. The project lives in `E:\sharpening\Acuity`, a Git repository published at https://github.com/Marshallv423-ss/Acuity. Record shader SHA-256s in STATUS.md and user-visible changes in [CHANGELOG.md](CHANGELOG.md).
+The deliverable is [Acuity.fx](Acuity.fx), a single ReShade FX effect with three tiers: HQ (default), Fast (`ACUITY_FAST=1`) and Lite (`ACUITY_FAST=2`), plus optional compute-based temporal history and regional strength and noise floor (`ACUITY_ADAPTIVE`, default 1; `=0` gives fixed strength). Since P17, HQ with regional adaptation adds edge-directed terms from one full-resolution pre-pass (`ACUITY_TANGENT`, default 1; `=0` is P16 bit-exact outside scRGB); since P18 also on the compute and temporal paths. P19 adds a chroma-preserving scRGB apply and grain support for the chroma term and a temporal history match covering the 1 px diagonals and 3 px cross. Frozen baselines: P16, P17, P18 and P19 in `bench/baselines/`. Everything else is research and benchmark infrastructure under `bench/`. The project lives in `E:\sharpening\Acuity`, a Git repository published at https://github.com/Marshallv423-ss/Acuity. Record shader SHA-256s in STATUS.md and user-visible changes in [CHANGELOG.md](CHANGELOG.md).
 
 ## Read first
 
 1. [bench/research/STATUS.md](bench/research/STATUS.md): current state, unvalidated changes, baselines to beat, user requirements, ordered next steps.
 2. [bench/research/WEAKNESSES.md](bench/research/WEAKNESSES.md): the living weakness register. Update it every milestone; close an entry only on a measured fix or a documented limit.
 3. Then only what the task needs:
+   - [NG_RESEARCH.md](bench/research/NG_RESEARCH.md): the next-generation architecture cycle (2026-12-02): information limits, the rejected and promising candidates, the pre-registered acceptance criteria. Experimental shaders live in `bench/experimental/` and frozen baselines in `bench/baselines/` (P15 = `AcuityP15.fx`). Never use Git branches for experiments. Every real-render set with a reference has been used, so a new promotion needs fresh data.
    - [RESEARCH_PHASE3.md](bench/research/RESEARCH_PHASE3.md): latest findings (oracle analysis, frame-adaptive design, validation plan).
    - [ENGINEERING.md](bench/research/ENGINEERING.md): shader code map, mandatory change pipeline, GPU harness, pitfalls, in-game install path.
    - [METHOD.md](bench/research/METHOD.md): algorithm and maths of the shipping shader.
@@ -38,6 +39,40 @@ For every shader optimization or cost claim, use the tools in [bench/research/TO
 - **SweetOpt** (`sopt-fx`, GPL, tool only): suggestions are hypotheses; never copy its code into Acuity.fx (MIT). Reject rewrites that rely on narrowed input ranges.
 - **Equivalence:** numpy sweep for each algebraic rewrite, plus `bench/_equiv_gpu.py candidate.fx` on real frames (max |diff| in codes).
 - **Real GPU timing is mandatory:** `bench/_time_variants.py` (interleaved, normal mode; `ACUITY_PERF_MODE=1` for performance mode) and `bench/_time_breakdown.py` (per-pass cost). Keep a change only if it is faster on the RTX 5070, not just cheaper in ISA.
+
+## Validation tiers and test orchestration (permanent; shared with AGENTS.md)
+
+Validation effort must match how promising a change is. Never start a run longer than ~10 minutes without first checking whether a compile-equivalent result already exists.
+
+**Tier 1, screening** (every idea):
+- Python mirror only (`candidate_ref.py` toggles, `_ng_eval.py` sets) on train/dev data, with matched-intensity summaries (`_p17_summ.py`) and the cheap probes.
+- No shader build, no RGA.
+
+**Tier 2, targeted** (ideas that survive screening):
+- Implement the shader in `bench/experimental/`.
+- Run GPU parity against the mirror, then `compile_matrix.py` and `warning_check.py` (parallel, about 1 minute each).
+- Time the default paths with `_time_variants.py`.
+- Run artefact checks on dev and selection on val.
+
+**Tier 3, comprehensive** (frozen finalists and production candidates only):
+- Full RTI/RGA sweep (`_rti_baseline.py`).
+- Full and Performance Mode timing.
+- The one-time held-out or fresh-data evaluation under pre-registered criteria.
+
+**Reuse by compiler output, never by source text.** Removing comments or whitespace does not prove two shaders are equivalent.
+- `_rti_baseline.py` caches each RGA run under the SHA-256 of the SPIR-V fxstat generates for that configuration (`fxstat --dump`, the bytes it hands to RGA), plus the fxstat binary hash and version, the RGA version, the ASIC and the flags.
+- The cache lives in `bench/ext/rti-cache/` (machine-specific, ignored). Import earlier results with `--seed old.json`.
+- Every result still records the exact source SHA-256.
+
+**Long runs:**
+- Run in the background and write results incrementally; rerunning the same command resumes from the cache.
+- Use `--jobs` for parallel work, `--timeout` (per call, one retry), and the live progress/ETA lines.
+- `compile_matrix.py` and `warning_check.py` run configurations in parallel by default; the optional third argument is the job count, and `1` gives a serial run. Their output is identical to the serial run.
+- Do not rebuild the D3D11 harness (`bench/gpu/gpurun.exe`) while GPU jobs are using it.
+
+**External tools are only invoked.** Never modify, rebuild, fork or reimplement RTI, SweetOpt, RGA or the ReShade compiler. Improvements belong in Acuity's own wrappers and orchestration scripts.
+
+**Proportion.** Infrastructure work serves the main objective, sharpening quality. Keep it minimal.
 
 ## Repository maintenance (permanent; shared with AGENTS.md)
 

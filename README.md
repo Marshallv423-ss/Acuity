@@ -6,13 +6,25 @@ Acuity restores detail in soft images using the local shape of the luminance sig
 - **Fast:** uses a separately fitted 13-texel model.
 - **Lite:** a 5-texel kernel plus the mid-band boost on sharp-reading regions; the cheapest tier.
 
-All three use a smooth limit to the local range. HQ and Fast add a soft-peak allowance that opens only on genuine thin lines and dots, so edges stay free of halos. The correction is a pure luminance shift, limited so that each pixel stays inside the RGB cube, so hue and saturation (R−Y, B−Y) are never changed and no chromatic fringes appear.
+All three use a smooth limit to the local range. HQ and Fast add a soft-peak allowance that opens only on genuine thin lines and dots, so edges stay free of halos. The correction is a pure luminance shift, limited so that each pixel stays inside the RGB cube, so hue and saturation (R−Y, B−Y) are not changed and no chromatic fringes appear. The one exception is HQ's SDR chroma term (P17, below): in soft-reading regions it sharpens the colour differences too, limited to their own 3×3 range.
 
 By default (`ACUITY_ADAPTIVE=1`) every tier measures a **noise floor** for each 64-pixel region, from the quietest 8×8 block's pixel-scale checker energy, and raises the grain threshold to it. Flat noise is then not amplified. HQ and Fast also measure each region's **softness**:
 - In soft regions (blur, plain upscaling), they restore at the pixel scale and open the soft-peak allowance for thin lines and dots.
 - In regions that read as already sharp, such as DLSS/XeSS/TAA output, they switch to a **mid-band boost** (luma minus a 5×5 blur), limited to the local range, ignoring grain below 3× the noise floor and reduced on pixel-scale patterns by Fine-pattern protection. This puts the gain at the frequencies where a native render actually has more detail, rather than near the pixel scale, where upscaler output is mostly aliasing and reconstruction noise. On real XeSS and frame-generation test clips, the default strength gives about the sharpening intensity that P8 (two versions back) needed Strength 2.4 for (measured offline; in-game confirmation pending).
 
 **Restoration strength is applied as set.**
+
+**Edge-directed terms (HQ, P17; compute and temporal paths since P18).** With regional adaptation on, HQ runs one extra full-resolution pass that measures the local edge direction. Four terms use it:
+- The mid-band boost is averaged along the edge, so noise along an edge cancels instead of being sharpened.
+- One shock-filter step pulls coherent edges toward the local 3×3 maximum or minimum, which steepens them without overshoot.
+- At Strength above 1.2, pixel-scale detail is also smoothed along edges, except in very soft regions.
+- On SDR only, a small colour-difference term sharpens soft-reading regions.
+
+At matched sharpening intensity on 12 image sets, P17 has about 1% lower LPIPS and 2% lower DISTS than P16 at default intensity, and 2% / 4% lower at strong settings. Overshoot and temporal error do not increase. The difference is small: still frames look the same side by side at 2× zoom. HQ costs about twice as much as before. `ACUITY_TANGENT=0` gives P16 exactly, at its cost. Details: [P17 record](bench/research/P17_RESEARCH.md).
+
+Since P18 these terms also run with `ACUITY_COMPUTE=1` and `ACUITY_TEMPORAL=1` (before, those paths fell back to P16's HQ). The compute path gives the pixel path's output (within 0.06 of an 8-bit code, the same as before), and the history now stabilises the full correction; chroma stays spatial. On TAAU game sequences the temporal mode keeps P17's spatial quality within 0.4% LPIPS while reducing frame-to-frame error amplification, and the correction trail at disocclusions is 30–50% lower than the previous temporal mode's (synthetic tests). Details: [P18 record](bench/research/P18_RESEARCH.md).
+
+P19 reviewed P18's possible limitations by measurement and fixed three: in scRGB HDR the sharpening change is now a luminance gain, so saturated colours keep their hue (before, dark channels could be pushed below zero); the SDR colour-difference term now follows Grain protection and the noise floor like the luma correction; and the temporal mode's history check now covers every pixel the sharpening reads, so moving particles and thin lines no longer leave a short trail of old sharpening. Everything else was kept after testing; known limits are listed in the [weakness register](bench/research/WEAKNESSES.md). Details: [P19 record](bench/research/P19_RESEARCH.md).
 
 `ACUITY_ADAPTIVE=2` also scales the strength by regional **softness**, from ×0.5 (already sharp) to ×2 (heavily blurred). This mode matches reference images best on the benchmarks below. On game upscaler output (DLSS, XeSS) it reads the image as sharp and roughly halves the strength, which the native-resolution reference confirms is the most faithful setting. If you want visibly crisper output than native, use mode 1.
 
@@ -68,6 +80,7 @@ Use the scale presets as starting points for soft upscaling. For a very light to
 | `ACUITY_FAST=1` | Fast, the 13-texel estimator. |
 | `ACUITY_FAST=2` | Lite, the 5-texel kernel. The sliders map onto its scale, so the defaults correspond to strength 0.75 and protection 0.90. No temporal path. |
 | `ACUITY_ADAPTIVE=1` | Regional noise floor and regional softness in every tier: the mid-band boost on sharp-reading regions, and for HQ/Fast the soft-peak gate. Three small passes. Strength is applied as set. This is the default. `2` also scales strength by regional softness (most faithful to reference images, weaker on game upscaler output). `0` gives the previous version's fixed-strength pixel-scale restoration with no extra passes and no mid-band boost, about 0.09 ms cheaper at 4K for HQ and 0.11 ms for Lite. |
+| `ACUITY_TANGENT=0` | HQ only: turns off the edge-directed terms (P17) and gives P16's HQ output exactly (SDR, HDR10, HLG; scRGB uses P19's colour-preserving apply), on the pixel, compute and temporal paths, one pass and about 0.08 ms (1080p) to 0.4 ms (4K) cheaper. Default `1`. It has no effect on Fast, Lite or `ACUITY_ADAPTIVE=0`, which run without these terms. |
 | `ACUITY_LITE_FAST_BAND=1` | Lite only, opt-in: a 4-fetch mid-band kernel instead of the 8-fetch one. Lite default is about 15% faster (4K 0.168 → 0.141 ms), at slightly lower accuracy on sharp content (+0.001 to +0.003 LPIPS at matched intensity on the validation sets). Default `0`. |
 | `ACUITY_TEMPORAL=1` | Enables correction history (D3D11, D3D12, OpenGL 4.3+ and Vulkan). It uses a shared-memory compute pass. The default is `0`, spatial only. |
 
@@ -83,7 +96,10 @@ Complete technique times on an RTX 5070, measured with D3D11 GPU timestamps on R
 |---|---:|---:|
 | Lite (default / fixed / mode 2) | 0.046 / 0.014 / 0.046 ms | 0.168 / 0.058 / 0.168 ms |
 | Fast (default / fixed / mode 2) | 0.062 / 0.037 / 0.062 ms | 0.235 / 0.152 / 0.235 ms |
-| HQ (default / fixed / mode 2) | 0.072 / 0.047 / 0.073 ms | 0.277 / 0.191 / 0.278 ms |
+| **HQ default, P17** (P16 in the same run) | **0.158 ms** (0.078) | **0.725 ms** (0.301) |
+| HQ default, compute / temporal, P18 (P16 in the same run) | 0.160 / 0.177 ms (0.079 / 0.097) | 0.725 / 0.795 ms (0.366 / 0.459) |
+| HQ default, pixel / compute / temporal, P19 (P18 in the same run) | 0.150 / 0.158 / 0.187 ms (0.150 / 0.158 / 0.174) | 0.673 / 0.724 / 0.838 ms (0.671 / 0.718 / 0.787) |
+| HQ with `ACUITY_TANGENT=0` (default / fixed / mode 2) | 0.072 / 0.047 / 0.073 ms | 0.277 / 0.191 / 0.278 ms |
 | *P11 HQ / Fast / Lite default (before the P12 optimization; same output)* | *0.077 / 0.067 / 0.046 ms* | *0.293 / 0.255 / 0.171 ms* |
 | *P10 Lite default (before the Lite mid-band boost)* | *0.030 ms* | *0.098 ms* |
 | *P8 (before the mid-band boost): HQ / Fast default* | *0.067 / 0.057 ms* | *0.255 / 0.212 ms* |
@@ -91,7 +107,7 @@ Complete technique times on an RTX 5070, measured with D3D11 GPU timestamps on R
 | *AMD CAS / original Acuity* | *0.020 / 0.025 ms* | *0.081 / 0.101 ms* |
 | *LumaSharpen / ReShade CAS / NIS / AdaptiveSharpen* | *0.019 / 0.027 / 0.029 / 0.135 ms* | *0.077 / 0.111 / 0.118 / 0.571 ms* |
 
-Median of 9 interleaved runs ([timing samples](bench/research/claude_timing_p12_modes.json); the P8 row is from [the P10 session](bench/research/claude_timing_p10_modes.json)). The mid-band term is skipped where a region reads as soft, so its cost depends on content. At 4K, the three statistics passes cost about 0.03 ms in every tier, and Lite's regional read and mid-band term about 0.08 ms on the timing photograph ([breakdown](bench/research/claude_timing_breakdown_o1.json)). In-game on D3D12 at 1440p, ReShade reported 0.170 ms for the previous version's HQ default (0.108 ms in the restore pass). Temporal modes were last timed with P5 ([P5 timing](bench/research/claude_timing_p5.json)): HQ temporal 0.43 ms at 4K.
+The P19 row ([P19 timing](bench/research/claude_timing_p19final.json)) is the median of 11 runs interleaved with P18 in normal mode; the temporal path is 7–9% slower than P18 because of the wider history check. In Performance Mode ([timing](bench/research/claude_timing_p19final_perf.json)) the temporal path costs the same as P18 and the 4K pixel path is 1.6–4.2% slower across four runs. The P17 row is the median of 11 interleaved runs against P16 ([P17 timing](bench/research/claude_timing_p17.json); 1440p 0.288 vs 0.134 ms). HQ fixed strength, Fast and Lite are unchanged in P17. The other rows: median of 9 interleaved runs ([timing samples](bench/research/claude_timing_p12_modes.json); the P8 row is from [the P10 session](bench/research/claude_timing_p10_modes.json)). The mid-band term is skipped where a region reads as soft, so its cost depends on content. At 4K, the three statistics passes cost about 0.03 ms in every tier, and Lite's regional read and mid-band term about 0.08 ms on the timing photograph ([breakdown](bench/research/claude_timing_breakdown_o1.json)). In-game on D3D12 at 1440p, ReShade reported 0.170 ms for the previous version's HQ default (0.108 ms in the restore pass). The P18 compute/temporal row is the median of 11 interleaved runs ([P18 timing](bench/research/claude_timing_p18.json); 1440p 0.283 / 0.334 ms); the P18 pixel path is P17's (0.153 / 0.679 ms in that run).
 
 Runtime was measured on D3D11. Compilation was checked with ReShade's compiler for D3D9, D3D10, D3D11, D3D12, OpenGL and Vulkan. The shader handles SDR, scRGB, PQ and HLG. GPU parity checks cover border pixels, alpha, gamut, frame gaps and setting changes. [GPU validation](bench/research/claude_gpu_validation.json) · [Compilation matrix](bench/research/claude_compile.json)
 
@@ -110,7 +126,7 @@ Earlier versions are archived for reproducible comparisons: the [original effect
 
 ## Repository safeguards
 
-Datasets, upstream checkouts (`bench/ext/`), binaries and generated GPU buffers are not tracked; see [.gitignore](.gitignore) and [REPRODUCE.md](bench/research/REPRODUCE.md) for setup. `python tools/repo_audit.py` reports tracked and history size, files over 10 MiB, files of 100 MiB or more, likely secrets, generated artifacts and tracked files that match ignore rules (`--deep` also counts unreachable local objects).
+Datasets, upstream checkouts (`bench/ext/`), binaries and generated GPU buffers are not tracked; see [.gitignore](.gitignore) and [REPRODUCE.md](bench/research/REPRODUCE.md) for setup. `python tools/repo_audit.py` reports tracked and history size, files over 10 MiB, files of 100 MiB or more, likely secrets, generated artifacts and tracked files that match ignore rules (`--deep` also counts unreachable local objects). It never passes file lists on the git command line, so commits of any size work on Windows; `python tools/test_repo_audit.py` runs its regression tests in throwaway repositories.
 
 The same checks run as Git hooks from [.githooks](.githooks). Enable them once per clone; this works with GitHub Desktop, which runs the hooks through its bundled Git and needs Python on `PATH`:
 

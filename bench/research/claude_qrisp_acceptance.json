@@ -1,0 +1,1811 @@
+{
+ "picks": {
+  "AbandonedSchool": [
+   "0000/0020",
+   "0000/0100",
+   "0000/0180",
+   "0000/0260",
+   "0001/0059",
+   "0001/0139",
+   "0001/0219",
+   "0001/0299"
+  ],
+  "SpaceShipDemo": [
+   "0000/0020",
+   "0000/0100",
+   "0000/0180",
+   "0000/0260",
+   "0001/0059",
+   "0001/0139",
+   "0001/0219",
+   "0001/0299"
+  ],
+  "SeaPort": [
+   "0000/0020",
+   "0000/0060",
+   "0000/0100",
+   "0000/0140",
+   "0000/0179",
+   "0000/0219",
+   "0000/0259",
+   "0000/0299"
+  ]
+ },
+ "tiles": [
+  {
+   "family": "AbandonedSchool_DLSS2",
+   "frame": "0000/0020",
+   "tile": [
+    192,
+    284
+   ],
+   "dy": -0.032808588580111216,
+   "dx": 0.10240273317156569,
+   "lowpass_rmse": 6.364259021356702,
+   "accepted": false
+  },
+  {
+   "family": "AbandonedSchool_DLSS2",
+   "frame": "0000/0020",
+   "tile": [
+    704,
+    284
+   ],
+   "dy": -0.039895667539137085,
+   "dx": 0.08104532664684326,
+   "lowpass_rmse": 5.069559719413519,
+   "accepted": true
+  },
+  {
+   "family": "AbandonedSchool_DLSS2",
+   "frame": "0000/0020",
+   "tile": [
+    1216,
+    284
+   ],
+   "dy": -0.03103066629365527,
+   "dx": 0.036461796743962646,
+   "lowpass_rmse": 6.785728605464101,
+   "accepted": false
+  },
+  {
+   "family": "AbandonedSchool_DLSS2",
+   "frame": "0000/0100",
+   "tile": [
+    192,
+    284
+   ],
+   "dy": -0.03669331203292348,
+   "dx": 0.04337651683008938,
+   "lowpass_rmse": 5.589465871453285,
+   "accepted": true
+  },
+  {
+   "family": "AbandonedSchool_DLSS2",
+   "frame": "0000/0100",
+   "tile": [
+    704,
+    284
+   ],
+   "dy": -0.029740683670263196,
+   "dx": 0.00707685103824863,
+   "lowpass_rmse": 6.627330305054784,
+   "accepted": false
+  },
+  {
+   "family": "AbandonedSchool_DLSS2",
+   "frame": "0000/0100",
+   "tile": [
+    1216,
+    284
+   ],
+   "dy": -0.029357907899969976,
+   "dx": 0.029941685943101325,
+   "lowpass_rmse": 6.131030861288309,
+   "accepted": false
+  },
+  {
+   "family": "AbandonedSchool_DLSS2",
+   "frame": "0000/0180",
+   "tile": [
+    192,
+    284
+   ],
+   "dy": -0.012613151360291331,
+   "dx": 0.06146790868794822,
+   "lowpass_rmse": 5.75515978038311,
+   "accepted": true
+  },
+  {
+   "family": "AbandonedSchool_DLSS2",
+   "frame": "0000/0180",
+   "tile": [
+    704,
+    284
+   ],
+   "dy": -0.04163559362837554,
+   "dx": 0.06428818366623884,
+   "lowpass_rmse": 6.806508265435696,
+   "accepted": false
+  },
+  {
+   "family": "AbandonedSchool_DLSS2",
+   "frame": "0000/0180",
+   "tile": [
+    1216,
+    284
+   ],
+   "dy": -0.04672414026833569,
+   "dx": 0.0032544819442185255,
+   "lowpass_rmse": 5.794195085763931,
+   "accepted": true
+  },
+  {
+   "family": "AbandonedSchool_DLSS2",
+   "frame": "0000/0260",
+   "tile": [
+    192,
+    284
+   ],
+   "dy": 0.006581162082134687,
+   "dx": 0.09235661709709186,
+   "lowpass_rmse": 5.275411298498511,
+   "accepted": true
+  },
+  {
+   "family": "AbandonedSchool_DLSS2",
+   "frame": "0000/0260",
+   "tile": [
+    704,
+    284
+   ],
+   "dy": -0.0023056309342604376,
+   "dx": 0.08341795662055022,
+   "lowpass_rmse": 7.368663400411606,
+   "accepted": false
+  },
+  {
+   "family": "AbandonedSchool_DLSS2",
+   "frame": "0000/0260",
+   "tile": [
+    1216,
+    284
+   ],
+   "dy": -0.06904273933108382,
+   "dx": 0.05257218067096203,
+   "lowpass_rmse": 6.724013267084956,
+   "accepted": false
+  },
+  {
+   "family": "AbandonedSchool_DLSS2",
+   "frame": "0001/0059",
+   "tile": [
+    192,
+    284
+   ],
+   "dy": -0.08142792676960141,
+   "dx": 0.18771467700055114,
+   "lowpass_rmse": 1.0719093005172908,
+   "accepted": true
+  },
+  {
+   "family": "AbandonedSchool_DLSS2",
+   "frame": "0001/0059",
+   "tile": [
+    704,
+    284
+   ],
+   "dy": 0.016676041363582497,
+   "dx": 0.1092027111355978,
+   "lowpass_rmse": 2.0829598791897297,
+   "accepted": true
+  },
+  {
+   "family": "AbandonedSchool_DLSS2",
+   "frame": "0001/0059",
+   "tile": [
+    1216,
+    284
+   ],
+   "dy": -0.007975216140307929,
+   "dx": 0.12493669330612345,
+   "lowpass_rmse": 3.8891107868403196,
+   "accepted": true
+  },
+  {
+   "family": "AbandonedSchool_DLSS2",
+   "frame": "0001/0139",
+   "tile": [
+    192,
+    284
+   ],
+   "dy": -0.017565420041993157,
+   "dx": 0.1406242185034985,
+   "lowpass_rmse": 2.5126728834584355,
+   "accepted": true
+  },
+  {
+   "family": "AbandonedSchool_DLSS2",
+   "frame": "0001/0139",
+   "tile": [
+    704,
+    284
+   ],
+   "dy": -0.10528764960399832,
+   "dx": 0.15997173139574333,
+   "lowpass_rmse": 1.839175766799599,
+   "accepted": true
+  },
+  {
+   "family": "AbandonedSchool_DLSS2",
+   "frame": "0001/0139",
+   "tile": [
+    1216,
+    284
+   ],
+   "dy": 0.0008928742442885213,
+   "dx": 0.17004922460243,
+   "lowpass_rmse": 3.5710462415590882,
+   "accepted": true
+  },
+  {
+   "family": "AbandonedSchool_DLSS2",
+   "frame": "0001/0219",
+   "tile": [
+    192,
+    284
+   ],
+   "dy": -0.009566958023147045,
+   "dx": -0.041830345982203504,
+   "lowpass_rmse": 0.8697081974241883,
+   "accepted": true
+  },
+  {
+   "family": "AbandonedSchool_DLSS2",
+   "frame": "0001/0219",
+   "tile": [
+    704,
+    284
+   ],
+   "dy": 0.007284851332096761,
+   "dx": 0.01628027526619277,
+   "lowpass_rmse": 0.6153513898607343,
+   "accepted": true
+  },
+  {
+   "family": "AbandonedSchool_DLSS2",
+   "frame": "0001/0219",
+   "tile": [
+    1216,
+    284
+   ],
+   "dy": -0.1481231607773475,
+   "dx": -0.053126985312502505,
+   "lowpass_rmse": 1.127766421996057,
+   "accepted": true
+  },
+  {
+   "family": "AbandonedSchool_DLSS2",
+   "frame": "0001/0299",
+   "tile": [
+    192,
+    284
+   ],
+   "dy": 0.03905685614506701,
+   "dx": 0.20337672629433276,
+   "lowpass_rmse": 2.7058008452877402,
+   "accepted": true
+  },
+  {
+   "family": "AbandonedSchool_DLSS2",
+   "frame": "0001/0299",
+   "tile": [
+    704,
+    284
+   ],
+   "dy": -0.049189840082896265,
+   "dx": -0.004559709998087732,
+   "lowpass_rmse": 2.425110382027924,
+   "accepted": true
+  },
+  {
+   "family": "AbandonedSchool_DLSS2",
+   "frame": "0001/0299",
+   "tile": [
+    1216,
+    284
+   ],
+   "dy": 0.006851258645627816,
+   "dx": -0.06859345954928245,
+   "lowpass_rmse": 1.3519812282174826,
+   "accepted": true
+  },
+  {
+   "family": "AbandonedSchool_FSR",
+   "frame": "0000/0020",
+   "tile": [
+    192,
+    284
+   ],
+   "dy": -0.0011540559542432287,
+   "dx": -0.017184996536541392,
+   "lowpass_rmse": 7.594196023419499,
+   "accepted": false
+  },
+  {
+   "family": "AbandonedSchool_FSR",
+   "frame": "0000/0020",
+   "tile": [
+    704,
+    284
+   ],
+   "dy": 0.016111054517248515,
+   "dx": 0.03234967709742324,
+   "lowpass_rmse": 5.849294029176235,
+   "accepted": true
+  },
+  {
+   "family": "AbandonedSchool_FSR",
+   "frame": "0000/0020",
+   "tile": [
+    1216,
+    284
+   ],
+   "dy": -0.004290886304728141,
+   "dx": -0.014333243938807496,
+   "lowpass_rmse": 8.375880103558302,
+   "accepted": false
+  },
+  {
+   "family": "AbandonedSchool_FSR",
+   "frame": "0000/0100",
+   "tile": [
+    192,
+    284
+   ],
+   "dy": 0.006187960065188496,
+   "dx": -0.02413986731307879,
+   "lowpass_rmse": 7.376025980338454,
+   "accepted": false
+  },
+  {
+   "family": "AbandonedSchool_FSR",
+   "frame": "0000/0100",
+   "tile": [
+    704,
+    284
+   ],
+   "dy": 0.01658943874549786,
+   "dx": 0.010059873040208018,
+   "lowpass_rmse": 8.074062298983335,
+   "accepted": false
+  },
+  {
+   "family": "AbandonedSchool_FSR",
+   "frame": "0000/0100",
+   "tile": [
+    1216,
+    284
+   ],
+   "dy": -0.00864796655698046,
+   "dx": 0.013978811508830213,
+   "lowpass_rmse": 6.593336379155517,
+   "accepted": false
+  },
+  {
+   "family": "AbandonedSchool_FSR",
+   "frame": "0000/0180",
+   "tile": [
+    192,
+    284
+   ],
+   "dy": -0.028425835988508702,
+   "dx": -0.006488846405171189,
+   "lowpass_rmse": 6.593055669218302,
+   "accepted": false
+  },
+  {
+   "family": "AbandonedSchool_FSR",
+   "frame": "0000/0180",
+   "tile": [
+    704,
+    284
+   ],
+   "dy": -0.017841129514282024,
+   "dx": 0.025342889390550426,
+   "lowpass_rmse": 8.143203388899565,
+   "accepted": false
+  },
+  {
+   "family": "AbandonedSchool_FSR",
+   "frame": "0000/0180",
+   "tile": [
+    1216,
+    284
+   ],
+   "dy": -0.021859197108203138,
+   "dx": -0.015224830653074367,
+   "lowpass_rmse": 6.320099215954542,
+   "accepted": false
+  },
+  {
+   "family": "AbandonedSchool_FSR",
+   "frame": "0000/0260",
+   "tile": [
+    192,
+    284
+   ],
+   "dy": -0.04153420983621045,
+   "dx": 0.003937858235729411,
+   "lowpass_rmse": 6.450017094612122,
+   "accepted": false
+  },
+  {
+   "family": "AbandonedSchool_FSR",
+   "frame": "0000/0260",
+   "tile": [
+    704,
+    284
+   ],
+   "dy": -0.0029310126891280664,
+   "dx": -0.016249808106709725,
+   "lowpass_rmse": 8.074865005910397,
+   "accepted": false
+  },
+  {
+   "family": "AbandonedSchool_FSR",
+   "frame": "0000/0260",
+   "tile": [
+    1216,
+    284
+   ],
+   "dy": -0.011104899566183457,
+   "dx": 0.0030491681288201894,
+   "lowpass_rmse": 7.734247483313084,
+   "accepted": false
+  },
+  {
+   "family": "AbandonedSchool_FSR",
+   "frame": "0001/0059",
+   "tile": [
+    192,
+    284
+   ],
+   "dy": 0.0006217565440153935,
+   "dx": 0.046370351735387005,
+   "lowpass_rmse": 1.2100183521397412,
+   "accepted": true
+  },
+  {
+   "family": "AbandonedSchool_FSR",
+   "frame": "0001/0059",
+   "tile": [
+    704,
+    284
+   ],
+   "dy": -0.04280796646057237,
+   "dx": -0.019189445123158993,
+   "lowpass_rmse": 2.263056915253401,
+   "accepted": true
+  },
+  {
+   "family": "AbandonedSchool_FSR",
+   "frame": "0001/0059",
+   "tile": [
+    1216,
+    284
+   ],
+   "dy": 0.09739340286255234,
+   "dx": 0.02927561480693311,
+   "lowpass_rmse": 4.330681292340159,
+   "accepted": true
+  },
+  {
+   "family": "AbandonedSchool_FSR",
+   "frame": "0001/0139",
+   "tile": [
+    192,
+    284
+   ],
+   "dy": -0.0556773557592099,
+   "dx": -0.11127955442044371,
+   "lowpass_rmse": 2.6180507289245725,
+   "accepted": true
+  },
+  {
+   "family": "AbandonedSchool_FSR",
+   "frame": "0001/0139",
+   "tile": [
+    704,
+    284
+   ],
+   "dy": -0.04376870793380196,
+   "dx": 0.034747985900926405,
+   "lowpass_rmse": 2.512564114294946,
+   "accepted": true
+  },
+  {
+   "family": "AbandonedSchool_FSR",
+   "frame": "0001/0139",
+   "tile": [
+    1216,
+    284
+   ],
+   "dy": 0.04554360014615278,
+   "dx": 0.12275407091495376,
+   "lowpass_rmse": 3.828414031304419,
+   "accepted": true
+  },
+  {
+   "family": "AbandonedSchool_FSR",
+   "frame": "0001/0219",
+   "tile": [
+    192,
+    284
+   ],
+   "dy": -0.06056528657851716,
+   "dx": 0.014467962653910732,
+   "lowpass_rmse": 1.4263953664340079,
+   "accepted": true
+  },
+  {
+   "family": "AbandonedSchool_FSR",
+   "frame": "0001/0219",
+   "tile": [
+    704,
+    284
+   ],
+   "dy": -0.020926399130541846,
+   "dx": -0.009867720655569666,
+   "lowpass_rmse": 0.6241279689129442,
+   "accepted": true
+  },
+  {
+   "family": "AbandonedSchool_FSR",
+   "frame": "0001/0219",
+   "tile": [
+    1216,
+    284
+   ],
+   "dy": 0.02840117776852508,
+   "dx": -0.0226858637566755,
+   "lowpass_rmse": 1.1133294529281557,
+   "accepted": true
+  },
+  {
+   "family": "AbandonedSchool_FSR",
+   "frame": "0001/0299",
+   "tile": [
+    192,
+    284
+   ],
+   "dy": 0.10668947768325454,
+   "dx": -0.011644336052321177,
+   "lowpass_rmse": 3.1299868086352944,
+   "accepted": true
+  },
+  {
+   "family": "AbandonedSchool_FSR",
+   "frame": "0001/0299",
+   "tile": [
+    704,
+    284
+   ],
+   "dy": 0.026170423279757816,
+   "dx": -0.010687406761762684,
+   "lowpass_rmse": 3.516982742585242,
+   "accepted": true
+  },
+  {
+   "family": "AbandonedSchool_FSR",
+   "frame": "0001/0299",
+   "tile": [
+    1216,
+    284
+   ],
+   "dy": 0.015409769686836878,
+   "dx": -0.00011213293085638239,
+   "lowpass_rmse": 1.2011197046376765,
+   "accepted": true
+  },
+  {
+   "family": "SpaceShipDemo_DLSS2",
+   "frame": "0000/0020",
+   "tile": [
+    192,
+    284
+   ],
+   "dy": -0.01905059762533471,
+   "dx": 0.03643623860546833,
+   "lowpass_rmse": 3.6127121932804585,
+   "accepted": true
+  },
+  {
+   "family": "SpaceShipDemo_DLSS2",
+   "frame": "0000/0020",
+   "tile": [
+    704,
+    284
+   ],
+   "dy": -0.03916725037719865,
+   "dx": -0.05283923398990549,
+   "lowpass_rmse": 3.476893943734467,
+   "accepted": true
+  },
+  {
+   "family": "SpaceShipDemo_DLSS2",
+   "frame": "0000/0020",
+   "tile": [
+    1216,
+    284
+   ],
+   "dy": 0.0022942447557924074,
+   "dx": -0.0890387440119087,
+   "lowpass_rmse": 5.643256735056639,
+   "accepted": true
+  },
+  {
+   "family": "SpaceShipDemo_DLSS2",
+   "frame": "0000/0100",
+   "tile": [
+    192,
+    284
+   ],
+   "dy": -0.038220268509400766,
+   "dx": 0.04987342397444296,
+   "lowpass_rmse": 3.860638439655304,
+   "accepted": true
+  },
+  {
+   "family": "SpaceShipDemo_DLSS2",
+   "frame": "0000/0100",
+   "tile": [
+    704,
+    284
+   ],
+   "dy": 0.5615435443176681,
+   "dx": 0.04866296372055151,
+   "lowpass_rmse": 3.6906830593943596,
+   "accepted": true
+  },
+  {
+   "family": "SpaceShipDemo_DLSS2",
+   "frame": "0000/0100",
+   "tile": [
+    1216,
+    284
+   ],
+   "dy": 0.017105801848238764,
+   "dx": -0.11551220331804919,
+   "lowpass_rmse": 3.1329371128231287,
+   "accepted": true
+  },
+  {
+   "family": "SpaceShipDemo_DLSS2",
+   "frame": "0000/0180",
+   "tile": [
+    192,
+    284
+   ],
+   "dy": -0.01919364465076401,
+   "dx": 0.05438739510737213,
+   "lowpass_rmse": 3.266070568934083,
+   "accepted": true
+  },
+  {
+   "family": "SpaceShipDemo_DLSS2",
+   "frame": "0000/0180",
+   "tile": [
+    704,
+    284
+   ],
+   "dy": -0.06792302106843581,
+   "dx": -0.00182608686228239,
+   "lowpass_rmse": 4.586945716291666,
+   "accepted": true
+  },
+  {
+   "family": "SpaceShipDemo_DLSS2",
+   "frame": "0000/0180",
+   "tile": [
+    1216,
+    284
+   ],
+   "dy": 0.0031702189043412124,
+   "dx": 0.022725879381271474,
+   "lowpass_rmse": 3.9377726381644607,
+   "accepted": true
+  },
+  {
+   "family": "SpaceShipDemo_DLSS2",
+   "frame": "0000/0260",
+   "tile": [
+    192,
+    284
+   ],
+   "dy": -0.01238397289399523,
+   "dx": 0.038813864940498675,
+   "lowpass_rmse": 1.968050601426512,
+   "accepted": true
+  },
+  {
+   "family": "SpaceShipDemo_DLSS2",
+   "frame": "0000/0260",
+   "tile": [
+    704,
+    284
+   ],
+   "dy": -0.026472599391914035,
+   "dx": 0.08580636971202132,
+   "lowpass_rmse": 10.589158739894629,
+   "accepted": false
+  },
+  {
+   "family": "SpaceShipDemo_DLSS2",
+   "frame": "0000/0260",
+   "tile": [
+    1216,
+    284
+   ],
+   "dy": -0.02887179971995546,
+   "dx": -0.08559672739380678,
+   "lowpass_rmse": 2.5170837342739105,
+   "accepted": true
+  },
+  {
+   "family": "SpaceShipDemo_DLSS2",
+   "frame": "0001/0059",
+   "tile": [
+    192,
+    284
+   ],
+   "dy": -0.04880044454086159,
+   "dx": -0.0606178115316191,
+   "lowpass_rmse": 6.385931158438325,
+   "accepted": false
+  },
+  {
+   "family": "SpaceShipDemo_DLSS2",
+   "frame": "0001/0059",
+   "tile": [
+    704,
+    284
+   ],
+   "dy": 0.028065840972811635,
+   "dx": 0.008910653144999638,
+   "lowpass_rmse": 5.2847198490053415,
+   "accepted": true
+  },
+  {
+   "family": "SpaceShipDemo_DLSS2",
+   "frame": "0001/0059",
+   "tile": [
+    1216,
+    284
+   ],
+   "dy": -0.038556627371074244,
+   "dx": 0.08751051824890231,
+   "lowpass_rmse": 2.1491036424413323,
+   "accepted": true
+  },
+  {
+   "family": "SpaceShipDemo_DLSS2",
+   "frame": "0001/0139",
+   "tile": [
+    192,
+    284
+   ],
+   "dy": -0.003333679959050588,
+   "dx": -0.012293038287098799,
+   "lowpass_rmse": 1.1227515223436058,
+   "accepted": true
+  },
+  {
+   "family": "SpaceShipDemo_DLSS2",
+   "frame": "0001/0139",
+   "tile": [
+    704,
+    284
+   ],
+   "dy": -0.010693933847263146,
+   "dx": 0.008642858065488753,
+   "lowpass_rmse": 1.4586542104370892,
+   "accepted": true
+  },
+  {
+   "family": "SpaceShipDemo_DLSS2",
+   "frame": "0001/0139",
+   "tile": [
+    1216,
+    284
+   ],
+   "dy": 0.009242881150244466,
+   "dx": -0.029808881593677665,
+   "lowpass_rmse": 2.623891490511596,
+   "accepted": true
+  },
+  {
+   "family": "SpaceShipDemo_DLSS2",
+   "frame": "0001/0219",
+   "tile": [
+    192,
+    284
+   ],
+   "dy": -0.010919311024954678,
+   "dx": -0.027378820642073753,
+   "lowpass_rmse": 4.862149273976684,
+   "accepted": true
+  },
+  {
+   "family": "SpaceShipDemo_DLSS2",
+   "frame": "0001/0219",
+   "tile": [
+    704,
+    284
+   ],
+   "dy": -0.028481679044567065,
+   "dx": 0.023486514274059445,
+   "lowpass_rmse": 5.558977732434869,
+   "accepted": true
+  },
+  {
+   "family": "SpaceShipDemo_DLSS2",
+   "frame": "0001/0219",
+   "tile": [
+    1216,
+    284
+   ],
+   "dy": -0.05765488438703981,
+   "dx": -0.07799029269225323,
+   "lowpass_rmse": 3.0973945325240493,
+   "accepted": true
+  },
+  {
+   "family": "SpaceShipDemo_DLSS2",
+   "frame": "0001/0299",
+   "tile": [
+    192,
+    284
+   ],
+   "dy": -0.02249597178975231,
+   "dx": 0.10370049279828973,
+   "lowpass_rmse": 27.62521494179964,
+   "accepted": false
+  },
+  {
+   "family": "SpaceShipDemo_DLSS2",
+   "frame": "0001/0299",
+   "tile": [
+    704,
+    284
+   ],
+   "dy": -0.04594470075292818,
+   "dx": 0.0062900743815532435,
+   "lowpass_rmse": 30.788176618516445,
+   "accepted": false
+  },
+  {
+   "family": "SpaceShipDemo_DLSS2",
+   "frame": "0001/0299",
+   "tile": [
+    1216,
+    284
+   ],
+   "dy": -0.02887688124470236,
+   "dx": -0.04345589435387403,
+   "lowpass_rmse": 15.396992303431034,
+   "accepted": false
+  },
+  {
+   "family": "SpaceShipDemo_FSR",
+   "frame": "0000/0020",
+   "tile": [
+    192,
+    284
+   ],
+   "dy": -0.034817016161064564,
+   "dx": 0.047538594980978156,
+   "lowpass_rmse": 1.9866528594866395,
+   "accepted": true
+  },
+  {
+   "family": "SpaceShipDemo_FSR",
+   "frame": "0000/0020",
+   "tile": [
+    704,
+    284
+   ],
+   "dy": 0.005973886777707482,
+   "dx": -0.013598954914843345,
+   "lowpass_rmse": 3.2912385184317827,
+   "accepted": true
+  },
+  {
+   "family": "SpaceShipDemo_FSR",
+   "frame": "0000/0020",
+   "tile": [
+    1216,
+    284
+   ],
+   "dy": -0.030330699667134232,
+   "dx": -0.015541064354999478,
+   "lowpass_rmse": 1.8346614902839065,
+   "accepted": true
+  },
+  {
+   "family": "SpaceShipDemo_FSR",
+   "frame": "0000/0100",
+   "tile": [
+    192,
+    284
+   ],
+   "dy": -0.005453026873352732,
+   "dx": -0.0010083994086910917,
+   "lowpass_rmse": 3.421951266936958,
+   "accepted": true
+  },
+  {
+   "family": "SpaceShipDemo_FSR",
+   "frame": "0000/0100",
+   "tile": [
+    704,
+    284
+   ],
+   "dy": -0.05032467315450395,
+   "dx": 0.021670781427104154,
+   "lowpass_rmse": 2.8347970359027386,
+   "accepted": true
+  },
+  {
+   "family": "SpaceShipDemo_FSR",
+   "frame": "0000/0100",
+   "tile": [
+    1216,
+    284
+   ],
+   "dy": -0.019427885212039347,
+   "dx": 0.07240924559288424,
+   "lowpass_rmse": 1.8235502927564085,
+   "accepted": true
+  },
+  {
+   "family": "SpaceShipDemo_FSR",
+   "frame": "0000/0180",
+   "tile": [
+    192,
+    284
+   ],
+   "dy": 0.008980444921282395,
+   "dx": 0.07358122389602954,
+   "lowpass_rmse": 2.79128129594028,
+   "accepted": true
+  },
+  {
+   "family": "SpaceShipDemo_FSR",
+   "frame": "0000/0180",
+   "tile": [
+    704,
+    284
+   ],
+   "dy": -0.07272325086282665,
+   "dx": -0.05958104663407018,
+   "lowpass_rmse": 3.9477988751605153,
+   "accepted": true
+  },
+  {
+   "family": "SpaceShipDemo_FSR",
+   "frame": "0000/0180",
+   "tile": [
+    1216,
+    284
+   ],
+   "dy": -0.0126666103982379,
+   "dx": -0.0007592573454490449,
+   "lowpass_rmse": 3.3537375647574663,
+   "accepted": true
+  },
+  {
+   "family": "SpaceShipDemo_FSR",
+   "frame": "0000/0260",
+   "tile": [
+    192,
+    284
+   ],
+   "dy": 0.027866164402995136,
+   "dx": 0.027523771278104164,
+   "lowpass_rmse": 1.3833449827507138,
+   "accepted": true
+  },
+  {
+   "family": "SpaceShipDemo_FSR",
+   "frame": "0000/0260",
+   "tile": [
+    704,
+    284
+   ],
+   "dy": -0.011326359026836342,
+   "dx": -0.04048951817442846,
+   "lowpass_rmse": 7.228430025279522,
+   "accepted": false
+  },
+  {
+   "family": "SpaceShipDemo_FSR",
+   "frame": "0000/0260",
+   "tile": [
+    1216,
+    284
+   ],
+   "dy": -0.00643255521596934,
+   "dx": 0.010267193475987191,
+   "lowpass_rmse": 1.7257732269354165,
+   "accepted": true
+  },
+  {
+   "family": "SpaceShipDemo_FSR",
+   "frame": "0001/0059",
+   "tile": [
+    192,
+    284
+   ],
+   "dy": -0.031004036379577788,
+   "dx": -0.0646377442745521,
+   "lowpass_rmse": 4.289641594514251,
+   "accepted": true
+  },
+  {
+   "family": "SpaceShipDemo_FSR",
+   "frame": "0001/0059",
+   "tile": [
+    704,
+    284
+   ],
+   "dy": 0.008074041110796563,
+   "dx": 0.013728833434944977,
+   "lowpass_rmse": 3.5545328026637435,
+   "accepted": true
+  },
+  {
+   "family": "SpaceShipDemo_FSR",
+   "frame": "0001/0059",
+   "tile": [
+    1216,
+    284
+   ],
+   "dy": 0.0778722801804764,
+   "dx": -0.003983612301420539,
+   "lowpass_rmse": 2.0529410149902105,
+   "accepted": true
+  },
+  {
+   "family": "SpaceShipDemo_FSR",
+   "frame": "0001/0139",
+   "tile": [
+    192,
+    284
+   ],
+   "dy": 0.022213421331861823,
+   "dx": 0.00675458912136323,
+   "lowpass_rmse": 1.24880560208112,
+   "accepted": true
+  },
+  {
+   "family": "SpaceShipDemo_FSR",
+   "frame": "0001/0139",
+   "tile": [
+    704,
+    284
+   ],
+   "dy": -0.09964423699416311,
+   "dx": 0.07696593420303141,
+   "lowpass_rmse": 1.9938154751434922,
+   "accepted": true
+  },
+  {
+   "family": "SpaceShipDemo_FSR",
+   "frame": "0001/0139",
+   "tile": [
+    1216,
+    284
+   ],
+   "dy": 0.05752347450626785,
+   "dx": -0.00042520221082582507,
+   "lowpass_rmse": 1.9338980340398848,
+   "accepted": true
+  },
+  {
+   "family": "SpaceShipDemo_FSR",
+   "frame": "0001/0219",
+   "tile": [
+    192,
+    284
+   ],
+   "dy": -0.082012264381637,
+   "dx": -0.0025167234486268976,
+   "lowpass_rmse": 3.4268608409911394,
+   "accepted": true
+  },
+  {
+   "family": "SpaceShipDemo_FSR",
+   "frame": "0001/0219",
+   "tile": [
+    704,
+    284
+   ],
+   "dy": -0.0008015640004051314,
+   "dx": 0.005514394286740611,
+   "lowpass_rmse": 4.537026844918728,
+   "accepted": true
+  },
+  {
+   "family": "SpaceShipDemo_FSR",
+   "frame": "0001/0219",
+   "tile": [
+    1216,
+    284
+   ],
+   "dy": 0.013305541700083136,
+   "dx": 0.005611194446560136,
+   "lowpass_rmse": 2.130170683376491,
+   "accepted": true
+  },
+  {
+   "family": "SpaceShipDemo_FSR",
+   "frame": "0001/0299",
+   "tile": [
+    192,
+    284
+   ],
+   "dy": 0.0077957928855951495,
+   "dx": 0.0029849610823523324,
+   "lowpass_rmse": 10.64438782632351,
+   "accepted": false
+  },
+  {
+   "family": "SpaceShipDemo_FSR",
+   "frame": "0001/0299",
+   "tile": [
+    704,
+    284
+   ],
+   "dy": 0.009387763249471853,
+   "dx": 0.02106114814012778,
+   "lowpass_rmse": 11.455606296658516,
+   "accepted": false
+  },
+  {
+   "family": "SpaceShipDemo_FSR",
+   "frame": "0001/0299",
+   "tile": [
+    1216,
+    284
+   ],
+   "dy": 0.029893861158515507,
+   "dx": -0.04399829929638588,
+   "lowpass_rmse": 6.364041958004236,
+   "accepted": false
+  },
+  {
+   "family": "SeaPort_DLSS2",
+   "frame": "0000/0020",
+   "tile": [
+    192,
+    284
+   ],
+   "dy": -0.053417581645322613,
+   "dx": 0.05669077378002269,
+   "lowpass_rmse": 1.3864287547767162,
+   "accepted": true
+  },
+  {
+   "family": "SeaPort_DLSS2",
+   "frame": "0000/0020",
+   "tile": [
+    704,
+    284
+   ],
+   "dy": -0.024324110878543838,
+   "dx": -0.013260647229951678,
+   "lowpass_rmse": 6.165002463385463,
+   "accepted": false
+  },
+  {
+   "family": "SeaPort_DLSS2",
+   "frame": "0000/0020",
+   "tile": [
+    1216,
+    284
+   ],
+   "dy": -0.00652359384012288,
+   "dx": -0.03331996225506204,
+   "lowpass_rmse": 4.501660717651248,
+   "accepted": true
+  },
+  {
+   "family": "SeaPort_DLSS2",
+   "frame": "0000/0060",
+   "tile": [
+    192,
+    284
+   ],
+   "dy": -0.10353069790236673,
+   "dx": -0.02746185088316355,
+   "lowpass_rmse": 2.412042645737529,
+   "accepted": true
+  },
+  {
+   "family": "SeaPort_DLSS2",
+   "frame": "0000/0060",
+   "tile": [
+    704,
+    284
+   ],
+   "dy": -0.017958828226624264,
+   "dx": -0.005546213850223469,
+   "lowpass_rmse": 6.736207287758589,
+   "accepted": false
+  },
+  {
+   "family": "SeaPort_DLSS2",
+   "frame": "0000/0060",
+   "tile": [
+    1216,
+    284
+   ],
+   "dy": 0.0237666474597754,
+   "dx": -0.037040300727412614,
+   "lowpass_rmse": 3.3940189657732844,
+   "accepted": true
+  },
+  {
+   "family": "SeaPort_DLSS2",
+   "frame": "0000/0100",
+   "tile": [
+    192,
+    284
+   ],
+   "dy": -0.12188952611150311,
+   "dx": 0.016696003503365076,
+   "lowpass_rmse": 3.607662026770413,
+   "accepted": true
+  },
+  {
+   "family": "SeaPort_DLSS2",
+   "frame": "0000/0100",
+   "tile": [
+    704,
+    284
+   ],
+   "dy": -0.0564194741612208,
+   "dx": -0.047557087746000676,
+   "lowpass_rmse": 6.584036378189921,
+   "accepted": false
+  },
+  {
+   "family": "SeaPort_DLSS2",
+   "frame": "0000/0100",
+   "tile": [
+    1216,
+    284
+   ],
+   "dy": -0.03237694057989935,
+   "dx": -0.057121641682913386,
+   "lowpass_rmse": 3.3680625585839152,
+   "accepted": true
+  },
+  {
+   "family": "SeaPort_DLSS2",
+   "frame": "0000/0140",
+   "tile": [
+    192,
+    284
+   ],
+   "dy": -0.15229066123419813,
+   "dx": 0.07668096858720974,
+   "lowpass_rmse": 2.5435348274186254,
+   "accepted": true
+  },
+  {
+   "family": "SeaPort_DLSS2",
+   "frame": "0000/0140",
+   "tile": [
+    704,
+    284
+   ],
+   "dy": -0.03056901100974938,
+   "dx": 0.0007335601633614761,
+   "lowpass_rmse": 7.516830274835229,
+   "accepted": false
+  },
+  {
+   "family": "SeaPort_DLSS2",
+   "frame": "0000/0140",
+   "tile": [
+    1216,
+    284
+   ],
+   "dy": 0.0018839201124469514,
+   "dx": -0.027632932484731632,
+   "lowpass_rmse": 2.247233376838267,
+   "accepted": true
+  },
+  {
+   "family": "SeaPort_DLSS2",
+   "frame": "0000/0179",
+   "tile": [
+    192,
+    284
+   ],
+   "dy": -0.0670523160676598,
+   "dx": 0.10895234214025382,
+   "lowpass_rmse": 6.281018787994981,
+   "accepted": false
+  },
+  {
+   "family": "SeaPort_DLSS2",
+   "frame": "0000/0179",
+   "tile": [
+    704,
+    284
+   ],
+   "dy": -0.055218481884367246,
+   "dx": -0.006824722911360221,
+   "lowpass_rmse": 7.501266784965992,
+   "accepted": false
+  },
+  {
+   "family": "SeaPort_DLSS2",
+   "frame": "0000/0179",
+   "tile": [
+    1216,
+    284
+   ],
+   "dy": -0.024076766752340484,
+   "dx": -0.017544385482567485,
+   "lowpass_rmse": 2.8113387571647763,
+   "accepted": true
+  },
+  {
+   "family": "SeaPort_DLSS2",
+   "frame": "0000/0219",
+   "tile": [
+    192,
+    284
+   ],
+   "dy": 0.0025124666390580652,
+   "dx": 0.01798959248321924,
+   "lowpass_rmse": 3.8048343965783715,
+   "accepted": true
+  },
+  {
+   "family": "SeaPort_DLSS2",
+   "frame": "0000/0219",
+   "tile": [
+    704,
+    284
+   ],
+   "dy": -0.022435594851689576,
+   "dx": -0.012715059540256162,
+   "lowpass_rmse": 6.804219838231802,
+   "accepted": false
+  },
+  {
+   "family": "SeaPort_DLSS2",
+   "frame": "0000/0219",
+   "tile": [
+    1216,
+    284
+   ],
+   "dy": -0.038927233792131276,
+   "dx": -0.0033446254333416624,
+   "lowpass_rmse": 2.4486900167539716,
+   "accepted": true
+  },
+  {
+   "family": "SeaPort_DLSS2",
+   "frame": "0000/0259",
+   "tile": [
+    192,
+    284
+   ],
+   "dy": -0.05522073700101807,
+   "dx": -2.3273751217540107e-05,
+   "lowpass_rmse": 3.62200696952641,
+   "accepted": true
+  },
+  {
+   "family": "SeaPort_DLSS2",
+   "frame": "0000/0259",
+   "tile": [
+    704,
+    284
+   ],
+   "dy": -0.051350674408613954,
+   "dx": 0.015285188901890076,
+   "lowpass_rmse": 11.073253713548183,
+   "accepted": false
+  },
+  {
+   "family": "SeaPort_DLSS2",
+   "frame": "0000/0259",
+   "tile": [
+    1216,
+    284
+   ],
+   "dy": -0.01758816096667189,
+   "dx": -0.0004037675639286237,
+   "lowpass_rmse": 2.549823014996946,
+   "accepted": true
+  },
+  {
+   "family": "SeaPort_DLSS2",
+   "frame": "0000/0299",
+   "tile": [
+    192,
+    284
+   ],
+   "dy": -0.04747368541477705,
+   "dx": 0.01507551841018861,
+   "lowpass_rmse": 13.079885188490152,
+   "accepted": false
+  },
+  {
+   "family": "SeaPort_DLSS2",
+   "frame": "0000/0299",
+   "tile": [
+    704,
+    284
+   ],
+   "dy": 0.020764811192919137,
+   "dx": -0.00866769882708597,
+   "lowpass_rmse": 3.8515284284949303,
+   "accepted": true
+  },
+  {
+   "family": "SeaPort_DLSS2",
+   "frame": "0000/0299",
+   "tile": [
+    1216,
+    284
+   ],
+   "dy": -0.03419799815786773,
+   "dx": -0.03757317053769617,
+   "lowpass_rmse": 2.4964135559275746,
+   "accepted": true
+  },
+  {
+   "family": "SeaPort_FSR",
+   "frame": "0000/0020",
+   "tile": [
+    192,
+    284
+   ],
+   "dy": 0.015714173003541127,
+   "dx": -0.02559812521574213,
+   "lowpass_rmse": 2.3860700894147158,
+   "accepted": true
+  },
+  {
+   "family": "SeaPort_FSR",
+   "frame": "0000/0020",
+   "tile": [
+    704,
+    284
+   ],
+   "dy": 0.026779193716343262,
+   "dx": -0.04137448056225699,
+   "lowpass_rmse": 6.648627212271094,
+   "accepted": false
+  },
+  {
+   "family": "SeaPort_FSR",
+   "frame": "0000/0020",
+   "tile": [
+    1216,
+    284
+   ],
+   "dy": 0.021507095235057196,
+   "dx": -0.052973814865745095,
+   "lowpass_rmse": 5.092047862708569,
+   "accepted": true
+  },
+  {
+   "family": "SeaPort_FSR",
+   "frame": "0000/0060",
+   "tile": [
+    192,
+    284
+   ],
+   "dy": -0.04646733272003484,
+   "dx": 0.01108584879589812,
+   "lowpass_rmse": 2.5810402398929,
+   "accepted": true
+  },
+  {
+   "family": "SeaPort_FSR",
+   "frame": "0000/0060",
+   "tile": [
+    704,
+    284
+   ],
+   "dy": -0.0020765038540124813,
+   "dx": 0.00989219584626093,
+   "lowpass_rmse": 6.867553414776921,
+   "accepted": false
+  },
+  {
+   "family": "SeaPort_FSR",
+   "frame": "0000/0060",
+   "tile": [
+    1216,
+    284
+   ],
+   "dy": 0.05257027819500432,
+   "dx": 0.039782189683824874,
+   "lowpass_rmse": 3.459887243807316,
+   "accepted": true
+  },
+  {
+   "family": "SeaPort_FSR",
+   "frame": "0000/0100",
+   "tile": [
+    192,
+    284
+   ],
+   "dy": -0.04954588554218446,
+   "dx": 0.02132270342646584,
+   "lowpass_rmse": 1.8733216845430434,
+   "accepted": true
+  },
+  {
+   "family": "SeaPort_FSR",
+   "frame": "0000/0100",
+   "tile": [
+    704,
+    284
+   ],
+   "dy": 0.0031750709844373362,
+   "dx": -0.048074595433606426,
+   "lowpass_rmse": 5.887714717537165,
+   "accepted": true
+  },
+  {
+   "family": "SeaPort_FSR",
+   "frame": "0000/0100",
+   "tile": [
+    1216,
+    284
+   ],
+   "dy": 0.020631081880747876,
+   "dx": 0.0123290077529705,
+   "lowpass_rmse": 4.0507332142442465,
+   "accepted": true
+  },
+  {
+   "family": "SeaPort_FSR",
+   "frame": "0000/0140",
+   "tile": [
+    192,
+    284
+   ],
+   "dy": -0.16848857177151816,
+   "dx": 0.18793886389227263,
+   "lowpass_rmse": 2.694085123948753,
+   "accepted": true
+  },
+  {
+   "family": "SeaPort_FSR",
+   "frame": "0000/0140",
+   "tile": [
+    704,
+    284
+   ],
+   "dy": 0.018247278544057475,
+   "dx": -0.012892881994460505,
+   "lowpass_rmse": 7.3898558132350445,
+   "accepted": false
+  },
+  {
+   "family": "SeaPort_FSR",
+   "frame": "0000/0140",
+   "tile": [
+    1216,
+    284
+   ],
+   "dy": 0.08423929466183294,
+   "dx": -0.014609644382443802,
+   "lowpass_rmse": 3.066474641673267,
+   "accepted": true
+  },
+  {
+   "family": "SeaPort_FSR",
+   "frame": "0000/0179",
+   "tile": [
+    192,
+    284
+   ],
+   "dy": -0.0023426011269683305,
+   "dx": 0.041076107267885964,
+   "lowpass_rmse": 5.834283409640193,
+   "accepted": true
+  },
+  {
+   "family": "SeaPort_FSR",
+   "frame": "0000/0179",
+   "tile": [
+    704,
+    284
+   ],
+   "dy": 0.03396395035120762,
+   "dx": -0.051702100983098125,
+   "lowpass_rmse": 7.536191660910845,
+   "accepted": false
+  },
+  {
+   "family": "SeaPort_FSR",
+   "frame": "0000/0179",
+   "tile": [
+    1216,
+    284
+   ],
+   "dy": -0.04329450731456172,
+   "dx": -0.021780560901821018,
+   "lowpass_rmse": 3.6877365550026298,
+   "accepted": true
+  },
+  {
+   "family": "SeaPort_FSR",
+   "frame": "0000/0219",
+   "tile": [
+    192,
+    284
+   ],
+   "dy": 0.012530571164349998,
+   "dx": 0.024646806135716234,
+   "lowpass_rmse": 4.151084879413247,
+   "accepted": true
+  },
+  {
+   "family": "SeaPort_FSR",
+   "frame": "0000/0219",
+   "tile": [
+    704,
+    284
+   ],
+   "dy": 0.019775572159314896,
+   "dx": 0.020453898893997402,
+   "lowpass_rmse": 7.779644597321749,
+   "accepted": false
+  },
+  {
+   "family": "SeaPort_FSR",
+   "frame": "0000/0219",
+   "tile": [
+    1216,
+    284
+   ],
+   "dy": -0.010878921115289512,
+   "dx": 0.022152988102509118,
+   "lowpass_rmse": 3.5917594050988555,
+   "accepted": true
+  },
+  {
+   "family": "SeaPort_FSR",
+   "frame": "0000/0259",
+   "tile": [
+    192,
+    284
+   ],
+   "dy": -0.014274092001221513,
+   "dx": -0.025075307387900685,
+   "lowpass_rmse": 3.8180201640352607,
+   "accepted": true
+  },
+  {
+   "family": "SeaPort_FSR",
+   "frame": "0000/0259",
+   "tile": [
+    704,
+    284
+   ],
+   "dy": -0.021186205927317285,
+   "dx": -0.0016842269015108157,
+   "lowpass_rmse": 8.584754895418882,
+   "accepted": false
+  },
+  {
+   "family": "SeaPort_FSR",
+   "frame": "0000/0259",
+   "tile": [
+    1216,
+    284
+   ],
+   "dy": 0.021103292945459436,
+   "dx": 0.010024092926206398,
+   "lowpass_rmse": 2.760859178379178,
+   "accepted": true
+  },
+  {
+   "family": "SeaPort_FSR",
+   "frame": "0000/0299",
+   "tile": [
+    192,
+    284
+   ],
+   "dy": -0.051990155697275164,
+   "dx": -0.016112122916778444,
+   "lowpass_rmse": 9.375422168523073,
+   "accepted": false
+  },
+  {
+   "family": "SeaPort_FSR",
+   "frame": "0000/0299",
+   "tile": [
+    704,
+    284
+   ],
+   "dy": 0.005532736801833424,
+   "dx": -0.0013839555256572604,
+   "lowpass_rmse": 3.9757342636585236,
+   "accepted": true
+  },
+  {
+   "family": "SeaPort_FSR",
+   "frame": "0000/0299",
+   "tile": [
+    1216,
+    284
+   ],
+   "dy": -0.007982546011936412,
+   "dx": -0.014665436948127986,
+   "lowpass_rmse": 2.3185747861862183,
+   "accepted": true
+  }
+ ],
+ "gate": {
+  "AbandonedSchool_DLSS2": {
+   "tiles_accepted": 17,
+   "median_m": 0.681614875793457,
+   "p10_m": 0.5182713866233826,
+   "p90_m": 0.890535831451416,
+   "pass": true
+  },
+  "AbandonedSchool_FSR": {
+   "tiles_accepted": 13,
+   "median_m": 0.6039093136787415,
+   "p10_m": 0.5,
+   "p90_m": 0.7971121072769165,
+   "pass": true
+  },
+  "SpaceShipDemo_DLSS2": {
+   "tiles_accepted": 19,
+   "median_m": 0.9257336854934692,
+   "p10_m": 0.6401857137680054,
+   "p90_m": 1.1164034605026245,
+   "pass": true
+  },
+  "SpaceShipDemo_FSR": {
+   "tiles_accepted": 20,
+   "median_m": 0.7159308791160583,
+   "p10_m": 0.5456201434135437,
+   "p90_m": 0.9071009159088135,
+   "pass": true
+  },
+  "SeaPort_DLSS2": {
+   "tiles_accepted": 15,
+   "median_m": 0.7529870271682739,
+   "p10_m": 0.5,
+   "p90_m": 1.1484631299972534,
+   "pass": true
+  },
+  "SeaPort_FSR": {
+   "tiles_accepted": 17,
+   "median_m": 0.6615370512008667,
+   "p10_m": 0.5,
+   "p90_m": 0.9649950265884399,
+   "pass": true
+  }
+ },
+ "families_total": 6,
+ "families_passing_gate": 6,
+ "run_allowed": true
+}

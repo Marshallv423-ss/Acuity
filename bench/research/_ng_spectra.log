@@ -1,0 +1,208 @@
+dev:xess_input_scale
+dev:nppd_spp
+dev:alsarr_shading_budget
+fh6_dev:Clip_01
+fh6_dev:Clip_02
+fh6_dev:Clip_03
+splat_dev:Clothes/750K
+splat_dev:Clothes/375K
+splat_dev:Clothes/175K
+splat_dev:Clothes/87K
+bsds_val:bsds_sharp
+bsds_val:bsds_blur
+bsds_val:bsds_taa
+bsds_val:bsds_upscale
+bsds_val:bsds_noise
+bsds_val:bsds_alias
+== dev:xess_input_scale
+  f 0.008 ideal 0.997 wiener 0.996 coh 0.999
+  f 0.055 ideal 1.010 wiener 0.980 coh 0.942
+  f 0.102 ideal 1.038 wiener 0.954 coh 0.845
+  f 0.148 ideal 1.112 wiener 0.974 coh 0.767
+  f 0.195 ideal 1.202 wiener 0.985 coh 0.672
+  f 0.242 ideal 1.331 wiener 0.982 coh 0.544
+  f 0.289 ideal 1.402 wiener 0.897 coh 0.409
+  f 0.336 ideal 1.425 wiener 0.749 coh 0.276
+  f 0.383 ideal 1.372 wiener 0.582 coh 0.180
+  f 0.430 ideal 1.246 wiener 0.438 coh 0.124
+  f 0.477 ideal 1.128 wiener 0.314 coh 0.077
+== dev:nppd_spp
+  f 0.008 ideal 0.998 wiener 0.996 coh 0.996
+  f 0.055 ideal 1.026 wiener 0.999 coh 0.949
+  f 0.102 ideal 1.051 wiener 0.990 coh 0.886
+  f 0.148 ideal 1.086 wiener 0.984 coh 0.820
+  f 0.195 ideal 1.173 wiener 1.001 coh 0.728
+  f 0.242 ideal 1.230 wiener 0.960 coh 0.609
+  f 0.289 ideal 1.295 wiener 0.951 coh 0.539
+  f 0.336 ideal 1.372 wiener 0.914 coh 0.444
+  f 0.383 ideal 1.474 wiener 0.941 coh 0.408
+  f 0.430 ideal 1.524 wiener 0.854 coh 0.314
+  f 0.477 ideal 1.581 wiener 0.806 coh 0.260
+== dev:alsarr_shading_budget
+  f 0.008 ideal 0.995 wiener 0.994 coh 0.998
+  f 0.055 ideal 1.046 wiener 1.025 coh 0.959
+  f 0.102 ideal 1.113 wiener 1.019 coh 0.839
+  f 0.148 ideal 1.184 wiener 0.981 coh 0.687
+  f 0.195 ideal 1.128 wiener 0.796 coh 0.499
+  f 0.242 ideal 1.157 wiener 0.778 coh 0.452
+  f 0.289 ideal 1.123 wiener 0.754 coh 0.451
+  f 0.336 ideal 1.078 wiener 0.698 coh 0.419
+  f 0.383 ideal 1.058 wiener 0.624 coh 0.348
+  f 0.430 ideal 1.020 wiener 0.567 coh 0.310
+  f 0.477 ideal 1.039 wiener 0.620 coh 0.356
+== fh6_dev:Clip_01
+  f 0.008 ideal 1.004 wiener 1.002 coh 0.996
+  f 0.055 ideal 1.009 wiener 0.980 coh 0.944
+  f 0.102 ideal 1.020 wiener 0.939 coh 0.847
+  f 0.148 ideal 1.113 wiener 0.953 coh 0.734
+  f 0.195 ideal 1.262 wiener 1.025 coh 0.659
+  f 0.242 ideal 1.297 wiener 0.740 coh 0.325
+  f 0.289 ideal 1.228 wiener 0.448 coh 0.133
+  f 0.336 ideal 1.177 wiener 0.441 coh 0.140
+  f 0.383 ideal 1.237 wiener 0.347 coh 0.079
+  f 0.430 ideal 1.152 wiener 0.130 coh 0.013
+  f 0.477 ideal 1.168 wiener 0.033 coh 0.001
+== fh6_dev:Clip_02
+  f 0.008 ideal 1.006 wiener 1.005 coh 0.998
+  f 0.055 ideal 0.983 wiener 0.946 coh 0.926
+  f 0.102 ideal 0.971 wiener 0.882 coh 0.825
+  f 0.148 ideal 1.068 wiener 0.888 coh 0.690
+  f 0.195 ideal 1.145 wiener 0.959 coh 0.702
+  f 0.242 ideal 1.248 wiener 0.813 coh 0.425
+  f 0.289 ideal 1.239 wiener 0.559 coh 0.204
+  f 0.336 ideal 1.217 wiener 0.483 coh 0.158
+  f 0.383 ideal 1.312 wiener 0.460 coh 0.123
+  f 0.430 ideal 1.204 wiener 0.185 coh 0.024
+  f 0.477 ideal 1.143 wiener 0.053 coh 0.002
+== fh6_dev:Clip_03
+  f 0.008 ideal 0.993 wiener 0.991 coh 0.996
+  f 0.055 ideal 1.029 wiener 0.995 coh 0.935
+  f 0.102 ideal 1.070 wiener 0.987 coh 0.851
+  f 0.148 ideal 1.161 wiener 1.019 coh 0.769
+  f 0.195 ideal 1.307 wiener 1.106 coh 0.716
+  f 0.242 ideal 1.364 wiener 0.909 coh 0.444
+  f 0.289 ideal 1.217 wiener 0.531 coh 0.191
+  f 0.336 ideal 1.219 wiener 0.509 coh 0.174
+  f 0.383 ideal 1.618 wiener 0.645 coh 0.159
+  f 0.430 ideal 1.283 wiener 0.193 coh 0.023
+  f 0.477 ideal 1.353 wiener 0.097 coh 0.005
+== splat_dev:Clothes/750K
+  f 0.008 ideal 0.996 wiener 0.996 coh 0.999
+  f 0.055 ideal 0.995 wiener 0.967 coh 0.943
+  f 0.102 ideal 1.014 wiener 0.976 coh 0.926
+  f 0.148 ideal 1.019 wiener 0.984 coh 0.932
+  f 0.195 ideal 1.038 wiener 0.964 coh 0.862
+  f 0.242 ideal 1.056 wiener 0.979 coh 0.860
+  f 0.289 ideal 1.056 wiener 0.928 coh 0.773
+  f 0.336 ideal 1.078 wiener 0.827 coh 0.588
+  f 0.383 ideal 1.013 wiener 0.601 coh 0.352
+  f 0.430 ideal 0.934 wiener 0.361 coh 0.149
+  f 0.477 ideal 0.848 wiener 0.165 coh 0.038
+== splat_dev:Clothes/375K
+  f 0.008 ideal 0.998 wiener 0.998 coh 1.000
+  f 0.055 ideal 0.973 wiener 0.922 coh 0.899
+  f 0.102 ideal 1.026 wiener 0.948 coh 0.853
+  f 0.148 ideal 1.043 wiener 0.969 coh 0.863
+  f 0.195 ideal 1.134 wiener 0.952 coh 0.704
+  f 0.242 ideal 1.152 wiener 0.919 coh 0.636
+  f 0.289 ideal 1.180 wiener 0.869 coh 0.543
+  f 0.336 ideal 1.261 wiener 0.641 coh 0.258
+  f 0.383 ideal 1.031 wiener 0.376 coh 0.133
+  f 0.430 ideal 0.908 wiener 0.229 coh 0.063
+  f 0.477 ideal 0.803 wiener 0.104 coh 0.017
+== splat_dev:Clothes/175K
+  f 0.008 ideal 0.999 wiener 0.998 coh 1.000
+  f 0.055 ideal 0.968 wiener 0.911 coh 0.886
+  f 0.102 ideal 1.012 wiener 0.907 coh 0.803
+  f 0.148 ideal 1.067 wiener 0.962 coh 0.812
+  f 0.195 ideal 1.179 wiener 0.933 coh 0.626
+  f 0.242 ideal 1.303 wiener 0.908 coh 0.485
+  f 0.289 ideal 1.324 wiener 0.767 coh 0.336
+  f 0.336 ideal 1.385 wiener 0.520 coh 0.141
+  f 0.383 ideal 1.125 wiener 0.279 coh 0.061
+  f 0.430 ideal 0.993 wiener 0.203 coh 0.042
+  f 0.477 ideal 0.906 wiener 0.092 coh 0.010
+== splat_dev:Clothes/87K
+  f 0.008 ideal 0.997 wiener 0.996 coh 1.000
+  f 0.055 ideal 0.963 wiener 0.890 coh 0.854
+  f 0.102 ideal 0.998 wiener 0.867 coh 0.754
+  f 0.148 ideal 1.093 wiener 0.951 coh 0.757
+  f 0.195 ideal 1.295 wiener 0.970 coh 0.562
+  f 0.242 ideal 1.449 wiener 0.889 coh 0.377
+  f 0.289 ideal 1.492 wiener 0.755 coh 0.256
+  f 0.336 ideal 1.481 wiener 0.387 coh 0.068
+  f 0.383 ideal 1.219 wiener 0.237 coh 0.038
+  f 0.430 ideal 1.071 wiener 0.166 coh 0.024
+  f 0.477 ideal 0.980 wiener 0.071 coh 0.005
+== bsds_val:bsds_sharp
+  f 0.008 ideal 1.000 wiener 1.000 coh 1.000
+  f 0.055 ideal 1.000 wiener 1.000 coh 1.000
+  f 0.102 ideal 1.000 wiener 1.000 coh 1.000
+  f 0.148 ideal 1.000 wiener 1.000 coh 1.000
+  f 0.195 ideal 1.000 wiener 1.000 coh 1.000
+  f 0.242 ideal 1.000 wiener 1.000 coh 1.000
+  f 0.289 ideal 1.000 wiener 1.000 coh 1.000
+  f 0.336 ideal 1.000 wiener 1.000 coh 1.000
+  f 0.383 ideal 1.000 wiener 1.000 coh 1.000
+  f 0.430 ideal 1.000 wiener 1.000 coh 1.000
+  f 0.477 ideal 1.000 wiener 1.000 coh 1.000
+== bsds_val:bsds_blur
+  f 0.008 ideal 1.001 wiener 1.001 coh 1.000
+  f 0.055 ideal 1.037 wiener 1.037 coh 0.999
+  f 0.102 ideal 1.133 wiener 1.129 coh 0.993
+  f 0.148 ideal 1.297 wiener 1.281 coh 0.975
+  f 0.195 ideal 1.518 wiener 1.462 coh 0.928
+  f 0.242 ideal 1.805 wiener 1.656 coh 0.841
+  f 0.289 ideal 2.121 wiener 1.788 coh 0.710
+  f 0.336 ideal 2.429 wiener 1.823 coh 0.563
+  f 0.383 ideal 2.707 wiener 1.762 coh 0.424
+  f 0.430 ideal 2.893 wiener 1.672 coh 0.334
+  f 0.477 ideal 3.053 wiener 1.630 coh 0.285
+== bsds_val:bsds_taa
+  f 0.008 ideal 1.001 wiener 1.001 coh 1.000
+  f 0.055 ideal 1.007 wiener 1.007 coh 1.000
+  f 0.102 ideal 1.027 wiener 1.027 coh 0.999
+  f 0.148 ideal 1.065 wiener 1.064 coh 0.998
+  f 0.195 ideal 1.128 wiener 1.126 coh 0.996
+  f 0.242 ideal 1.231 wiener 1.227 coh 0.994
+  f 0.289 ideal 1.382 wiener 1.375 coh 0.991
+  f 0.336 ideal 1.615 wiener 1.605 coh 0.987
+  f 0.383 ideal 1.940 wiener 1.923 coh 0.983
+  f 0.430 ideal 2.365 wiener 2.343 coh 0.981
+  f 0.477 ideal 2.831 wiener 2.804 coh 0.981
+== bsds_val:bsds_upscale
+  f 0.008 ideal 1.001 wiener 1.001 coh 1.000
+  f 0.055 ideal 1.009 wiener 1.009 coh 1.000
+  f 0.102 ideal 1.041 wiener 1.038 coh 0.995
+  f 0.148 ideal 1.104 wiener 1.092 coh 0.980
+  f 0.195 ideal 1.221 wiener 1.184 coh 0.942
+  f 0.242 ideal 1.414 wiener 1.317 coh 0.868
+  f 0.289 ideal 1.700 wiener 1.480 coh 0.758
+  f 0.336 ideal 2.187 wiener 1.705 coh 0.608
+  f 0.383 ideal 2.868 wiener 1.871 coh 0.426
+  f 0.430 ideal 3.547 wiener 1.619 coh 0.208
+  f 0.477 ideal 3.801 wiener 0.960 coh 0.064
+== bsds_val:bsds_noise
+  f 0.008 ideal 1.002 wiener 1.002 coh 1.000
+  f 0.055 ideal 1.031 wiener 1.030 coh 0.999
+  f 0.102 ideal 1.108 wiener 1.104 coh 0.993
+  f 0.148 ideal 1.243 wiener 1.234 coh 0.985
+  f 0.195 ideal 1.448 wiener 1.416 coh 0.956
+  f 0.242 ideal 1.740 wiener 1.649 coh 0.898
+  f 0.289 ideal 2.095 wiener 1.815 coh 0.750
+  f 0.336 ideal 2.473 wiener 1.824 coh 0.544
+  f 0.383 ideal 2.571 wiener 1.383 coh 0.289
+  f 0.430 ideal 2.335 wiener 0.813 coh 0.121
+  f 0.477 ideal 2.020 wiener 0.458 coh 0.051
+== bsds_val:bsds_alias
+  f 0.008 ideal 1.002 wiener 1.002 coh 0.999
+  f 0.055 ideal 0.986 wiener 0.967 coh 0.962
+  f 0.102 ideal 0.969 wiener 0.894 coh 0.852
+  f 0.148 ideal 0.965 wiener 0.787 coh 0.665
+  f 0.195 ideal 1.017 wiener 0.700 coh 0.474
+  f 0.242 ideal 1.189 wiener 0.623 coh 0.275
+  f 0.289 ideal 1.491 wiener 0.562 coh 0.142
+  f 0.336 ideal 2.413 wiener 0.609 coh 0.064
+  f 0.383 ideal 4.924 wiener 0.670 coh 0.019
+  f 0.430 ideal 7.144 wiener 0.095 coh 0.000
+  f 0.477 ideal 5.677 wiener 0.011 coh 0.000

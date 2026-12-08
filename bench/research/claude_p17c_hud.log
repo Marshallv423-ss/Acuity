@@ -1,0 +1,70 @@
+cgvqd_xess_input_scale_0
+cgvqd_xess_input_scale_1
+cgvqd_xess_input_scale_0
+cgvqd_xess_input_scale_1
+cgvqd_xess_input_scale_0
+cgvqd_xess_input_scale_1
+cgvqd_xess_input_scale_0
+cgvqd_xess_input_scale_1
+cgvqd_xess_input_scale_0
+cgvqd_xess_input_scale_1
+cgvqd_xess_input_scale_0
+cgvqd_xess_input_scale_1
+cgvqd_xess_input_scale_0
+cgvqd_xess_input_scale_1
+cgvqd_xess_input_scale_0
+cgvqd_xess_input_scale_1
+cgvqd_xess_input_scale_0
+cgvqd_xess_input_scale_1
+cgvqd_xess_input_scale_0
+cgvqd_xess_input_scale_1
+cgvqd_xess_input_scale_0
+cgvqd_xess_input_scale_1
+cgvqd_xess_input_scale_0
+cgvqd_xess_input_scale_1
+cgvqd_nppd_spp_0
+cgvqd_nppd_spp_1
+cgvqd_nppd_spp_0
+cgvqd_nppd_spp_1
+cgvqd_nppd_spp_0
+cgvqd_nppd_spp_1
+cgvqd_nppd_spp_0
+cgvqd_nppd_spp_1
+cgvqd_alsarr_shading_budget_0
+cgvqd_alsarr_shading_budget_1
+cgvqd_alsarr_shading_budget_0
+cgvqd_alsarr_shading_budget_1
+cgvqd_alsarr_shading_budget_0
+cgvqd_alsarr_shading_budget_1
+cgvqd_alsarr_shading_budget_0
+cgvqd_alsarr_shading_budget_1
+Clip_01_0
+Clip_01_1
+Clip_02_0
+Clip_02_1
+Clip_03_0
+Clip_03_1
+D r3p2 S0.4                g 1.083 ghf 1.151 hud rms 6.29 p99 24.0 max 60.8
+D r3p2 S0.8                g 1.145 ghf 1.332 hud rms 10.41 p99 41.4 max 92.2
+D r3p2 S1.2                g 1.189 ghf 1.500 hud rms 13.30 p99 54.0 max 105.5
+D r3p2 S1.6                g 1.222 ghf 1.642 hud rms 15.40 p99 62.8 max 114.6
+D r3p2 S2.4                g 1.266 ghf 1.853 hud rms 18.16 p99 75.3 max 126.8
+D r3p2 S3.2                g 1.293 ghf 1.992 hud rms 19.88 p99 82.8 max 138.7
+P16 HQ S0.4                g 1.088 ghf 1.173 hud rms 6.78 p99 25.1 max 50.7
+P16 HQ S0.8                g 1.152 ghf 1.369 hud rms 11.10 p99 43.8 max 78.9
+P16 HQ S1.2                g 1.197 ghf 1.546 hud rms 14.09 p99 57.0 max 100.8
+P16 HQ S1.6                g 1.230 ghf 1.694 hud rms 16.20 p99 66.1 max 113.5
+P16 HQ S2.4                g 1.273 ghf 1.907 hud rms 18.85 p99 77.8 max 126.8
+P16 HQ S3.2                g 1.298 ghf 2.044 hud rms 20.42 p99 84.8 max 134.6
+P17c HQ S0.4               g 1.083 ghf 1.151 hud rms 6.29 p99 24.0 max 60.8
+P17c HQ S0.8               g 1.145 ghf 1.332 hud rms 10.41 p99 41.4 max 92.2
+P17c HQ S1.2               g 1.200 ghf 1.515 hud rms 14.33 p99 57.5 max 109.5
+P17c HQ S1.6               g 1.248 ghf 1.684 hud rms 17.42 p99 70.2 max 133.0
+P17c HQ S2.4               g 1.332 ghf 1.976 hud rms 21.77 p99 86.5 max 150.7
+P17c HQ S3.2               g 1.405 ghf 2.233 hud rms 24.59 p99 97.0 max 162.9
+SPg1.0 S0.4                g 1.088 ghf 1.173 hud rms 6.78 p99 25.1 max 50.7
+SPg1.0 S0.8                g 1.152 ghf 1.369 hud rms 11.10 p99 43.8 max 78.9
+SPg1.0 S1.2                g 1.208 ghf 1.564 hud rms 15.27 p99 60.8 max 108.9
+SPg1.0 S1.6                g 1.258 ghf 1.742 hud rms 18.50 p99 73.6 max 126.7
+SPg1.0 S2.4                g 1.343 ghf 2.049 hud rms 22.77 p99 89.5 max 151.1
+SPg1.0 S3.2                g 1.417 ghf 2.316 hud rms 25.40 p99 99.0 max 165.0

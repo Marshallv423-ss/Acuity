@@ -216,7 +216,10 @@ int main(int argc, char** argv) {
         CHECK(dev->CreateShaderResourceView(texture, nullptr, &scaleSrv));
         texture->Release();
     }
-    const UINT historySlot = statsPath ? statsPasses + 1 : 1;
+    // GPURUN_HISTORY_SLOT overrides the history t-slot (P18: the pre-pass and filtered-backbuffer samplers precede it).
+    const UINT historySlot = getenv("GPURUN_HISTORY_SLOT") ? (UINT)atoi(getenv("GPURUN_HISTORY_SLOT")) : (statsPath ? statsPasses + 1 : 1);
+    // GPURUN_LINEAR_INPUT_SLOT: also bind the input at this pixel-shader t-slot on the compute path (P18 chroma term).
+    const int linearInputSlot = getenv("GPURUN_LINEAR_INPUT_SLOT") ? atoi(getenv("GPURUN_LINEAR_INPUT_SLOT")) : -1;
     // optional second texture (float RGBA, same size), bound to t1..t3 (history / intermediate targets)
     ID3D11ShaderResourceView* srv1 = nullptr;
     std::vector<float> f1;
@@ -230,6 +233,60 @@ int main(int argc, char** argv) {
         D3D11_SUBRESOURCE_DATA s1 = { f1.data(), (UINT)W * 16, 0 };
         ID3D11Texture2D* tex1; CHECK(dev->CreateTexture2D(&t1, &s1, &tex1));
         CHECK(dev->CreateShaderResourceView(tex1, nullptr, &srv1));
+    }
+
+    // Optional full-resolution RGBA16F pre-passes (P17c research shader): HLSL file with entries full0_main,
+    // full1_main, ..., drawn after the statistics passes. GPURUN_FULLRES_SLOTS lists per pass (':'-separated) the
+    // t-slots its output is bound to for the later passes and the main PS, e.g. "5:6,7".
+    // GPURUN_FULLRES_CS: the passes are compute shaders (cs_5_0, 16x16 groups) writing their texture through u0,
+    // reading the input at t0 (P17h ACUITY_TANGENT_CS packed pre-pass).
+    std::vector<ID3D11PixelShader*> fullPs;
+    std::vector<ID3D11ComputeShader*> fullCs;
+    std::vector<ID3D11UnorderedAccessView*> fullUav;
+    std::vector<ID3D11RenderTargetView*> fullRtv;
+    std::vector<ID3D11ShaderResourceView*> fullSrv;
+    std::vector<std::vector<int>> fullSlots;
+    const bool fullCompute = getenv("GPURUN_FULLRES_CS") != nullptr;
+    if (const char* fullPath = getenv("GPURUN_FULLRES")) {
+        const char* spec = getenv("GPURUN_FULLRES_SLOTS");
+        if (!spec || compute || (temporal && fullCompute)) { fprintf(stderr, "incompatible full-resolution pass options\n"); return 2; }
+        fullSlots.emplace_back();
+        for (const char* p = spec; *p;) {
+            if (*p == ':') { fullSlots.emplace_back(); ++p; continue; }
+            if (*p == ',') { ++p; continue; }
+            char* end; long slot = strtol(p, &end, 10);
+            if (end == p || slot < 1 || slot > 15) { fprintf(stderr, "bad GPURUN_FULLRES_SLOTS\n"); return 2; }
+            fullSlots.back().push_back((int)slot); p = end;
+        }
+        mbstowcs(wpath, fullPath, 1024);
+        D3D11_TEXTURE2D_DESC fd = td;
+        fd.Format = getenv("GPURUN_FULLRES_FLOAT32") ? DXGI_FORMAT_R32G32B32A32_FLOAT : DXGI_FORMAT_R16G16B16A16_FLOAT;
+        fd.BindFlags = fullCompute ? (D3D11_BIND_UNORDERED_ACCESS | D3D11_BIND_SHADER_RESOURCE) : (D3D11_BIND_RENDER_TARGET | D3D11_BIND_SHADER_RESOURCE);
+        for (size_t i = 0; i < fullSlots.size(); ++i) {
+            char entry[32]; snprintf(entry, sizeof entry, "full%zu_main", i);
+            ID3DBlob* code;
+            if (FAILED(D3DCompileFromFile(wpath, nullptr, D3D_COMPILE_STANDARD_FILE_INCLUDE,
+                    entry, fullCompute ? "cs_5_0" : "ps_5_0", D3DCOMPILE_OPTIMIZATION_LEVEL3, 0, &code, &err))) {
+                fprintf(stderr, "Full-resolution pass compile error:\n%s\n", err ? (char*)err->GetBufferPointer() : "?");
+                return 1;
+            }
+            ID3D11Texture2D* texture; ID3D11ShaderResourceView* source;
+            CHECK(dev->CreateTexture2D(&fd, nullptr, &texture));
+            CHECK(dev->CreateShaderResourceView(texture, nullptr, &source));
+            if (fullCompute) {
+                ID3D11ComputeShader* shader; ID3D11UnorderedAccessView* uav;
+                CHECK(dev->CreateComputeShader(code->GetBufferPointer(), code->GetBufferSize(), nullptr, &shader));
+                CHECK(dev->CreateUnorderedAccessView(texture, nullptr, &uav));
+                fullCs.push_back(shader); fullUav.push_back(uav); fullPs.push_back(nullptr); fullRtv.push_back(nullptr);
+            } else {
+                ID3D11PixelShader* shader; ID3D11RenderTargetView* view;
+                CHECK(dev->CreatePixelShader(code->GetBufferPointer(), code->GetBufferSize(), nullptr, &shader));
+                CHECK(dev->CreateRenderTargetView(texture, nullptr, &view));
+                fullPs.push_back(shader); fullRtv.push_back(view);
+            }
+            texture->Release();
+            fullSrv.push_back(source);
+        }
     }
 
     ID3D11RenderTargetView* prepassRtv = nullptr;
@@ -362,9 +419,32 @@ int main(int argc, char** argv) {
             // Acuity P9 pixel-shader path: the filtered backbuffer sampler is declared after the stats
             // textures (t4). Temporal runs use t4/t5 for history and set them below.
             if (!temporal) ctx->PSSetShaderResources(4, 1, &srv);
+            else if (linearInputSlot > 0) ctx->PSSetShaderResources(linearInputSlot, 1, &srv);
             }
             ID3D11SamplerState* csSamplers[2] = { ss, ssl };  // ReShade layout: s0 point, s1 linear
             ctx->CSSetSamplers(0, 2, csSamplers);
+        }
+        if (!fullPs.empty()) {
+            ID3D11ShaderResourceView* none = nullptr;
+            ctx->RSSetViewports(1, &vp);
+            for (size_t i = 0; i < fullPs.size(); ++i) {
+                for (int slot : fullSlots[i]) { ctx->PSSetShaderResources(slot, 1, &none); ctx->CSSetShaderResources(slot, 1, &none); }
+                if (fullCompute) {
+                    ID3D11UnorderedAccessView* noUav = nullptr;
+                    ctx->CSSetShader(fullCs[i], nullptr, 0);
+                    ctx->CSSetShaderResources(0, 1, &srv);
+                    ctx->CSSetUnorderedAccessViews(0, 1, &fullUav[i], nullptr);
+                    ctx->Dispatch((W + 15) / 16, (H + 15) / 16, 1);
+                    ctx->CSSetUnorderedAccessViews(0, 1, &noUav, nullptr);
+                } else {
+                    ctx->OMSetRenderTargets(1, &fullRtv[i], nullptr);
+                    ctx->PSSetShader(fullPs[i], nullptr, 0);
+                    ctx->Draw(3, 0);
+                    ctx->OMSetRenderTargets(1, &rtv, nullptr);
+                }
+                for (int slot : fullSlots[i]) { ctx->PSSetShaderResources(slot, 1, &fullSrv[i]); ctx->CSSetShaderResources(slot, 1, &fullSrv[i]); }  // P18: the compute pass reads them too
+            }
+            ctx->PSSetShader(ps, nullptr, 0);
         }
         if (prepass) {
             ID3D11ShaderResourceView* noInput[2] = { nullptr, nullptr };

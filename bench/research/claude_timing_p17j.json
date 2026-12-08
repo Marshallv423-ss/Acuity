@@ -1,0 +1,278 @@
+{
+ "3840x2160": {
+  "P16 HQ fixed": {
+   "median": 0.204928,
+   "min": 0.204019,
+   "max": 0.20549
+  },
+  "P16 HQ default": {
+   "median": 0.293784,
+   "min": 0.293317,
+   "max": 0.300813
+  },
+  "P16 Fast fixed": {
+   "median": 0.161421,
+   "min": 0.160341,
+   "max": 0.163169
+  },
+  "P16 Fast default": {
+   "median": 0.25062,
+   "min": 0.248786,
+   "max": 0.257106
+  },
+  "P16 Lite fixed": {
+   "median": 0.06063,
+   "min": 0.060342,
+   "max": 0.060992
+  },
+  "P16 Lite default": {
+   "median": 0.182173,
+   "min": 0.180529,
+   "max": 0.186938
+  },
+  "P17h HQ fixed": {
+   "median": 0.204715,
+   "min": 0.203185,
+   "max": 0.20492
+  },
+  "P17h HQ default": {
+   "median": 0.627593,
+   "min": 0.619217,
+   "max": 0.634197
+  },
+  "P17h Fast fixed": {
+   "median": 0.161115,
+   "min": 0.159887,
+   "max": 0.161918
+  },
+  "P17h Fast default": {
+   "median": 0.250851,
+   "min": 0.249627,
+   "max": 0.261111
+  },
+  "P17h Lite fixed": {
+   "median": 0.060578,
+   "min": 0.060297,
+   "max": 0.061089
+  },
+  "P17h Lite default": {
+   "median": 0.182267,
+   "min": 0.180456,
+   "max": 0.187128
+  },
+  "P17j HQ fixed": {
+   "median": 0.204595,
+   "min": 0.203544,
+   "max": 0.20519
+  },
+  "P17j HQ default": {
+   "median": 0.822726,
+   "min": 0.82106,
+   "max": 0.829418
+  },
+  "P17j Fast fixed": {
+   "median": 0.161624,
+   "min": 0.160251,
+   "max": 0.161873
+  },
+  "P17j Fast default": {
+   "median": 0.251029,
+   "min": 0.24943,
+   "max": 0.256155
+  },
+  "P17j Lite fixed": {
+   "median": 0.060625,
+   "min": 0.060373,
+   "max": 0.061041
+  },
+  "P17j Lite default": {
+   "median": 0.181948,
+   "min": 0.180999,
+   "max": 0.187134
+  }
+ },
+ "2560x1440": {
+  "P16 HQ fixed": {
+   "median": 0.090472,
+   "min": 0.08961,
+   "max": 0.090668
+  },
+  "P16 HQ default": {
+   "median": 0.133896,
+   "min": 0.133066,
+   "max": 0.136575
+  },
+  "P16 Fast fixed": {
+   "median": 0.070936,
+   "min": 0.070386,
+   "max": 0.071098
+  },
+  "P16 Fast default": {
+   "median": 0.114002,
+   "min": 0.113241,
+   "max": 0.116157
+  },
+  "P16 Lite fixed": {
+   "median": 0.026651,
+   "min": 0.026621,
+   "max": 0.026681
+  },
+  "P16 Lite default": {
+   "median": 0.082973,
+   "min": 0.08256,
+   "max": 0.085678
+  },
+  "P17h HQ fixed": {
+   "median": 0.090427,
+   "min": 0.089815,
+   "max": 0.090534
+  },
+  "P17h HQ default": {
+   "median": 0.253815,
+   "min": 0.248813,
+   "max": 0.258471
+  },
+  "P17h Fast fixed": {
+   "median": 0.070878,
+   "min": 0.070393,
+   "max": 0.071008
+  },
+  "P17h Fast default": {
+   "median": 0.113677,
+   "min": 0.113338,
+   "max": 0.115902
+  },
+  "P17h Lite fixed": {
+   "median": 0.026644,
+   "min": 0.026619,
+   "max": 0.026714
+  },
+  "P17h Lite default": {
+   "median": 0.083389,
+   "min": 0.082775,
+   "max": 0.085462
+  },
+  "P17j HQ fixed": {
+   "median": 0.090395,
+   "min": 0.08955,
+   "max": 0.090564
+  },
+  "P17j HQ default": {
+   "median": 0.313534,
+   "min": 0.3123,
+   "max": 0.316603
+  },
+  "P17j Fast fixed": {
+   "median": 0.070897,
+   "min": 0.070266,
+   "max": 0.071182
+  },
+  "P17j Fast default": {
+   "median": 0.113766,
+   "min": 0.113277,
+   "max": 0.116334
+  },
+  "P17j Lite fixed": {
+   "median": 0.026654,
+   "min": 0.026618,
+   "max": 0.026687
+  },
+  "P17j Lite default": {
+   "median": 0.083211,
+   "min": 0.082638,
+   "max": 0.085777
+  }
+ },
+ "1920x1080": {
+  "P16 HQ fixed": {
+   "median": 0.050219,
+   "min": 0.049965,
+   "max": 0.050457
+  },
+  "P16 HQ default": {
+   "median": 0.077551,
+   "min": 0.076534,
+   "max": 0.078724
+  },
+  "P16 Fast fixed": {
+   "median": 0.039365,
+   "min": 0.039287,
+   "max": 0.039461
+  },
+  "P16 Fast default": {
+   "median": 0.066123,
+   "min": 0.065626,
+   "max": 0.067638
+  },
+  "P16 Lite fixed": {
+   "median": 0.014993,
+   "min": 0.014967,
+   "max": 0.015025
+  },
+  "P16 Lite default": {
+   "median": 0.049403,
+   "min": 0.049341,
+   "max": 0.050682
+  },
+  "P17h HQ fixed": {
+   "median": 0.050193,
+   "min": 0.049994,
+   "max": 0.05048
+  },
+  "P17h HQ default": {
+   "median": 0.140791,
+   "min": 0.139808,
+   "max": 0.141657
+  },
+  "P17h Fast fixed": {
+   "median": 0.039285,
+   "min": 0.039211,
+   "max": 0.039375
+  },
+  "P17h Fast default": {
+   "median": 0.066276,
+   "min": 0.065653,
+   "max": 0.066444
+  },
+  "P17h Lite fixed": {
+   "median": 0.014998,
+   "min": 0.014961,
+   "max": 0.015017
+  },
+  "P17h Lite default": {
+   "median": 0.049441,
+   "min": 0.049325,
+   "max": 0.05081
+  },
+  "P17j HQ fixed": {
+   "median": 0.050135,
+   "min": 0.049926,
+   "max": 0.050212
+  },
+  "P17j HQ default": {
+   "median": 0.175862,
+   "min": 0.175634,
+   "max": 0.178779
+  },
+  "P17j Fast fixed": {
+   "median": 0.039281,
+   "min": 0.039253,
+   "max": 0.039394
+  },
+  "P17j Fast default": {
+   "median": 0.066342,
+   "min": 0.065647,
+   "max": 0.067527
+  },
+  "P17j Lite fixed": {
+   "median": 0.014983,
+   "min": 0.014962,
+   "max": 0.015008
+  },
+  "P17j Lite default": {
+   "median": 0.049425,
+   "min": 0.049291,
+   "max": 0.050746
+  }
+ }
+}

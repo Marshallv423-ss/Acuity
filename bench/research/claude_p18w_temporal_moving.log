@@ -1,0 +1,18 @@
+C:\Users\mrytm\AppData\Local\Programs\Python\Python312\Lib\site-packages\torchvision\models\_utils.py:208: UserWarning: The parameter 'pretrained' is deprecated since 0.13 and may be removed in the future, please use 'weights' instead.
+  warnings.warn(
+C:\Users\mrytm\AppData\Local\Programs\Python\Python312\Lib\site-packages\torchvision\models\_utils.py:223: UserWarning: Arguments other than a weight enum or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior is equivalent to passing `weights=AlexNet_Weights.IMAGENET1K_V1`. You can also use `weights=AlexNet_Weights.DEFAULT` to get the most up-to-date weights.
+  warnings.warn(msg)
+C:\Users\mrytm\AppData\Local\Programs\Python\Python312\Lib\site-packages\torchvision\models\_utils.py:223: UserWarning: Arguments other than a weight enum or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior is equivalent to passing `weights=VGG16_Weights.IMAGENET1K_V1`. You can also use `weights=VGG16_Weights.DEFAULT` to get the most up-to-date weights.
+  warnings.warn(msg)
+SciFifacility/0000 e_in 1.75 P17:amp 1.273 camp 1.053 lp 0.2350 P17 T:amp 1.273 camp 1.000 lp 0.2352 AcuityP18w T:amp 1.271 camp 1.053 lp 0.2351
+SciFifacility/0020 e_in 1.64 P17:amp 1.231 camp 1.004 lp 0.1569 P17 T:amp 1.230 camp 1.000 lp 0.1573 AcuityP18w T:amp 1.228 camp 1.004 lp 0.1571
+FloodedGrounds/0016 e_in 1.35 P17:amp 1.283 camp 1.037 lp 0.2261 P17 T:amp 1.275 camp 1.000 lp 0.2256 AcuityP18w T:amp 1.266 camp 1.036 lp 0.2264
+CBApocalypse/0017 e_in 1.09 P17:amp 1.367 camp 1.104 lp 0.1849 P17 T:amp 1.349 camp 1.000 lp 0.1863 AcuityP18w T:amp 1.351 camp 1.104 lp 0.1858
+FloodedGroundsBridges/0008 e_in 1.79 P17:amp 1.333 camp 1.024 lp 0.2788 P17 T:amp 1.353 camp 1.000 lp 0.2780 AcuityP18w T:amp 1.328 camp 1.024 lp 0.2791
+ScifiBase/0008 e_in 1.23 P17:amp 1.363 camp 1.121 lp 0.2433 P17 T:amp 1.372 camp 1.000 lp 0.2437 AcuityP18w T:amp 1.363 camp 1.121 lp 0.2437
+ScifiBaseNightStartStop/0000 e_in 1.05 P17:amp 1.342 camp 1.014 lp 0.1836 P17 T:amp 1.348 camp 1.000 lp 0.1834 AcuityP18w T:amp 1.340 camp 1.014 lp 0.1837
+ScifiBaseNightStartStop/0019 e_in 1.24 P17:amp 1.123 camp 1.004 lp 0.1553 P17 T:amp 1.133 camp 1.000 lp 0.1544 AcuityP18w T:amp 1.123 camp 1.004 lp 0.1553
+ScifiBaseStartStop/0016 e_in 1.50 P17:amp 1.314 camp 1.035 lp 0.1906 P17 T:amp 1.245 camp 1.000 lp 0.1947 AcuityP18w T:amp 1.244 camp 1.033 lp 0.1936
+SunTemple/0021 e_in 1.90 P17:amp 1.229 camp 1.017 lp 0.3327 P17 T:amp 1.252 camp 1.000 lp 0.3342 AcuityP18w T:amp 1.227 camp 1.017 lp 0.3337
+SunTempleBush/0004 e_in 1.78 P17:amp 1.304 camp 1.010 lp 0.2732 P17 T:amp 1.320 camp 1.000 lp 0.2723 AcuityP18w T:amp 1.296 camp 1.010 lp 0.2732
+SunTempleLamps/0004 e_in 1.10 P17:amp 1.312 camp 1.052 lp 0.1756 P17 T:amp 1.321 camp 1.000 lp 0.1746 AcuityP18w T:amp 1.306 camp 1.051 lp 0.1757

@@ -191,6 +191,24 @@ def data(split):
     if split == "dlss_test":  # Dawnwalker DLSS Balanced vs DLAA, 1440p, dlss_data.py
         import dlss_data
         for key, d, r in dlss_data.load(split): yield key.split("/")[1], d.cuda(), r.cuda()
+    elif split in ("srgd_test", "srgd_holdout"):  # SRGD UE renders, 540p bicubic x2 vs 1080p, srgd_data.py (pre-registered in P17_RESEARCH.md)
+        import srgd_data
+        for key, d, r in srgd_data.load(split): yield key.split("/")[1], d.cuda(), r.cuda()
+    elif split in ("gameir_test", "gameir_train"):  # GameIR SR (CARLA), 720p Lanczos-3 x2 vs 1440p render, gameir_data.py (pre-registered in P17_RESEARCH.md)
+        import gameir_data
+        for key, d, r in gameir_data.load(split): yield key.split("/")[1], d.cuda(), r.cuda()
+    elif split in ("cap_dev", "cap_test"):  # owner game captures, upscaler output vs native, owner_capture_data.py (pre-registered in P17_RESEARCH.md)
+        import owner_capture_data
+        for key, d, r in owner_capture_data.load(split): yield key.split("/")[1], d.cuda(), r.cuda()
+    elif split in ("qrisp_train", "qrisp_train2"):  # QRISP training scenes through arm_data's TAAU vs Enhanced 1080p, qrisp_train_data.py (cycle PS fresh validation)
+        import qrisp_train_data
+        for key, d, r in qrisp_train_data.load(split): yield key.split("/")[1], d.cuda(), r.cuda()
+    elif split == "qrisp_test":  # QRISP test scenes, DLSS 2.2 / FSR 1.2 vs 2160p-MSAA reference, qrisp_data.py (pre-registered in P17_RESEARCH.md)
+        import qrisp_data
+        for key, d, r in qrisp_data.load(split): yield key.split("/")[1], d.cuda(), r.cuda()
+    elif split == "arm_nss":  # Arm Bistro, NSS output vs native reference, arm_data.py (pre-registered in P17_RESEARCH.md)
+        import arm_data
+        for key, d, r in arm_data.load_nss(split): yield key.split("/")[1], d.cuda(), r.cuda()
     elif split.startswith("fh6"):  # FH6 (FSR 4.1.1 vs native TAA), fh6_data.py
         import fh6_data
         for key, d, r in fh6_data.load(split, 8): yield key.split("/")[1][:7], d.cuda(), r.cuda()

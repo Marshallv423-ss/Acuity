@@ -1,0 +1,98 @@
+{
+ "3840x2160": {
+  "P16 HQ fixed": {
+   "median": 0.212289,
+   "min": 0.204437,
+   "max": 0.212929
+  },
+  "P16 HQ default": {
+   "median": 0.302158,
+   "min": 0.300659,
+   "max": 0.307851
+  },
+  "P16 Fast fixed": {
+   "median": 0.164646,
+   "min": 0.162065,
+   "max": 0.167529
+  },
+  "P16 Fast default": {
+   "median": 0.257872,
+   "min": 0.254521,
+   "max": 0.26317
+  },
+  "P16 Lite fixed": {
+   "median": 0.060917,
+   "min": 0.060498,
+   "max": 0.061066
+  },
+  "P16 Lite default": {
+   "median": 0.184405,
+   "min": 0.179606,
+   "max": 0.188417
+  }
+ },
+ "2560x1440": {
+  "P16 HQ fixed": {
+   "median": 0.090452,
+   "min": 0.089801,
+   "max": 0.103057
+  },
+  "P16 HQ default": {
+   "median": 0.134384,
+   "min": 0.133738,
+   "max": 0.154922
+  },
+  "P16 Fast fixed": {
+   "median": 0.071023,
+   "min": 0.070259,
+   "max": 0.081983
+  },
+  "P16 Fast default": {
+   "median": 0.114057,
+   "min": 0.113554,
+   "max": 0.122758
+  },
+  "P16 Lite fixed": {
+   "median": 0.026623,
+   "min": 0.026586,
+   "max": 0.028373
+  },
+  "P16 Lite default": {
+   "median": 0.083284,
+   "min": 0.08283,
+   "max": 0.085413
+  }
+ },
+ "1920x1080": {
+  "P16 HQ fixed": {
+   "median": 0.050052,
+   "min": 0.049835,
+   "max": 0.051535
+  },
+  "P16 HQ default": {
+   "median": 0.07754,
+   "min": 0.077395,
+   "max": 0.078429
+  },
+  "P16 Fast fixed": {
+   "median": 0.039265,
+   "min": 0.039202,
+   "max": 0.039529
+  },
+  "P16 Fast default": {
+   "median": 0.066216,
+   "min": 0.065481,
+   "max": 0.066542
+  },
+  "P16 Lite fixed": {
+   "median": 0.014941,
+   "min": 0.01493,
+   "max": 0.014967
+  },
+  "P16 Lite default": {
+   "median": 0.049392,
+   "min": 0.049279,
+   "max": 0.050701
+  }
+ }
+}
