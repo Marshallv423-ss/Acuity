@@ -1,0 +1,15 @@
+C:\Users\mrytm\AppData\Local\Programs\Python\Python312\Lib\site-packages\torchvision\models\_utils.py:208: UserWarning: The parameter 'pretrained' is deprecated since 0.13 and may be removed in the future, please use 'weights' instead.
+  warnings.warn(
+C:\Users\mrytm\AppData\Local\Programs\Python\Python312\Lib\site-packages\torchvision\models\_utils.py:223: UserWarning: Arguments other than a weight enum or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior is equivalent to passing `weights=AlexNet_Weights.IMAGENET1K_V1`. You can also use `weights=AlexNet_Weights.DEFAULT` to get the most up-to-date weights.
+  warnings.warn(msg)
+C:\Users\mrytm\AppData\Local\Programs\Python\Python312\Lib\site-packages\torchvision\models\_utils.py:223: UserWarning: Arguments other than a weight enum or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior is equivalent to passing `weights=VGG16_Weights.IMAGENET1K_V1`. You can also use `weights=VGG16_Weights.DEFAULT` to get the most up-to-date weights.
+  warnings.warn(msg)
+gameir_train   n16 (B vs A) g1.25: LP -0.46% DI -0.41% det -0.0318 oor -0.4% | g1.35: LP -0.62% DI -0.44% det -0.0468 oor -0.6% | g1.45: LP -0.81% DI -0.41% det -0.0591 oor -0.6%
+qrisp_train    n16 (B vs A) g1.15: LP -0.29% DI -0.49% det +0.0192 oor +0.8% | g1.25: LP -0.61% DI -0.18% det +0.0158 oor +1.0% | g1.35: LP -0.72% DI -0.32% det -0.0727 oor +0.7%
+qrisp_train2   n16 (B vs A) g1.15: LP -0.41% DI -0.46% det +0.0208 oor +0.5% | g1.25: LP -0.45% DI -0.32% det +0.0467 oor +1.0% | g1.35: LP -0.38% DI -0.21% det +0.0395 oor +0.7%
+fh6_dev        n16 (B vs A) g1.25: LP -0.20% DI -0.43% det -0.0514 oor -0.2%
+srgd_test      n16 (B vs A) g1.15: LP -0.07% DI -0.21% det -0.0067 oor -0.0% | g1.25: LP -0.22% DI -0.35% det -0.0126 oor -0.1% | g1.35: LP -0.31% DI -0.32% det -0.0127 oor -0.1%
+dev            n16 (B vs A) g1.25: LP +0.18% DI -0.03% det +0.0004 oor +0.4%
+splat_dev      n16 (B vs A) g1.15: LP +0.02% DI -0.26% det +0.0090 oor -0.6% | g1.25: LP +0.26% DI -0.22% det +0.0381 oor -0.8% | g1.35: LP -0.11% DI -0.15% det -0.0009 oor -1.2% | g1.45: LP -0.26% DI -0.26% det -0.0177 oor -1.1%
+bsds_val       n16 (B vs A) g1.25: LP +0.16% DI +0.57% det +0.0064 oor +1.7%
+EXIT 0

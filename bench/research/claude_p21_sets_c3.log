@@ -1,0 +1,9 @@
+C:\Users\mrytm\AppData\Local\Programs\Python\Python312\Lib\site-packages\torchvision\models\_utils.py:208: UserWarning: The parameter 'pretrained' is deprecated since 0.13 and may be removed in the future, please use 'weights' instead.
+  warnings.warn(
+C:\Users\mrytm\AppData\Local\Programs\Python\Python312\Lib\site-packages\torchvision\models\_utils.py:223: UserWarning: Arguments other than a weight enum or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior is equivalent to passing `weights=AlexNet_Weights.IMAGENET1K_V1`. You can also use `weights=AlexNet_Weights.DEFAULT` to get the most up-to-date weights.
+  warnings.warn(msg)
+C:\Users\mrytm\AppData\Local\Programs\Python\Python312\Lib\site-packages\torchvision\models\_utils.py:223: UserWarning: Arguments other than a weight enum or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior is equivalent to passing `weights=VGG16_Weights.IMAGENET1K_V1`. You can also use `weights=VGG16_Weights.DEFAULT` to get the most up-to-date weights.
+  warnings.warn(msg)
+gameir_train   n16 (B vs A) g1.25: LP -0.64% DI -0.30% det -0.0532 oor -1.8% | g1.35: LP -0.68% DI +0.10% det -0.0030 oor -1.7% | g1.45: LP -0.97% DI +0.46% det +0.0245 oor -2.0%
+qrisp_train    n16 (B vs A) g1.15: LP -0.01% DI +0.28% det +0.0129 oor -0.2% | g1.25: LP +0.08% DI +0.63% det +0.0190 oor -0.4%
+bsds_val       n16 (B vs A) g1.15: LP +4.37% DI +3.99% det +0.2079 oor -13.7% | g1.25: LP +2.60% DI +4.15% det +0.4250 oor -14.6%

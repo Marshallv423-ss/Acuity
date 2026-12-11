@@ -1,0 +1,226 @@
+{
+ "3840x2160 sharp space1": {
+  "p20 pixel": {
+   "median": 0.681381,
+   "min": 0.674051,
+   "max": 0.691897
+  },
+  "p20 compute": {
+   "median": 0.725645,
+   "min": 0.715378,
+   "max": 0.735841
+  },
+  "p20 temporal": {
+   "median": 0.821661,
+   "min": 0.818389,
+   "max": 0.829741
+  },
+  "tdskip pixel": {
+   "median": 0.655438,
+   "min": 0.647824,
+   "max": 0.675136
+  },
+  "tdskip compute": {
+   "median": 0.717639,
+   "min": 0.712197,
+   "max": 0.725316
+  },
+  "tdskip temporal": {
+   "median": 0.814334,
+   "min": 0.809403,
+   "max": 0.827559
+  }
+ },
+ "3840x2160 sharp space2": {
+  "p20 pixel": {
+   "median": 1.08396,
+   "min": 1.07838,
+   "max": 1.090961
+  },
+  "p20 compute": {
+   "median": 0.956736,
+   "min": 0.951765,
+   "max": 0.964175
+  },
+  "p20 temporal": {
+   "median": 1.05813,
+   "min": 1.052236,
+   "max": 1.06335
+  },
+  "tdskip pixel": {
+   "median": 1.073517,
+   "min": 1.070878,
+   "max": 1.084162
+  },
+  "tdskip compute": {
+   "median": 0.945066,
+   "min": 0.939953,
+   "max": 0.962607
+  },
+  "tdskip temporal": {
+   "median": 1.042558,
+   "min": 1.040153,
+   "max": 1.052415
+  }
+ },
+ "3840x2160 sharp space3": {
+  "p20 pixel": {
+   "median": 0.717902,
+   "min": 0.712378,
+   "max": 0.731479
+  },
+  "p20 compute": {
+   "median": 0.765007,
+   "min": 0.763203,
+   "max": 0.777062
+  },
+  "p20 temporal": {
+   "median": 0.880379,
+   "min": 0.866923,
+   "max": 0.886146
+  },
+  "tdskip pixel": {
+   "median": 0.686199,
+   "min": 0.676189,
+   "max": 0.704954
+  },
+  "tdskip compute": {
+   "median": 0.754707,
+   "min": 0.749043,
+   "max": 0.781763
+  },
+  "tdskip temporal": {
+   "median": 0.859907,
+   "min": 0.853515,
+   "max": 0.866099
+  }
+ },
+ "3840x2160 soft space1": {
+  "p20 pixel": {
+   "median": 0.73113,
+   "min": 0.722812,
+   "max": 0.734923
+  },
+  "p20 compute": {
+   "median": 0.820226,
+   "min": 0.815484,
+   "max": 0.836576
+  },
+  "p20 temporal": {
+   "median": 0.921175,
+   "min": 0.912147,
+   "max": 0.927049
+  },
+  "tdskip pixel": {
+   "median": 0.696809,
+   "min": 0.686876,
+   "max": 0.707595
+  },
+  "tdskip compute": {
+   "median": 0.811844,
+   "min": 0.803341,
+   "max": 0.821663
+  },
+  "tdskip temporal": {
+   "median": 0.91252,
+   "min": 0.90866,
+   "max": 0.92158
+  }
+ },
+ "3840x2160 soft space2": {
+  "p20 pixel": {
+   "median": 1.036789,
+   "min": 1.03386,
+   "max": 1.046193
+  },
+  "p20 compute": {
+   "median": 0.913827,
+   "min": 0.909514,
+   "max": 1.074962
+  },
+  "p20 temporal": {
+   "median": 1.009126,
+   "min": 1.002444,
+   "max": 1.186632
+  },
+  "tdskip pixel": {
+   "median": 1.024302,
+   "min": 1.02013,
+   "max": 1.200674
+  },
+  "tdskip compute": {
+   "median": 0.904038,
+   "min": 0.902386,
+   "max": 1.07331
+  },
+  "tdskip temporal": {
+   "median": 1.005159,
+   "min": 0.998817,
+   "max": 1.008136
+  }
+ },
+ "3840x2160 soft space3": {
+  "p20 pixel": {
+   "median": 0.654512,
+   "min": 0.650241,
+   "max": 0.671776
+  },
+  "p20 compute": {
+   "median": 0.73601,
+   "min": 0.730451,
+   "max": 1.455505
+  },
+  "p20 temporal": {
+   "median": 0.832396,
+   "min": 0.82105,
+   "max": 2.655115
+  },
+  "tdskip pixel": {
+   "median": 0.641648,
+   "min": 0.635357,
+   "max": 2.207875
+  },
+  "tdskip compute": {
+   "median": 0.727466,
+   "min": 0.720913,
+   "max": 1.544711
+  },
+  "tdskip temporal": {
+   "median": 0.829289,
+   "min": 0.823251,
+   "max": 2.829178
+  }
+ },
+ "1920x1080 sharp space1": {
+  "p20 pixel": {
+   "median": 0.569822,
+   "min": 0.150991,
+   "max": 0.869817
+  },
+  "p20 compute": {
+   "median": 0.487543,
+   "min": 0.158195,
+   "max": 0.744172
+  },
+  "p20 temporal": {
+   "median": 0.6686,
+   "min": 0.180269,
+   "max": 0.777737
+  },
+  "tdskip pixel": {
+   "median": 0.567874,
+   "min": 0.14896,
+   "max": 0.81442
+  },
+  "tdskip compute": {
+   "median": 0.166526,
+   "min": 0.157669,
+   "max": 0.551845
+  },
+  "tdskip temporal": {
+   "median": 0.639047,
+   "min": 0.178905,
+   "max": 0.950145
+  }
+ }
+}

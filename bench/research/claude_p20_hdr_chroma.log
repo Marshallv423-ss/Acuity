@@ -1,0 +1,34 @@
+C:\Users\mrytm\AppData\Local\Programs\Python\Python312\Lib\site-packages\torchvision\models\_utils.py:208: UserWarning: The parameter 'pretrained' is deprecated since 0.13 and may be removed in the future, please use 'weights' instead.
+  warnings.warn(
+C:\Users\mrytm\AppData\Local\Programs\Python\Python312\Lib\site-packages\torchvision\models\_utils.py:223: UserWarning: Arguments other than a weight enum or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior is equivalent to passing `weights=AlexNet_Weights.IMAGENET1K_V1`. You can also use `weights=AlexNet_Weights.DEFAULT` to get the most up-to-date weights.
+  warnings.warn(msg)
+C:\Users\mrytm\AppData\Local\Programs\Python\Python312\Lib\site-packages\torchvision\models\_utils.py:223: UserWarning: Arguments other than a weight enum or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior is equivalent to passing `weights=VGG16_Weights.IMAGENET1K_V1`. You can also use `weights=VGG16_Weights.DEFAULT` to get the most up-to-date weights.
+  warnings.warn(msg)
+qrisp_train 12 {'SDR S0.8': 0.18781, 'A sp3 S0.8': 0.18877, 'B sp3 S0.8': 0.18875, 'A sp4 S0.8': 0.18761, 'B sp4 S0.8': 0.18757, 'A sp2 S0.8': 0.18806, 'B sp2 S0.8': 0.18814, 'SDR S1.6': 0.16078, 'A sp3 S1.6': 0.16334, 'B sp3 S1.6': 0.16329, 'A sp4 S1.6': 0.16213, 'B sp4 S1.6': 0.16206, 'A sp2 S1.6': 0.1617, 'B sp2 S1.6': 0.16172}
+gameir_test 8 {'SDR S0.8': 0.17279, 'A sp3 S0.8': 0.17056, 'B sp3 S0.8': 0.17059, 'A sp4 S0.8': 0.17101, 'B sp4 S0.8': 0.17104, 'A sp2 S0.8': 0.17086, 'B sp2 S0.8': 0.17098, 'SDR S1.6': 0.16463, 'A sp3 S1.6': 0.16187, 'B sp3 S1.6': 0.16169, 'A sp4 S1.6': 0.1626, 'B sp4 S1.6': 0.1624, 'A sp2 S1.6': 0.1623, 'B sp2 S1.6': 0.16219}
+arm_nss 4 {'SDR S0.8': 0.06535, 'A sp3 S0.8': 0.06602, 'B sp3 S0.8': 0.06601, 'A sp4 S0.8': 0.06618, 'B sp4 S0.8': 0.06616, 'A sp2 S0.8': 0.06666, 'B sp2 S0.8': 0.06667, 'SDR S1.6': 0.06696, 'A sp3 S1.6': 0.06748, 'B sp3 S1.6': 0.06746, 'A sp4 S1.6': 0.06708, 'B sp4 S1.6': 0.06706, 'A sp2 S1.6': 0.06752, 'B sp2 S1.6': 0.0675}
+srgd_test 16 {'SDR S0.8': 0.0828, 'A sp3 S0.8': 0.08373, 'B sp3 S0.8': 0.08339, 'A sp4 S0.8': 0.08332, 'B sp4 S0.8': 0.08284, 'A sp2 S0.8': 0.08336, 'B sp2 S0.8': 0.08282, 'SDR S1.6': 0.06964, 'A sp3 S1.6': 0.07092, 'B sp3 S1.6': 0.07047, 'A sp4 S1.6': 0.07036, 'B sp4 S1.6': 0.06974, 'A sp2 S1.6': 0.07005, 'B sp2 S1.6': 0.06936}
+Traceback (most recent call last):
+  File "E:\sharpening\Acuity\bench\_p20_hdr.py", line 84, in <module>
+    main(sys.argv[1], sys.argv[2], sys.argv[3], sys.argv[4:] or ["qrisp_train", "gameir_test", "arm_nss", "srgd_test", "fh6_dev", "dev"])
+  File "C:\Users\mrytm\AppData\Local\Programs\Python\Python312\Lib\site-packages\torch\utils\_contextlib.py", line 124, in decorate_context
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "E:\sharpening\Acuity\bench\_p20_hdr.py", line 64, in main
+    y = draw(xin, ctl, compute=False, space=space, shader=sh)[:3]
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\sharpening\Acuity\bench\acuity_gpu.py", line 126, in draw
+    run_checked([RUNNER, ps, src, w, h, out, *args_for(controls, False)], env=runner_env(opts))
+  File "E:\sharpening\Acuity\bench\native_baselines.py", line 65, in run_checked
+    return subprocess.run([str(a) for a in args], check=True, text=True, capture_output=True, **kwargs).stdout
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\mrytm\AppData\Local\Programs\Python\Python312\Lib\subprocess.py", line 571, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['E:\\sharpening\\Acuity\\bench\\gpu\\gpurun.exe', 'E:\\sharpening\\Acuity\\bench\\research\\native\\AcuityP20v_hdrchroma_AcuityPS_480x480_ACUITY_FAST0_BUFFER_COLOR_SPACE3_ACUITY_TEMPORAL0_ACUITY_COMPUTE0_ACUITY_ADAPTIVE1.hlsl', 'C:\\Users\\mrytm\\AppData\\Local\\Temp\\tmpyll3ojjp\\in.f32', '480', '480', 'C:\\Users\\mrytm\\AppData\\Local\\Temp\\tmpyll3ojjp\\out.f32', 'i0', '0.8', '0.73', '0.0', '0.0', '0.0', 'i0']' returned non-zero exit status 1.
+C:\Users\mrytm\AppData\Local\Programs\Python\Python312\Lib\site-packages\torchvision\models\_utils.py:208: UserWarning: The parameter 'pretrained' is deprecated since 0.13 and may be removed in the future, please use 'weights' instead.
+  warnings.warn(
+C:\Users\mrytm\AppData\Local\Programs\Python\Python312\Lib\site-packages\torchvision\models\_utils.py:223: UserWarning: Arguments other than a weight enum or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior is equivalent to passing `weights=AlexNet_Weights.IMAGENET1K_V1`. You can also use `weights=AlexNet_Weights.DEFAULT` to get the most up-to-date weights.
+  warnings.warn(msg)
+C:\Users\mrytm\AppData\Local\Programs\Python\Python312\Lib\site-packages\torchvision\models\_utils.py:223: UserWarning: Arguments other than a weight enum or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior is equivalent to passing `weights=VGG16_Weights.IMAGENET1K_V1`. You can also use `weights=VGG16_Weights.DEFAULT` to get the most up-to-date weights.
+  warnings.warn(msg)
+fh6_dev 12 {'SDR S0.8': 0.13505, 'A sp3 S0.8': 0.1362, 'B sp3 S0.8': 0.1362, 'A sp4 S0.8': 0.13551, 'B sp4 S0.8': 0.13551, 'A sp2 S0.8': 0.13619, 'B sp2 S0.8': 0.13619, 'SDR S1.6': 0.14042, 'A sp3 S1.6': 0.14094, 'B sp3 S1.6': 0.14094, 'A sp4 S1.6': 0.14015, 'B sp4 S1.6': 0.14015, 'A sp2 S1.6': 0.14184, 'B sp2 S1.6': 0.14184}

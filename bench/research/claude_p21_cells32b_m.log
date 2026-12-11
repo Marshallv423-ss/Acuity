@@ -1,0 +1,15 @@
+C:\Users\mrytm\AppData\Local\Programs\Python\Python312\Lib\site-packages\torchvision\models\_utils.py:208: UserWarning: The parameter 'pretrained' is deprecated since 0.13 and may be removed in the future, please use 'weights' instead.
+  warnings.warn(
+C:\Users\mrytm\AppData\Local\Programs\Python\Python312\Lib\site-packages\torchvision\models\_utils.py:223: UserWarning: Arguments other than a weight enum or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior is equivalent to passing `weights=AlexNet_Weights.IMAGENET1K_V1`. You can also use `weights=AlexNet_Weights.DEFAULT` to get the most up-to-date weights.
+  warnings.warn(msg)
+C:\Users\mrytm\AppData\Local\Programs\Python\Python312\Lib\site-packages\torchvision\models\_utils.py:223: UserWarning: Arguments other than a weight enum or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior is equivalent to passing `weights=VGG16_Weights.IMAGENET1K_V1`. You can also use `weights=VGG16_Weights.DEFAULT` to get the most up-to-date weights.
+  warnings.warn(msg)
+dev            n 8 (B vs A) g1.25: LP +5.24% DI +9.69% det +0.4365 oor +10.1%
+fh6_dev        n 8 (B vs A) g1.25: LP +0.94% DI +1.47% det +0.1968 oor +1.3%
+splat_dev      n 8 (B vs A) g1.15: LP -1.04% DI -0.54% det -0.0844 oor -0.7% | g1.25: LP -1.33% DI -0.71% det -0.1243 oor -0.9% | g1.35: LP -1.31% DI -0.62% det -0.1390 oor -1.0% | g1.45: LP -1.12% DI -0.44% det -0.1279 oor -0.9%
+srgd_test      n 8 (B vs A) g1.15: LP -0.01% DI -0.26% det -0.0013 oor -0.0% | g1.25: LP -0.03% DI -0.21% det -0.0026 oor -0.0% | g1.35: LP -0.04% DI -0.14% det -0.0043 oor -0.0%
+gameir_train   n 8 (B vs A) g1.25: LP +0.03% DI -0.10% det -0.0385 oor -0.4% | g1.35: LP -0.09% DI -0.14% det -0.0419 oor -0.4% | g1.45: LP -0.07% DI -0.17% det -0.0262 oor -0.2%
+qrisp_train2   n 8 (B vs A) g1.15: LP +0.71% DI +0.38% det -0.0271 oor -0.6% | g1.25: LP +0.90% DI +0.34% det -0.0541 oor -0.9% | g1.35: LP +0.70% DI +0.02% det -0.0925 oor -1.3%
+qrisp_train    n 8 (B vs A) g1.15: LP +1.92% DI +0.68% det -0.0891 oor -1.1% | g1.25: LP +1.03% DI -0.54% det -0.1679 oor -2.0%
+bsds_val       n 8 (B vs A) g1.25: LP -4.48% DI -3.17% det -0.3961 oor -7.5%
+EXIT 0

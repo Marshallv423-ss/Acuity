@@ -1,0 +1,10 @@
+C:\Users\mrytm\AppData\Local\Programs\Python\Python312\Lib\site-packages\torchvision\models\_utils.py:208: UserWarning: The parameter 'pretrained' is deprecated since 0.13 and may be removed in the future, please use 'weights' instead.
+  warnings.warn(
+C:\Users\mrytm\AppData\Local\Programs\Python\Python312\Lib\site-packages\torchvision\models\_utils.py:223: UserWarning: Arguments other than a weight enum or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior is equivalent to passing `weights=AlexNet_Weights.IMAGENET1K_V1`. You can also use `weights=AlexNet_Weights.DEFAULT` to get the most up-to-date weights.
+  warnings.warn(msg)
+C:\Users\mrytm\AppData\Local\Programs\Python\Python312\Lib\site-packages\torchvision\models\_utils.py:223: UserWarning: Arguments other than a weight enum or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior is equivalent to passing `weights=VGG16_Weights.IMAGENET1K_V1`. You can also use `weights=VGG16_Weights.DEFAULT` to get the most up-to-date weights.
+  warnings.warn(msg)
+ScifiBaseStartStop/0011 e_in 1.31 mo3:amp 1.211 camp 1.075 lp 0.1630 mo4:amp 1.206 camp 1.075 lp 0.1630
+SunTemple/0032 e_in 0.31 mo3:amp 1.312 camp 1.045 lp 0.0720 mo4:amp 1.304 camp 1.045 lp 0.0719
+SunTemple/0012 e_in 0.67 mo3:amp 1.202 camp 1.005 lp 0.1672 mo4:amp 1.199 camp 1.005 lp 0.1672
+EXIT 0

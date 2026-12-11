@@ -1,0 +1,11 @@
+pixel space 1 S0.8: max |diff| 5.96e-08
+pixel space 1 S2.0: max |diff| 5.96e-08
+pixel space 2 S0.8: max |diff| 2.38e-07
+pixel space 2 S2.0: max |diff| 5.96e-07
+pixel space 3 S0.8: max |diff| 0
+pixel space 3 S2.0: max |diff| 0
+pixel space 4 S0.8: max |diff| 5.96e-08
+pixel space 4 S2.0: max |diff| 1.19e-07
+compute SDR: max |diff| 0
+temporal SDR: max |diff| 0
+WORST 5.960464477539062e-07

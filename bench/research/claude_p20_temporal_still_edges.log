@@ -1,0 +1,12 @@
+C:\Users\mrytm\AppData\Local\Programs\Python\Python312\Lib\site-packages\torchvision\models\_utils.py:208: UserWarning: The parameter 'pretrained' is deprecated since 0.13 and may be removed in the future, please use 'weights' instead.
+  warnings.warn(
+C:\Users\mrytm\AppData\Local\Programs\Python\Python312\Lib\site-packages\torchvision\models\_utils.py:223: UserWarning: Arguments other than a weight enum or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior is equivalent to passing `weights=AlexNet_Weights.IMAGENET1K_V1`. You can also use `weights=AlexNet_Weights.DEFAULT` to get the most up-to-date weights.
+  warnings.warn(msg)
+C:\Users\mrytm\AppData\Local\Programs\Python\Python312\Lib\site-packages\torchvision\models\_utils.py:223: UserWarning: Arguments other than a weight enum or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior is equivalent to passing `weights=VGG16_Weights.IMAGENET1K_V1`. You can also use `weights=VGG16_Weights.DEFAULT` to get the most up-to-date weights.
+  warnings.warn(msg)
+ScifiBaseStartStop/0011 edge-mask fraction 0.0786149725317955
+ScifiBaseStartStop/0011 e_in 2.92 P19:amp 1.294 camp 1.057 lp 0.1635 P19 T:amp 1.149 camp 1.056 lp 0.1660 P20:amp 1.198 camp 1.056 lp 0.1629
+SunTemple/0032 edge-mask fraction 0.0009384644799865782
+SunTemple/0032 e_in 2.35 P19:amp 1.400 camp 1.077 lp 0.0742 P19 T:amp 1.104 camp 1.073 lp 0.0771 P20:amp 1.180 camp 1.078 lp 0.0717
+SunTemple/0012 edge-mask fraction 0.04959345981478691
+SunTemple/0012 e_in 1.72 P19:amp 1.229 camp 1.001 lp 0.1675 P19 T:amp 1.124 camp 1.001 lp 0.1680 P20:amp 1.159 camp 1.001 lp 0.1672

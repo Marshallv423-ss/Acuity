@@ -1,0 +1,3 @@
+splat_dev luma RMSE vs reference, codes, A -> B: peak 9.065->9.094 flank 9.025->9.117 edge 12.339->12.400 other 9.757->9.759
+splat_dev extra excess share: peak 50% flank 39% edge 10% other 1% | pixel share: peak 21% flank 59% edge 13% other 7%
+EXIT

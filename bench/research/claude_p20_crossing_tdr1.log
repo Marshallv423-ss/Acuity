@@ -1,0 +1,21 @@
+C:\Users\mrytm\AppData\Local\Programs\Python\Python312\Lib\site-packages\torchvision\models\_utils.py:208: UserWarning: The parameter 'pretrained' is deprecated since 0.13 and may be removed in the future, please use 'weights' instead.
+  warnings.warn(
+C:\Users\mrytm\AppData\Local\Programs\Python\Python312\Lib\site-packages\torchvision\models\_utils.py:223: UserWarning: Arguments other than a weight enum or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior is equivalent to passing `weights=AlexNet_Weights.IMAGENET1K_V1`. You can also use `weights=AlexNet_Weights.DEFAULT` to get the most up-to-date weights.
+  warnings.warn(msg)
+C:\Users\mrytm\AppData\Local\Programs\Python\Python312\Lib\site-packages\torchvision\models\_utils.py:223: UserWarning: Arguments other than a weight enum or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior is equivalent to passing `weights=VGG16_Weights.IMAGENET1K_V1`. You can also use `weights=VGG16_Weights.DEFAULT` to get the most up-to-date weights.
+  warnings.warn(msg)
+gauss0.9 done
+gauss1.4 done
+taa8 done
+lanczos70_bicubic done
+area50_bicubic done
+gauss0.9           kodak n24 (B vs A) g1.25: LP -0.07% DI -0.03% det +0.00067 tex +0.001 | g1.35: LP -1.04% DI -0.47% det +0.00501 tex +0.013 | g1.45: LP -1.31% DI -0.48% det +0.00876 tex +0.012
+gauss0.9           urban n24 (B vs A) g1.25: LP -0.01% DI -0.01% det +0.00103 tex +0.000 | g1.35: LP -0.17% DI -0.24% det +0.01870 tex +0.003 | g1.45: LP -0.20% DI -0.17% det +0.02045 tex +0.002
+gauss1.4           kodak n24 (B vs A) g1.25: LP -0.00% DI -0.00% det -0.00012 tex -0.000 | g1.35: LP -0.05% DI -0.04% det -0.00160 tex -0.001 | g1.45: LP -0.07% DI -0.03% det -0.00275 tex -0.001
+gauss1.4           urban n24 (B vs A) g1.25: LP -0.00% DI -0.00% det +0.00000 tex +0.000 | g1.35: LP -0.00% DI -0.01% det -0.00001 tex +0.000 | g1.45: LP -0.00% DI -0.01% det -0.00003 tex -0.000
+taa8               kodak n24 (B vs A) g1.25: LP -0.01% DI +0.51% det +0.00857 tex +0.001 | g1.35: LP +0.74% DI +2.64% det +0.00568 tex -0.002
+taa8               urban n24 (B vs A) g1.25: LP +0.08% DI +0.32% det +0.01887 tex -0.003 | g1.35: LP +0.45% DI -0.44% det -0.13762 tex -0.020
+lanczos70_bicubic  kodak n24 (B vs A) g1.25: LP +0.00% DI +0.00% det +0.00000 tex +0.000 | g1.35: LP +1.42% DI +0.80% det +0.02871 tex +0.004
+lanczos70_bicubic  urban n24 (B vs A) g1.25: LP +1.47% DI +0.49% det +0.16119 tex +0.007 | g1.35: LP +3.57% DI +0.32% det +0.33251 tex +0.006
+area50_bicubic     kodak n24 (B vs A) g1.25: LP +0.08% DI -0.01% det +0.00243 tex +0.005 | g1.35: LP +0.41% DI +0.10% det -0.00801 tex +0.018 | g1.45: LP +1.05% DI +0.17% det -0.00384 tex +0.015
+area50_bicubic     urban n24 (B vs A) g1.25: LP +0.31% DI -0.22% det +0.01016 tex +0.004 | g1.35: LP +1.18% DI -0.75% det +0.01315 tex +0.009

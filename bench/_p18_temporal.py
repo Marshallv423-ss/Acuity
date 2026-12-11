@@ -86,6 +86,15 @@ def main(out, kind, p18):
         msk = {t: din[t].abs() < TOL for t in ts[1:]}
         if kind != "still":
             for t in ts[1:]: msk[t] &= grids[t][2]
+        import os
+        if os.environ.get("P18_EDGEMASK"):  # P20 H17: only pixels within 1 px of a high-contrast edge of the input
+            thr = float(os.environ["P18_EDGEMASK"])
+            for t in ts[1:]:
+                Lt = L(fr[t]); gx = torch.zeros_like(Lt); gy = torch.zeros_like(Lt)
+                gx[:, 1:-1] = 0.5 * (Lt[:, 2:] - Lt[:, :-2]); gy[1:-1] = 0.5 * (Lt[2:] - Lt[:-2])
+                e = ((gx * gx + gy * gy).sqrt() > thr).float()[None, None]
+                msk[t] &= torch.nn.functional.max_pool2d(e, 3, 1, 1)[0, 0] > 0.5
+            print(key, "edge-mask fraction", float(msk[ts[-1]].float().mean()), flush=True)
         rms = lambda d: float(torch.cat([d[t][msk[t]] for t in ts[1:]]).square().mean().sqrt())
         rmsc = lambda d: float(torch.cat([d[t][:, msk[t]].flatten() for t in ts[1:]]).square().mean().sqrt())
         e_in = rms(din); c_in = rmsc({t: C(fr[t]) - C(pairs[t](fr)) for t in ts[1:]})

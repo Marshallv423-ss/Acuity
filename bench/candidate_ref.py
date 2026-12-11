@@ -41,10 +41,15 @@ def sanitize(rgb, space):
     return torch.nan_to_num(rgb, nan=0).clamp(0, 1)
 
 
+SCRGB_TAIL = True  # P22 scRGB working-luma tail (ACUITY_SCRGB_TAIL=1); False = P21
+
+
 def perceptual_luma(rgb, space):
     luma = dot_luma(sanitize(rgb, space), REC2020 if space in (3, 4) else REC709)
     if space == 2:
         root = luma.clamp_min(0).sqrt()
+        if SCRGB_TAIL:  # P22: ln(Y) / 8 above 80 nits (C1 join; shader 0.0866434 log2(Y))
+            return torch.where(root <= 1, root / (1.0 + root), 0.5 + 0.0866434 * torch.log2(luma.clamp_min(1)))
         return root / (1.0 + root)
     return luma
 
@@ -99,6 +104,9 @@ BAND_HP = None  # NG (2026-12-02) research toggle: callable(y) -> replacement fo
 LITE_KERNEL = None  # H25 (W17): 5x5 blur weights (rows y, cols x, centre [2][2]) for Lite's band term; None = shipping
 QUIET_POOL = 1  # H2: blocks pooled k x k before the regional minimum (1 = shipping)
 SUPPORT_CURV = 0.0  # H1: weight of the 4-neighbour Laplacian in the grain-support structure energy
+SUPPORT_POOL = None  # P21 N1 research: (k, alpha): grain support from the (2k+1)^2 mean of edge^2 minus alpha x threshold^2 (Wiener); None = shipping
+LOCAL_GATE = None  # P21 M1 research: per-pixel band blend: ("max", p): w = max(w, confidence^p); ("mul", p): w = w x confidence^p; None = shipping
+SUPPORT_CORR = None  # P21 X1 research: (lo, hi, k): grain support x [1 - (1 - f)(1 - s)], f = ramp of the max directional lag-1 correlation of the Laplacian residual (3x3 pooled) from lo to hi, s = lap energy / (lap energy + k x 1.25 T^2); None = shipping
 SCRGB_GAIN = True  # P19: scRGB luma change as a capped luminance gain; False = P18 and earlier (equal shift of R, G, B)
 GAMUT = "clamp"  # SDR out-of-cube handling: "clamp" (limit the luma shift; P7) or "compress" (chroma toward the target; P6 and earlier)
 
@@ -117,9 +125,14 @@ def apply(rgb, luma, delta, confidence, space=1, debug=0):
         return value.expand_as(rgb)
     rgb = sanitize(rgb, space)
     if space == 2:
-        target = (luma + delta).clamp(0, 0.996105)
-        root0 = luma / (1 - luma).clamp_min(0.003895)
-        root1 = target / (1 - target)
+        if SCRGB_TAIL:  # P22: inverse of the logarithmic tail; target capped at Y = 65504
+            target = (luma + delta).clamp(0, 1.886233)
+            inv = lambda v: torch.where(v <= 0.5, v / (1 - v.clamp(max=0.5)), torch.exp2(5.7707802 * (v.clamp_min(0.5) - 0.5)))
+            root0, root1 = inv(luma), inv(target)
+        else:
+            target = (luma + delta).clamp(0, 0.996105)
+            root0 = luma / (1 - luma).clamp_min(0.003895)
+            root1 = target / (1 - target)
         limit = 0.6 * root0.square() + 0.018
         shift = ((root1 - root0) * (root1 + root0)).clamp(-limit, limit)
         if SCRGB_GAIN:  # P19: luminance gain (keeps chromaticity), at most 2x; the rest added equally
@@ -156,6 +169,8 @@ GATE_OPEN = (0.5, 0.5)  # H22: HQ/Fast band/pixel switch w = clamp((m - m0) / ta
 LIMIT_POOL = 0      # H21: limiter attenuation pooled over a (2k+1)^2 neighbourhood; 0 = per-pixel (shipping)
 LIMIT_MODE = "max"  # "max" (neighbourhood max ratio, then per-pixel) or "rms"
 LIMIT_GAIN = 1.0    # H21: extra pre-limit gain so the pooled limiter can be compared at matched intensity
+GROWTH_RULE = True  # P20 temporal: no blending toward a smaller same-sign history; False = P19
+PEAK_CEILING = True  # P21 (ACUITY_PEAK_CEILING): cap the HQ peak allowance by the blurred-line model; False = P20
 LIMIT_SP = None     # P17-SM: (S0, p) scales the limiter allowance by (Strength / S0)^p above S0; None = shipping
 DETAIL_HP = None    # P17-D8: callable(y, detail) -> replacement pixel-scale detail map (HQ/Fast analyze); None = shipping
 LIMIT_R5 = 0.0      # P17-SL: blend the band term's limit range toward the 5x5 extremes by LIMIT_R5 x (1 - gate); 0 = shipping
@@ -296,16 +311,63 @@ def analyze(rgb, controls=Controls(), fast=False, space=1):
         if SUPPORT_CURV:
             edge = (edge.square() + (SUPPORT_CURV * (c - 0.25 * ((n + s) + (w + e)))).square()).sqrt()
         threshold2 = torch.as_tensor(threshold2, device=y.device, dtype=y.dtype)
-        support = support * torch.where(threshold2 > 0, (edge.square() + 1e-12) / (edge.square() + threshold2 + 1e-12), torch.ones_like(edge))
+        if SUPPORT_POOL:
+            import torch.nn.functional as F
+            k = SUPPORT_POOL[0]
+            if len(SUPPORT_POOL) > 3 and SUPPORT_POOL[3] == "lapx":  # N2x: Laplacian energy pooled over the centre and 1 px cross (shader taps)
+                lap = c - 0.25 * ((n + s) + (w + e))
+                lp = F.pad(lap, (1, 1, 1, 1), mode="replicate")
+                h_, w_ = lap.shape[-2:]
+                energy = (lap.square() + lp[..., 0:h_, 1:w_ + 1].square() + lp[..., 2:h_ + 2, 1:w_ + 1].square() + lp[..., 1:h_ + 1, 0:w_].square() + lp[..., 1:h_ + 1, 2:w_ + 2].square()) / 5
+                t2 = 1.25 * threshold2
+            elif len(SUPPORT_POOL) > 3 and SUPPORT_POOL[3] == "lap":  # N2: curvature energy (zero on ramps); white-noise Laplacian variance 1.25 sigma^2
+                lap = c - 0.25 * ((n + s) + (w + e))
+                energy = F.avg_pool2d(F.pad(lap.square(), (k, k, k, k), mode="replicate"), 2 * k + 1, 1)
+                t2 = 1.25 * threshold2
+            else:
+                energy = F.avg_pool2d(F.pad(edge.square(), (k, k, k, k), mode="replicate"), 2 * k + 1, 1)
+                t2 = threshold2
+            energy = (energy - SUPPORT_POOL[1] * t2).clamp_min(0)
+            support = support * torch.where(threshold2 > 0, (energy + 1e-12) / (energy + t2 + 1e-12), torch.ones_like(edge))
+        else:
+            support = support * torch.where(threshold2 > 0, (edge.square() + 1e-12) / (edge.square() + threshold2 + 1e-12), torch.ones_like(edge))
+        if SUPPORT_CORR:
+            import torch.nn.functional as F
+            lap = c - 0.25 * ((n + s) + (w + e))
+            lp = F.pad(lap, (1, 1, 1, 1), mode="replicate"); h_, w_ = lap.shape[-2:]
+            r_ = SUPPORT_CORR[3] if len(SUPPORT_CORR) > 3 else 1
+            box = lambda v: F.avg_pool2d(F.pad(v, (r_, r_, r_, r_), mode="replicate"), 2 * r_ + 1, 1)
+            den = box(lap.square()) + 1e-12
+            corr = None
+            for dy_, dx_ in ((0, 1), (1, 0), (1, 1), (1, -1)):
+                sh = lp[..., 1 + dy_:1 + dy_ + h_, 1 + dx_:1 + dx_ + w_]
+                cd = box(lap * sh) / den
+                corr = cd if corr is None else torch.maximum(corr, cd)
+            f = ((corr - SUPPORT_CORR[0]) / (SUPPORT_CORR[1] - SUPPORT_CORR[0])).clamp(0, 1)
+            sig = den / (den + SUPPORT_CORR[2] * 1.25 * threshold2 + 1e-12)
+            support = support * torch.where(threshold2 > 0, 1 - (1 - f) * (1 - sig), torch.ones_like(den))
     detail = k1 * near + k2 * diag + k3 * far
     if DETAIL_HP is not None: detail = DETAIL_HP(y, detail)  # P17-D8 research toggle
     amount = gain * support * detail
     if BAND is not None and ADAPTIVE:  # P9: band term where the region reads sharp (w < 1)
         mreg, quiet = regional(rgb, space)
         wgt = ((mreg - GATE_OPEN[0]) / GATE_OPEN[1]).clamp(0, 1)
+        if LOCAL_GATE is not None:
+            cp = confidence ** LOCAL_GATE[1]
+            if LOCAL_GATE[0] == "mulq":  # M1q: band routing ramped in by the regional noise floor (codes lo..hi)
+                tq = ((quiet * 255 - LOCAL_GATE[2]) / (LOCAL_GATE[3] - LOCAL_GATE[2])).clamp(0, 1)
+                wgt = wgt * (1 - tq + tq * cp)
+            else:
+                wgt = torch.maximum(wgt, cp) if LOCAL_GATE[0] == "max" else wgt * cp
         edge = 0.25 * ((e - w).abs() + (s - n).abs())
         band2 = grain_adjust * grain_adjust + (BAND[1] * NOISE_GAIN * quiet).square()
         ub = BAND[0] * (strength * m) * (1 - stability * nyquist) * (BAND_HP(y) if BAND_HP else band_highpass(y, BAND[2])) * (edge.square() + 1e-12) / (edge.square() + band2 + 1e-12)
+        if SUPPORT_POOL and len(SUPPORT_POOL) > 2 and SUPPORT_POOL[2]:  # N1b: the same pooled support on the band term
+            import torch.nn.functional as F
+            k = SUPPORT_POOL[0]
+            energy = F.avg_pool2d(F.pad(edge.square(), (k, k, k, k), mode="replicate"), 2 * k + 1, 1)
+            energy = (energy - SUPPORT_POOL[1] * band2).clamp_min(0)
+            ub = ub * (edge.square() + band2 + 1e-12) / (edge.square() + 1e-12) * energy / (energy + band2 + 1e-12)
         if BAND_CONTRAST: ub = ub / (1 + (span / BAND_CONTRAST[0]) ** BAND_CONTRAST[1])
         amount = torch.where(wgt < 1, amount * wgt + ub * (1 - wgt), amount)
     extra = (margin + margin_adjust) * span
@@ -324,6 +386,15 @@ def analyze(rgb, controls=Controls(), fast=False, space=1):
         allowance = allowance * ((rho - PEAK_SOFT[0]) / PEAK_SOFT[1]).clamp(0, 1)
     if PEAK_REGIONAL is not None and ADAPTIVE:  # H11 (P8): open the allowance only in regions measured soft (regional m)
         allowance = allowance * ((regional(rgb, space)[0] - PEAK_REGIONAL[0]) / PEAK_REGIONAL[1]).clamp(0, 1)
+    if PEAK_CEILING and not fast:  # P21: supported-peak ceiling from a blurred-thin-line model (HQ, Acuity.fx)
+        t2 = taps(y, 2)
+        bg_h, bg_v = 0.5 * (t2(-2, 0) + t2(2, 0)), 0.5 * (t2(0, -2) + t2(0, 2))
+        h0_h, h1_h, h0_v, h1_v = c - bg_h, 0.5 * (w + e) - bg_h, c - bg_v, 0.5 * (n + s) - bg_v
+        use_h = h0_h.abs() >= h0_v.abs()
+        h0, h1 = torch.where(use_h, h0_h, h0_v), torch.where(use_h, h1_h, h1_v)
+        q = (h1 / (h0 + torch.where(h0 >= 0, 1e-6, -1e-6))).clamp(0, 1)
+        sigma = (0.5 / (-torch.log(q.clamp(min=1e-4))).clamp(min=1e-3)).sqrt()
+        allowance = torch.minimum(allowance * torch.ones_like(c), h0.abs() * (2.5066 * sigma - 1.0).clamp(min=0))
     gate_up = (peak_up * scale).clamp(0, 1) if USE_PEAK_GATE else 1.0
     gate_dn = (peak_dn * scale).clamp(0, 1) if USE_PEAK_GATE else 1.0
     if LIMIT_R5 and BAND is not None and ADAPTIVE:  # P17-SL research toggle: band-term pixels limited by the 5x5 range
@@ -467,6 +538,8 @@ def sequence(frames, settings, fast=False, space=1):
             half_life = (70.77 * min(1, controls.temporal) * match).clamp_min(1e-3)
             weight = torch.exp2(-min(max(ms, 1.0), 160.0) / half_life)
             radius = (0.0015 + 0.16 * span).clamp(max=0.032)
+            if GROWTH_RULE:  # P20: a correction that grows with the same sign is taken as it is
+                weight = torch.where((prev_delta * delta > 0) & (prev_delta.abs() < delta.abs()), torch.zeros_like(delta), weight)
             delta = (delta + weight * (prev_delta - delta).clamp(-radius, radius)).clamp(-lower, upper)
         payload = debug_value(image[:, :3], confidence, controls.debug, space) if controls.debug >= 2 else delta
         prev_luma, prev_delta = half_toward_zero(c), half_toward_zero(payload)

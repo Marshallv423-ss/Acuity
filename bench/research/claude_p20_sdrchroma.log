@@ -1,0 +1,12 @@
+C:\Users\mrytm\AppData\Local\Programs\Python\Python312\Lib\site-packages\torchvision\models\_utils.py:208: UserWarning: The parameter 'pretrained' is deprecated since 0.13 and may be removed in the future, please use 'weights' instead.
+  warnings.warn(
+C:\Users\mrytm\AppData\Local\Programs\Python\Python312\Lib\site-packages\torchvision\models\_utils.py:223: UserWarning: Arguments other than a weight enum or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior is equivalent to passing `weights=AlexNet_Weights.IMAGENET1K_V1`. You can also use `weights=AlexNet_Weights.DEFAULT` to get the most up-to-date weights.
+  warnings.warn(msg)
+C:\Users\mrytm\AppData\Local\Programs\Python\Python312\Lib\site-packages\torchvision\models\_utils.py:223: UserWarning: Arguments other than a weight enum or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior is equivalent to passing `weights=VGG16_Weights.IMAGENET1K_V1`. You can also use `weights=VGG16_Weights.DEFAULT` to get the most up-to-date weights.
+  warnings.warn(msg)
+qrisp_train 12 {'chroma S0.8': 2.0651, 'nochroma S0.8': 2.0632, 'chroma S1.6': 2.068, 'nochroma S1.6': 2.0632}
+gameir_test 8 {'chroma S0.8': 2.133, 'nochroma S0.8': 2.079, 'chroma S1.6': 2.1774, 'nochroma S1.6': 2.079}
+arm_nss 4 {'chroma S0.8': 3.7497, 'nochroma S0.8': 3.7372, 'chroma S1.6': 3.7605, 'nochroma S1.6': 3.7372}
+srgd_test 16 {'chroma S0.8': 1.7227, 'nochroma S0.8': 1.7281, 'chroma S1.6': 1.726, 'nochroma S1.6': 1.728}
+fh6_dev 12 {'chroma S0.8': 3.3644, 'nochroma S0.8': 3.3644, 'chroma S1.6': 3.3644, 'nochroma S1.6': 3.3644}
+dev 24 {'chroma S0.8': 2.0849, 'nochroma S0.8': 2.0848, 'chroma S1.6': 2.085, 'nochroma S1.6': 2.0848}

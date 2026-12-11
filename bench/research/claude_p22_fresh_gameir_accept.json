@@ -1,0 +1,1098 @@
+{
+"split": "gameir_fresh",
+"accepted": 64,
+"tiles": [
+{
+"scene": "dynamic_town01",
+"seq": "02",
+"frame": "00000030.rgb.png",
+"tile": [
+192,
+464
+],
+"dy": 0.09020472760120087,
+"dx": -0.009572591889357865,
+"lowpass_rmse": 5.3034029714763165,
+"accepted": true
+},
+{
+"scene": "dynamic_town01",
+"seq": "02",
+"frame": "00000030.rgb.png",
+"tile": [
+704,
+464
+],
+"dy": 0.023942904070035693,
+"dx": -0.035233398731201404,
+"lowpass_rmse": 5.399321224540472,
+"accepted": true
+},
+{
+"scene": "dynamic_town01",
+"seq": "02",
+"frame": "00000030.rgb.png",
+"tile": [
+1216,
+464
+],
+"dy": 0.22796952654487,
+"dx": -0.3726041626445058,
+"lowpass_rmse": 5.876387050375342,
+"accepted": true
+},
+{
+"scene": "dynamic_town01",
+"seq": "05",
+"frame": "00000030.rgb.png",
+"tile": [
+192,
+464
+],
+"dy": 0.02192431709418608,
+"dx": -0.1915282207363815,
+"lowpass_rmse": 4.253878863528371,
+"accepted": true
+},
+{
+"scene": "dynamic_town01",
+"seq": "05",
+"frame": "00000030.rgb.png",
+"tile": [
+704,
+464
+],
+"dy": 0.09657198017740175,
+"dx": 0.010558779095735415,
+"lowpass_rmse": 5.554762808606029,
+"accepted": true
+},
+{
+"scene": "dynamic_town01",
+"seq": "05",
+"frame": "00000030.rgb.png",
+"tile": [
+1216,
+464
+],
+"dy": -0.11198673313663648,
+"dx": -0.06965561983604009,
+"lowpass_rmse": 10.361700095236301,
+"accepted": false
+},
+{
+"scene": "dynamic_town01",
+"seq": "07",
+"frame": "00000030.rgb.png",
+"tile": [
+192,
+464
+],
+"dy": 0.011982124468011729,
+"dx": -0.09227347651507506,
+"lowpass_rmse": 6.582501735538244,
+"accepted": false
+},
+{
+"scene": "dynamic_town01",
+"seq": "07",
+"frame": "00000030.rgb.png",
+"tile": [
+704,
+464
+],
+"dy": 0.08310525495844923,
+"dx": 0.008596757684346232,
+"lowpass_rmse": 5.335581544786692,
+"accepted": true
+},
+{
+"scene": "dynamic_town01",
+"seq": "07",
+"frame": "00000030.rgb.png",
+"tile": [
+1216,
+464
+],
+"dy": 0.07886478876107217,
+"dx": -0.1673432539287775,
+"lowpass_rmse": 7.409866014495492,
+"accepted": false
+},
+{
+"scene": "dynamic_town01",
+"seq": "10",
+"frame": "00000030.rgb.png",
+"tile": [
+192,
+464
+],
+"dy": 0.009499545260342497,
+"dx": -0.09959482687525252,
+"lowpass_rmse": 9.698431435972452,
+"accepted": false
+},
+{
+"scene": "dynamic_town01",
+"seq": "10",
+"frame": "00000030.rgb.png",
+"tile": [
+704,
+464
+],
+"dy": 0.06249909751523885,
+"dx": 0.04808714010280264,
+"lowpass_rmse": 4.189253831282258,
+"accepted": true
+},
+{
+"scene": "dynamic_town01",
+"seq": "10",
+"frame": "00000030.rgb.png",
+"tile": [
+1216,
+464
+],
+"dy": 0.06501025751325472,
+"dx": -0.03651051607567592,
+"lowpass_rmse": 4.0210596565157175,
+"accepted": true
+},
+{
+"scene": "dynamic_town01",
+"seq": "13",
+"frame": "00000030.rgb.png",
+"tile": [
+192,
+464
+],
+"dy": -0.04476982812524994,
+"dx": 0.10886306242509691,
+"lowpass_rmse": 3.759600673802197,
+"accepted": true
+},
+{
+"scene": "dynamic_town01",
+"seq": "13",
+"frame": "00000030.rgb.png",
+"tile": [
+704,
+464
+],
+"dy": 0.040339389275991434,
+"dx": 0.013654455558557398,
+"lowpass_rmse": 5.554237011820078,
+"accepted": true
+},
+{
+"scene": "dynamic_town01",
+"seq": "13",
+"frame": "00000030.rgb.png",
+"tile": [
+1216,
+464
+],
+"dy": 0.4530865518033756,
+"dx": 0.026050487157041353,
+"lowpass_rmse": 6.210190113633871,
+"accepted": false
+},
+{
+"scene": "dynamic_town01",
+"seq": "15",
+"frame": "00000030.rgb.png",
+"tile": [
+192,
+464
+],
+"dy": 0.5779963147964238,
+"dx": 0.09711334031280563,
+"lowpass_rmse": 5.098864696919918,
+"accepted": true
+},
+{
+"scene": "dynamic_town01",
+"seq": "15",
+"frame": "00000030.rgb.png",
+"tile": [
+704,
+464
+],
+"dy": 0.18513323177563892,
+"dx": 0.14604508339056946,
+"lowpass_rmse": 4.90482478402555,
+"accepted": true
+},
+{
+"scene": "dynamic_town01",
+"seq": "15",
+"frame": "00000030.rgb.png",
+"tile": [
+1216,
+464
+],
+"dy": -0.0788560045926635,
+"dx": 0.01903123421326158,
+"lowpass_rmse": 5.101895509287715,
+"accepted": true
+},
+{
+"scene": "dynamic_town01",
+"seq": "18",
+"frame": "00000030.rgb.png",
+"tile": [
+192,
+464
+],
+"dy": 0.11540413017722616,
+"dx": -0.13952404097550639,
+"lowpass_rmse": 5.30995287001133,
+"accepted": true
+},
+{
+"scene": "dynamic_town01",
+"seq": "18",
+"frame": "00000030.rgb.png",
+"tile": [
+704,
+464
+],
+"dy": 0.16383509329996196,
+"dx": -0.3184876423796905,
+"lowpass_rmse": 5.882182214409113,
+"accepted": true
+},
+{
+"scene": "dynamic_town01",
+"seq": "18",
+"frame": "00000030.rgb.png",
+"tile": [
+1216,
+464
+],
+"dy": -0.002586776021710964,
+"dx": -0.0334973553703775,
+"lowpass_rmse": 3.576234388165176,
+"accepted": true
+},
+{
+"scene": "dynamic_town02",
+"seq": "01",
+"frame": "00000030.rgb.png",
+"tile": [
+192,
+464
+],
+"dy": 0.005071642246226844,
+"dx": 0.002919813586429753,
+"lowpass_rmse": 4.881399516016245,
+"accepted": true
+},
+{
+"scene": "dynamic_town02",
+"seq": "01",
+"frame": "00000030.rgb.png",
+"tile": [
+704,
+464
+],
+"dy": 0.07315163225872064,
+"dx": 0.10997458397619572,
+"lowpass_rmse": 5.322578642517328,
+"accepted": true
+},
+{
+"scene": "dynamic_town02",
+"seq": "01",
+"frame": "00000030.rgb.png",
+"tile": [
+1216,
+464
+],
+"dy": 0.04069999005844587,
+"dx": -0.5173860726628163,
+"lowpass_rmse": 8.406978584825993,
+"accepted": false
+},
+{
+"scene": "dynamic_town02",
+"seq": "03",
+"frame": "00000030.rgb.png",
+"tile": [
+192,
+464
+],
+"dy": -0.0036468994989869146,
+"dx": -0.022192914007034232,
+"lowpass_rmse": 5.447296025231481,
+"accepted": true
+},
+{
+"scene": "dynamic_town02",
+"seq": "03",
+"frame": "00000030.rgb.png",
+"tile": [
+704,
+464
+],
+"dy": 0.023297707807590398,
+"dx": 0.01725021700334558,
+"lowpass_rmse": 5.190236968919635,
+"accepted": true
+},
+{
+"scene": "dynamic_town02",
+"seq": "03",
+"frame": "00000030.rgb.png",
+"tile": [
+1216,
+464
+],
+"dy": 0.03036309630575041,
+"dx": -0.10341356369001141,
+"lowpass_rmse": 7.185292840003967,
+"accepted": false
+},
+{
+"scene": "dynamic_town02",
+"seq": "06",
+"frame": "00000030.rgb.png",
+"tile": [
+192,
+464
+],
+"dy": 0.011294395057216165,
+"dx": 0.1592242972137922,
+"lowpass_rmse": 5.556360622867942,
+"accepted": true
+},
+{
+"scene": "dynamic_town02",
+"seq": "06",
+"frame": "00000030.rgb.png",
+"tile": [
+704,
+464
+],
+"dy": -0.10959908583171234,
+"dx": 0.016314148413266946,
+"lowpass_rmse": 9.936662502586842,
+"accepted": false
+},
+{
+"scene": "dynamic_town02",
+"seq": "06",
+"frame": "00000030.rgb.png",
+"tile": [
+1216,
+464
+],
+"dy": -0.08798602020388235,
+"dx": -0.023014219220231114,
+"lowpass_rmse": 11.286894399672747,
+"accepted": false
+},
+{
+"scene": "dynamic_town02",
+"seq": "09",
+"frame": "00000030.rgb.png",
+"tile": [
+192,
+464
+],
+"dy": 0.0334091590619139,
+"dx": 0.3513776640756235,
+"lowpass_rmse": 6.126165697351098,
+"accepted": false
+},
+{
+"scene": "dynamic_town02",
+"seq": "09",
+"frame": "00000030.rgb.png",
+"tile": [
+704,
+464
+],
+"dy": 0.023938381305043572,
+"dx": -0.02172445580890181,
+"lowpass_rmse": 5.509862992912531,
+"accepted": true
+},
+{
+"scene": "dynamic_town02",
+"seq": "09",
+"frame": "00000030.rgb.png",
+"tile": [
+1216,
+464
+],
+"dy": -0.5745177877375909,
+"dx": 0.08263756623611092,
+"lowpass_rmse": 5.884384671226144,
+"accepted": true
+},
+{
+"scene": "dynamic_town02",
+"seq": "11",
+"frame": "00000030.rgb.png",
+"tile": [
+192,
+464
+],
+"dy": 0.09668802065265797,
+"dx": -0.08057059458989013,
+"lowpass_rmse": 6.346040898934007,
+"accepted": false
+},
+{
+"scene": "dynamic_town02",
+"seq": "11",
+"frame": "00000030.rgb.png",
+"tile": [
+704,
+464
+],
+"dy": -0.0016820586382253239,
+"dx": -0.037125866914495306,
+"lowpass_rmse": 4.300732724368572,
+"accepted": true
+},
+{
+"scene": "dynamic_town02",
+"seq": "11",
+"frame": "00000030.rgb.png",
+"tile": [
+1216,
+464
+],
+"dy": 0.047772575609719516,
+"dx": -0.09832243594777436,
+"lowpass_rmse": 7.025347547605634,
+"accepted": false
+},
+{
+"scene": "dynamic_town02",
+"seq": "14",
+"frame": "00000030.rgb.png",
+"tile": [
+192,
+464
+],
+"dy": 0.2791766323457647,
+"dx": 0.05561142742206446,
+"lowpass_rmse": 8.679420165717602,
+"accepted": false
+},
+{
+"scene": "dynamic_town02",
+"seq": "14",
+"frame": "00000030.rgb.png",
+"tile": [
+704,
+464
+],
+"dy": 0.04687515289661742,
+"dx": -0.034415504651255986,
+"lowpass_rmse": 6.922061489894986,
+"accepted": false
+},
+{
+"scene": "dynamic_town02",
+"seq": "14",
+"frame": "00000030.rgb.png",
+"tile": [
+1216,
+464
+],
+"dy": 0.17579943096863965,
+"dx": -0.15866085149443593,
+"lowpass_rmse": 5.983517551794648,
+"accepted": true
+},
+{
+"scene": "dynamic_town02",
+"seq": "16",
+"frame": "00000030.rgb.png",
+"tile": [
+192,
+464
+],
+"dy": -0.09703859201579224,
+"dx": -0.26564879963799426,
+"lowpass_rmse": 11.718195006251335,
+"accepted": false
+},
+{
+"scene": "dynamic_town02",
+"seq": "16",
+"frame": "00000030.rgb.png",
+"tile": [
+704,
+464
+],
+"dy": 0.12015707480689249,
+"dx": 0.0336801903951177,
+"lowpass_rmse": 7.181605137884617,
+"accepted": false
+},
+{
+"scene": "dynamic_town02",
+"seq": "16",
+"frame": "00000030.rgb.png",
+"tile": [
+1216,
+464
+],
+"dy": 0.7755767959916285,
+"dx": -0.12284256939991882,
+"lowpass_rmse": 4.7294936422258615,
+"accepted": true
+},
+{
+"scene": "dynamic_town02",
+"seq": "19",
+"frame": "00000030.rgb.png",
+"tile": [
+192,
+464
+],
+"dy": 0.35052625877393245,
+"dx": -0.02322516472736484,
+"lowpass_rmse": 5.932063087821007,
+"accepted": true
+},
+{
+"scene": "dynamic_town02",
+"seq": "19",
+"frame": "00000030.rgb.png",
+"tile": [
+704,
+464
+],
+"dy": -0.07555323728516877,
+"dx": 5.4395999453350766e-05,
+"lowpass_rmse": 4.200549200177193,
+"accepted": true
+},
+{
+"scene": "dynamic_town02",
+"seq": "19",
+"frame": "00000030.rgb.png",
+"tile": [
+1216,
+464
+],
+"dy": 0.09576647006981473,
+"dx": -0.003531341190436996,
+"lowpass_rmse": 7.192597948014736,
+"accepted": false
+},
+{
+"scene": "dynamic_town03",
+"seq": "02",
+"frame": "00000030.rgb.png",
+"tile": [
+192,
+464
+],
+"dy": -0.07864617189886848,
+"dx": 0.12612664205912694,
+"lowpass_rmse": 4.811404896900058,
+"accepted": true
+},
+{
+"scene": "dynamic_town03",
+"seq": "02",
+"frame": "00000030.rgb.png",
+"tile": [
+704,
+464
+],
+"dy": -0.027627648786732704,
+"dx": -0.5023513191248412,
+"lowpass_rmse": 4.3013074435293674,
+"accepted": true
+},
+{
+"scene": "dynamic_town03",
+"seq": "02",
+"frame": "00000030.rgb.png",
+"tile": [
+1216,
+464
+],
+"dy": 0.17350064736202062,
+"dx": 0.11919711551231715,
+"lowpass_rmse": 4.509069370105863,
+"accepted": true
+},
+{
+"scene": "dynamic_town03",
+"seq": "04",
+"frame": "00000030.rgb.png",
+"tile": [
+192,
+464
+],
+"dy": 0.01576463612545165,
+"dx": -0.033851258860617746,
+"lowpass_rmse": 4.579615434631705,
+"accepted": true
+},
+{
+"scene": "dynamic_town03",
+"seq": "04",
+"frame": "00000030.rgb.png",
+"tile": [
+704,
+464
+],
+"dy": 0.16510869479434226,
+"dx": 0.06200769936649994,
+"lowpass_rmse": 3.878700532950461,
+"accepted": true
+},
+{
+"scene": "dynamic_town03",
+"seq": "04",
+"frame": "00000030.rgb.png",
+"tile": [
+1216,
+464
+],
+"dy": -0.04551739866913492,
+"dx": 0.30869544303391544,
+"lowpass_rmse": 4.270246485248208,
+"accepted": true
+},
+{
+"scene": "dynamic_town03",
+"seq": "07",
+"frame": "00000030.rgb.png",
+"tile": [
+192,
+464
+],
+"dy": 0.09823191085751627,
+"dx": 0.005181751808275072,
+"lowpass_rmse": 4.626355776563287,
+"accepted": true
+},
+{
+"scene": "dynamic_town03",
+"seq": "07",
+"frame": "00000030.rgb.png",
+"tile": [
+704,
+464
+],
+"dy": 0.16783030039438224,
+"dx": -0.12667703002759087,
+"lowpass_rmse": 4.019506964832544,
+"accepted": true
+},
+{
+"scene": "dynamic_town03",
+"seq": "07",
+"frame": "00000030.rgb.png",
+"tile": [
+1216,
+464
+],
+"dy": 0.20917011915767378,
+"dx": -0.5574997842927587,
+"lowpass_rmse": 5.286029353737831,
+"accepted": true
+},
+{
+"scene": "dynamic_town03",
+"seq": "10",
+"frame": "00000030.rgb.png",
+"tile": [
+192,
+464
+],
+"dy": -0.2182496441397019,
+"dx": -0.003938216878541172,
+"lowpass_rmse": 4.290993846952915,
+"accepted": true
+},
+{
+"scene": "dynamic_town03",
+"seq": "10",
+"frame": "00000030.rgb.png",
+"tile": [
+704,
+464
+],
+"dy": 0.03588803325730416,
+"dx": 0.007279479399076117,
+"lowpass_rmse": 5.267784157767892,
+"accepted": true
+},
+{
+"scene": "dynamic_town03",
+"seq": "10",
+"frame": "00000030.rgb.png",
+"tile": [
+1216,
+464
+],
+"dy": 0.13868543687248377,
+"dx": -0.13818059622101037,
+"lowpass_rmse": 3.775597340427339,
+"accepted": true
+},
+{
+"scene": "dynamic_town03",
+"seq": "12",
+"frame": "00000030.rgb.png",
+"tile": [
+192,
+464
+],
+"dy": -0.10788519793867321,
+"dx": 0.01418503891388208,
+"lowpass_rmse": 4.365147342905402,
+"accepted": true
+},
+{
+"scene": "dynamic_town03",
+"seq": "12",
+"frame": "00000030.rgb.png",
+"tile": [
+704,
+464
+],
+"dy": -0.06732487674634999,
+"dx": -0.059170109828262075,
+"lowpass_rmse": 4.1778183449059725,
+"accepted": true
+},
+{
+"scene": "dynamic_town03",
+"seq": "12",
+"frame": "00000030.rgb.png",
+"tile": [
+1216,
+464
+],
+"dy": -0.07975219441466216,
+"dx": -0.04077238550686794,
+"lowpass_rmse": 4.5567824598401785,
+"accepted": true
+},
+{
+"scene": "dynamic_town03",
+"seq": "15",
+"frame": "00000030.rgb.png",
+"tile": [
+192,
+464
+],
+"dy": 0.6571196284759974,
+"dx": -0.7397353731599878,
+"lowpass_rmse": 3.8767645368352532,
+"accepted": true
+},
+{
+"scene": "dynamic_town03",
+"seq": "15",
+"frame": "00000030.rgb.png",
+"tile": [
+704,
+464
+],
+"dy": 0.028806649139601143,
+"dx": -0.2795228792349726,
+"lowpass_rmse": 4.336495455354452,
+"accepted": true
+},
+{
+"scene": "dynamic_town03",
+"seq": "15",
+"frame": "00000030.rgb.png",
+"tile": [
+1216,
+464
+],
+"dy": 0.6083790029417504,
+"dx": 0.0102149023425425,
+"lowpass_rmse": 4.812558609992266,
+"accepted": true
+},
+{
+"scene": "dynamic_town03",
+"seq": "18",
+"frame": "00000030.rgb.png",
+"tile": [
+192,
+464
+],
+"dy": -0.0367603709696022,
+"dx": -0.16571330020084254,
+"lowpass_rmse": 4.122684728354216,
+"accepted": true
+},
+{
+"scene": "dynamic_town03",
+"seq": "18",
+"frame": "00000030.rgb.png",
+"tile": [
+704,
+464
+],
+"dy": 0.02664116576295947,
+"dx": 0.101022181463054,
+"lowpass_rmse": 4.605207536369562,
+"accepted": true
+},
+{
+"scene": "dynamic_town03",
+"seq": "18",
+"frame": "00000030.rgb.png",
+"tile": [
+1216,
+464
+],
+"dy": 0.10154576925422054,
+"dx": -0.0310694751943819,
+"lowpass_rmse": 3.9391859248280525,
+"accepted": true
+},
+{
+"scene": "dynamic_town04",
+"seq": "00",
+"frame": "00000030.rgb.png",
+"tile": [
+192,
+464
+],
+"dy": 0.057769345024827445,
+"dx": 0.08603723955224585,
+"lowpass_rmse": 6.272991243749857,
+"accepted": false
+},
+{
+"scene": "dynamic_town04",
+"seq": "00",
+"frame": "00000030.rgb.png",
+"tile": [
+704,
+464
+],
+"dy": -0.17459301803731397,
+"dx": -0.05773733420739774,
+"lowpass_rmse": 4.720922252163291,
+"accepted": true
+},
+{
+"scene": "dynamic_town04",
+"seq": "00",
+"frame": "00000030.rgb.png",
+"tile": [
+1216,
+464
+],
+"dy": 0.5864225985543131,
+"dx": -0.13305224104477636,
+"lowpass_rmse": 6.670445166528225,
+"accepted": false
+},
+{
+"scene": "dynamic_town04",
+"seq": "03",
+"frame": "00000030.rgb.png",
+"tile": [
+192,
+464
+],
+"dy": 0.20825268261243884,
+"dx": -0.05868602927536577,
+"lowpass_rmse": 3.4342170087620616,
+"accepted": true
+},
+{
+"scene": "dynamic_town04",
+"seq": "03",
+"frame": "00000030.rgb.png",
+"tile": [
+704,
+464
+],
+"dy": -0.030382716149280686,
+"dx": 0.07250690103935355,
+"lowpass_rmse": 5.391403874382377,
+"accepted": true
+},
+{
+"scene": "dynamic_town04",
+"seq": "03",
+"frame": "00000030.rgb.png",
+"tile": [
+1216,
+464
+],
+"dy": -0.07674227149160123,
+"dx": 0.3126115320361915,
+"lowpass_rmse": 6.2991091422736645,
+"accepted": false
+},
+{
+"scene": "dynamic_town04",
+"seq": "06",
+"frame": "00000030.rgb.png",
+"tile": [
+192,
+464
+],
+"dy": 0.02715094704276262,
+"dx": -0.13675000194955111,
+"lowpass_rmse": 3.5570926778018475,
+"accepted": true
+},
+{
+"scene": "dynamic_town04",
+"seq": "06",
+"frame": "00000030.rgb.png",
+"tile": [
+704,
+464
+],
+"dy": -0.12941477104979177,
+"dx": -0.047702814878246826,
+"lowpass_rmse": 3.6577718378975987,
+"accepted": true
+},
+{
+"scene": "dynamic_town04",
+"seq": "06",
+"frame": "00000030.rgb.png",
+"tile": [
+1216,
+464
+],
+"dy": 0.18712129086918347,
+"dx": 0.07349478740995571,
+"lowpass_rmse": 4.360290728509426,
+"accepted": true
+},
+{
+"scene": "dynamic_town04",
+"seq": "08",
+"frame": "00000030.rgb.png",
+"tile": [
+192,
+464
+],
+"dy": -0.06881320563269164,
+"dx": -0.5533424010668568,
+"lowpass_rmse": 4.276004126295447,
+"accepted": true
+},
+{
+"scene": "dynamic_town04",
+"seq": "08",
+"frame": "00000030.rgb.png",
+"tile": [
+704,
+464
+],
+"dy": 0.08085983362760865,
+"dx": 0.06442251525466766,
+"lowpass_rmse": 2.6643051719293,
+"accepted": true
+},
+{
+"scene": "dynamic_town04",
+"seq": "08",
+"frame": "00000030.rgb.png",
+"tile": [
+1216,
+464
+],
+"dy": 0.08832454140684928,
+"dx": -0.0920449057743266,
+"lowpass_rmse": 3.4756231494247913,
+"accepted": true
+},
+{
+"scene": "dynamic_town04",
+"seq": "11",
+"frame": "00000030.rgb.png",
+"tile": [
+192,
+464
+],
+"dy": -0.08591288064233353,
+"dx": -0.2217881553519818,
+"lowpass_rmse": 3.7442860705778003,
+"accepted": true
+},
+{
+"scene": "dynamic_town04",
+"seq": "11",
+"frame": "00000030.rgb.png",
+"tile": [
+704,
+464
+],
+"dy": -0.061375429859393475,
+"dx": 0.15477340437329867,
+"lowpass_rmse": 2.825531233102083,
+"accepted": true
+},
+{
+"scene": "dynamic_town04",
+"seq": "11",
+"frame": "00000030.rgb.png",
+"tile": [
+1216,
+464
+],
+"dy": -0.0477266091874107,
+"dx": -0.08741113450961104,
+"lowpass_rmse": 2.322353683412075,
+"accepted": true
+},
+{
+"scene": "dynamic_town04",
+"seq": "14",
+"frame": "00000030.rgb.png",
+"tile": [
+192,
+464
+],
+"dy": 0.010614936341482709,
+"dx": 0.040677755811605584,
+"lowpass_rmse": 3.4906021831557155,
+"accepted": true
+},
+{
+"scene": "dynamic_town04",
+"seq": "14",
+"frame": "00000030.rgb.png",
+"tile": [
+704,
+464
+],
+"dy": -0.05261748092936586,
+"dx": 0.02226124075128059,
+"lowpass_rmse": 3.5376410465687513,
+"accepted": true
+},
+{
+"scene": "dynamic_town04",
+"seq": "14",
+"frame": "00000030.rgb.png",
+"tile": [
+1216,
+464
+],
+"dy": -0.001742461066746736,
+"dx": -0.047123543127777834,
+"lowpass_rmse": 1.9613646226935089,
+"accepted": true
+}
+]
+}

@@ -33,6 +33,11 @@ CONFIGS.update({"HQ A1 compute": {"ACUITY_COMPUTE": 1}, "HQ A1 temporal": {"ACUI
                 "Lite A1 temporal": {"ACUITY_FAST": 2, "ACUITY_TEMPORAL": 1}})
 for cs, n in (("scRGB", 2), ("PQ", 3), ("HLG", 4)):
     CONFIGS[f"HQ A1 {cs}"] = {"BUFFER_COLOR_SPACE": n}; CONFIGS[f"Lite A1 {cs}"] = {"ACUITY_FAST": 2, "BUFFER_COLOR_SPACE": n}
+# P20 made ACUITY_TEMPORAL default to 1: every configuration names its path explicitly, so the spatial rows stay spatial
+# (identical SPIR-V, and so cache hits, for P19 and earlier, whose default was 0).
+for defs in CONFIGS.values():
+    defs.setdefault("ACUITY_TEMPORAL", 0)
+CONFIGS["HQ A1 scRGB temporal"] = {"BUFFER_COLOR_SPACE": 2, "ACUITY_TEMPORAL": 1}
 SEARCH = ("../Acuity.fx", "baselines/*.fx", "experimental/*.fx", "ext/opt/*.fx")
 
 

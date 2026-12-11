@@ -1,0 +1,5161 @@
+[
+  {
+    "mode": "spatial",
+    "width": 131,
+    "height": 97,
+    "space": 1,
+    "fast": false,
+    "control": {
+      "preset": 0,
+      "strength": 0.8,
+      "stability": 0.73,
+      "grain": 0.0,
+      "margin": 0.0,
+      "floor": 0.0,
+      "debug": 0,
+      "temporal": 0.65
+    },
+    "max_abs": 0.0001302957534790039,
+    "mean_abs": 1.297942731071089e-06,
+    "allowed": 0.00029074663877487185
+  },
+  {
+    "mode": "spatial",
+    "width": 131,
+    "height": 97,
+    "space": 1,
+    "fast": false,
+    "control": {
+      "preset": 2,
+      "strength": 0.8,
+      "stability": 0.73,
+      "grain": 0.0,
+      "margin": 0.0,
+      "floor": 0.0,
+      "debug": 0,
+      "temporal": 0.65
+    },
+    "max_abs": 0.00016620755195617676,
+    "mean_abs": 1.621966362108651e-06,
+    "allowed": 0.0004706481194496155
+  },
+  {
+    "mode": "spatial",
+    "width": 131,
+    "height": 97,
+    "space": 1,
+    "fast": false,
+    "control": {
+      "preset": 5,
+      "strength": 0.8,
+      "stability": 0.73,
+      "grain": 0.0,
+      "margin": 0.0,
+      "floor": 0.0,
+      "debug": 0,
+      "temporal": 0.65
+    },
+    "max_abs": 0.00016221404075622559,
+    "mean_abs": 1.3697540452994872e-06,
+    "allowed": 0.00029245180845260623
+  },
+  {
+    "mode": "spatial",
+    "width": 131,
+    "height": 97,
+    "space": 1,
+    "fast": false,
+    "control": {
+      "preset": 0,
+      "strength": 0,
+      "stability": 0.73,
+      "grain": 0.0,
+      "margin": 0.0,
+      "floor": 0.0,
+      "debug": 0,
+      "temporal": 0.65
+    },
+    "max_abs": 0.0,
+    "mean_abs": 0.0,
+    "allowed": 1e-05
+  },
+  {
+    "mode": "spatial",
+    "width": 131,
+    "height": 97,
+    "space": 1,
+    "fast": false,
+    "control": {
+      "preset": 0,
+      "strength": 3,
+      "stability": 0,
+      "grain": 0.0,
+      "margin": 0.2,
+      "floor": 0.05,
+      "debug": 0,
+      "temporal": 0.65
+    },
+    "max_abs": 0.00025713443756103516,
+    "mean_abs": 3.15775696435594e-06,
+    "allowed": 0.0008869107758998872
+  },
+  {
+    "mode": "spatial",
+    "width": 131,
+    "height": 97,
+    "space": 1,
+    "fast": false,
+    "control": {
+      "preset": 0,
+      "strength": 0.8,
+      "stability": 0.73,
+      "grain": 0.0,
+      "margin": 0.0,
+      "floor": 0.0,
+      "debug": 1,
+      "temporal": 0.65
+    },
+    "max_abs": 0.000521242618560791,
+    "mean_abs": 5.1921529120591e-06,
+    "allowed": 0.0015722819662094118
+  },
+  {
+    "mode": "spatial",
+    "width": 131,
+    "height": 97,
+    "space": 1,
+    "fast": false,
+    "control": {
+      "preset": 0,
+      "strength": 0.8,
+      "stability": 0.73,
+      "grain": 0.0,
+      "margin": 0.0,
+      "floor": 0.0,
+      "debug": 2,
+      "temporal": 0.65
+    },
+    "max_abs": 7.748603820800781e-07,
+    "mean_abs": 6.633467108940749e-08,
+    "allowed": 0.00301
+  },
+  {
+    "mode": "spatial",
+    "width": 131,
+    "height": 97,
+    "space": 1,
+    "fast": false,
+    "control": {
+      "preset": 0,
+      "strength": 0.8,
+      "stability": 0.73,
+      "grain": 0.0,
+      "margin": 0.0,
+      "floor": 0.0,
+      "debug": 3,
+      "temporal": 0.65
+    },
+    "max_abs": 9.739398956298828e-05,
+    "mean_abs": 6.6431266532163136e-06,
+    "allowed": 0.00267115403175354
+  },
+  {
+    "mode": "spatial",
+    "width": 131,
+    "height": 97,
+    "space": 1,
+    "fast": false,
+    "control": {
+      "preset": 0,
+      "strength": 0.8,
+      "stability": 0.73,
+      "grain": 0.0,
+      "margin": 0.0,
+      "floor": 0.0,
+      "debug": 4,
+      "temporal": 0.65
+    },
+    "max_abs": 0.0005044788122177124,
+    "mean_abs": 6.927339563844725e-05,
+    "allowed": 0.00392156862745098
+  },
+  {
+    "mode": "spatial",
+    "width": 131,
+    "height": 97,
+    "space": 1,
+    "fast": false,
+    "control": {
+      "preset": 0,
+      "strength": 0.8,
+      "stability": 0.73,
+      "grain": 0.0,
+      "margin": 0.0,
+      "floor": 0.0,
+      "debug": 5,
+      "temporal": 0.65
+    },
+    "max_abs": 0.002138197422027588,
+    "mean_abs": 1.4360790373757482e-05,
+    "allowed": 0.00784313725490196
+  },
+  {
+    "mode": "spatial",
+    "width": 131,
+    "height": 97,
+    "space": 2,
+    "fast": false,
+    "control": {
+      "preset": 0,
+      "strength": 0.8,
+      "stability": 0.73,
+      "grain": 0.0,
+      "margin": 0.0,
+      "floor": 0.0,
+      "debug": 0,
+      "temporal": 0.65
+    },
+    "max_abs": 0.0022974014282226562,
+    "mean_abs": 1.7805818060878664e-05,
+    "allowed": 0.017778441429138182
+  },
+  {
+    "mode": "spatial",
+    "width": 131,
+    "height": 97,
+    "space": 2,
+    "fast": false,
+    "control": {
+      "preset": 2,
+      "strength": 0.8,
+      "stability": 0.73,
+      "grain": 0.0,
+      "margin": 0.0,
+      "floor": 0.0,
+      "debug": 0,
+      "temporal": 0.65
+    },
+    "max_abs": 0.0025997161865234375,
+    "mean_abs": 2.168166611227207e-05,
+    "allowed": 0.01877264976501465
+  },
+  {
+    "mode": "spatial",
+    "width": 131,
+    "height": 97,
+    "space": 2,
+    "fast": false,
+    "control": {
+      "preset": 5,
+      "strength": 0.8,
+      "stability": 0.73,
+      "grain": 0.0,
+      "margin": 0.0,
+      "floor": 0.0,
+      "debug": 0,
+      "temporal": 0.65
+    },
+    "max_abs": 0.0021047592163085938,
+    "mean_abs": 1.8952499885926954e-05,
+    "allowed": 0.017785985946655272
+  },
+  {
+    "mode": "spatial",
+    "width": 131,
+    "height": 97,
+    "space": 2,
+    "fast": false,
+    "control": {
+      "preset": 0,
+      "strength": 0,
+      "stability": 0.73,
+      "grain": 0.0,
+      "margin": 0.0,
+      "floor": 0.0,
+      "debug": 0,
+      "temporal": 0.65
+    },
+    "max_abs": 0.0,
+    "mean_abs": 0.0,
+    "allowed": 0.002
+  },
+  {
+    "mode": "spatial",
+    "width": 131,
+    "height": 97,
+    "space": 2,
+    "fast": false,
+    "control": {
+      "preset": 0,
+      "strength": 3,
+      "stability": 0,
+      "grain": 0.0,
+      "margin": 0.2,
+      "floor": 0.05,
+      "debug": 0,
+      "temporal": 0.65
+    },
+    "max_abs": 0.0197906494140625,
+    "mean_abs": 4.795047425432131e-05,
+    "allowed": 0.03231664371490479
+  },
+  {
+    "mode": "spatial",
+    "width": 131,
+    "height": 97,
+    "space": 2,
+    "fast": false,
+    "control": {
+      "preset": 0,
+      "strength": 0.8,
+      "stability": 0.73,
+      "grain": 0.0,
+      "margin": 0.0,
+      "floor": 0.0,
+      "debug": 1,
+      "temporal": 0.65
+    },
+    "max_abs": 8.356571197509766e-05,
+    "mean_abs": 1.1985736136921332e-06,
+    "allowed": 0.04852774047851563
+  },
+  {
+    "mode": "spatial",
+    "width": 131,
+    "height": 97,
+    "space": 2,
+    "fast": false,
+    "control": {
+      "preset": 0,
+      "strength": 0.8,
+      "stability": 0.73,
+      "grain": 0.0,
+      "margin": 0.0,
+      "floor": 0.0,
+      "debug": 2,
+      "temporal": 0.65
+    },
+    "max_abs": 9.804964065551758e-06,
+    "mean_abs": 6.566551178366353e-07,
+    "allowed": 0.05
+  },
+  {
+    "mode": "spatial",
+    "width": 131,
+    "height": 97,
+    "space": 2,
+    "fast": false,
+    "control": {
+      "preset": 0,
+      "strength": 0.8,
+      "stability": 0.73,
+      "grain": 0.0,
+      "margin": 0.0,
+      "floor": 0.0,
+      "debug": 3,
+      "temporal": 0.65
+    },
+    "max_abs": 0.0001474618911743164,
+    "mean_abs": 1.8622535208123736e-05,
+    "allowed": 0.04973943519592285
+  },
+  {
+    "mode": "spatial",
+    "width": 131,
+    "height": 97,
+    "space": 2,
+    "fast": false,
+    "control": {
+      "preset": 0,
+      "strength": 0.8,
+      "stability": 0.73,
+      "grain": 0.0,
+      "margin": 0.0,
+      "floor": 0.0,
+      "debug": 4,
+      "temporal": 0.65
+    },
+    "max_abs": 5.9655867516994476e-05,
+    "mean_abs": 1.0645313523127697e-05,
+    "allowed": 0.05
+  },
+  {
+    "mode": "spatial",
+    "width": 131,
+    "height": 97,
+    "space": 2,
+    "fast": false,
+    "control": {
+      "preset": 0,
+      "strength": 0.8,
+      "stability": 0.73,
+      "grain": 0.0,
+      "margin": 0.0,
+      "floor": 0.0,
+      "debug": 5,
+      "temporal": 0.65
+    },
+    "max_abs": 0.0016891956329345703,
+    "mean_abs": 1.1852301213366445e-05,
+    "allowed": 0.05
+  },
+  {
+    "mode": "spatial",
+    "width": 131,
+    "height": 97,
+    "space": 3,
+    "fast": false,
+    "control": {
+      "preset": 0,
+      "strength": 0.8,
+      "stability": 0.73,
+      "grain": 0.0,
+      "margin": 0.0,
+      "floor": 0.0,
+      "debug": 0,
+      "temporal": 0.65
+    },
+    "max_abs": 0.00011938810348510742,
+    "mean_abs": 3.7124016216694145e-06,
+    "allowed": 0.00036512912511825566
+  },
+  {
+    "mode": "spatial",
+    "width": 131,
+    "height": 97,
+    "space": 3,
+    "fast": false,
+    "control": {
+      "preset": 2,
+      "strength": 0.8,
+      "stability": 0.73,
+      "grain": 0.0,
+      "margin": 0.0,
+      "floor": 0.0,
+      "debug": 0,
+      "temporal": 0.65
+    },
+    "max_abs": 0.00013297796249389648,
+    "mean_abs": 4.103575520275626e-06,
+    "allowed": 0.0003663647294044495
+  },
+  {
+    "mode": "spatial",
+    "width": 131,
+    "height": 97,
+    "space": 3,
+    "fast": false,
+    "control": {
+      "preset": 5,
+      "strength": 0.8,
+      "stability": 0.73,
+      "grain": 0.0,
+      "margin": 0.0,
+      "floor": 0.0,
+      "debug": 0,
+      "temporal": 0.65
+    },
+    "max_abs": 0.00013643503189086914,
+    "mean_abs": 3.844062575808493e-06,
+    "allowed": 0.00036512912511825566
+  },
+  {
+    "mode": "spatial",
+    "width": 131,
+    "height": 97,
+    "space": 3,
+    "fast": false,
+    "control": {
+      "preset": 0,
+      "strength": 0,
+      "stability": 0.73,
+      "grain": 0.0,
+      "margin": 0.0,
+      "floor": 0.0,
+      "debug": 0,
+      "temporal": 0.65
+    },
+    "max_abs": 0.0,
+    "mean_abs": 0.0,
+    "allowed": 0.0002
+  },
+  {
+    "mode": "spatial",
+    "width": 131,
+    "height": 97,
+    "space": 3,
+    "fast": false,
+    "control": {
+      "preset": 0,
+      "strength": 3,
+      "stability": 0,
+      "grain": 0.0,
+      "margin": 0.2,
+      "floor": 0.05,
+      "debug": 0,
+      "temporal": 0.65
+    },
+    "max_abs": 0.0001755356788635254,
+    "mean_abs": 3.5302552987559466e-06,
+    "allowed": 0.00036707694530487066
+  },
+  {
+    "mode": "spatial",
+    "width": 131,
+    "height": 97,
+    "space": 3,
+    "fast": false,
+    "control": {
+      "preset": 0,
+      "strength": 0.8,
+      "stability": 0.73,
+      "grain": 0.0,
+      "margin": 0.0,
+      "floor": 0.0,
+      "debug": 1,
+      "temporal": 0.65
+    },
+    "max_abs": 0.00045669078826904297,
+    "mean_abs": 6.899970230733743e-06,
+    "allowed": 0.0016999977648258211
+  },
+  {
+    "mode": "spatial",
+    "width": 131,
+    "height": 97,
+    "space": 3,
+    "fast": false,
+    "control": {
+      "preset": 0,
+      "strength": 0.8,
+      "stability": 0.73,
+      "grain": 0.0,
+      "margin": 0.0,
+      "floor": 0.0,
+      "debug": 2,
+      "temporal": 0.65
+    },
+    "max_abs": 5.960464477539062e-07,
+    "mean_abs": 5.730798946501636e-08,
+    "allowed": 0.0027134068727493288
+  },
+  {
+    "mode": "spatial",
+    "width": 131,
+    "height": 97,
+    "space": 3,
+    "fast": false,
+    "control": {
+      "preset": 0,
+      "strength": 0.8,
+      "stability": 0.73,
+      "grain": 0.0,
+      "margin": 0.0,
+      "floor": 0.0,
+      "debug": 3,
+      "temporal": 0.65
+    },
+    "max_abs": 0.0005996227264404297,
+    "mean_abs": 7.482401269953698e-05,
+    "allowed": 0.0024967222929000855
+  },
+  {
+    "mode": "spatial",
+    "width": 131,
+    "height": 97,
+    "space": 3,
+    "fast": false,
+    "control": {
+      "preset": 0,
+      "strength": 0.8,
+      "stability": 0.73,
+      "grain": 0.0,
+      "margin": 0.0,
+      "floor": 0.0,
+      "debug": 4,
+      "temporal": 0.65
+    },
+    "max_abs": 0.0002741217613220215,
+    "mean_abs": 5.112647340865806e-05,
+    "allowed": 0.00392156862745098
+  },
+  {
+    "mode": "spatial",
+    "width": 131,
+    "height": 97,
+    "space": 3,
+    "fast": false,
+    "control": {
+      "preset": 0,
+      "strength": 0.8,
+      "stability": 0.73,
+      "grain": 0.0,
+      "margin": 0.0,
+      "floor": 0.0,
+      "debug": 5,
+      "temporal": 0.65
+    },
+    "max_abs": 0.003201603889465332,
+    "mean_abs": 3.301236210973002e-05,
+    "allowed": 0.00784313725490196
+  },
+  {
+    "mode": "spatial",
+    "width": 131,
+    "height": 97,
+    "space": 4,
+    "fast": false,
+    "control": {
+      "preset": 0,
+      "strength": 0.8,
+      "stability": 0.73,
+      "grain": 0.0,
+      "margin": 0.0,
+      "floor": 0.0,
+      "debug": 0,
+      "temporal": 0.65
+    },
+    "max_abs": 0.00014036893844604492,
+    "mean_abs": 9.605038258087006e-07,
+    "allowed": 0.00031020561814308167
+  },
+  {
+    "mode": "spatial",
+    "width": 131,
+    "height": 97,
+    "space": 4,
+    "fast": false,
+    "control": {
+      "preset": 2,
+      "strength": 0.8,
+      "stability": 0.73,
+      "grain": 0.0,
+      "margin": 0.0,
+      "floor": 0.0,
+      "debug": 0,
+      "temporal": 0.65
+    },
+    "max_abs": 0.00016838312149047852,
+    "mean_abs": 1.1755322475437424e-06,
+    "allowed": 0.0003697393035888672
+  },
+  {
+    "mode": "spatial",
+    "width": 131,
+    "height": 97,
+    "space": 4,
+    "fast": false,
+    "control": {
+      "preset": 5,
+      "strength": 0.8,
+      "stability": 0.73,
+      "grain": 0.0,
+      "margin": 0.0,
+      "floor": 0.0,
+      "debug": 0,
+      "temporal": 0.65
+    },
+    "max_abs": 0.00016602873802185059,
+    "mean_abs": 1.0155192740057828e-06,
+    "allowed": 0.0003175690865516663
+  },
+  {
+    "mode": "spatial",
+    "width": 131,
+    "height": 97,
+    "space": 4,
+    "fast": false,
+    "control": {
+      "preset": 0,
+      "strength": 0,
+      "stability": 0.73,
+      "grain": 0.0,
+      "margin": 0.0,
+      "floor": 0.0,
+      "debug": 0,
+      "temporal": 0.65
+    },
+    "max_abs": 0.0,
+    "mean_abs": 0.0,
+    "allowed": 1e-05
+  },
+  {
+    "mode": "spatial",
+    "width": 131,
+    "height": 97,
+    "space": 4,
+    "fast": false,
+    "control": {
+      "preset": 0,
+      "strength": 3,
+      "stability": 0,
+      "grain": 0.0,
+      "margin": 0.2,
+      "floor": 0.05,
+      "debug": 0,
+      "temporal": 0.65
+    },
+    "max_abs": 0.0002651214599609375,
+    "mean_abs": 1.297220705964719e-06,
+    "allowed": 0.00037370638012886053
+  },
+  {
+    "mode": "spatial",
+    "width": 131,
+    "height": 97,
+    "space": 4,
+    "fast": false,
+    "control": {
+      "preset": 0,
+      "strength": 0.8,
+      "stability": 0.73,
+      "grain": 0.0,
+      "margin": 0.0,
+      "floor": 0.0,
+      "debug": 1,
+      "temporal": 0.65
+    },
+    "max_abs": 0.00029417872428894043,
+    "mean_abs": 3.868814474117244e-06,
+    "allowed": 0.0018042848205566406
+  },
+  {
+    "mode": "spatial",
+    "width": 131,
+    "height": 97,
+    "space": 4,
+    "fast": false,
+    "control": {
+      "preset": 0,
+      "strength": 0.8,
+      "stability": 0.73,
+      "grain": 0.0,
+      "margin": 0.0,
+      "floor": 0.0,
+      "debug": 2,
+      "temporal": 0.65
+    },
+    "max_abs": 7.748603820800781e-07,
+    "mean_abs": 6.674998331845927e-08,
+    "allowed": 0.002799089679718018
+  },
+  {
+    "mode": "spatial",
+    "width": 131,
+    "height": 97,
+    "space": 4,
+    "fast": false,
+    "control": {
+      "preset": 0,
+      "strength": 0.8,
+      "stability": 0.73,
+      "grain": 0.0,
+      "margin": 0.0,
+      "floor": 0.0,
+      "debug": 3,
+      "temporal": 0.65
+    },
+    "max_abs": 0.00021648406982421875,
+    "mean_abs": 1.4763554645469412e-05,
+    "allowed": 0.0017461398935317994
+  },
+  {
+    "mode": "spatial",
+    "width": 131,
+    "height": 97,
+    "space": 4,
+    "fast": false,
+    "control": {
+      "preset": 0,
+      "strength": 0.8,
+      "stability": 0.73,
+      "grain": 0.0,
+      "margin": 0.0,
+      "floor": 0.0,
+      "debug": 4,
+      "temporal": 0.65
+    },
+    "max_abs": 0.0003719031810760498,
+    "mean_abs": 4.669438931159675e-05,
+    "allowed": 0.00392156862745098
+  },
+  {
+    "mode": "spatial",
+    "width": 131,
+    "height": 97,
+    "space": 4,
+    "fast": false,
+    "control": {
+      "preset": 0,
+      "strength": 0.8,
+      "stability": 0.73,
+      "grain": 0.0,
+      "margin": 0.0,
+      "floor": 0.0,
+      "debug": 5,
+      "temporal": 0.65
+    },
+    "max_abs": 0.0015709996223449707,
+    "mean_abs": 1.394443643221166e-05,
+    "allowed": 0.00784313725490196
+  },
+  {
+    "mode": "spatial",
+    "width": 131,
+    "height": 97,
+    "space": 1,
+    "fast": true,
+    "control": {
+      "preset": 0,
+      "strength": 0.8,
+      "stability": 0.73,
+      "grain": 0.0,
+      "margin": 0.0,
+      "floor": 0.0,
+      "debug": 0,
+      "temporal": 0.65
+    },
+    "max_abs": 0.00014340877532958984,
+    "mean_abs": 1.2429903790689423e-06,
+    "allowed": 0.00029939354419708254
+  },
+  {
+    "mode": "spatial",
+    "width": 131,
+    "height": 97,
+    "space": 1,
+    "fast": true,
+    "control": {
+      "preset": 2,
+      "strength": 0.8,
+      "stability": 0.73,
+      "grain": 0.0,
+      "margin": 0.0,
+      "floor": 0.0,
+      "debug": 0,
+      "temporal": 0.65
+    },
+    "max_abs": 0.00015664100646972656,
+    "mean_abs": 1.5310380376831745e-06,
+    "allowed": 0.0004722569084167481
+  },
+  {
+    "mode": "spatial",
+    "width": 131,
+    "height": 97,
+    "space": 1,
+    "fast": true,
+    "control": {
+      "preset": 5,
+      "strength": 0.8,
+      "stability": 0.73,
+      "grain": 0.0,
+      "margin": 0.0,
+      "floor": 0.0,
+      "debug": 0,
+      "temporal": 0.65
+    },
+    "max_abs": 0.00016447901725769043,
+    "mean_abs": 1.299702034884831e-06,
+    "allowed": 0.000300905237197876
+  },
+  {
+    "mode": "spatial",
+    "width": 131,
+    "height": 97,
+    "space": 1,
+    "fast": true,
+    "control": {
+      "preset": 0,
+      "strength": 0,
+      "stability": 0.73,
+      "grain": 0.0,
+      "margin": 0.0,
+      "floor": 0.0,
+      "debug": 0,
+      "temporal": 0.65
+    },
+    "max_abs": 0.0,
+    "mean_abs": 0.0,
+    "allowed": 1e-05
+  },
+  {
+    "mode": "spatial",
+    "width": 131,
+    "height": 97,
+    "space": 1,
+    "fast": true,
+    "control": {
+      "preset": 0,
+      "strength": 3,
+      "stability": 0,
+      "grain": 0.0,
+      "margin": 0.2,
+      "floor": 0.05,
+      "debug": 0,
+      "temporal": 0.65
+    },
+    "max_abs": 0.0002568960189819336,
+    "mean_abs": 3.145212303934386e-06,
+    "allowed": 0.0008942167556285858
+  },
+  {
+    "mode": "spatial",
+    "width": 131,
+    "height": 97,
+    "space": 1,
+    "fast": true,
+    "control": {
+      "preset": 0,
+      "strength": 0.8,
+      "stability": 0.73,
+      "grain": 0.0,
+      "margin": 0.0,
+      "floor": 0.0,
+      "debug": 1,
+      "temporal": 0.65
+    },
+    "max_abs": 0.0005736947059631348,
+    "mean_abs": 4.971801445208257e-06,
+    "allowed": 0.0016283272600173951
+  },
+  {
+    "mode": "spatial",
+    "width": 131,
+    "height": 97,
+    "space": 1,
+    "fast": true,
+    "control": {
+      "preset": 0,
+      "strength": 0.8,
+      "stability": 0.73,
+      "grain": 0.0,
+      "margin": 0.0,
+      "floor": 0.0,
+      "debug": 2,
+      "temporal": 0.65
+    },
+    "max_abs": 3.0994415283203125e-06,
+    "mean_abs": 1.4610003518100712e-07,
+    "allowed": 0.00301
+  },
+  {
+    "mode": "spatial",
+    "width": 131,
+    "height": 97,
+    "space": 1,
+    "fast": true,
+    "control": {
+      "preset": 0,
+      "strength": 0.8,
+      "stability": 0.73,
+      "grain": 0.0,
+      "margin": 0.0,
+      "floor": 0.0,
+      "debug": 3,
+      "temporal": 0.65
+    },
+    "max_abs": 9.739398956298828e-05,
+    "mean_abs": 6.6431266532163136e-06,
+    "allowed": 0.00267115403175354
+  },
+  {
+    "mode": "spatial",
+    "width": 131,
+    "height": 97,
+    "space": 1,
+    "fast": true,
+    "control": {
+      "preset": 0,
+      "strength": 0.8,
+      "stability": 0.73,
+      "grain": 0.0,
+      "margin": 0.0,
+      "floor": 0.0,
+      "debug": 4,
+      "temporal": 0.65
+    },
+    "max_abs": 0.0005044788122177124,
+    "mean_abs": 6.927339563844725e-05,
+    "allowed": 0.00392156862745098
+  },
+  {
+    "mode": "spatial",
+    "width": 131,
+    "height": 97,
+    "space": 1,
+    "fast": true,
+    "control": {
+      "preset": 0,
+      "strength": 0.8,
+      "stability": 0.73,
+      "grain": 0.0,
+      "margin": 0.0,
+      "floor": 0.0,
+      "debug": 5,
+      "temporal": 0.65
+    },
+    "max_abs": 0.002537965774536133,
+    "mean_abs": 1.6161140592885204e-05,
+    "allowed": 0.00784313725490196
+  },
+  {
+    "mode": "spatial",
+    "width": 131,
+    "height": 97,
+    "space": 2,
+    "fast": true,
+    "control": {
+      "preset": 0,
+      "strength": 0.8,
+      "stability": 0.73,
+      "grain": 0.0,
+      "margin": 0.0,
+      "floor": 0.0,
+      "debug": 0,
+      "temporal": 0.65
+    },
+    "max_abs": 0.0021619796752929688,
+    "mean_abs": 1.6143423636094667e-05,
+    "allowed": 0.018224143028259275
+  },
+  {
+    "mode": "spatial",
+    "width": 131,
+    "height": 97,
+    "space": 2,
+    "fast": true,
+    "control": {
+      "preset": 2,
+      "strength": 0.8,
+      "stability": 0.73,
+      "grain": 0.0,
+      "margin": 0.0,
+      "floor": 0.0,
+      "debug": 0,
+      "temporal": 0.65
+    },
+    "max_abs": 0.0021924972534179688,
+    "mean_abs": 1.8649723642738536e-05,
+    "allowed": 0.020193737030029295
+  },
+  {
+    "mode": "spatial",
+    "width": 131,
+    "height": 97,
+    "space": 2,
+    "fast": true,
+    "control": {
+      "preset": 5,
+      "strength": 0.8,
+      "stability": 0.73,
+      "grain": 0.0,
+      "margin": 0.0,
+      "floor": 0.0,
+      "debug": 0,
+      "temporal": 0.65
+    },
+    "max_abs": 0.0022344589233398438,
+    "mean_abs": 1.654053085076157e-05,
+    "allowed": 0.01954819869995117
+  },
+  {
+    "mode": "spatial",
+    "width": 131,
+    "height": 97,
+    "space": 2,
+    "fast": true,
+    "control": {
+      "preset": 0,
+      "strength": 0,
+      "stability": 0.73,
+      "grain": 0.0,
+      "margin": 0.0,
+      "floor": 0.0,
+      "debug": 0,
+      "temporal": 0.65
+    },
+    "max_abs": 0.0,
+    "mean_abs": 0.0,
+    "allowed": 0.002
+  },
+  {
+    "mode": "spatial",
+    "width": 131,
+    "height": 97,
+    "space": 2,
+    "fast": true,
+    "control": {
+      "preset": 0,
+      "strength": 3,
+      "stability": 0,
+      "grain": 0.0,
+      "margin": 0.2,
+      "floor": 0.05,
+      "debug": 0,
+      "temporal": 0.65
+    },
+    "max_abs": 0.018144607543945312,
+    "mean_abs": 4.9286551075056195e-05,
+    "allowed": 0.03231664371490479
+  },
+  {
+    "mode": "spatial",
+    "width": 131,
+    "height": 97,
+    "space": 2,
+    "fast": true,
+    "control": {
+      "preset": 0,
+      "strength": 0.8,
+      "stability": 0.73,
+      "grain": 0.0,
+      "margin": 0.0,
+      "floor": 0.0,
+      "debug": 1,
+      "temporal": 0.65
+    },
+    "max_abs": 8.416175842285156e-05,
+    "mean_abs": 1.0905581575570977e-06,
+    "allowed": 0.048584706306457524
+  },
+  {
+    "mode": "spatial",
+    "width": 131,
+    "height": 97,
+    "space": 2,
+    "fast": true,
+    "control": {
+      "preset": 0,
+      "strength": 0.8,
+      "stability": 0.73,
+      "grain": 0.0,
+      "margin": 0.0,
+      "floor": 0.0,
+      "debug": 2,
+      "temporal": 0.65
+    },
+    "max_abs": 1.9311904907226562e-05,
+    "mean_abs": 6.558257155120373e-07,
+    "allowed": 0.05
+  },
+  {
+    "mode": "spatial",
+    "width": 131,
+    "height": 97,
+    "space": 2,
+    "fast": true,
+    "control": {
+      "preset": 0,
+      "strength": 0.8,
+      "stability": 0.73,
+      "grain": 0.0,
+      "margin": 0.0,
+      "floor": 0.0,
+      "debug": 3,
+      "temporal": 0.65
+    },
+    "max_abs": 0.0001474618911743164,
+    "mean_abs": 1.8622535208123736e-05,
+    "allowed": 0.04973943519592285
+  },
+  {
+    "mode": "spatial",
+    "width": 131,
+    "height": 97,
+    "space": 2,
+    "fast": true,
+    "control": {
+      "preset": 0,
+      "strength": 0.8,
+      "stability": 0.73,
+      "grain": 0.0,
+      "margin": 0.0,
+      "floor": 0.0,
+      "debug": 4,
+      "temporal": 0.65
+    },
+    "max_abs": 5.9655867516994476e-05,
+    "mean_abs": 1.0645313523127697e-05,
+    "allowed": 0.05
+  },
+  {
+    "mode": "spatial",
+    "width": 131,
+    "height": 97,
+    "space": 2,
+    "fast": true,
+    "control": {
+      "preset": 0,
+      "strength": 0.8,
+      "stability": 0.73,
+      "grain": 0.0,
+      "margin": 0.0,
+      "floor": 0.0,
+      "debug": 5,
+      "temporal": 0.65
+    },
+    "max_abs": 0.0017200112342834473,
+    "mean_abs": 1.0946116162813269e-05,
+    "allowed": 0.05
+  },
+  {
+    "mode": "spatial",
+    "width": 131,
+    "height": 97,
+    "space": 3,
+    "fast": true,
+    "control": {
+      "preset": 0,
+      "strength": 0.8,
+      "stability": 0.73,
+      "grain": 0.0,
+      "margin": 0.0,
+      "floor": 0.0,
+      "debug": 0,
+      "temporal": 0.65
+    },
+    "max_abs": 0.00011980533599853516,
+    "mean_abs": 3.669063517008908e-06,
+    "allowed": 0.00036536515951156616
+  },
+  {
+    "mode": "spatial",
+    "width": 131,
+    "height": 97,
+    "space": 3,
+    "fast": true,
+    "control": {
+      "preset": 2,
+      "strength": 0.8,
+      "stability": 0.73,
+      "grain": 0.0,
+      "margin": 0.0,
+      "floor": 0.0,
+      "debug": 0,
+      "temporal": 0.65
+    },
+    "max_abs": 0.00013703107833862305,
+    "mean_abs": 3.879246378346579e-06,
+    "allowed": 0.0003665911078453064
+  },
+  {
+    "mode": "spatial",
+    "width": 131,
+    "height": 97,
+    "space": 3,
+    "fast": true,
+    "control": {
+      "preset": 5,
+      "strength": 0.8,
+      "stability": 0.73,
+      "grain": 0.0,
+      "margin": 0.0,
+      "floor": 0.0,
+      "debug": 0,
+      "temporal": 0.65
+    },
+    "max_abs": 0.00013333559036254883,
+    "mean_abs": 3.705229801198584e-06,
+    "allowed": 0.00036536515951156616
+  },
+  {
+    "mode": "spatial",
+    "width": 131,
+    "height": 97,
+    "space": 3,
+    "fast": true,
+    "control": {
+      "preset": 0,
+      "strength": 0,
+      "stability": 0.73,
+      "grain": 0.0,
+      "margin": 0.0,
+      "floor": 0.0,
+      "debug": 0,
+      "temporal": 0.65
+    },
+    "max_abs": 0.0,
+    "mean_abs": 0.0,
+    "allowed": 0.0002
+  },
+  {
+    "mode": "spatial",
+    "width": 131,
+    "height": 97,
+    "space": 3,
+    "fast": true,
+    "control": {
+      "preset": 0,
+      "strength": 3,
+      "stability": 0,
+      "grain": 0.0,
+      "margin": 0.2,
+      "floor": 0.05,
+      "debug": 0,
+      "temporal": 0.65
+    },
+    "max_abs": 0.0001691579818725586,
+    "mean_abs": 3.5528344142221613e-06,
+    "allowed": 0.00036707694530487066
+  },
+  {
+    "mode": "spatial",
+    "width": 131,
+    "height": 97,
+    "space": 3,
+    "fast": true,
+    "control": {
+      "preset": 0,
+      "strength": 0.8,
+      "stability": 0.73,
+      "grain": 0.0,
+      "margin": 0.0,
+      "floor": 0.0,
+      "debug": 1,
+      "temporal": 0.65
+    },
+    "max_abs": 0.0004578828811645508,
+    "mean_abs": 6.479081548604881e-06,
+    "allowed": 0.0016999977648258211
+  },
+  {
+    "mode": "spatial",
+    "width": 131,
+    "height": 97,
+    "space": 3,
+    "fast": true,
+    "control": {
+      "preset": 0,
+      "strength": 0.8,
+      "stability": 0.73,
+      "grain": 0.0,
+      "margin": 0.0,
+      "floor": 0.0,
+      "debug": 2,
+      "temporal": 0.65
+    },
+    "max_abs": 4.5299530029296875e-06,
+    "mean_abs": 2.4975821588668623e-07,
+    "allowed": 0.0027134068727493288
+  },
+  {
+    "mode": "spatial",
+    "width": 131,
+    "height": 97,
+    "space": 3,
+    "fast": true,
+    "control": {
+      "preset": 0,
+      "strength": 0.8,
+      "stability": 0.73,
+      "grain": 0.0,
+      "margin": 0.0,
+      "floor": 0.0,
+      "debug": 3,
+      "temporal": 0.65
+    },
+    "max_abs": 0.0005996227264404297,
+    "mean_abs": 7.482401269953698e-05,
+    "allowed": 0.0024967222929000855
+  },
+  {
+    "mode": "spatial",
+    "width": 131,
+    "height": 97,
+    "space": 3,
+    "fast": true,
+    "control": {
+      "preset": 0,
+      "strength": 0.8,
+      "stability": 0.73,
+      "grain": 0.0,
+      "margin": 0.0,
+      "floor": 0.0,
+      "debug": 4,
+      "temporal": 0.65
+    },
+    "max_abs": 0.0002741217613220215,
+    "mean_abs": 5.112647340865806e-05,
+    "allowed": 0.00392156862745098
+  },
+  {
+    "mode": "spatial",
+    "width": 131,
+    "height": 97,
+    "space": 3,
+    "fast": true,
+    "control": {
+      "preset": 0,
+      "strength": 0.8,
+      "stability": 0.73,
+      "grain": 0.0,
+      "margin": 0.0,
+      "floor": 0.0,
+      "debug": 5,
+      "temporal": 0.65
+    },
+    "max_abs": 0.0032148361206054688,
+    "mean_abs": 3.119229950243607e-05,
+    "allowed": 0.00784313725490196
+  },
+  {
+    "mode": "spatial",
+    "width": 131,
+    "height": 97,
+    "space": 4,
+    "fast": true,
+    "control": {
+      "preset": 0,
+      "strength": 0.8,
+      "stability": 0.73,
+      "grain": 0.0,
+      "margin": 0.0,
+      "floor": 0.0,
+      "debug": 0,
+      "temporal": 0.65
+    },
+    "max_abs": 7.43567943572998e-05,
+    "mean_abs": 9.317204785475042e-07,
+    "allowed": 0.0003208199238777161
+  },
+  {
+    "mode": "spatial",
+    "width": 131,
+    "height": 97,
+    "space": 4,
+    "fast": true,
+    "control": {
+      "preset": 2,
+      "strength": 0.8,
+      "stability": 0.73,
+      "grain": 0.0,
+      "margin": 0.0,
+      "floor": 0.0,
+      "debug": 0,
+      "temporal": 0.65
+    },
+    "max_abs": 9.149312973022461e-05,
+    "mean_abs": 1.1043759968742961e-06,
+    "allowed": 0.0003697393035888672
+  },
+  {
+    "mode": "spatial",
+    "width": 131,
+    "height": 97,
+    "space": 4,
+    "fast": true,
+    "control": {
+      "preset": 5,
+      "strength": 0.8,
+      "stability": 0.73,
+      "grain": 0.0,
+      "margin": 0.0,
+      "floor": 0.0,
+      "debug": 0,
+      "temporal": 0.65
+    },
+    "max_abs": 7.623434066772461e-05,
+    "mean_abs": 9.66258198786818e-07,
+    "allowed": 0.00032820797920227055
+  },
+  {
+    "mode": "spatial",
+    "width": 131,
+    "height": 97,
+    "space": 4,
+    "fast": true,
+    "control": {
+      "preset": 0,
+      "strength": 0,
+      "stability": 0.73,
+      "grain": 0.0,
+      "margin": 0.0,
+      "floor": 0.0,
+      "debug": 0,
+      "temporal": 0.65
+    },
+    "max_abs": 0.0,
+    "mean_abs": 0.0,
+    "allowed": 1e-05
+  },
+  {
+    "mode": "spatial",
+    "width": 131,
+    "height": 97,
+    "space": 4,
+    "fast": true,
+    "control": {
+      "preset": 0,
+      "strength": 3,
+      "stability": 0,
+      "grain": 0.0,
+      "margin": 0.2,
+      "floor": 0.05,
+      "debug": 0,
+      "temporal": 0.65
+    },
+    "max_abs": 0.0002671182155609131,
+    "mean_abs": 1.316392172157066e-06,
+    "allowed": 0.00037370638012886053
+  },
+  {
+    "mode": "spatial",
+    "width": 131,
+    "height": 97,
+    "space": 4,
+    "fast": true,
+    "control": {
+      "preset": 0,
+      "strength": 0.8,
+      "stability": 0.73,
+      "grain": 0.0,
+      "margin": 0.0,
+      "floor": 0.0,
+      "debug": 1,
+      "temporal": 0.65
+    },
+    "max_abs": 0.00022470951080322266,
+    "mean_abs": 3.760126901397598e-06,
+    "allowed": 0.0018526838517189026
+  },
+  {
+    "mode": "spatial",
+    "width": 131,
+    "height": 97,
+    "space": 4,
+    "fast": true,
+    "control": {
+      "preset": 0,
+      "strength": 0.8,
+      "stability": 0.73,
+      "grain": 0.0,
+      "margin": 0.0,
+      "floor": 0.0,
+      "debug": 2,
+      "temporal": 0.65
+    },
+    "max_abs": 2.0265579223632812e-06,
+    "mean_abs": 1.0549406681548135e-07,
+    "allowed": 0.00268100328207016
+  },
+  {
+    "mode": "spatial",
+    "width": 131,
+    "height": 97,
+    "space": 4,
+    "fast": true,
+    "control": {
+      "preset": 0,
+      "strength": 0.8,
+      "stability": 0.73,
+      "grain": 0.0,
+      "margin": 0.0,
+      "floor": 0.0,
+      "debug": 3,
+      "temporal": 0.65
+    },
+    "max_abs": 0.00021648406982421875,
+    "mean_abs": 1.4763554645469412e-05,
+    "allowed": 0.0017461398935317994
+  },
+  {
+    "mode": "spatial",
+    "width": 131,
+    "height": 97,
+    "space": 4,
+    "fast": true,
+    "control": {
+      "preset": 0,
+      "strength": 0.8,
+      "stability": 0.73,
+      "grain": 0.0,
+      "margin": 0.0,
+      "floor": 0.0,
+      "debug": 4,
+      "temporal": 0.65
+    },
+    "max_abs": 0.0003719031810760498,
+    "mean_abs": 4.669438931159675e-05,
+    "allowed": 0.00392156862745098
+  },
+  {
+    "mode": "spatial",
+    "width": 131,
+    "height": 97,
+    "space": 4,
+    "fast": true,
+    "control": {
+      "preset": 0,
+      "strength": 0.8,
+      "stability": 0.73,
+      "grain": 0.0,
+      "margin": 0.0,
+      "floor": 0.0,
+      "debug": 5,
+      "temporal": 0.65
+    },
+    "max_abs": 0.004667758941650391,
+    "mean_abs": 1.4792497495363932e-05,
+    "allowed": 0.00784313725490196
+  },
+  {
+    "mode": "spatial",
+    "width": 131,
+    "height": 97,
+    "space": 1,
+    "fast": 2,
+    "control": {
+      "preset": 0,
+      "strength": 0.8,
+      "stability": 0.73,
+      "grain": 0.0,
+      "margin": 0.0,
+      "floor": 0.0,
+      "debug": 0,
+      "temporal": 0.65
+    },
+    "max_abs": 5.313754081726074e-05,
+    "mean_abs": 6.801707854720007e-07,
+    "allowed": 0.0002950258350372315
+  },
+  {
+    "mode": "spatial",
+    "width": 131,
+    "height": 97,
+    "space": 1,
+    "fast": 2,
+    "control": {
+      "preset": 2,
+      "strength": 0.8,
+      "stability": 0.73,
+      "grain": 0.0,
+      "margin": 0.0,
+      "floor": 0.0,
+      "debug": 0,
+      "temporal": 0.65
+    },
+    "max_abs": 6.848573684692383e-05,
+    "mean_abs": 7.066450962156523e-07,
+    "allowed": 0.0004081478214263916
+  },
+  {
+    "mode": "spatial",
+    "width": 131,
+    "height": 97,
+    "space": 1,
+    "fast": 2,
+    "control": {
+      "preset": 5,
+      "strength": 0.8,
+      "stability": 0.73,
+      "grain": 0.0,
+      "margin": 0.0,
+      "floor": 0.0,
+      "debug": 0,
+      "temporal": 0.65
+    },
+    "max_abs": 5.429983139038086e-05,
+    "mean_abs": 7.588876655972854e-07,
+    "allowed": 0.0002964052057266236
+  },
+  {
+    "mode": "spatial",
+    "width": 131,
+    "height": 97,
+    "space": 1,
+    "fast": 2,
+    "control": {
+      "preset": 0,
+      "strength": 0,
+      "stability": 0.73,
+      "grain": 0.0,
+      "margin": 0.0,
+      "floor": 0.0,
+      "debug": 0,
+      "temporal": 0.65
+    },
+    "max_abs": 0.0,
+    "mean_abs": 0.0,
+    "allowed": 1e-05
+  },
+  {
+    "mode": "spatial",
+    "width": 131,
+    "height": 97,
+    "space": 1,
+    "fast": 2,
+    "control": {
+      "preset": 0,
+      "strength": 3,
+      "stability": 0,
+      "grain": 0.0,
+      "margin": 0.2,
+      "floor": 0.05,
+      "debug": 0,
+      "temporal": 0.65
+    },
+    "max_abs": 0.00021582841873168945,
+    "mean_abs": 1.8242570831716876e-06,
+    "allowed": 0.0008122254705429078
+  },
+  {
+    "mode": "spatial",
+    "width": 131,
+    "height": 97,
+    "space": 1,
+    "fast": 2,
+    "control": {
+      "preset": 0,
+      "strength": 0.8,
+      "stability": 0.73,
+      "grain": 0.0,
+      "margin": 0.0,
+      "floor": 0.0,
+      "debug": 1,
+      "temporal": 0.65
+    },
+    "max_abs": 0.0002124309539794922,
+    "mean_abs": 2.7210742246097652e-06,
+    "allowed": 0.0015937568044662475
+  },
+  {
+    "mode": "spatial",
+    "width": 131,
+    "height": 97,
+    "space": 1,
+    "fast": 2,
+    "control": {
+      "preset": 0,
+      "strength": 0.8,
+      "stability": 0.73,
+      "grain": 0.0,
+      "margin": 0.0,
+      "floor": 0.0,
+      "debug": 2,
+      "temporal": 0.65
+    },
+    "max_abs": 0.0,
+    "mean_abs": 0.0,
+    "allowed": 0.00301
+  },
+  {
+    "mode": "spatial",
+    "width": 131,
+    "height": 97,
+    "space": 1,
+    "fast": 2,
+    "control": {
+      "preset": 0,
+      "strength": 0.8,
+      "stability": 0.73,
+      "grain": 0.0,
+      "margin": 0.0,
+      "floor": 0.0,
+      "debug": 3,
+      "temporal": 0.65
+    },
+    "max_abs": 9.739398956298828e-05,
+    "mean_abs": 6.6431266532163136e-06,
+    "allowed": 0.00267115403175354
+  },
+  {
+    "mode": "spatial",
+    "width": 131,
+    "height": 97,
+    "space": 1,
+    "fast": 2,
+    "control": {
+      "preset": 0,
+      "strength": 0.8,
+      "stability": 0.73,
+      "grain": 0.0,
+      "margin": 0.0,
+      "floor": 0.0,
+      "debug": 4,
+      "temporal": 0.65
+    },
+    "max_abs": 0.0005044788122177124,
+    "mean_abs": 6.927339563844725e-05,
+    "allowed": 0.00392156862745098
+  },
+  {
+    "mode": "spatial",
+    "width": 131,
+    "height": 97,
+    "space": 1,
+    "fast": 2,
+    "control": {
+      "preset": 0,
+      "strength": 0.8,
+      "stability": 0.73,
+      "grain": 0.0,
+      "margin": 0.0,
+      "floor": 0.0,
+      "debug": 5,
+      "temporal": 0.65
+    },
+    "max_abs": 0.003467857837677002,
+    "mean_abs": 1.1943150639126543e-05,
+    "allowed": 0.00784313725490196
+  },
+  {
+    "mode": "spatial",
+    "width": 131,
+    "height": 97,
+    "space": 2,
+    "fast": 2,
+    "control": {
+      "preset": 0,
+      "strength": 0.8,
+      "stability": 0.73,
+      "grain": 0.0,
+      "margin": 0.0,
+      "floor": 0.0,
+      "debug": 0,
+      "temporal": 0.65
+    },
+    "max_abs": 0.000583648681640625,
+    "mean_abs": 8.376418008992914e-06,
+    "allowed": 0.015785870552062986
+  },
+  {
+    "mode": "spatial",
+    "width": 131,
+    "height": 97,
+    "space": 2,
+    "fast": 2,
+    "control": {
+      "preset": 2,
+      "strength": 0.8,
+      "stability": 0.73,
+      "grain": 0.0,
+      "margin": 0.0,
+      "floor": 0.0,
+      "debug": 0,
+      "temporal": 0.65
+    },
+    "max_abs": 0.0007801055908203125,
+    "mean_abs": 9.491687706031371e-06,
+    "allowed": 0.019793282508850096
+  },
+  {
+    "mode": "spatial",
+    "width": 131,
+    "height": 97,
+    "space": 2,
+    "fast": 2,
+    "control": {
+      "preset": 5,
+      "strength": 0.8,
+      "stability": 0.73,
+      "grain": 0.0,
+      "margin": 0.0,
+      "floor": 0.0,
+      "debug": 0,
+      "temporal": 0.65
+    },
+    "max_abs": 0.0007772445678710938,
+    "mean_abs": 8.978798177849967e-06,
+    "allowed": 0.01724176788330078
+  },
+  {
+    "mode": "spatial",
+    "width": 131,
+    "height": 97,
+    "space": 2,
+    "fast": 2,
+    "control": {
+      "preset": 0,
+      "strength": 0,
+      "stability": 0.73,
+      "grain": 0.0,
+      "margin": 0.0,
+      "floor": 0.0,
+      "debug": 0,
+      "temporal": 0.65
+    },
+    "max_abs": 0.0,
+    "mean_abs": 0.0,
+    "allowed": 0.002
+  },
+  {
+    "mode": "spatial",
+    "width": 131,
+    "height": 97,
+    "space": 2,
+    "fast": 2,
+    "control": {
+      "preset": 0,
+      "strength": 3,
+      "stability": 0,
+      "grain": 0.0,
+      "margin": 0.2,
+      "floor": 0.05,
+      "debug": 0,
+      "temporal": 0.65
+    },
+    "max_abs": 0.0159149169921875,
+    "mean_abs": 3.911647945642471e-05,
+    "allowed": 0.03231664371490479
+  },
+  {
+    "mode": "spatial",
+    "width": 131,
+    "height": 97,
+    "space": 2,
+    "fast": 2,
+    "control": {
+      "preset": 0,
+      "strength": 0.8,
+      "stability": 0.73,
+      "grain": 0.0,
+      "margin": 0.0,
+      "floor": 0.0,
+      "debug": 1,
+      "temporal": 0.65
+    },
+    "max_abs": 3.921985626220703e-05,
+    "mean_abs": 5.662464559463842e-07,
+    "allowed": 0.0485600700378418
+  },
+  {
+    "mode": "spatial",
+    "width": 131,
+    "height": 97,
+    "space": 2,
+    "fast": 2,
+    "control": {
+      "preset": 0,
+      "strength": 0.8,
+      "stability": 0.73,
+      "grain": 0.0,
+      "margin": 0.0,
+      "floor": 0.0,
+      "debug": 2,
+      "temporal": 0.65
+    },
+    "max_abs": 0.0,
+    "mean_abs": 0.0,
+    "allowed": 0.047
+  },
+  {
+    "mode": "spatial",
+    "width": 131,
+    "height": 97,
+    "space": 2,
+    "fast": 2,
+    "control": {
+      "preset": 0,
+      "strength": 0.8,
+      "stability": 0.73,
+      "grain": 0.0,
+      "margin": 0.0,
+      "floor": 0.0,
+      "debug": 3,
+      "temporal": 0.65
+    },
+    "max_abs": 0.0001474618911743164,
+    "mean_abs": 1.8622535208123736e-05,
+    "allowed": 0.04973943519592285
+  },
+  {
+    "mode": "spatial",
+    "width": 131,
+    "height": 97,
+    "space": 2,
+    "fast": 2,
+    "control": {
+      "preset": 0,
+      "strength": 0.8,
+      "stability": 0.73,
+      "grain": 0.0,
+      "margin": 0.0,
+      "floor": 0.0,
+      "debug": 4,
+      "temporal": 0.65
+    },
+    "max_abs": 5.9655867516994476e-05,
+    "mean_abs": 1.0645313523127697e-05,
+    "allowed": 0.05
+  },
+  {
+    "mode": "spatial",
+    "width": 131,
+    "height": 97,
+    "space": 2,
+    "fast": 2,
+    "control": {
+      "preset": 0,
+      "strength": 0.8,
+      "stability": 0.73,
+      "grain": 0.0,
+      "margin": 0.0,
+      "floor": 0.0,
+      "debug": 5,
+      "temporal": 0.65
+    },
+    "max_abs": 0.001325368881225586,
+    "mean_abs": 6.058868166292086e-06,
+    "allowed": 0.05
+  },
+  {
+    "mode": "spatial",
+    "width": 131,
+    "height": 97,
+    "space": 3,
+    "fast": 2,
+    "control": {
+      "preset": 0,
+      "strength": 0.8,
+      "stability": 0.73,
+      "grain": 0.0,
+      "margin": 0.0,
+      "floor": 0.0,
+      "debug": 0,
+      "temporal": 0.65
+    },
+    "max_abs": 4.661083221435547e-05,
+    "mean_abs": 3.1151723760558525e-06,
+    "allowed": 0.00036512912511825566
+  },
+  {
+    "mode": "spatial",
+    "width": 131,
+    "height": 97,
+    "space": 3,
+    "fast": 2,
+    "control": {
+      "preset": 2,
+      "strength": 0.8,
+      "stability": 0.73,
+      "grain": 0.0,
+      "margin": 0.0,
+      "floor": 0.0,
+      "debug": 0,
+      "temporal": 0.65
+    },
+    "max_abs": 6.467103958129883e-05,
+    "mean_abs": 3.2399786960013444e-06,
+    "allowed": 0.0003662211418151856
+  },
+  {
+    "mode": "spatial",
+    "width": 131,
+    "height": 97,
+    "space": 3,
+    "fast": 2,
+    "control": {
+      "preset": 5,
+      "strength": 0.8,
+      "stability": 0.73,
+      "grain": 0.0,
+      "margin": 0.0,
+      "floor": 0.0,
+      "debug": 0,
+      "temporal": 0.65
+    },
+    "max_abs": 5.3048133850097656e-05,
+    "mean_abs": 3.1482586564379744e-06,
+    "allowed": 0.0003658604741096497
+  },
+  {
+    "mode": "spatial",
+    "width": 131,
+    "height": 97,
+    "space": 3,
+    "fast": 2,
+    "control": {
+      "preset": 0,
+      "strength": 0,
+      "stability": 0.73,
+      "grain": 0.0,
+      "margin": 0.0,
+      "floor": 0.0,
+      "debug": 0,
+      "temporal": 0.65
+    },
+    "max_abs": 0.0,
+    "mean_abs": 0.0,
+    "allowed": 0.0002
+  },
+  {
+    "mode": "spatial",
+    "width": 131,
+    "height": 97,
+    "space": 3,
+    "fast": 2,
+    "control": {
+      "preset": 0,
+      "strength": 3,
+      "stability": 0,
+      "grain": 0.0,
+      "margin": 0.2,
+      "floor": 0.05,
+      "debug": 0,
+      "temporal": 0.65
+    },
+    "max_abs": 0.00015395879745483398,
+    "mean_abs": 3.32215745402209e-06,
+    "allowed": 0.00036707694530487066
+  },
+  {
+    "mode": "spatial",
+    "width": 131,
+    "height": 97,
+    "space": 3,
+    "fast": 2,
+    "control": {
+      "preset": 0,
+      "strength": 0.8,
+      "stability": 0.73,
+      "grain": 0.0,
+      "margin": 0.0,
+      "floor": 0.0,
+      "debug": 1,
+      "temporal": 0.65
+    },
+    "max_abs": 0.0001887679100036621,
+    "mean_abs": 3.0457294997177087e-06,
+    "allowed": 0.0016999977648258211
+  },
+  {
+    "mode": "spatial",
+    "width": 131,
+    "height": 97,
+    "space": 3,
+    "fast": 2,
+    "control": {
+      "preset": 0,
+      "strength": 0.8,
+      "stability": 0.73,
+      "grain": 0.0,
+      "margin": 0.0,
+      "floor": 0.0,
+      "debug": 2,
+      "temporal": 0.65
+    },
+    "max_abs": 0.0,
+    "mean_abs": 0.0,
+    "allowed": 0.0031999978542327882
+  },
+  {
+    "mode": "spatial",
+    "width": 131,
+    "height": 97,
+    "space": 3,
+    "fast": 2,
+    "control": {
+      "preset": 0,
+      "strength": 0.8,
+      "stability": 0.73,
+      "grain": 0.0,
+      "margin": 0.0,
+      "floor": 0.0,
+      "debug": 3,
+      "temporal": 0.65
+    },
+    "max_abs": 0.0005996227264404297,
+    "mean_abs": 7.482401269953698e-05,
+    "allowed": 0.0024967222929000855
+  },
+  {
+    "mode": "spatial",
+    "width": 131,
+    "height": 97,
+    "space": 3,
+    "fast": 2,
+    "control": {
+      "preset": 0,
+      "strength": 0.8,
+      "stability": 0.73,
+      "grain": 0.0,
+      "margin": 0.0,
+      "floor": 0.0,
+      "debug": 4,
+      "temporal": 0.65
+    },
+    "max_abs": 0.0002741217613220215,
+    "mean_abs": 5.112647340865806e-05,
+    "allowed": 0.00392156862745098
+  },
+  {
+    "mode": "spatial",
+    "width": 131,
+    "height": 97,
+    "space": 3,
+    "fast": 2,
+    "control": {
+      "preset": 0,
+      "strength": 0.8,
+      "stability": 0.73,
+      "grain": 0.0,
+      "margin": 0.0,
+      "floor": 0.0,
+      "debug": 5,
+      "temporal": 0.65
+    },
+    "max_abs": 0.0028511881828308105,
+    "mean_abs": 1.4100706721364986e-05,
+    "allowed": 0.00784313725490196
+  },
+  {
+    "mode": "spatial",
+    "width": 131,
+    "height": 97,
+    "space": 4,
+    "fast": 2,
+    "control": {
+      "preset": 0,
+      "strength": 0.8,
+      "stability": 0.73,
+      "grain": 0.0,
+      "margin": 0.0,
+      "floor": 0.0,
+      "debug": 0,
+      "temporal": 0.65
+    },
+    "max_abs": 5.5342912673950195e-05,
+    "mean_abs": 4.930475938635936e-07,
+    "allowed": 0.0002849116718769074
+  },
+  {
+    "mode": "spatial",
+    "width": 131,
+    "height": 97,
+    "space": 4,
+    "fast": 2,
+    "control": {
+      "preset": 2,
+      "strength": 0.8,
+      "stability": 0.73,
+      "grain": 0.0,
+      "margin": 0.0,
+      "floor": 0.0,
+      "debug": 0,
+      "temporal": 0.65
+    },
+    "max_abs": 8.589029312133789e-05,
+    "mean_abs": 5.104191131977132e-07,
+    "allowed": 0.0003730596995353699
+  },
+  {
+    "mode": "spatial",
+    "width": 131,
+    "height": 97,
+    "space": 4,
+    "fast": 2,
+    "control": {
+      "preset": 5,
+      "strength": 0.8,
+      "stability": 0.73,
+      "grain": 0.0,
+      "margin": 0.0,
+      "floor": 0.0,
+      "debug": 0,
+      "temporal": 0.65
+    },
+    "max_abs": 5.7250261306762695e-05,
+    "mean_abs": 5.457034717437637e-07,
+    "allowed": 0.0002908828055858612
+  },
+  {
+    "mode": "spatial",
+    "width": 131,
+    "height": 97,
+    "space": 4,
+    "fast": 2,
+    "control": {
+      "preset": 0,
+      "strength": 0,
+      "stability": 0.73,
+      "grain": 0.0,
+      "margin": 0.0,
+      "floor": 0.0,
+      "debug": 0,
+      "temporal": 0.65
+    },
+    "max_abs": 0.0,
+    "mean_abs": 0.0,
+    "allowed": 1e-05
+  },
+  {
+    "mode": "spatial",
+    "width": 131,
+    "height": 97,
+    "space": 4,
+    "fast": 2,
+    "control": {
+      "preset": 0,
+      "strength": 3,
+      "stability": 0,
+      "grain": 0.0,
+      "margin": 0.2,
+      "floor": 0.05,
+      "debug": 0,
+      "temporal": 0.65
+    },
+    "max_abs": 0.00022086501121520996,
+    "mean_abs": 9.406323329130828e-07,
+    "allowed": 0.00037370638012886053
+  },
+  {
+    "mode": "spatial",
+    "width": 131,
+    "height": 97,
+    "space": 4,
+    "fast": 2,
+    "control": {
+      "preset": 0,
+      "strength": 0.8,
+      "stability": 0.73,
+      "grain": 0.0,
+      "margin": 0.0,
+      "floor": 0.0,
+      "debug": 1,
+      "temporal": 0.65
+    },
+    "max_abs": 0.00013685226440429688,
+    "mean_abs": 1.982082494578208e-06,
+    "allowed": 0.0017704610919952394
+  },
+  {
+    "mode": "spatial",
+    "width": 131,
+    "height": 97,
+    "space": 4,
+    "fast": 2,
+    "control": {
+      "preset": 0,
+      "strength": 0.8,
+      "stability": 0.73,
+      "grain": 0.0,
+      "margin": 0.0,
+      "floor": 0.0,
+      "debug": 2,
+      "temporal": 0.65
+    },
+    "max_abs": 0.0,
+    "mean_abs": 0.0,
+    "allowed": 0.00301
+  },
+  {
+    "mode": "spatial",
+    "width": 131,
+    "height": 97,
+    "space": 4,
+    "fast": 2,
+    "control": {
+      "preset": 0,
+      "strength": 0.8,
+      "stability": 0.73,
+      "grain": 0.0,
+      "margin": 0.0,
+      "floor": 0.0,
+      "debug": 3,
+      "temporal": 0.65
+    },
+    "max_abs": 0.00021648406982421875,
+    "mean_abs": 1.4763554645469412e-05,
+    "allowed": 0.0017461398935317994
+  },
+  {
+    "mode": "spatial",
+    "width": 131,
+    "height": 97,
+    "space": 4,
+    "fast": 2,
+    "control": {
+      "preset": 0,
+      "strength": 0.8,
+      "stability": 0.73,
+      "grain": 0.0,
+      "margin": 0.0,
+      "floor": 0.0,
+      "debug": 4,
+      "temporal": 0.65
+    },
+    "max_abs": 0.0003719031810760498,
+    "mean_abs": 4.669438931159675e-05,
+    "allowed": 0.00392156862745098
+  },
+  {
+    "mode": "spatial",
+    "width": 131,
+    "height": 97,
+    "space": 4,
+    "fast": 2,
+    "control": {
+      "preset": 0,
+      "strength": 0.8,
+      "stability": 0.73,
+      "grain": 0.0,
+      "margin": 0.0,
+      "floor": 0.0,
+      "debug": 5,
+      "temporal": 0.65
+    },
+    "max_abs": 0.0038070082664489746,
+    "mean_abs": 9.571470400260296e-06,
+    "allowed": 0.00784313725490196
+  },
+  {
+    "mode": "spatial",
+    "width": 1,
+    "height": 17,
+    "space": 1,
+    "fast": false,
+    "control": {
+      "preset": 0,
+      "strength": 0.8,
+      "stability": 0.73,
+      "grain": 0.0,
+      "margin": 0.0,
+      "floor": 0.0,
+      "debug": 0,
+      "temporal": 0.65
+    },
+    "max_abs": 5.960464477539063e-08,
+    "mean_abs": 1.5339430836647239e-09,
+    "allowed": 0.00013391725182533264
+  },
+  {
+    "mode": "spatial",
+    "width": 1,
+    "height": 17,
+    "space": 1,
+    "fast": false,
+    "control": {
+      "preset": 2,
+      "strength": 0.8,
+      "stability": 0.73,
+      "grain": 0.0,
+      "margin": 0.0,
+      "floor": 0.0,
+      "debug": 0,
+      "temporal": 0.65
+    },
+    "max_abs": 2.9802322387695312e-08,
+    "mean_abs": 2.0269961265029224e-09,
+    "allowed": 0.00017309207677841188
+  },
+  {
+    "mode": "spatial",
+    "width": 1,
+    "height": 17,
+    "space": 1,
+    "fast": false,
+    "control": {
+      "preset": 5,
+      "strength": 0.8,
+      "stability": 0.73,
+      "grain": 0.0,
+      "margin": 0.0,
+      "floor": 0.0,
+      "debug": 0,
+      "temporal": 0.65
+    },
+    "max_abs": 2.9802322387695312e-08,
+    "mean_abs": 1.0956736629097463e-09,
+    "allowed": 0.00015892089366912842
+  },
+  {
+    "mode": "spatial",
+    "width": 1,
+    "height": 17,
+    "space": 1,
+    "fast": false,
+    "control": {
+      "preset": 0,
+      "strength": 0,
+      "stability": 0.73,
+      "grain": 0.0,
+      "margin": 0.0,
+      "floor": 0.0,
+      "debug": 0,
+      "temporal": 0.65
+    },
+    "max_abs": 0.0,
+    "mean_abs": 0.0,
+    "allowed": 1e-05
+  },
+  {
+    "mode": "spatial",
+    "width": 1,
+    "height": 17,
+    "space": 1,
+    "fast": false,
+    "control": {
+      "preset": 0,
+      "strength": 3,
+      "stability": 0,
+      "grain": 0.0,
+      "margin": 0.2,
+      "floor": 0.05,
+      "debug": 0,
+      "temporal": 0.65
+    },
+    "max_abs": 5.960464477539063e-08,
+    "mean_abs": 2.3009145699859346e-09,
+    "allowed": 0.0007574191784858704
+  },
+  {
+    "mode": "spatial",
+    "width": 1,
+    "height": 17,
+    "space": 1,
+    "fast": false,
+    "control": {
+      "preset": 0,
+      "strength": 0.8,
+      "stability": 0.73,
+      "grain": 0.0,
+      "margin": 0.0,
+      "floor": 0.0,
+      "debug": 1,
+      "temporal": 0.65
+    },
+    "max_abs": 5.960464477539063e-08,
+    "mean_abs": 5.25923349314894e-09,
+    "allowed": 0.0016216939783096314
+  },
+  {
+    "mode": "spatial",
+    "width": 1,
+    "height": 17,
+    "space": 1,
+    "fast": false,
+    "control": {
+      "preset": 0,
+      "strength": 0.8,
+      "stability": 0.73,
+      "grain": 0.0,
+      "margin": 0.0,
+      "floor": 0.0,
+      "debug": 2,
+      "temporal": 0.65
+    },
+    "max_abs": 5.960464477539063e-08,
+    "mean_abs": 4.791860241937229e-09,
+    "allowed": 0.0029300100898742676
+  },
+  {
+    "mode": "spatial",
+    "width": 1,
+    "height": 17,
+    "space": 1,
+    "fast": false,
+    "control": {
+      "preset": 0,
+      "strength": 0.8,
+      "stability": 0.73,
+      "grain": 0.0,
+      "margin": 0.0,
+      "floor": 0.0,
+      "debug": 3,
+      "temporal": 0.65
+    },
+    "max_abs": 0.0,
+    "mean_abs": 0.0,
+    "allowed": 0.002946959505081177
+  },
+  {
+    "mode": "spatial",
+    "width": 1,
+    "height": 17,
+    "space": 1,
+    "fast": false,
+    "control": {
+      "preset": 0,
+      "strength": 0.8,
+      "stability": 0.73,
+      "grain": 0.0,
+      "margin": 0.0,
+      "floor": 0.0,
+      "debug": 4,
+      "temporal": 0.65
+    },
+    "max_abs": 0.0,
+    "mean_abs": 0.0,
+    "allowed": 0.00392156862745098
+  },
+  {
+    "mode": "spatial",
+    "width": 1,
+    "height": 17,
+    "space": 1,
+    "fast": false,
+    "control": {
+      "preset": 0,
+      "strength": 0.8,
+      "stability": 0.73,
+      "grain": 0.0,
+      "margin": 0.0,
+      "floor": 0.0,
+      "debug": 5,
+      "temporal": 0.65
+    },
+    "max_abs": 5.960464477539063e-08,
+    "mean_abs": 5.25923349314894e-09,
+    "allowed": 0.00784313725490196
+  },
+  {
+    "mode": "spatial",
+    "width": 1,
+    "height": 17,
+    "space": 2,
+    "fast": false,
+    "control": {
+      "preset": 0,
+      "strength": 0.8,
+      "stability": 0.73,
+      "grain": 0.0,
+      "margin": 0.0,
+      "floor": 0.0,
+      "debug": 0,
+      "temporal": 0.65
+    },
+    "max_abs": 7.62939453125e-06,
+    "mean_abs": 6.043735538696637e-07,
+    "allowed": 0.011217912673950196
+  },
+  {
+    "mode": "spatial",
+    "width": 1,
+    "height": 17,
+    "space": 2,
+    "fast": false,
+    "control": {
+      "preset": 2,
+      "strength": 0.8,
+      "stability": 0.73,
+      "grain": 0.0,
+      "margin": 0.0,
+      "floor": 0.0,
+      "debug": 0,
+      "temporal": 0.65
+    },
+    "max_abs": 9.5367431640625e-06,
+    "mean_abs": 6.028944312674867e-07,
+    "allowed": 0.016130060195922852
+  },
+  {
+    "mode": "spatial",
+    "width": 1,
+    "height": 17,
+    "space": 2,
+    "fast": false,
+    "control": {
+      "preset": 5,
+      "strength": 0.8,
+      "stability": 0.73,
+      "grain": 0.0,
+      "margin": 0.0,
+      "floor": 0.0,
+      "debug": 0,
+      "temporal": 0.65
+    },
+    "max_abs": 6.67572021484375e-06,
+    "mean_abs": 4.857669182456448e-07,
+    "allowed": 0.015027359008789062
+  },
+  {
+    "mode": "spatial",
+    "width": 1,
+    "height": 17,
+    "space": 2,
+    "fast": false,
+    "control": {
+      "preset": 0,
+      "strength": 0,
+      "stability": 0.73,
+      "grain": 0.0,
+      "margin": 0.0,
+      "floor": 0.0,
+      "debug": 0,
+      "temporal": 0.65
+    },
+    "max_abs": 0.0,
+    "mean_abs": 0.0,
+    "allowed": 0.002
+  },
+  {
+    "mode": "spatial",
+    "width": 1,
+    "height": 17,
+    "space": 2,
+    "fast": false,
+    "control": {
+      "preset": 0,
+      "strength": 3,
+      "stability": 0,
+      "grain": 0.0,
+      "margin": 0.2,
+      "floor": 0.05,
+      "debug": 0,
+      "temporal": 0.65
+    },
+    "max_abs": 3.814697265625e-06,
+    "mean_abs": 2.796707008201338e-07,
+    "allowed": 0.028730995178222654
+  },
+  {
+    "mode": "spatial",
+    "width": 1,
+    "height": 17,
+    "space": 2,
+    "fast": false,
+    "control": {
+      "preset": 0,
+      "strength": 0.8,
+      "stability": 0.73,
+      "grain": 0.0,
+      "margin": 0.0,
+      "floor": 0.0,
+      "debug": 1,
+      "temporal": 0.65
+    },
+    "max_abs": 2.384185791015625e-07,
+    "mean_abs": 2.498135920347977e-08,
+    "allowed": 0.044554863929748535
+  },
+  {
+    "mode": "spatial",
+    "width": 1,
+    "height": 17,
+    "space": 2,
+    "fast": false,
+    "control": {
+      "preset": 0,
+      "strength": 0.8,
+      "stability": 0.73,
+      "grain": 0.0,
+      "margin": 0.0,
+      "floor": 0.0,
+      "debug": 2,
+      "temporal": 0.65
+    },
+    "max_abs": 1.4528632164001465e-07,
+    "mean_abs": 1.035411578698131e-08,
+    "allowed": 0.04610740089416504
+  },
+  {
+    "mode": "spatial",
+    "width": 1,
+    "height": 17,
+    "space": 2,
+    "fast": false,
+    "control": {
+      "preset": 0,
+      "strength": 0.8,
+      "stability": 0.73,
+      "grain": 0.0,
+      "margin": 0.0,
+      "floor": 0.0,
+      "debug": 3,
+      "temporal": 0.65
+    },
+    "max_abs": 0.0,
+    "mean_abs": 0.0,
+    "allowed": 0.043107400894165045
+  },
+  {
+    "mode": "spatial",
+    "width": 1,
+    "height": 17,
+    "space": 2,
+    "fast": false,
+    "control": {
+      "preset": 0,
+      "strength": 0.8,
+      "stability": 0.73,
+      "grain": 0.0,
+      "margin": 0.0,
+      "floor": 0.0,
+      "debug": 4,
+      "temporal": 0.65
+    },
+    "max_abs": 0.0,
+    "mean_abs": 0.0,
+    "allowed": 0.04610740089416504
+  },
+  {
+    "mode": "spatial",
+    "width": 1,
+    "height": 17,
+    "space": 2,
+    "fast": false,
+    "control": {
+      "preset": 0,
+      "strength": 0.8,
+      "stability": 0.73,
+      "grain": 0.0,
+      "margin": 0.0,
+      "floor": 0.0,
+      "debug": 5,
+      "temporal": 0.65
+    },
+    "max_abs": 1.1324882507324219e-06,
+    "mean_abs": 9.466619843578883e-08,
+    "allowed": 0.04577488136291504
+  },
+  {
+    "mode": "spatial",
+    "width": 1,
+    "height": 17,
+    "space": 3,
+    "fast": false,
+    "control": {
+      "preset": 0,
+      "strength": 0.8,
+      "stability": 0.73,
+      "grain": 0.0,
+      "margin": 0.0,
+      "floor": 0.0,
+      "debug": 0,
+      "temporal": 0.65
+    },
+    "max_abs": 1.0609626770019531e-05,
+    "mean_abs": 2.1276064217090607e-06,
+    "allowed": 0.00034668339490890503
+  },
+  {
+    "mode": "spatial",
+    "width": 1,
+    "height": 17,
+    "space": 3,
+    "fast": false,
+    "control": {
+      "preset": 2,
+      "strength": 0.8,
+      "stability": 0.73,
+      "grain": 0.0,
+      "margin": 0.0,
+      "floor": 0.0,
+      "debug": 0,
+      "temporal": 0.65
+    },
+    "max_abs": 7.927417755126953e-06,
+    "mean_abs": 1.6896657371034962e-06,
+    "allowed": 0.00036717010736465454
+  },
+  {
+    "mode": "spatial",
+    "width": 1,
+    "height": 17,
+    "space": 3,
+    "fast": false,
+    "control": {
+      "preset": 5,
+      "strength": 0.8,
+      "stability": 0.73,
+      "grain": 0.0,
+      "margin": 0.0,
+      "floor": 0.0,
+      "debug": 0,
+      "temporal": 0.65
+    },
+    "max_abs": 1.239776611328125e-05,
+    "mean_abs": 2.011410288105253e-06,
+    "allowed": 0.00036717010736465454
+  },
+  {
+    "mode": "spatial",
+    "width": 1,
+    "height": 17,
+    "space": 3,
+    "fast": false,
+    "control": {
+      "preset": 0,
+      "strength": 0,
+      "stability": 0.73,
+      "grain": 0.0,
+      "margin": 0.0,
+      "floor": 0.0,
+      "debug": 0,
+      "temporal": 0.65
+    },
+    "max_abs": 0.0,
+    "mean_abs": 0.0,
+    "allowed": 0.0002
+  },
+  {
+    "mode": "spatial",
+    "width": 1,
+    "height": 17,
+    "space": 3,
+    "fast": false,
+    "control": {
+      "preset": 0,
+      "strength": 3,
+      "stability": 0,
+      "grain": 0.0,
+      "margin": 0.2,
+      "floor": 0.05,
+      "debug": 0,
+      "temporal": 0.65
+    },
+    "max_abs": 6.556510925292969e-06,
+    "mean_abs": 1.4489735349343391e-06,
+    "allowed": 0.00036717278957366944
+  },
+  {
+    "mode": "spatial",
+    "width": 1,
+    "height": 17,
+    "space": 3,
+    "fast": false,
+    "control": {
+      "preset": 0,
+      "strength": 0.8,
+      "stability": 0.73,
+      "grain": 0.0,
+      "margin": 0.0,
+      "floor": 0.0,
+      "debug": 1,
+      "temporal": 0.65
+    },
+    "max_abs": 1.1920928955078125e-07,
+    "mean_abs": 1.4462892217181889e-08,
+    "allowed": 0.0016328238964080813
+  },
+  {
+    "mode": "spatial",
+    "width": 1,
+    "height": 17,
+    "space": 3,
+    "fast": false,
+    "control": {
+      "preset": 0,
+      "strength": 0.8,
+      "stability": 0.73,
+      "grain": 0.0,
+      "margin": 0.0,
+      "floor": 0.0,
+      "debug": 2,
+      "temporal": 0.65
+    },
+    "max_abs": 2.384185791015625e-07,
+    "mean_abs": 3.46780701931948e-08,
+    "allowed": 0.002669342291355133
+  },
+  {
+    "mode": "spatial",
+    "width": 1,
+    "height": 17,
+    "space": 3,
+    "fast": false,
+    "control": {
+      "preset": 0,
+      "strength": 0.8,
+      "stability": 0.73,
+      "grain": 0.0,
+      "margin": 0.0,
+      "floor": 0.0,
+      "debug": 3,
+      "temporal": 0.65
+    },
+    "max_abs": 0.0,
+    "mean_abs": 0.0,
+    "allowed": 0.003108600687980652
+  },
+  {
+    "mode": "spatial",
+    "width": 1,
+    "height": 17,
+    "space": 3,
+    "fast": false,
+    "control": {
+      "preset": 0,
+      "strength": 0.8,
+      "stability": 0.73,
+      "grain": 0.0,
+      "margin": 0.0,
+      "floor": 0.0,
+      "debug": 4,
+      "temporal": 0.65
+    },
+    "max_abs": 0.0,
+    "mean_abs": 0.0,
+    "allowed": 0.00392156862745098
+  },
+  {
+    "mode": "spatial",
+    "width": 1,
+    "height": 17,
+    "space": 3,
+    "fast": false,
+    "control": {
+      "preset": 0,
+      "strength": 0.8,
+      "stability": 0.73,
+      "grain": 0.0,
+      "margin": 0.0,
+      "floor": 0.0,
+      "debug": 5,
+      "temporal": 0.65
+    },
+    "max_abs": 1.2516975402832031e-06,
+    "mean_abs": 1.0781428727568709e-07,
+    "allowed": 0.00784313725490196
+  },
+  {
+    "mode": "spatial",
+    "width": 1,
+    "height": 17,
+    "space": 4,
+    "fast": false,
+    "control": {
+      "preset": 0,
+      "strength": 0.8,
+      "stability": 0.73,
+      "grain": 0.0,
+      "margin": 0.0,
+      "floor": 0.0,
+      "debug": 0,
+      "temporal": 0.65
+    },
+    "max_abs": 5.960464477539063e-08,
+    "mean_abs": 5.211297615659305e-09,
+    "allowed": 0.0001739087200164795
+  },
+  {
+    "mode": "spatial",
+    "width": 1,
+    "height": 17,
+    "space": 4,
+    "fast": false,
+    "control": {
+      "preset": 2,
+      "strength": 0.8,
+      "stability": 0.73,
+      "grain": 0.0,
+      "margin": 0.0,
+      "floor": 0.0,
+      "debug": 0,
+      "temporal": 0.65
+    },
+    "max_abs": 5.960464477539063e-08,
+    "mean_abs": 5.204449760043417e-09,
+    "allowed": 0.0001739087200164795
+  },
+  {
+    "mode": "spatial",
+    "width": 1,
+    "height": 17,
+    "space": 4,
+    "fast": false,
+    "control": {
+      "preset": 5,
+      "strength": 0.8,
+      "stability": 0.73,
+      "grain": 0.0,
+      "margin": 0.0,
+      "floor": 0.0,
+      "debug": 0,
+      "temporal": 0.65
+    },
+    "max_abs": 5.960464477539063e-08,
+    "mean_abs": 5.300321070933478e-09,
+    "allowed": 0.0001739087200164795
+  },
+  {
+    "mode": "spatial",
+    "width": 1,
+    "height": 17,
+    "space": 4,
+    "fast": false,
+    "control": {
+      "preset": 0,
+      "strength": 0,
+      "stability": 0.73,
+      "grain": 0.0,
+      "margin": 0.0,
+      "floor": 0.0,
+      "debug": 0,
+      "temporal": 0.65
+    },
+    "max_abs": 0.0,
+    "mean_abs": 0.0,
+    "allowed": 1e-05
+  },
+  {
+    "mode": "spatial",
+    "width": 1,
+    "height": 17,
+    "space": 4,
+    "fast": false,
+    "control": {
+      "preset": 0,
+      "strength": 3,
+      "stability": 0,
+      "grain": 0.0,
+      "margin": 0.2,
+      "floor": 0.05,
+      "debug": 0,
+      "temporal": 0.65
+    },
+    "max_abs": 5.960464477539063e-08,
+    "mean_abs": 3.6705065653563906e-09,
+    "allowed": 0.00035112548828125005
+  },
+  {
+    "mode": "spatial",
+    "width": 1,
+    "height": 17,
+    "space": 4,
+    "fast": false,
+    "control": {
+      "preset": 0,
+      "strength": 0.8,
+      "stability": 0.73,
+      "grain": 0.0,
+      "margin": 0.0,
+      "floor": 0.0,
+      "debug": 1,
+      "temporal": 0.65
+    },
+    "max_abs": 0.0,
+    "mean_abs": 0.0,
+    "allowed": 0.0015309378600120544
+  },
+  {
+    "mode": "spatial",
+    "width": 1,
+    "height": 17,
+    "space": 4,
+    "fast": false,
+    "control": {
+      "preset": 0,
+      "strength": 0.8,
+      "stability": 0.73,
+      "grain": 0.0,
+      "margin": 0.0,
+      "floor": 0.0,
+      "debug": 2,
+      "temporal": 0.65
+    },
+    "max_abs": 2.384185791015625e-07,
+    "mean_abs": 4.059470626316397e-08,
+    "allowed": 0.0029993888235092165
+  },
+  {
+    "mode": "spatial",
+    "width": 1,
+    "height": 17,
+    "space": 4,
+    "fast": false,
+    "control": {
+      "preset": 0,
+      "strength": 0.8,
+      "stability": 0.73,
+      "grain": 0.0,
+      "margin": 0.0,
+      "floor": 0.0,
+      "debug": 3,
+      "temporal": 0.65
+    },
+    "max_abs": 0.0,
+    "mean_abs": 0.0,
+    "allowed": 0.0030025760030746463
+  },
+  {
+    "mode": "spatial",
+    "width": 1,
+    "height": 17,
+    "space": 4,
+    "fast": false,
+    "control": {
+      "preset": 0,
+      "strength": 0.8,
+      "stability": 0.73,
+      "grain": 0.0,
+      "margin": 0.0,
+      "floor": 0.0,
+      "debug": 4,
+      "temporal": 0.65
+    },
+    "max_abs": 0.0,
+    "mean_abs": 0.0,
+    "allowed": 0.00392156862745098
+  },
+  {
+    "mode": "spatial",
+    "width": 1,
+    "height": 17,
+    "space": 4,
+    "fast": false,
+    "control": {
+      "preset": 0,
+      "strength": 0.8,
+      "stability": 0.73,
+      "grain": 0.0,
+      "margin": 0.0,
+      "floor": 0.0,
+      "debug": 5,
+      "temporal": 0.65
+    },
+    "max_abs": 3.5762786865234375e-07,
+    "mean_abs": 2.103693397259576e-08,
+    "allowed": 0.00784313725490196
+  },
+  {
+    "mode": "spatial",
+    "width": 1,
+    "height": 17,
+    "space": 1,
+    "fast": true,
+    "control": {
+      "preset": 0,
+      "strength": 0.8,
+      "stability": 0.73,
+      "grain": 0.0,
+      "margin": 0.0,
+      "floor": 0.0,
+      "debug": 0,
+      "temporal": 0.65
+    },
+    "max_abs": 7.450580596923828e-09,
+    "mean_abs": 1.0956736212763829e-10,
+    "allowed": 0.00012958986520767213
+  },
+  {
+    "mode": "spatial",
+    "width": 1,
+    "height": 17,
+    "space": 1,
+    "fast": true,
+    "control": {
+      "preset": 2,
+      "strength": 0.8,
+      "stability": 0.73,
+      "grain": 0.0,
+      "margin": 0.0,
+      "floor": 0.0,
+      "debug": 0,
+      "temporal": 0.65
+    },
+    "max_abs": 5.960464477539063e-08,
+    "mean_abs": 1.9174288823364805e-09,
+    "allowed": 0.000221534783244133
+  },
+  {
+    "mode": "spatial",
+    "width": 1,
+    "height": 17,
+    "space": 1,
+    "fast": true,
+    "control": {
+      "preset": 5,
+      "strength": 0.8,
+      "stability": 0.73,
+      "grain": 0.0,
+      "margin": 0.0,
+      "floor": 0.0,
+      "debug": 0,
+      "temporal": 0.65
+    },
+    "max_abs": 2.9802322387695312e-08,
+    "mean_abs": 9.86106307721002e-10,
+    "allowed": 0.000163084397315979
+  },
+  {
+    "mode": "spatial",
+    "width": 1,
+    "height": 17,
+    "space": 1,
+    "fast": true,
+    "control": {
+      "preset": 0,
+      "strength": 0,
+      "stability": 0.73,
+      "grain": 0.0,
+      "margin": 0.0,
+      "floor": 0.0,
+      "debug": 0,
+      "temporal": 0.65
+    },
+    "max_abs": 0.0,
+    "mean_abs": 0.0,
+    "allowed": 1e-05
+  },
+  {
+    "mode": "spatial",
+    "width": 1,
+    "height": 17,
+    "space": 1,
+    "fast": true,
+    "control": {
+      "preset": 0,
+      "strength": 3,
+      "stability": 0,
+      "grain": 0.0,
+      "margin": 0.2,
+      "floor": 0.05,
+      "debug": 0,
+      "temporal": 0.65
+    },
+    "max_abs": 0.0,
+    "mean_abs": 0.0,
+    "allowed": 0.0007981503105163575
+  },
+  {
+    "mode": "spatial",
+    "width": 1,
+    "height": 17,
+    "space": 1,
+    "fast": true,
+    "control": {
+      "preset": 0,
+      "strength": 0.8,
+      "stability": 0.73,
+      "grain": 0.0,
+      "margin": 0.0,
+      "floor": 0.0,
+      "debug": 1,
+      "temporal": 0.65
+    },
+    "max_abs": 5.960464477539063e-08,
+    "mean_abs": 3.944425230884008e-09,
+    "allowed": 0.0014469595050811768
+  },
+  {
+    "mode": "spatial",
+    "width": 1,
+    "height": 17,
+    "space": 1,
+    "fast": true,
+    "control": {
+      "preset": 0,
+      "strength": 0.8,
+      "stability": 0.73,
+      "grain": 0.0,
+      "margin": 0.0,
+      "floor": 0.0,
+      "debug": 2,
+      "temporal": 0.65
+    },
+    "max_abs": 1.564621925354004e-07,
+    "mean_abs": 1.3476785909460887e-08,
+    "allowed": 0.0028153701519966125
+  },
+  {
+    "mode": "spatial",
+    "width": 1,
+    "height": 17,
+    "space": 1,
+    "fast": true,
+    "control": {
+      "preset": 0,
+      "strength": 0.8,
+      "stability": 0.73,
+      "grain": 0.0,
+      "margin": 0.0,
+      "floor": 0.0,
+      "debug": 3,
+      "temporal": 0.65
+    },
+    "max_abs": 0.0,
+    "mean_abs": 0.0,
+    "allowed": 0.002946959505081177
+  },
+  {
+    "mode": "spatial",
+    "width": 1,
+    "height": 17,
+    "space": 1,
+    "fast": true,
+    "control": {
+      "preset": 0,
+      "strength": 0.8,
+      "stability": 0.73,
+      "grain": 0.0,
+      "margin": 0.0,
+      "floor": 0.0,
+      "debug": 4,
+      "temporal": 0.65
+    },
+    "max_abs": 0.0,
+    "mean_abs": 0.0,
+    "allowed": 0.00392156862745098
+  },
+  {
+    "mode": "spatial",
+    "width": 1,
+    "height": 17,
+    "space": 1,
+    "fast": true,
+    "control": {
+      "preset": 0,
+      "strength": 0.8,
+      "stability": 0.73,
+      "grain": 0.0,
+      "margin": 0.0,
+      "floor": 0.0,
+      "debug": 5,
+      "temporal": 0.65
+    },
+    "max_abs": 5.960464477539063e-08,
+    "mean_abs": 7.888850461768016e-09,
+    "allowed": 0.00784313725490196
+  },
+  {
+    "mode": "spatial",
+    "width": 1,
+    "height": 17,
+    "space": 2,
+    "fast": true,
+    "control": {
+      "preset": 0,
+      "strength": 0.8,
+      "stability": 0.73,
+      "grain": 0.0,
+      "margin": 0.0,
+      "floor": 0.0,
+      "debug": 0,
+      "temporal": 0.65
+    },
+    "max_abs": 9.5367431640625e-06,
+    "mean_abs": 6.863847374916077e-07,
+    "allowed": 0.014707370758056641
+  },
+  {
+    "mode": "spatial",
+    "width": 1,
+    "height": 17,
+    "space": 2,
+    "fast": true,
+    "control": {
+      "preset": 2,
+      "strength": 0.8,
+      "stability": 0.73,
+      "grain": 0.0,
+      "margin": 0.0,
+      "floor": 0.0,
+      "debug": 0,
+      "temporal": 0.65
+    },
+    "max_abs": 7.62939453125e-06,
+    "mean_abs": 6.970127515160129e-07,
+    "allowed": 0.01918654251098633
+  },
+  {
+    "mode": "spatial",
+    "width": 1,
+    "height": 17,
+    "space": 2,
+    "fast": true,
+    "control": {
+      "preset": 5,
+      "strength": 0.8,
+      "stability": 0.73,
+      "grain": 0.0,
+      "margin": 0.0,
+      "floor": 0.0,
+      "debug": 0,
+      "temporal": 0.65
+    },
+    "max_abs": 8.58306884765625e-06,
+    "mean_abs": 5.9062284663014e-07,
+    "allowed": 0.01783865451812744
+  },
+  {
+    "mode": "spatial",
+    "width": 1,
+    "height": 17,
+    "space": 2,
+    "fast": true,
+    "control": {
+      "preset": 0,
+      "strength": 0,
+      "stability": 0.73,
+      "grain": 0.0,
+      "margin": 0.0,
+      "floor": 0.0,
+      "debug": 0,
+      "temporal": 0.65
+    },
+    "max_abs": 0.0,
+    "mean_abs": 0.0,
+    "allowed": 0.002
+  },
+  {
+    "mode": "spatial",
+    "width": 1,
+    "height": 17,
+    "space": 2,
+    "fast": true,
+    "control": {
+      "preset": 0,
+      "strength": 3,
+      "stability": 0,
+      "grain": 0.0,
+      "margin": 0.2,
+      "floor": 0.05,
+      "debug": 0,
+      "temporal": 0.65
+    },
+    "max_abs": 3.814697265625e-06,
+    "mean_abs": 2.0949279644355556e-07,
+    "allowed": 0.028730995178222654
+  },
+  {
+    "mode": "spatial",
+    "width": 1,
+    "height": 17,
+    "space": 2,
+    "fast": true,
+    "control": {
+      "preset": 0,
+      "strength": 0.8,
+      "stability": 0.73,
+      "grain": 0.0,
+      "margin": 0.0,
+      "floor": 0.0,
+      "debug": 1,
+      "temporal": 0.65
+    },
+    "max_abs": 1.7881393432617188e-07,
+    "mean_abs": 1.4462892217181889e-08,
+    "allowed": 0.044456948280334474
+  },
+  {
+    "mode": "spatial",
+    "width": 1,
+    "height": 17,
+    "space": 2,
+    "fast": true,
+    "control": {
+      "preset": 0,
+      "strength": 0.8,
+      "stability": 0.73,
+      "grain": 0.0,
+      "margin": 0.0,
+      "floor": 0.0,
+      "debug": 2,
+      "temporal": 0.65
+    },
+    "max_abs": 2.2351741790771484e-07,
+    "mean_abs": 9.8610621890316e-09,
+    "allowed": 0.04610740089416504
+  },
+  {
+    "mode": "spatial",
+    "width": 1,
+    "height": 17,
+    "space": 2,
+    "fast": true,
+    "control": {
+      "preset": 0,
+      "strength": 0.8,
+      "stability": 0.73,
+      "grain": 0.0,
+      "margin": 0.0,
+      "floor": 0.0,
+      "debug": 3,
+      "temporal": 0.65
+    },
+    "max_abs": 0.0,
+    "mean_abs": 0.0,
+    "allowed": 0.043107400894165045
+  },
+  {
+    "mode": "spatial",
+    "width": 1,
+    "height": 17,
+    "space": 2,
+    "fast": true,
+    "control": {
+      "preset": 0,
+      "strength": 0.8,
+      "stability": 0.73,
+      "grain": 0.0,
+      "margin": 0.0,
+      "floor": 0.0,
+      "debug": 4,
+      "temporal": 0.65
+    },
+    "max_abs": 0.0,
+    "mean_abs": 0.0,
+    "allowed": 0.04610740089416504
+  },
+  {
+    "mode": "spatial",
+    "width": 1,
+    "height": 17,
+    "space": 2,
+    "fast": true,
+    "control": {
+      "preset": 0,
+      "strength": 0.8,
+      "stability": 0.73,
+      "grain": 0.0,
+      "margin": 0.0,
+      "floor": 0.0,
+      "debug": 5,
+      "temporal": 0.65
+    },
+    "max_abs": 7.152557373046875e-07,
+    "mean_abs": 6.311080369414412e-08,
+    "allowed": 0.04577606010437012
+  },
+  {
+    "mode": "spatial",
+    "width": 1,
+    "height": 17,
+    "space": 3,
+    "fast": true,
+    "control": {
+      "preset": 0,
+      "strength": 0.8,
+      "stability": 0.73,
+      "grain": 0.0,
+      "margin": 0.0,
+      "floor": 0.0,
+      "debug": 0,
+      "temporal": 0.65
+    },
+    "max_abs": 8.64267349243164e-06,
+    "mean_abs": 1.4136106756268418e-06,
+    "allowed": 0.00030850518941879276
+  },
+  {
+    "mode": "spatial",
+    "width": 1,
+    "height": 17,
+    "space": 3,
+    "fast": true,
+    "control": {
+      "preset": 2,
+      "strength": 0.8,
+      "stability": 0.73,
+      "grain": 0.0,
+      "margin": 0.0,
+      "floor": 0.0,
+      "debug": 0,
+      "temporal": 0.65
+    },
+    "max_abs": 8.64267349243164e-06,
+    "mean_abs": 1.6242539686572854e-06,
+    "allowed": 0.00035775108337402346
+  },
+  {
+    "mode": "spatial",
+    "width": 1,
+    "height": 17,
+    "space": 3,
+    "fast": true,
+    "control": {
+      "preset": 5,
+      "strength": 0.8,
+      "stability": 0.73,
+      "grain": 0.0,
+      "margin": 0.0,
+      "floor": 0.0,
+      "debug": 0,
+      "temporal": 0.65
+    },
+    "max_abs": 1.245737075805664e-05,
+    "mean_abs": 1.5739077525722678e-06,
+    "allowed": 0.00034280599355697634
+  },
+  {
+    "mode": "spatial",
+    "width": 1,
+    "height": 17,
+    "space": 3,
+    "fast": true,
+    "control": {
+      "preset": 0,
+      "strength": 0,
+      "stability": 0.73,
+      "grain": 0.0,
+      "margin": 0.0,
+      "floor": 0.0,
+      "debug": 0,
+      "temporal": 0.65
+    },
+    "max_abs": 0.0,
+    "mean_abs": 0.0,
+    "allowed": 0.0002
+  },
+  {
+    "mode": "spatial",
+    "width": 1,
+    "height": 17,
+    "space": 3,
+    "fast": true,
+    "control": {
+      "preset": 0,
+      "strength": 3,
+      "stability": 0,
+      "grain": 0.0,
+      "margin": 0.2,
+      "floor": 0.05,
+      "debug": 0,
+      "temporal": 0.65
+    },
+    "max_abs": 6.556510925292969e-06,
+    "mean_abs": 1.0605573379507405e-06,
+    "allowed": 0.00036717010736465454
+  },
+  {
+    "mode": "spatial",
+    "width": 1,
+    "height": 17,
+    "space": 3,
+    "fast": true,
+    "control": {
+      "preset": 0,
+      "strength": 0.8,
+      "stability": 0.73,
+      "grain": 0.0,
+      "margin": 0.0,
+      "floor": 0.0,
+      "debug": 1,
+      "temporal": 0.65
+    },
+    "max_abs": 5.960464477539063e-08,
+    "mean_abs": 6.574041755413873e-09,
+    "allowed": 0.0015060175478458406
+  },
+  {
+    "mode": "spatial",
+    "width": 1,
+    "height": 17,
+    "space": 3,
+    "fast": true,
+    "control": {
+      "preset": 0,
+      "strength": 0.8,
+      "stability": 0.73,
+      "grain": 0.0,
+      "margin": 0.0,
+      "floor": 0.0,
+      "debug": 2,
+      "temporal": 0.65
+    },
+    "max_abs": 6.705522537231445e-07,
+    "mean_abs": 5.19349292460447e-08,
+    "allowed": 0.0026476575255393983
+  },
+  {
+    "mode": "spatial",
+    "width": 1,
+    "height": 17,
+    "space": 3,
+    "fast": true,
+    "control": {
+      "preset": 0,
+      "strength": 0.8,
+      "stability": 0.73,
+      "grain": 0.0,
+      "margin": 0.0,
+      "floor": 0.0,
+      "debug": 3,
+      "temporal": 0.65
+    },
+    "max_abs": 0.0,
+    "mean_abs": 0.0,
+    "allowed": 0.003108600687980652
+  },
+  {
+    "mode": "spatial",
+    "width": 1,
+    "height": 17,
+    "space": 3,
+    "fast": true,
+    "control": {
+      "preset": 0,
+      "strength": 0.8,
+      "stability": 0.73,
+      "grain": 0.0,
+      "margin": 0.0,
+      "floor": 0.0,
+      "debug": 4,
+      "temporal": 0.65
+    },
+    "max_abs": 0.0,
+    "mean_abs": 0.0,
+    "allowed": 0.00392156862745098
+  },
+  {
+    "mode": "spatial",
+    "width": 1,
+    "height": 17,
+    "space": 3,
+    "fast": true,
+    "control": {
+      "preset": 0,
+      "strength": 0.8,
+      "stability": 0.73,
+      "grain": 0.0,
+      "margin": 0.0,
+      "floor": 0.0,
+      "debug": 5,
+      "temporal": 0.65
+    },
+    "max_abs": 1.8477439880371094e-06,
+    "mean_abs": 1.446289132900347e-07,
+    "allowed": 0.00784313725490196
+  },
+  {
+    "mode": "spatial",
+    "width": 1,
+    "height": 17,
+    "space": 4,
+    "fast": true,
+    "control": {
+      "preset": 0,
+      "strength": 0.8,
+      "stability": 0.73,
+      "grain": 0.0,
+      "margin": 0.0,
+      "floor": 0.0,
+      "debug": 0,
+      "temporal": 0.65
+    },
+    "max_abs": 5.960464477539063e-08,
+    "mean_abs": 1.6845982386826108e-09,
+    "allowed": 0.00015493007957935334
+  },
+  {
+    "mode": "spatial",
+    "width": 1,
+    "height": 17,
+    "space": 4,
+    "fast": true,
+    "control": {
+      "preset": 2,
+      "strength": 0.8,
+      "stability": 0.73,
+      "grain": 0.0,
+      "margin": 0.0,
+      "floor": 0.0,
+      "debug": 0,
+      "temporal": 0.65
+    },
+    "max_abs": 5.960464477539063e-08,
+    "mean_abs": 3.0678861673294477e-09,
+    "allowed": 0.0002177481746673584
+  },
+  {
+    "mode": "spatial",
+    "width": 1,
+    "height": 17,
+    "space": 4,
+    "fast": true,
+    "control": {
+      "preset": 5,
+      "strength": 0.8,
+      "stability": 0.73,
+      "grain": 0.0,
+      "margin": 0.0,
+      "floor": 0.0,
+      "debug": 0,
+      "temporal": 0.65
+    },
+    "max_abs": 5.960464477539063e-08,
+    "mean_abs": 2.636464602190358e-09,
+    "allowed": 0.0001739087200164795
+  },
+  {
+    "mode": "spatial",
+    "width": 1,
+    "height": 17,
+    "space": 4,
+    "fast": true,
+    "control": {
+      "preset": 0,
+      "strength": 0,
+      "stability": 0.73,
+      "grain": 0.0,
+      "margin": 0.0,
+      "floor": 0.0,
+      "debug": 0,
+      "temporal": 0.65
+    },
+    "max_abs": 0.0,
+    "mean_abs": 0.0,
+    "allowed": 1e-05
+  },
+  {
+    "mode": "spatial",
+    "width": 1,
+    "height": 17,
+    "space": 4,
+    "fast": true,
+    "control": {
+      "preset": 0,
+      "strength": 3,
+      "stability": 0,
+      "grain": 0.0,
+      "margin": 0.2,
+      "floor": 0.05,
+      "debug": 0,
+      "temporal": 0.65
+    },
+    "max_abs": 5.960464477539063e-08,
+    "mean_abs": 2.958318701118401e-09,
+    "allowed": 0.00035112548828125005
+  },
+  {
+    "mode": "spatial",
+    "width": 1,
+    "height": 17,
+    "space": 4,
+    "fast": true,
+    "control": {
+      "preset": 0,
+      "strength": 0.8,
+      "stability": 0.73,
+      "grain": 0.0,
+      "margin": 0.0,
+      "floor": 0.0,
+      "debug": 1,
+      "temporal": 0.65
+    },
+    "max_abs": 5.960464477539063e-08,
+    "mean_abs": 3.944425230884008e-09,
+    "allowed": 0.0015068278408050537
+  },
+  {
+    "mode": "spatial",
+    "width": 1,
+    "height": 17,
+    "space": 4,
+    "fast": true,
+    "control": {
+      "preset": 0,
+      "strength": 0.8,
+      "stability": 0.73,
+      "grain": 0.0,
+      "margin": 0.0,
+      "floor": 0.0,
+      "debug": 2,
+      "temporal": 0.65
+    },
+    "max_abs": 3.725290298461914e-07,
+    "mean_abs": 2.2351741790771484e-08,
+    "allowed": 0.002026728460788727
+  },
+  {
+    "mode": "spatial",
+    "width": 1,
+    "height": 17,
+    "space": 4,
+    "fast": true,
+    "control": {
+      "preset": 0,
+      "strength": 0.8,
+      "stability": 0.73,
+      "grain": 0.0,
+      "margin": 0.0,
+      "floor": 0.0,
+      "debug": 3,
+      "temporal": 0.65
+    },
+    "max_abs": 0.0,
+    "mean_abs": 0.0,
+    "allowed": 0.0030025760030746463
+  },
+  {
+    "mode": "spatial",
+    "width": 1,
+    "height": 17,
+    "space": 4,
+    "fast": true,
+    "control": {
+      "preset": 0,
+      "strength": 0.8,
+      "stability": 0.73,
+      "grain": 0.0,
+      "margin": 0.0,
+      "floor": 0.0,
+      "debug": 4,
+      "temporal": 0.65
+    },
+    "max_abs": 0.0,
+    "mean_abs": 0.0,
+    "allowed": 0.00392156862745098
+  },
+  {
+    "mode": "spatial",
+    "width": 1,
+    "height": 17,
+    "space": 4,
+    "fast": true,
+    "control": {
+      "preset": 0,
+      "strength": 0.8,
+      "stability": 0.73,
+      "grain": 0.0,
+      "margin": 0.0,
+      "floor": 0.0,
+      "debug": 5,
+      "temporal": 0.65
+    },
+    "max_abs": 1.1920928955078125e-07,
+    "mean_abs": 1.051846698629788e-08,
+    "allowed": 0.00784313725490196
+  },
+  {
+    "mode": "spatial",
+    "width": 1,
+    "height": 17,
+    "space": 1,
+    "fast": 2,
+    "control": {
+      "preset": 0,
+      "strength": 0.8,
+      "stability": 0.73,
+      "grain": 0.0,
+      "margin": 0.0,
+      "floor": 0.0,
+      "debug": 0,
+      "temporal": 0.65
+    },
+    "max_abs": 5.960464477539063e-08,
+    "mean_abs": 1.383287928646837e-09,
+    "allowed": 0.0002515055632591248
+  },
+  {
+    "mode": "spatial",
+    "width": 1,
+    "height": 17,
+    "space": 1,
+    "fast": 2,
+    "control": {
+      "preset": 2,
+      "strength": 0.8,
+      "stability": 0.73,
+      "grain": 0.0,
+      "margin": 0.0,
+      "floor": 0.0,
+      "debug": 0,
+      "temporal": 0.65
+    },
+    "max_abs": 3.725290298461914e-09,
+    "mean_abs": 5.4783681063819145e-11,
+    "allowed": 0.0003071213459968567
+  },
+  {
+    "mode": "spatial",
+    "width": 1,
+    "height": 17,
+    "space": 1,
+    "fast": 2,
+    "control": {
+      "preset": 5,
+      "strength": 0.8,
+      "stability": 0.73,
+      "grain": 0.0,
+      "margin": 0.0,
+      "floor": 0.0,
+      "debug": 0,
+      "temporal": 0.65
+    },
+    "max_abs": 9.313225746154785e-10,
+    "mean_abs": 1.3695920265954786e-11,
+    "allowed": 0.000282662103176117
+  },
+  {
+    "mode": "spatial",
+    "width": 1,
+    "height": 17,
+    "space": 1,
+    "fast": 2,
+    "control": {
+      "preset": 0,
+      "strength": 0,
+      "stability": 0.73,
+      "grain": 0.0,
+      "margin": 0.0,
+      "floor": 0.0,
+      "debug": 0,
+      "temporal": 0.65
+    },
+    "max_abs": 0.0,
+    "mean_abs": 0.0,
+    "allowed": 1e-05
+  },
+  {
+    "mode": "spatial",
+    "width": 1,
+    "height": 17,
+    "space": 1,
+    "fast": 2,
+    "control": {
+      "preset": 0,
+      "strength": 3,
+      "stability": 0,
+      "grain": 0.0,
+      "margin": 0.2,
+      "floor": 0.05,
+      "debug": 0,
+      "temporal": 0.65
+    },
+    "max_abs": 5.960464477539063e-08,
+    "mean_abs": 1.972212615442004e-09,
+    "allowed": 0.0008131479716300964
+  },
+  {
+    "mode": "spatial",
+    "width": 1,
+    "height": 17,
+    "space": 1,
+    "fast": 2,
+    "control": {
+      "preset": 0,
+      "strength": 0.8,
+      "stability": 0.73,
+      "grain": 0.0,
+      "margin": 0.0,
+      "floor": 0.0,
+      "debug": 1,
+      "temporal": 0.65
+    },
+    "max_abs": 5.960464477539063e-08,
+    "mean_abs": 7.888850461768016e-09,
+    "allowed": 0.0013888306713104248
+  },
+  {
+    "mode": "spatial",
+    "width": 1,
+    "height": 17,
+    "space": 1,
+    "fast": 2,
+    "control": {
+      "preset": 0,
+      "strength": 0.8,
+      "stability": 0.73,
+      "grain": 0.0,
+      "margin": 0.0,
+      "floor": 0.0,
+      "debug": 2,
+      "temporal": 0.65
+    },
+    "max_abs": 0.0,
+    "mean_abs": 0.0,
+    "allowed": 0.002946959505081177
+  },
+  {
+    "mode": "spatial",
+    "width": 1,
+    "height": 17,
+    "space": 1,
+    "fast": 2,
+    "control": {
+      "preset": 0,
+      "strength": 0.8,
+      "stability": 0.73,
+      "grain": 0.0,
+      "margin": 0.0,
+      "floor": 0.0,
+      "debug": 3,
+      "temporal": 0.65
+    },
+    "max_abs": 0.0,
+    "mean_abs": 0.0,
+    "allowed": 0.002946959505081177
+  },
+  {
+    "mode": "spatial",
+    "width": 1,
+    "height": 17,
+    "space": 1,
+    "fast": 2,
+    "control": {
+      "preset": 0,
+      "strength": 0.8,
+      "stability": 0.73,
+      "grain": 0.0,
+      "margin": 0.0,
+      "floor": 0.0,
+      "debug": 4,
+      "temporal": 0.65
+    },
+    "max_abs": 0.0,
+    "mean_abs": 0.0,
+    "allowed": 0.00392156862745098
+  },
+  {
+    "mode": "spatial",
+    "width": 1,
+    "height": 17,
+    "space": 1,
+    "fast": 2,
+    "control": {
+      "preset": 0,
+      "strength": 0.8,
+      "stability": 0.73,
+      "grain": 0.0,
+      "margin": 0.0,
+      "floor": 0.0,
+      "debug": 5,
+      "temporal": 0.65
+    },
+    "max_abs": 2.980232238769531e-07,
+    "mean_abs": 6.837003496684702e-08,
+    "allowed": 0.00784313725490196
+  },
+  {
+    "mode": "spatial",
+    "width": 1,
+    "height": 17,
+    "space": 2,
+    "fast": 2,
+    "control": {
+      "preset": 0,
+      "strength": 0.8,
+      "stability": 0.73,
+      "grain": 0.0,
+      "margin": 0.0,
+      "floor": 0.0,
+      "debug": 0,
+      "temporal": 0.65
+    },
+    "max_abs": 9.5367431640625e-06,
+    "mean_abs": 6.686348115181318e-07,
+    "allowed": 0.01967432403564453
+  },
+  {
+    "mode": "spatial",
+    "width": 1,
+    "height": 17,
+    "space": 2,
+    "fast": 2,
+    "control": {
+      "preset": 2,
+      "strength": 0.8,
+      "stability": 0.73,
+      "grain": 0.0,
+      "margin": 0.0,
+      "floor": 0.0,
+      "debug": 0,
+      "temporal": 0.65
+    },
+    "max_abs": 4.76837158203125e-06,
+    "mean_abs": 5.059272893959132e-07,
+    "allowed": 0.020816644668579104
+  },
+  {
+    "mode": "spatial",
+    "width": 1,
+    "height": 17,
+    "space": 2,
+    "fast": 2,
+    "control": {
+      "preset": 5,
+      "strength": 0.8,
+      "stability": 0.73,
+      "grain": 0.0,
+      "margin": 0.0,
+      "floor": 0.0,
+      "debug": 0,
+      "temporal": 0.65
+    },
+    "max_abs": 1.049041748046875e-05,
+    "mean_abs": 5.377565912567661e-07,
+    "allowed": 0.021370361328125004
+  },
+  {
+    "mode": "spatial",
+    "width": 1,
+    "height": 17,
+    "space": 2,
+    "fast": 2,
+    "control": {
+      "preset": 0,
+      "strength": 0,
+      "stability": 0.73,
+      "grain": 0.0,
+      "margin": 0.0,
+      "floor": 0.0,
+      "debug": 0,
+      "temporal": 0.65
+    },
+    "max_abs": 0.0,
+    "mean_abs": 0.0,
+    "allowed": 0.002
+  },
+  {
+    "mode": "spatial",
+    "width": 1,
+    "height": 17,
+    "space": 2,
+    "fast": 2,
+    "control": {
+      "preset": 0,
+      "strength": 3,
+      "stability": 0,
+      "grain": 0.0,
+      "margin": 0.2,
+      "floor": 0.05,
+      "debug": 0,
+      "temporal": 0.65
+    },
+    "max_abs": 3.814697265625e-06,
+    "mean_abs": 1.860453835433873e-07,
+    "allowed": 0.028730995178222654
+  },
+  {
+    "mode": "spatial",
+    "width": 1,
+    "height": 17,
+    "space": 2,
+    "fast": 2,
+    "control": {
+      "preset": 0,
+      "strength": 0.8,
+      "stability": 0.73,
+      "grain": 0.0,
+      "margin": 0.0,
+      "floor": 0.0,
+      "debug": 1,
+      "temporal": 0.65
+    },
+    "max_abs": 1.7881393432617188e-07,
+    "mean_abs": 2.103693397259576e-08,
+    "allowed": 0.04449228191375733
+  },
+  {
+    "mode": "spatial",
+    "width": 1,
+    "height": 17,
+    "space": 2,
+    "fast": 2,
+    "control": {
+      "preset": 0,
+      "strength": 0.8,
+      "stability": 0.73,
+      "grain": 0.0,
+      "margin": 0.0,
+      "floor": 0.0,
+      "debug": 2,
+      "temporal": 0.65
+    },
+    "max_abs": 0.0,
+    "mean_abs": 0.0,
+    "allowed": 0.043107400894165045
+  },
+  {
+    "mode": "spatial",
+    "width": 1,
+    "height": 17,
+    "space": 2,
+    "fast": 2,
+    "control": {
+      "preset": 0,
+      "strength": 0.8,
+      "stability": 0.73,
+      "grain": 0.0,
+      "margin": 0.0,
+      "floor": 0.0,
+      "debug": 3,
+      "temporal": 0.65
+    },
+    "max_abs": 0.0,
+    "mean_abs": 0.0,
+    "allowed": 0.043107400894165045
+  },
+  {
+    "mode": "spatial",
+    "width": 1,
+    "height": 17,
+    "space": 2,
+    "fast": 2,
+    "control": {
+      "preset": 0,
+      "strength": 0.8,
+      "stability": 0.73,
+      "grain": 0.0,
+      "margin": 0.0,
+      "floor": 0.0,
+      "debug": 4,
+      "temporal": 0.65
+    },
+    "max_abs": 0.0,
+    "mean_abs": 0.0,
+    "allowed": 0.04610740089416504
+  },
+  {
+    "mode": "spatial",
+    "width": 1,
+    "height": 17,
+    "space": 2,
+    "fast": 2,
+    "control": {
+      "preset": 0,
+      "strength": 0.8,
+      "stability": 0.73,
+      "grain": 0.0,
+      "margin": 0.0,
+      "floor": 0.0,
+      "debug": 5,
+      "temporal": 0.65
+    },
+    "max_abs": 2.4437904357910156e-06,
+    "mean_abs": 2.392951330421056e-07,
+    "allowed": 0.043705271720886237
+  },
+  {
+    "mode": "spatial",
+    "width": 1,
+    "height": 17,
+    "space": 3,
+    "fast": 2,
+    "control": {
+      "preset": 0,
+      "strength": 0.8,
+      "stability": 0.73,
+      "grain": 0.0,
+      "margin": 0.0,
+      "floor": 0.0,
+      "debug": 0,
+      "temporal": 0.65
+    },
+    "max_abs": 1.3828277587890625e-05,
+    "mean_abs": 2.619399538161815e-06,
+    "allowed": 0.00035672969818115234
+  },
+  {
+    "mode": "spatial",
+    "width": 1,
+    "height": 17,
+    "space": 3,
+    "fast": 2,
+    "control": {
+      "preset": 2,
+      "strength": 0.8,
+      "stability": 0.73,
+      "grain": 0.0,
+      "margin": 0.0,
+      "floor": 0.0,
+      "debug": 0,
+      "temporal": 0.65
+    },
+    "max_abs": 1.0967254638671875e-05,
+    "mean_abs": 2.072001052511041e-06,
+    "allowed": 0.00035775108337402346
+  },
+  {
+    "mode": "spatial",
+    "width": 1,
+    "height": 17,
+    "space": 3,
+    "fast": 2,
+    "control": {
+      "preset": 5,
+      "strength": 0.8,
+      "stability": 0.73,
+      "grain": 0.0,
+      "margin": 0.0,
+      "floor": 0.0,
+      "debug": 0,
+      "temporal": 0.65
+    },
+    "max_abs": 1.3828277587890625e-05,
+    "mean_abs": 1.9277008505014237e-06,
+    "allowed": 0.00035775108337402346
+  },
+  {
+    "mode": "spatial",
+    "width": 1,
+    "height": 17,
+    "space": 3,
+    "fast": 2,
+    "control": {
+      "preset": 0,
+      "strength": 0,
+      "stability": 0.73,
+      "grain": 0.0,
+      "margin": 0.0,
+      "floor": 0.0,
+      "debug": 0,
+      "temporal": 0.65
+    },
+    "max_abs": 0.0,
+    "mean_abs": 0.0,
+    "allowed": 0.0002
+  },
+  {
+    "mode": "spatial",
+    "width": 1,
+    "height": 17,
+    "space": 3,
+    "fast": 2,
+    "control": {
+      "preset": 0,
+      "strength": 3,
+      "stability": 0,
+      "grain": 0.0,
+      "margin": 0.2,
+      "floor": 0.05,
+      "debug": 0,
+      "temporal": 0.65
+    },
+    "max_abs": 6.556510925292969e-06,
+    "mean_abs": 1.399449160999211e-06,
+    "allowed": 0.00036717278957366944
+  },
+  {
+    "mode": "spatial",
+    "width": 1,
+    "height": 17,
+    "space": 3,
+    "fast": 2,
+    "control": {
+      "preset": 0,
+      "strength": 0.8,
+      "stability": 0.73,
+      "grain": 0.0,
+      "margin": 0.0,
+      "floor": 0.0,
+      "debug": 1,
+      "temporal": 0.65
+    },
+    "max_abs": 2.384185791015625e-07,
+    "mean_abs": 1.4462892217181889e-08,
+    "allowed": 0.0015358383476734162
+  },
+  {
+    "mode": "spatial",
+    "width": 1,
+    "height": 17,
+    "space": 3,
+    "fast": 2,
+    "control": {
+      "preset": 0,
+      "strength": 0.8,
+      "stability": 0.73,
+      "grain": 0.0,
+      "margin": 0.0,
+      "floor": 0.0,
+      "debug": 2,
+      "temporal": 0.65
+    },
+    "max_abs": 0.0,
+    "mean_abs": 0.0,
+    "allowed": 0.003108600687980652
+  },
+  {
+    "mode": "spatial",
+    "width": 1,
+    "height": 17,
+    "space": 3,
+    "fast": 2,
+    "control": {
+      "preset": 0,
+      "strength": 0.8,
+      "stability": 0.73,
+      "grain": 0.0,
+      "margin": 0.0,
+      "floor": 0.0,
+      "debug": 3,
+      "temporal": 0.65
+    },
+    "max_abs": 0.0,
+    "mean_abs": 0.0,
+    "allowed": 0.003108600687980652
+  },
+  {
+    "mode": "spatial",
+    "width": 1,
+    "height": 17,
+    "space": 3,
+    "fast": 2,
+    "control": {
+      "preset": 0,
+      "strength": 0.8,
+      "stability": 0.73,
+      "grain": 0.0,
+      "margin": 0.0,
+      "floor": 0.0,
+      "debug": 4,
+      "temporal": 0.65
+    },
+    "max_abs": 0.0,
+    "mean_abs": 0.0,
+    "allowed": 0.00392156862745098
+  },
+  {
+    "mode": "spatial",
+    "width": 1,
+    "height": 17,
+    "space": 3,
+    "fast": 2,
+    "control": {
+      "preset": 0,
+      "strength": 0.8,
+      "stability": 0.73,
+      "grain": 0.0,
+      "margin": 0.0,
+      "floor": 0.0,
+      "debug": 5,
+      "temporal": 0.65
+    },
+    "max_abs": 7.748603820800781e-07,
+    "mean_abs": 9.992543681391908e-08,
+    "allowed": 0.00784313725490196
+  },
+  {
+    "mode": "spatial",
+    "width": 1,
+    "height": 17,
+    "space": 4,
+    "fast": 2,
+    "control": {
+      "preset": 0,
+      "strength": 0.8,
+      "stability": 0.73,
+      "grain": 0.0,
+      "margin": 0.0,
+      "floor": 0.0,
+      "debug": 0,
+      "temporal": 0.65
+    },
+    "max_abs": 5.960464477539063e-08,
+    "mean_abs": 4.019752530837195e-09,
+    "allowed": 0.00023563600540161132
+  },
+  {
+    "mode": "spatial",
+    "width": 1,
+    "height": 17,
+    "space": 4,
+    "fast": 2,
+    "control": {
+      "preset": 2,
+      "strength": 0.8,
+      "stability": 0.73,
+      "grain": 0.0,
+      "margin": 0.0,
+      "floor": 0.0,
+      "debug": 0,
+      "temporal": 0.65
+    },
+    "max_abs": 5.960464477539063e-08,
+    "mean_abs": 4.933955466412954e-09,
+    "allowed": 0.00029889822959899907
+  },
+  {
+    "mode": "spatial",
+    "width": 1,
+    "height": 17,
+    "space": 4,
+    "fast": 2,
+    "control": {
+      "preset": 5,
+      "strength": 0.8,
+      "stability": 0.73,
+      "grain": 0.0,
+      "margin": 0.0,
+      "floor": 0.0,
+      "debug": 0,
+      "temporal": 0.65
+    },
+    "max_abs": 5.960464477539063e-08,
+    "mean_abs": 3.5061555880844253e-09,
+    "allowed": 0.0002601819729804993
+  },
+  {
+    "mode": "spatial",
+    "width": 1,
+    "height": 17,
+    "space": 4,
+    "fast": 2,
+    "control": {
+      "preset": 0,
+      "strength": 0,
+      "stability": 0.73,
+      "grain": 0.0,
+      "margin": 0.0,
+      "floor": 0.0,
+      "debug": 0,
+      "temporal": 0.65
+    },
+    "max_abs": 0.0,
+    "mean_abs": 0.0,
+    "allowed": 1e-05
+  },
+  {
+    "mode": "spatial",
+    "width": 1,
+    "height": 17,
+    "space": 4,
+    "fast": 2,
+    "control": {
+      "preset": 0,
+      "strength": 3,
+      "stability": 0,
+      "grain": 0.0,
+      "margin": 0.2,
+      "floor": 0.05,
+      "debug": 0,
+      "temporal": 0.65
+    },
+    "max_abs": 5.960464477539063e-08,
+    "mean_abs": 2.5748330134689468e-09,
+    "allowed": 0.00035112548828125005
+  },
+  {
+    "mode": "spatial",
+    "width": 1,
+    "height": 17,
+    "space": 4,
+    "fast": 2,
+    "control": {
+      "preset": 0,
+      "strength": 0.8,
+      "stability": 0.73,
+      "grain": 0.0,
+      "margin": 0.0,
+      "floor": 0.0,
+      "debug": 1,
+      "temporal": 0.65
+    },
+    "max_abs": 1.7881393432617188e-07,
+    "mean_abs": 7.888850461768016e-09,
+    "allowed": 0.0015804773664474488
+  },
+  {
+    "mode": "spatial",
+    "width": 1,
+    "height": 17,
+    "space": 4,
+    "fast": 2,
+    "control": {
+      "preset": 0,
+      "strength": 0.8,
+      "stability": 0.73,
+      "grain": 0.0,
+      "margin": 0.0,
+      "floor": 0.0,
+      "debug": 2,
+      "temporal": 0.65
+    },
+    "max_abs": 0.0,
+    "mean_abs": 0.0,
+    "allowed": 0.0030025760030746463
+  },
+  {
+    "mode": "spatial",
+    "width": 1,
+    "height": 17,
+    "space": 4,
+    "fast": 2,
+    "control": {
+      "preset": 0,
+      "strength": 0.8,
+      "stability": 0.73,
+      "grain": 0.0,
+      "margin": 0.0,
+      "floor": 0.0,
+      "debug": 3,
+      "temporal": 0.65
+    },
+    "max_abs": 0.0,
+    "mean_abs": 0.0,
+    "allowed": 0.0030025760030746463
+  },
+  {
+    "mode": "spatial",
+    "width": 1,
+    "height": 17,
+    "space": 4,
+    "fast": 2,
+    "control": {
+      "preset": 0,
+      "strength": 0.8,
+      "stability": 0.73,
+      "grain": 0.0,
+      "margin": 0.0,
+      "floor": 0.0,
+      "debug": 4,
+      "temporal": 0.65
+    },
+    "max_abs": 0.0,
+    "mean_abs": 0.0,
+    "allowed": 0.00392156862745098
+  },
+  {
+    "mode": "spatial",
+    "width": 1,
+    "height": 17,
+    "space": 4,
+    "fast": 2,
+    "control": {
+      "preset": 0,
+      "strength": 0.8,
+      "stability": 0.73,
+      "grain": 0.0,
+      "margin": 0.0,
+      "floor": 0.0,
+      "debug": 5,
+      "temporal": 0.65
+    },
+    "max_abs": 3.5762786865234375e-07,
+    "mean_abs": 7.88884975122528e-08,
+    "allowed": 0.00784313725490196
+  },
+  {
+    "mode": "spatial regional",
+    "width": 131,
+    "height": 97,
+    "space": 1,
+    "fast": false,
+    "control": {
+      "preset": 0,
+      "strength": 0.8,
+      "stability": 0.73,
+      "grain": 0.0,
+      "margin": 0.0,
+      "floor": 0.0,
+      "debug": 0,
+      "temporal": 0.65
+    },
+    "max_abs": 8.046627044677734e-05,
+    "mean_abs": 9.433037462258653e-07,
+    "allowed": 0.00022185731887817384
+  },
+  {
+    "mode": "spatial regional",
+    "width": 131,
+    "height": 97,
+    "space": 1,
+    "fast": false,
+    "control": {
+      "preset": 2,
+      "strength": 0.8,
+      "stability": 0.73,
+      "grain": 0.0,
+      "margin": 0.0,
+      "floor": 0.0,
+      "debug": 0,
+      "temporal": 0.65
+    },
+    "max_abs": 0.00012087821960449219,
+    "mean_abs": 1.375612782794633e-06,
+    "allowed": 0.00032709164381027224
+  },
+  {
+    "mode": "spatial regional",
+    "width": 131,
+    "height": 97,
+    "space": 1,
+    "fast": false,
+    "control": {
+      "preset": 0,
+      "strength": 4,
+      "stability": 0,
+      "grain": 0.0,
+      "margin": 0.0,
+      "floor": 0.0,
+      "debug": 0,
+      "temporal": 0.65
+    },
+    "max_abs": 0.0001589655876159668,
+    "mean_abs": 1.0039658491223236e-06,
+    "allowed": 0.0006103775298595429
+  },
+  {
+    "mode": "spatial regional",
+    "width": 131,
+    "height": 97,
+    "space": 1,
+    "fast": true,
+    "control": {
+      "preset": 0,
+      "strength": 0.8,
+      "stability": 0.73,
+      "grain": 0.0,
+      "margin": 0.0,
+      "floor": 0.0,
+      "debug": 0,
+      "temporal": 0.65
+    },
+    "max_abs": 9.104609489440918e-05,
+    "mean_abs": 8.873564070199791e-07,
+    "allowed": 0.00022736174821853637
+  },
+  {
+    "mode": "spatial regional",
+    "width": 131,
+    "height": 97,
+    "space": 1,
+    "fast": true,
+    "control": {
+      "preset": 2,
+      "strength": 0.8,
+      "stability": 0.73,
+      "grain": 0.0,
+      "margin": 0.0,
+      "floor": 0.0,
+      "debug": 0,
+      "temporal": 0.65
+    },
+    "max_abs": 0.00014284253120422363,
+    "mean_abs": 1.3261775393402786e-06,
+    "allowed": 0.00033204952836036686
+  },
+  {
+    "mode": "spatial regional",
+    "width": 131,
+    "height": 97,
+    "space": 1,
+    "fast": true,
+    "control": {
+      "preset": 0,
+      "strength": 4,
+      "stability": 0,
+      "grain": 0.0,
+      "margin": 0.0,
+      "floor": 0.0,
+      "debug": 0,
+      "temporal": 0.65
+    },
+    "max_abs": 0.0001570284366607666,
+    "mean_abs": 9.336853281638469e-07,
+    "allowed": 0.0006200209206342698
+  },
+  {
+    "mode": "spatial regional",
+    "width": 131,
+    "height": 97,
+    "space": 1,
+    "fast": 2,
+    "control": {
+      "preset": 0,
+      "strength": 0.8,
+      "stability": 0.73,
+      "grain": 0.0,
+      "margin": 0.0,
+      "floor": 0.0,
+      "debug": 0,
+      "temporal": 0.65
+    },
+    "max_abs": 3.552436828613281e-05,
+    "mean_abs": 4.5923883362775086e-07,
+    "allowed": 0.00022625488996505738
+  },
+  {
+    "mode": "spatial regional",
+    "width": 131,
+    "height": 97,
+    "space": 1,
+    "fast": 2,
+    "control": {
+      "preset": 2,
+      "strength": 0.8,
+      "stability": 0.73,
+      "grain": 0.0,
+      "margin": 0.0,
+      "floor": 0.0,
+      "debug": 0,
+      "temporal": 0.65
+    },
+    "max_abs": 6.398558616638184e-05,
+    "mean_abs": 6.011601954014623e-07,
+    "allowed": 0.00031678302049636844
+  },
+  {
+    "mode": "spatial regional",
+    "width": 131,
+    "height": 97,
+    "space": 1,
+    "fast": 2,
+    "control": {
+      "preset": 0,
+      "strength": 4,
+      "stability": 0,
+      "grain": 0.0,
+      "margin": 0.0,
+      "floor": 0.0,
+      "debug": 0,
+      "temporal": 0.65
+    },
+    "max_abs": 0.00013530254364013672,
+    "mean_abs": 4.4267673615649983e-07,
+    "allowed": 0.0005057199692726135
+  },
+  {
+    "mode": "spatial fixed",
+    "width": 131,
+    "height": 97,
+    "space": 1,
+    "fast": false,
+    "control": {
+      "preset": 0,
+      "strength": 0.8,
+      "stability": 0.73,
+      "grain": 0.0,
+      "margin": 0.0,
+      "floor": 0.0,
+      "debug": 0,
+      "temporal": 0.65
+    },
+    "max_abs": 2.384185791015625e-07,
+    "mean_abs": 6.294910814830246e-09
+  },
+  {
+    "mode": "spatial fixed",
+    "width": 131,
+    "height": 97,
+    "space": 1,
+    "fast": false,
+    "control": {
+      "preset": 2,
+      "strength": 0.8,
+      "stability": 0.73,
+      "grain": 0.0,
+      "margin": 0.0,
+      "floor": 0.0,
+      "debug": 0,
+      "temporal": 0.65
+    },
+    "max_abs": 5.066394805908203e-07,
+    "mean_abs": 1.2373902791296132e-08
+  },
+  {
+    "mode": "spatial fixed",
+    "width": 131,
+    "height": 97,
+    "space": 1,
+    "fast": true,
+    "control": {
+      "preset": 0,
+      "strength": 0.8,
+      "stability": 0.73,
+      "grain": 0.0,
+      "margin": 0.0,
+      "floor": 0.0,
+      "debug": 0,
+      "temporal": 0.65
+    },
+    "max_abs": 2.086162567138672e-07,
+    "mean_abs": 6.501594373986563e-09
+  },
+  {
+    "mode": "spatial fixed",
+    "width": 131,
+    "height": 97,
+    "space": 1,
+    "fast": true,
+    "control": {
+      "preset": 2,
+      "strength": 0.8,
+      "stability": 0.73,
+      "grain": 0.0,
+      "margin": 0.0,
+      "floor": 0.0,
+      "debug": 0,
+      "temporal": 0.65
+    },
+    "max_abs": 4.76837158203125e-07,
+    "mean_abs": 1.3024590295174221e-08
+  },
+  {
+    "mode": "spatial fixed",
+    "width": 131,
+    "height": 97,
+    "space": 1,
+    "fast": 2,
+    "control": {
+      "preset": 0,
+      "strength": 0.8,
+      "stability": 0.73,
+      "grain": 0.0,
+      "margin": 0.0,
+      "floor": 0.0,
+      "debug": 0,
+      "temporal": 0.65
+    },
+    "max_abs": 3.5762786865234375e-07,
+    "mean_abs": 1.0571944208948025e-08
+  },
+  {
+    "mode": "spatial fixed",
+    "width": 131,
+    "height": 97,
+    "space": 1,
+    "fast": 2,
+    "control": {
+      "preset": 2,
+      "strength": 0.8,
+      "stability": 0.73,
+      "grain": 0.0,
+      "margin": 0.0,
+      "floor": 0.0,
+      "debug": 0,
+      "temporal": 0.65
+    },
+    "max_abs": 8.344650268554688e-07,
+    "mean_abs": 1.860358445071597e-08
+  },
+  {
+    "mode": "two pass",
+    "width": 73,
+    "height": 55,
+    "frames": 12,
+    "space": 1,
+    "fast": false,
+    "max_abs": 3.0517578125e-05,
+    "mean_abs": 2.0611258477742922e-08,
+    "alpha_max_abs": 5.960464477539063e-08,
+    "image_max_abs": 3.0517578125e-05,
+    "confidence_debug_max_abs": 1.1920928955078125e-07
+  },
+  {
+    "mode": "two pass",
+    "width": 73,
+    "height": 55,
+    "frames": 12,
+    "space": 1,
+    "fast": true,
+    "max_abs": 0.0001220703125,
+    "mean_abs": 2.8345473523927467e-08,
+    "alpha_max_abs": 5.960464477539063e-08,
+    "image_max_abs": 3.0517578125e-05,
+    "confidence_debug_max_abs": 0.0001220703125
+  },
+  {
+    "mode": "two pass",
+    "width": 73,
+    "height": 55,
+    "frames": 12,
+    "space": 2,
+    "fast": false,
+    "max_abs": 0.00048828125,
+    "mean_abs": 2.606433042728895e-07,
+    "alpha_max_abs": 0.0,
+    "image_max_abs": 0.00048613548278808594,
+    "confidence_debug_max_abs": 0.00048828125
+  },
+  {
+    "mode": "two pass",
+    "width": 73,
+    "height": 55,
+    "frames": 12,
+    "space": 3,
+    "fast": true,
+    "max_abs": 0.00048828125,
+    "mean_abs": 2.474938355589984e-06,
+    "alpha_max_abs": 0.0,
+    "image_max_abs": 2.1338462829589844e-05,
+    "confidence_debug_max_abs": 0.00048828125
+  },
+  {
+    "mode": "two pass",
+    "width": 73,
+    "height": 55,
+    "frames": 12,
+    "space": 4,
+    "fast": false,
+    "max_abs": 0.000244140625,
+    "mean_abs": 1.4443384266371595e-08,
+    "alpha_max_abs": 0.0,
+    "image_max_abs": 1.8656253814697266e-05,
+    "confidence_debug_max_abs": 0.000244140625
+  }
+]

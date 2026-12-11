@@ -1,0 +1,1302 @@
+{
+"split": "qrisp_fresh",
+"accepted": 54,
+"tiles": [
+{
+"scene": "SciFifacility",
+"segment": "0001",
+"tile": [
+192,
+284
+],
+"dy": 0.12158293200178376,
+"dx": 0.18797204559152048,
+"lowpass_rmse": 8.43233747407794,
+"accepted": false
+},
+{
+"scene": "SciFifacility",
+"segment": "0001",
+"tile": [
+704,
+284
+],
+"dy": -0.010250167098126671,
+"dx": 0.2914883132664636,
+"lowpass_rmse": 10.527061522006989,
+"accepted": false
+},
+{
+"scene": "SciFifacility",
+"segment": "0001",
+"tile": [
+1216,
+284
+],
+"dy": 0.003598804109284056,
+"dx": 0.14886154145334698,
+"lowpass_rmse": 12.256880700588226,
+"accepted": false
+},
+{
+"scene": "SciFifacility",
+"segment": "0006",
+"tile": [
+192,
+284
+],
+"dy": 0.07245400065028687,
+"dx": -0.02930906327898287,
+"lowpass_rmse": 8.951181583106518,
+"accepted": false
+},
+{
+"scene": "SciFifacility",
+"segment": "0006",
+"tile": [
+704,
+284
+],
+"dy": 0.06345194162258638,
+"dx": -0.14150681541001753,
+"lowpass_rmse": 10.852338317781687,
+"accepted": false
+},
+{
+"scene": "SciFifacility",
+"segment": "0006",
+"tile": [
+1216,
+284
+],
+"dy": -0.1332444149373991,
+"dx": -0.20264445710428242,
+"lowpass_rmse": 4.871545694768429,
+"accepted": true
+},
+{
+"scene": "SciFifacility",
+"segment": "0014",
+"tile": [
+192,
+284
+],
+"dy": 0.021046013212456974,
+"dx": -0.1675090972763803,
+"lowpass_rmse": 7.359476443380117,
+"accepted": false
+},
+{
+"scene": "SciFifacility",
+"segment": "0014",
+"tile": [
+704,
+284
+],
+"dy": 0.19422668743950963,
+"dx": -0.919471355757878,
+"lowpass_rmse": 8.370544239878654,
+"accepted": false
+},
+{
+"scene": "SciFifacility",
+"segment": "0014",
+"tile": [
+1216,
+284
+],
+"dy": -0.052041938557297704,
+"dx": -0.33076341330196213,
+"lowpass_rmse": 7.076185494661331,
+"accepted": false
+},
+{
+"scene": "SciFifacility",
+"segment": "0019",
+"tile": [
+192,
+284
+],
+"dy": 0.09456540060801981,
+"dx": -0.12229788476216384,
+"lowpass_rmse": 7.1893576718866825,
+"accepted": false
+},
+{
+"scene": "SciFifacility",
+"segment": "0019",
+"tile": [
+704,
+284
+],
+"dy": 0.31792265284920546,
+"dx": -0.08586628485279257,
+"lowpass_rmse": 12.530927695333958,
+"accepted": false
+},
+{
+"scene": "SciFifacility",
+"segment": "0019",
+"tile": [
+1216,
+284
+],
+"dy": 0.13318012364971193,
+"dx": -0.008064109543033394,
+"lowpass_rmse": 12.170784920454025,
+"accepted": false
+},
+{
+"scene": "FloodedGrounds",
+"segment": "0001",
+"tile": [
+192,
+284
+],
+"dy": 0.06722155604095563,
+"dx": -0.1473974248872942,
+"lowpass_rmse": 9.67336893081665,
+"accepted": false
+},
+{
+"scene": "FloodedGrounds",
+"segment": "0001",
+"tile": [
+704,
+284
+],
+"dy": -0.05630730803656356,
+"dx": 0.01950663935895116,
+"lowpass_rmse": 4.895919486880302,
+"accepted": true
+},
+{
+"scene": "FloodedGrounds",
+"segment": "0001",
+"tile": [
+1216,
+284
+],
+"dy": 0.04572504882103166,
+"dx": 0.22620175585218663,
+"lowpass_rmse": 7.705311086028814,
+"accepted": false
+},
+{
+"scene": "FloodedGrounds",
+"segment": "0006",
+"tile": [
+192,
+284
+],
+"dy": 0.20209033740908086,
+"dx": -0.41496907878067135,
+"lowpass_rmse": 8.239237535744905,
+"accepted": false
+},
+{
+"scene": "FloodedGrounds",
+"segment": "0006",
+"tile": [
+704,
+284
+],
+"dy": 0.029660232687708857,
+"dx": -0.14846440698999563,
+"lowpass_rmse": 7.863524621352553,
+"accepted": false
+},
+{
+"scene": "FloodedGrounds",
+"segment": "0006",
+"tile": [
+1216,
+284
+],
+"dy": 0.04360979683325996,
+"dx": -0.061793435814234944,
+"lowpass_rmse": 2.4390017241239548,
+"accepted": true
+},
+{
+"scene": "FloodedGrounds",
+"segment": "0014",
+"tile": [
+192,
+284
+],
+"dy": 0.060226220336819916,
+"dx": -0.11289594241700558,
+"lowpass_rmse": 2.056629192084074,
+"accepted": true
+},
+{
+"scene": "FloodedGrounds",
+"segment": "0014",
+"tile": [
+704,
+284
+],
+"dy": -0.012911150949046777,
+"dx": -0.012631711209283596,
+"lowpass_rmse": 6.106138397008181,
+"accepted": false
+},
+{
+"scene": "FloodedGrounds",
+"segment": "0014",
+"tile": [
+1216,
+284
+],
+"dy": 0.08453269257447717,
+"dx": 0.20492756045585228,
+"lowpass_rmse": 10.530826169997454,
+"accepted": false
+},
+{
+"scene": "FloodedGrounds",
+"segment": "0019",
+"tile": [
+192,
+284
+],
+"dy": -0.17902854226649523,
+"dx": 0.023242103661358558,
+"lowpass_rmse": 5.569636160507798,
+"accepted": true
+},
+{
+"scene": "FloodedGrounds",
+"segment": "0019",
+"tile": [
+704,
+284
+],
+"dy": -0.0935213000631852,
+"dx": 0.1882956382632901,
+"lowpass_rmse": 8.820002172142267,
+"accepted": false
+},
+{
+"scene": "FloodedGrounds",
+"segment": "0019",
+"tile": [
+1216,
+284
+],
+"dy": -0.09896394819585376,
+"dx": -0.0598139930923364,
+"lowpass_rmse": 4.095405042171478,
+"accepted": true
+},
+{
+"scene": "CBApocalypse",
+"segment": "0001",
+"tile": [
+192,
+284
+],
+"dy": 0.06414242968503714,
+"dx": -0.2056085913958775,
+"lowpass_rmse": 4.136895490810275,
+"accepted": true
+},
+{
+"scene": "CBApocalypse",
+"segment": "0001",
+"tile": [
+704,
+284
+],
+"dy": 0.16538367576051463,
+"dx": -0.5566669809630866,
+"lowpass_rmse": 4.268041178584099,
+"accepted": true
+},
+{
+"scene": "CBApocalypse",
+"segment": "0001",
+"tile": [
+1216,
+284
+],
+"dy": -0.060667565132973146,
+"dx": -0.19319558915297746,
+"lowpass_rmse": 2.7471585385501385,
+"accepted": true
+},
+{
+"scene": "CBApocalypse",
+"segment": "0009",
+"tile": [
+192,
+284
+],
+"dy": 0.06297519877065422,
+"dx": -0.16074787903992965,
+"lowpass_rmse": 5.259459754452109,
+"accepted": true
+},
+{
+"scene": "CBApocalypse",
+"segment": "0009",
+"tile": [
+704,
+284
+],
+"dy": 0.05012022365089762,
+"dx": -0.07460667974159026,
+"lowpass_rmse": 3.7531246338039637,
+"accepted": true
+},
+{
+"scene": "CBApocalypse",
+"segment": "0009",
+"tile": [
+1216,
+284
+],
+"dy": 0.027475095404747973,
+"dx": -0.026571842202593225,
+"lowpass_rmse": 2.1110987942665815,
+"accepted": true
+},
+{
+"scene": "CBApocalypse",
+"segment": "0020",
+"tile": [
+192,
+284
+],
+"dy": 0.03261425362179708,
+"dx": -0.08088708058523869,
+"lowpass_rmse": 3.70275619905442,
+"accepted": true
+},
+{
+"scene": "CBApocalypse",
+"segment": "0020",
+"tile": [
+704,
+284
+],
+"dy": 0.08908107890554304,
+"dx": 0.03016764457083054,
+"lowpass_rmse": 9.407567493617535,
+"accepted": false
+},
+{
+"scene": "CBApocalypse",
+"segment": "0020",
+"tile": [
+1216,
+284
+],
+"dy": 0.30507027414166105,
+"dx": 0.29954101702833286,
+"lowpass_rmse": 9.25973642617464,
+"accepted": false
+},
+{
+"scene": "CBApocalypse",
+"segment": "0028",
+"tile": [
+192,
+284
+],
+"dy": 0.06719375473629208,
+"dx": -0.23262499600123407,
+"lowpass_rmse": 5.770630175247788,
+"accepted": true
+},
+{
+"scene": "CBApocalypse",
+"segment": "0028",
+"tile": [
+704,
+284
+],
+"dy": 0.06107969718090588,
+"dx": -0.00818975661899279,
+"lowpass_rmse": 5.702894534915686,
+"accepted": true
+},
+{
+"scene": "CBApocalypse",
+"segment": "0028",
+"tile": [
+1216,
+284
+],
+"dy": 0.04744189257556913,
+"dx": -0.04468487933432762,
+"lowpass_rmse": 3.7104130256921053,
+"accepted": true
+},
+{
+"scene": "FloodedGroundsBridges",
+"segment": "0001",
+"tile": [
+192,
+284
+],
+"dy": -0.001670021646898671,
+"dx": -0.28143619874772835,
+"lowpass_rmse": 8.324593305587769,
+"accepted": false
+},
+{
+"scene": "FloodedGroundsBridges",
+"segment": "0001",
+"tile": [
+704,
+284
+],
+"dy": -0.06049099266712501,
+"dx": -0.020821042318981964,
+"lowpass_rmse": 8.143394328653812,
+"accepted": false
+},
+{
+"scene": "FloodedGroundsBridges",
+"segment": "0001",
+"tile": [
+1216,
+284
+],
+"dy": 0.054675437294605306,
+"dx": -0.05466165425491787,
+"lowpass_rmse": 4.615615177899599,
+"accepted": true
+},
+{
+"scene": "FloodedGroundsBridges",
+"segment": "0006",
+"tile": [
+192,
+284
+],
+"dy": -0.03494612723889238,
+"dx": 0.37832650394470474,
+"lowpass_rmse": 10.91881575062871,
+"accepted": false
+},
+{
+"scene": "FloodedGroundsBridges",
+"segment": "0006",
+"tile": [
+704,
+284
+],
+"dy": 0.008319538582786279,
+"dx": 0.2937646687234737,
+"lowpass_rmse": 9.955840073525906,
+"accepted": false
+},
+{
+"scene": "FloodedGroundsBridges",
+"segment": "0006",
+"tile": [
+1216,
+284
+],
+"dy": -0.041381795810432435,
+"dx": 0.3203132308487203,
+"lowpass_rmse": 10.2242386713624,
+"accepted": false
+},
+{
+"scene": "FloodedGroundsBridges",
+"segment": "0013",
+"tile": [
+192,
+284
+],
+"dy": -0.03982341030525894,
+"dx": -0.2953493062012306,
+"lowpass_rmse": 8.55302469804883,
+"accepted": false
+},
+{
+"scene": "FloodedGroundsBridges",
+"segment": "0013",
+"tile": [
+704,
+284
+],
+"dy": -0.0504448849387218,
+"dx": -0.040676853885777325,
+"lowpass_rmse": 10.791416186839342,
+"accepted": false
+},
+{
+"scene": "FloodedGroundsBridges",
+"segment": "0013",
+"tile": [
+1216,
+284
+],
+"dy": -0.027909392928018955,
+"dx": -0.012052491420727523,
+"lowpass_rmse": 5.779744936153293,
+"accepted": true
+},
+{
+"scene": "FloodedGroundsBridges",
+"segment": "0018",
+"tile": [
+192,
+284
+],
+"dy": -0.05175485995340557,
+"dx": -0.242412167838977,
+"lowpass_rmse": 11.591795738786459,
+"accepted": false
+},
+{
+"scene": "FloodedGroundsBridges",
+"segment": "0018",
+"tile": [
+704,
+284
+],
+"dy": -0.030569391696416384,
+"dx": -0.0697048127769046,
+"lowpass_rmse": 7.057127617299557,
+"accepted": false
+},
+{
+"scene": "FloodedGroundsBridges",
+"segment": "0018",
+"tile": [
+1216,
+284
+],
+"dy": -0.01093530392076262,
+"dx": 0.16682685927746238,
+"lowpass_rmse": 6.680367859080434,
+"accepted": false
+},
+{
+"scene": "ScifiBase",
+"segment": "0001",
+"tile": [
+192,
+284
+],
+"dy": -0.15498984560785214,
+"dx": 0.012488182333558143,
+"lowpass_rmse": 5.430125696584582,
+"accepted": true
+},
+{
+"scene": "ScifiBase",
+"segment": "0001",
+"tile": [
+704,
+284
+],
+"dy": -0.0586006818173011,
+"dx": -0.037655606917173005,
+"lowpass_rmse": 9.270156417042017,
+"accepted": false
+},
+{
+"scene": "ScifiBase",
+"segment": "0001",
+"tile": [
+1216,
+284
+],
+"dy": -0.09671724196069438,
+"dx": -0.16048071781595982,
+"lowpass_rmse": 6.270500477403402,
+"accepted": false
+},
+{
+"scene": "ScifiBase",
+"segment": "0013",
+"tile": [
+192,
+284
+],
+"dy": 0.07428865549868098,
+"dx": -0.12047570341412814,
+"lowpass_rmse": 4.797056391835213,
+"accepted": true
+},
+{
+"scene": "ScifiBase",
+"segment": "0013",
+"tile": [
+704,
+284
+],
+"dy": 0.018672967031351344,
+"dx": -0.06339230966421679,
+"lowpass_rmse": 5.081267366185784,
+"accepted": true
+},
+{
+"scene": "ScifiBase",
+"segment": "0013",
+"tile": [
+1216,
+284
+],
+"dy": 0.05021822317737988,
+"dx": -0.03727204245276531,
+"lowpass_rmse": 3.604369265958667,
+"accepted": true
+},
+{
+"scene": "ScifiBase",
+"segment": "0027",
+"tile": [
+192,
+284
+],
+"dy": 0.07408906231103192,
+"dx": -0.21611072663055447,
+"lowpass_rmse": 2.4313724460080266,
+"accepted": true
+},
+{
+"scene": "ScifiBase",
+"segment": "0027",
+"tile": [
+704,
+284
+],
+"dy": 0.07696989865575905,
+"dx": -0.1322239428310783,
+"lowpass_rmse": 5.272714868187904,
+"accepted": true
+},
+{
+"scene": "ScifiBase",
+"segment": "0027",
+"tile": [
+1216,
+284
+],
+"dy": 0.06387198858090407,
+"dx": -0.0021216734588050713,
+"lowpass_rmse": 10.055638868361712,
+"accepted": false
+},
+{
+"scene": "ScifiBase",
+"segment": "0039",
+"tile": [
+192,
+284
+],
+"dy": -0.033492489877787024,
+"dx": -0.08646433711369664,
+"lowpass_rmse": 7.318947343155742,
+"accepted": false
+},
+{
+"scene": "ScifiBase",
+"segment": "0039",
+"tile": [
+704,
+284
+],
+"dy": -0.008730010636391936,
+"dx": 0.0070037135141672235,
+"lowpass_rmse": 6.541982609778643,
+"accepted": false
+},
+{
+"scene": "ScifiBase",
+"segment": "0039",
+"tile": [
+1216,
+284
+],
+"dy": -0.04504881098168611,
+"dx": -0.02932217021317973,
+"lowpass_rmse": 11.69228134676814,
+"accepted": false
+},
+{
+"scene": "ScifiBaseNightStartStop",
+"segment": "0001",
+"tile": [
+192,
+284
+],
+"dy": -0.4151488090297435,
+"dx": -0.004626587135144957,
+"lowpass_rmse": 9.176987316459417,
+"accepted": false
+},
+{
+"scene": "ScifiBaseNightStartStop",
+"segment": "0001",
+"tile": [
+704,
+284
+],
+"dy": -0.27394694776378004,
+"dx": -0.1619973821328275,
+"lowpass_rmse": 5.2979008667171,
+"accepted": true
+},
+{
+"scene": "ScifiBaseNightStartStop",
+"segment": "0001",
+"tile": [
+1216,
+284
+],
+"dy": -0.3668285584985855,
+"dx": -0.3042053348684238,
+"lowpass_rmse": 3.1102307187393308,
+"accepted": true
+},
+{
+"scene": "ScifiBaseNightStartStop",
+"segment": "0006",
+"tile": [
+192,
+284
+],
+"dy": -0.12847425942609972,
+"dx": -0.1498559569889992,
+"lowpass_rmse": 7.130571976304054,
+"accepted": false
+},
+{
+"scene": "ScifiBaseNightStartStop",
+"segment": "0006",
+"tile": [
+704,
+284
+],
+"dy": 0.03818637767301638,
+"dx": 0.26732694615302643,
+"lowpass_rmse": 6.070471610873938,
+"accepted": false
+},
+{
+"scene": "ScifiBaseNightStartStop",
+"segment": "0006",
+"tile": [
+1216,
+284
+],
+"dy": -0.041574531763111995,
+"dx": -0.12420712581709521,
+"lowpass_rmse": 3.645974420942366,
+"accepted": true
+},
+{
+"scene": "ScifiBaseNightStartStop",
+"segment": "0013",
+"tile": [
+192,
+284
+],
+"dy": 0.04532054718805211,
+"dx": 0.056717375797365834,
+"lowpass_rmse": 2.60965246707201,
+"accepted": true
+},
+{
+"scene": "ScifiBaseNightStartStop",
+"segment": "0013",
+"tile": [
+704,
+284
+],
+"dy": -0.15558017341238486,
+"dx": -0.062463368625654665,
+"lowpass_rmse": 8.258056975901127,
+"accepted": false
+},
+{
+"scene": "ScifiBaseNightStartStop",
+"segment": "0013",
+"tile": [
+1216,
+284
+],
+"dy": -0.13011470017362578,
+"dx": -0.19898206565188797,
+"lowpass_rmse": 2.484774305485189,
+"accepted": true
+},
+{
+"scene": "ScifiBaseNightStartStop",
+"segment": "0018",
+"tile": [
+192,
+284
+],
+"dy": 0.0832060951434244,
+"dx": 0.10510003656463861,
+"lowpass_rmse": 4.479111777618527,
+"accepted": true
+},
+{
+"scene": "ScifiBaseNightStartStop",
+"segment": "0018",
+"tile": [
+704,
+284
+],
+"dy": -0.14235770524743668,
+"dx": 0.03321347251579461,
+"lowpass_rmse": 2.697989889420569,
+"accepted": true
+},
+{
+"scene": "ScifiBaseNightStartStop",
+"segment": "0018",
+"tile": [
+1216,
+284
+],
+"dy": 0.011473852441956821,
+"dx": -0.08573717491065702,
+"lowpass_rmse": 1.5426276857033372,
+"accepted": true
+},
+{
+"scene": "ScifiBaseStartStop",
+"segment": "0001",
+"tile": [
+192,
+284
+],
+"dy": -0.038718685125026825,
+"dx": -0.12623616387884512,
+"lowpass_rmse": 6.2310804426670074,
+"accepted": false
+},
+{
+"scene": "ScifiBaseStartStop",
+"segment": "0001",
+"tile": [
+704,
+284
+],
+"dy": -0.031020358313984385,
+"dx": -0.06095298300181249,
+"lowpass_rmse": 7.679971670731902,
+"accepted": false
+},
+{
+"scene": "ScifiBaseStartStop",
+"segment": "0001",
+"tile": [
+1216,
+284
+],
+"dy": -0.052322084728936846,
+"dx": 0.04600053160319944,
+"lowpass_rmse": 7.169400192797184,
+"accepted": false
+},
+{
+"scene": "ScifiBaseStartStop",
+"segment": "0006",
+"tile": [
+192,
+284
+],
+"dy": 0.15586701038954404,
+"dx": -0.04004846717053642,
+"lowpass_rmse": 4.278748529031873,
+"accepted": true
+},
+{
+"scene": "ScifiBaseStartStop",
+"segment": "0006",
+"tile": [
+704,
+284
+],
+"dy": 0.0905803464865317,
+"dx": -0.12804025028833957,
+"lowpass_rmse": 4.750677980482578,
+"accepted": true
+},
+{
+"scene": "ScifiBaseStartStop",
+"segment": "0006",
+"tile": [
+1216,
+284
+],
+"dy": 0.07845190050317544,
+"dx": -0.21307942867573712,
+"lowpass_rmse": 9.240271020680666,
+"accepted": false
+},
+{
+"scene": "ScifiBaseStartStop",
+"segment": "0014",
+"tile": [
+192,
+284
+],
+"dy": 0.05027022960663301,
+"dx": -0.058650209870662676,
+"lowpass_rmse": 5.016507916152477,
+"accepted": true
+},
+{
+"scene": "ScifiBaseStartStop",
+"segment": "0014",
+"tile": [
+704,
+284
+],
+"dy": 0.13199491793892332,
+"dx": -0.06712519840107807,
+"lowpass_rmse": 8.694701045751572,
+"accepted": false
+},
+{
+"scene": "ScifiBaseStartStop",
+"segment": "0014",
+"tile": [
+1216,
+284
+],
+"dy": 0.20052053962956523,
+"dx": -0.013790532350398385,
+"lowpass_rmse": 6.657861191779375,
+"accepted": false
+},
+{
+"scene": "ScifiBaseStartStop",
+"segment": "0019",
+"tile": [
+192,
+284
+],
+"dy": 0.01223688654613262,
+"dx": 0.4243650455964535,
+"lowpass_rmse": 4.387177135795355,
+"accepted": true
+},
+{
+"scene": "ScifiBaseStartStop",
+"segment": "0019",
+"tile": [
+704,
+284
+],
+"dy": 0.03187286417125877,
+"dx": -0.12291603569300126,
+"lowpass_rmse": 10.583005920052528,
+"accepted": false
+},
+{
+"scene": "ScifiBaseStartStop",
+"segment": "0019",
+"tile": [
+1216,
+284
+],
+"dy": 0.024019421631270514,
+"dx": -0.02728389085078733,
+"lowpass_rmse": 5.125141236931086,
+"accepted": true
+},
+{
+"scene": "SunTemple",
+"segment": "0001",
+"tile": [
+192,
+284
+],
+"dy": 0.13925006662417674,
+"dx": -0.19296192165707737,
+"lowpass_rmse": 4.389295047149062,
+"accepted": true
+},
+{
+"scene": "SunTemple",
+"segment": "0001",
+"tile": [
+704,
+284
+],
+"dy": 0.12781318649246404,
+"dx": -0.06249251689378415,
+"lowpass_rmse": 3.355145389214158,
+"accepted": true
+},
+{
+"scene": "SunTemple",
+"segment": "0001",
+"tile": [
+1216,
+284
+],
+"dy": 0.18175826372167375,
+"dx": -0.0063432692009352774,
+"lowpass_rmse": 3.393291304819286,
+"accepted": true
+},
+{
+"scene": "SunTemple",
+"segment": "0011",
+"tile": [
+192,
+284
+],
+"dy": -0.065152444503837,
+"dx": 0.03194487236174889,
+"lowpass_rmse": 6.738150408491492,
+"accepted": false
+},
+{
+"scene": "SunTemple",
+"segment": "0011",
+"tile": [
+704,
+284
+],
+"dy": 0.030180385802633342,
+"dx": -0.013294368674970391,
+"lowpass_rmse": 3.2567727053537965,
+"accepted": true
+},
+{
+"scene": "SunTemple",
+"segment": "0011",
+"tile": [
+1216,
+284
+],
+"dy": 0.061840469386290536,
+"dx": 0.0063089356182382764,
+"lowpass_rmse": 3.340690014883876,
+"accepted": true
+},
+{
+"scene": "SunTemple",
+"segment": "0024",
+"tile": [
+192,
+284
+],
+"dy": 0.02898778710925021,
+"dx": -0.06372041050159971,
+"lowpass_rmse": 6.030809339135885,
+"accepted": false
+},
+{
+"scene": "SunTemple",
+"segment": "0024",
+"tile": [
+704,
+284
+],
+"dy": 0.02880495809427336,
+"dx": -0.041890693376721994,
+"lowpass_rmse": 3.75589017290622,
+"accepted": true
+},
+{
+"scene": "SunTemple",
+"segment": "0024",
+"tile": [
+1216,
+284
+],
+"dy": 0.02052944978047845,
+"dx": -0.012138618725872663,
+"lowpass_rmse": 4.208229063078761,
+"accepted": true
+},
+{
+"scene": "SunTemple",
+"segment": "0034",
+"tile": [
+192,
+284
+],
+"dy": 0.06253132174023146,
+"dx": -0.05952942568572225,
+"lowpass_rmse": 0.6131061853375286,
+"accepted": true
+},
+{
+"scene": "SunTemple",
+"segment": "0034",
+"tile": [
+704,
+284
+],
+"dy": 0.0384982543456168,
+"dx": -0.08111137863361648,
+"lowpass_rmse": 0.8885763818398118,
+"accepted": true
+},
+{
+"scene": "SunTemple",
+"segment": "0034",
+"tile": [
+1216,
+284
+],
+"dy": -0.00034016268194281534,
+"dx": -0.05901353879552762,
+"lowpass_rmse": 0.5894048977643251,
+"accepted": true
+},
+{
+"scene": "SunTempleLamps",
+"segment": "0001",
+"tile": [
+192,
+284
+],
+"dy": 0.014039394484331988,
+"dx": -0.05378600766915498,
+"lowpass_rmse": 0.5176053754985332,
+"accepted": true
+},
+{
+"scene": "SunTempleLamps",
+"segment": "0001",
+"tile": [
+704,
+284
+],
+"dy": -0.03786499996225884,
+"dx": 0.02047749275137502,
+"lowpass_rmse": 2.5709781423211098,
+"accepted": true
+},
+{
+"scene": "SunTempleLamps",
+"segment": "0001",
+"tile": [
+1216,
+284
+],
+"dy": -0.17354073603534087,
+"dx": 0.0806216379526329,
+"lowpass_rmse": 5.363249760121107,
+"accepted": true
+},
+{
+"scene": "SunTempleLamps",
+"segment": "0006",
+"tile": [
+192,
+284
+],
+"dy": -0.08651956623047864,
+"dx": -0.04073698041539389,
+"lowpass_rmse": 3.9815128035843372,
+"accepted": true
+},
+{
+"scene": "SunTempleLamps",
+"segment": "0006",
+"tile": [
+704,
+284
+],
+"dy": -0.07054345431115641,
+"dx": 0.1438075522417104,
+"lowpass_rmse": 7.888667397201061,
+"accepted": false
+},
+{
+"scene": "SunTempleLamps",
+"segment": "0006",
+"tile": [
+1216,
+284
+],
+"dy": -0.12806977096890998,
+"dx": 0.2362408429273034,
+"lowpass_rmse": 8.885406162589788,
+"accepted": false
+},
+{
+"scene": "SunTempleLamps",
+"segment": "0014",
+"tile": [
+192,
+284
+],
+"dy": -0.1151075052610852,
+"dx": 0.21617352422080147,
+"lowpass_rmse": 4.9554793909192085,
+"accepted": true
+},
+{
+"scene": "SunTempleLamps",
+"segment": "0014",
+"tile": [
+704,
+284
+],
+"dy": -0.005789099886703755,
+"dx": 0.18051811851829738,
+"lowpass_rmse": 6.630761995911598,
+"accepted": false
+},
+{
+"scene": "SunTempleLamps",
+"segment": "0014",
+"tile": [
+1216,
+284
+],
+"dy": -0.058004802143096564,
+"dx": 0.12804094218838954,
+"lowpass_rmse": 6.545333079993725,
+"accepted": false
+},
+{
+"scene": "SunTempleLamps",
+"segment": "0019",
+"tile": [
+192,
+284
+],
+"dy": 0.014725721983550173,
+"dx": 0.07423647761656503,
+"lowpass_rmse": 2.3946362547576427,
+"accepted": true
+},
+{
+"scene": "SunTempleLamps",
+"segment": "0019",
+"tile": [
+704,
+284
+],
+"dy": 0.07770545840105056,
+"dx": -0.05868689379153312,
+"lowpass_rmse": 5.362420454621315,
+"accepted": true
+},
+{
+"scene": "SunTempleLamps",
+"segment": "0019",
+"tile": [
+1216,
+284
+],
+"dy": 0.10615336903906648,
+"dx": -0.07988070320595546,
+"lowpass_rmse": 6.053148815408349,
+"accepted": false
+}
+]
+}

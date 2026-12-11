@@ -1,0 +1,45 @@
+C:\Users\mrytm\AppData\Local\Programs\Python\Python312\Lib\site-packages\torchvision\models\_utils.py:208: UserWarning: The parameter 'pretrained' is deprecated since 0.13 and may be removed in the future, please use 'weights' instead.
+  warnings.warn(
+C:\Users\mrytm\AppData\Local\Programs\Python\Python312\Lib\site-packages\torchvision\models\_utils.py:223: UserWarning: Arguments other than a weight enum or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior is equivalent to passing `weights=AlexNet_Weights.IMAGENET1K_V1`. You can also use `weights=AlexNet_Weights.DEFAULT` to get the most up-to-date weights.
+  warnings.warn(msg)
+C:\Users\mrytm\AppData\Local\Programs\Python\Python312\Lib\site-packages\torchvision\models\_utils.py:223: UserWarning: Arguments other than a weight enum or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior is equivalent to passing `weights=VGG16_Weights.IMAGENET1K_V1`. You can also use `weights=VGG16_Weights.DEFAULT` to get the most up-to-date weights.
+  warnings.warn(msg)
+gauss0.9 done
+gauss1.4 done
+taa8 done
+Traceback (most recent call last):
+  File "E:\sharpening\Acuity\bench\_p20_crossing.py", line 74, in <module>
+    line.append(f"g{gt}: LP {100 * (v['B']['lpips'] / v['A']['lpips'] - 1):+.2f}% DI {100 * (v['B']['dists'] / v['A']['dists'] - 1):+.2f}% det {v['B']['detail_rmse'] - v['A']['detail_rmse']:+.5f} tex {v['B']['texture_db'] - v['A']['texture_db']:+.3f}")
+^^^^^^^^^^^^
+  File "C:\Users\mrytm\AppData\Local\Programs\Python\Python312\Lib\site-packages\torch\utils\_contextlib.py", line 124, in decorate_context
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "E:\sharpening\Acuity\bench\_p20_crossing.py", line 42, in main
+    if f"{d} B S{SS[-1]}" in res: continue
+                         ^^^^^^^^^^^^^^^^^^
+  File "E:\sharpening\Acuity\bench\acuity_gpu.py", line 126, in draw
+    run_checked([RUNNER, ps, src, w, h, out, *args_for(controls, False)], env=runner_env(opts))
+  File "E:\sharpening\Acuity\bench\native_baselines.py", line 65, in run_checked
+    return subprocess.run([str(a) for a in args], check=True, text=True, capture_output=True, **kwargs).stdout
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\mrytm\AppData\Local\Programs\Python\Python312\Lib\subprocess.py", line 571, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['E:\\sharpening\\Acuity\\bench\\gpu\\gpurun.exe', 'E:\\sharpening\\Acuity\\bench\\research\\native\\AcuityP19_AcuityPS_2048x1536_ACUITY_FAST0_BUFFER_COLOR_SPACE1_ACUITY_TEMPORAL0_ACUITY_COMPUTE0_ACUITY_ADAPTIVE1.hlsl', 'C:\\Users\\mrytm\\AppData\\Local\\Temp\\tmpes2a0c2q\\in.f32', '2048', '1536', 'C:\\Users\\mrytm\\AppData\\Local\\Temp\\tmpes2a0c2q\\out.f32', 'i0', '2.6', '0.73', '0.0', '0.0', '0.0', 'i0']' returned non-zero exit status 1.
+C:\Users\mrytm\AppData\Local\Programs\Python\Python312\Lib\site-packages\torchvision\models\_utils.py:208: UserWarning: The parameter 'pretrained' is deprecated since 0.13 and may be removed in the future, please use 'weights' instead.
+  warnings.warn(
+C:\Users\mrytm\AppData\Local\Programs\Python\Python312\Lib\site-packages\torchvision\models\_utils.py:223: UserWarning: Arguments other than a weight enum or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior is equivalent to passing `weights=AlexNet_Weights.IMAGENET1K_V1`. You can also use `weights=AlexNet_Weights.DEFAULT` to get the most up-to-date weights.
+  warnings.warn(msg)
+C:\Users\mrytm\AppData\Local\Programs\Python\Python312\Lib\site-packages\torchvision\models\_utils.py:223: UserWarning: Arguments other than a weight enum or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior is equivalent to passing `weights=VGG16_Weights.IMAGENET1K_V1`. You can also use `weights=VGG16_Weights.DEFAULT` to get the most up-to-date weights.
+  warnings.warn(msg)
+lanczos70_bicubic done
+area50_bicubic done
+gauss0.9           kodak n24 (B vs A) g1.25: LP -0.31% DI -0.21% det -0.01122 tex +0.008 | g1.35: LP -4.59% DI -3.12% det -0.14117 tex +0.092 | g1.45: LP -6.19% DI -3.72% det -0.15645 tex +0.117
+gauss0.9           urban n24 (B vs A) g1.25: LP -0.09% DI -0.04% det -0.00476 tex +0.002 | g1.35: LP -2.14% DI -1.18% det -0.09453 tex +0.042 | g1.45: LP -2.98% DI -1.47% det -0.11824 tex +0.053
+gauss1.4           kodak n24 (B vs A) g1.25: LP -0.01% DI -0.01% det -0.00011 tex +0.001 | g1.35: LP -0.12% DI -0.10% det -0.00146 tex +0.010 | g1.45: LP -0.20% DI -0.12% det -0.00156 tex +0.015
+gauss1.4           urban n24 (B vs A) g1.25: LP -0.00% DI -0.00% det -0.00000 tex +0.000 | g1.35: LP -0.01% DI -0.01% det -0.00004 tex +0.001 | g1.45: LP -0.01% DI -0.02% det +0.00006 tex +0.001
+taa8               kodak n24 (B vs A) g1.25: LP -0.44% DI +0.02% det -0.00695 tex +0.036 | g1.35: LP +1.53% DI +3.49% det +0.23245 tex +0.205
+taa8               urban n24 (B vs A) g1.25: LP +1.88% DI +2.88% det +0.08663 tex +0.080 | g1.35: LP +13.23% DI +11.75% det +1.20542 tex +0.244
+lanczos70_bicubic  kodak n24 (B vs A) g1.25: LP +0.00% DI +0.00% det +0.00000 tex +0.000 | g1.35: LP +4.50% DI +3.96% det +0.73289 tex +0.150
+lanczos70_bicubic  urban n24 (B vs A) g1.25: LP +5.51% DI +4.88% det +0.98927 tex +0.100 | g1.35: LP +20.08% DI +14.18% det +4.10006 tex +0.348
+area50_bicubic     kodak n24 (B vs A) g1.25: LP -0.72% DI +0.43% det +0.07061 tex +0.054 | g1.35: LP -2.77% DI +2.41% det +0.36967 tex +0.234 | g1.45: LP -1.16% DI +3.32% det +0.57186 tex +0.257
+area50_bicubic     urban n24 (B vs A) g1.25: LP -0.19% DI +0.73% det +0.13021 tex +0.050 | g1.35: LP +0.66% DI +2.83% det +0.53932 tex +0.157

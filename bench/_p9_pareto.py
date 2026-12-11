@@ -212,6 +212,9 @@ def data(split):
     elif split.startswith("fh6"):  # FH6 (FSR 4.1.1 vs native TAA), fh6_data.py
         import fh6_data
         for key, d, r in fh6_data.load(split, 8): yield key.split("/")[1][:7], d.cuda(), r.cuda()
+    elif split in ("qrisp_fresh", "gameir_fresh"):  # P22 fresh held-out (fresh_data.py; pre-registered in P22_RESEARCH.md)
+        import fresh_data
+        for key, d, r in fresh_data.load(split): yield key.split("/")[1], d.cuda(), r.cuda()
     elif split in ("splat_dev", "splat_test"):
         import p9_data
         for key, d, r in p9_data.load(split, 4): yield key.split("/", 1)[1], d.cuda(), r.cuda()

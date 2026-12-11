@@ -8,7 +8,7 @@
     #define ACUITY_FAST 0 // 0 HQ (21-texel estimator), 1 Fast (13-texel), 2 Lite (5-texel kernel, lowest cost)
 #endif
 #ifndef ACUITY_TEMPORAL
-    #define ACUITY_TEMPORAL 0 // 1 enables correction history
+    #define ACUITY_TEMPORAL 1 // 1 correction history (D3D11+, OpenGL 4.3+, Vulkan; ignored elsewhere and in Lite), 0 spatial only
 #endif
 #ifndef ACUITY_COMPUTE
     #define ACUITY_COMPUTE 0 // 1 forces the shared-memory compute path for spatial mode (temporal mode always uses it)
@@ -146,11 +146,26 @@ sampler AcuityBackBuffer
 // - Chroma (SDR): each colour difference C = RGB - luma gets 0.5 x Strength x its band high-pass, limited to C's
 //   3x3 range, weighted by regional softness clamp((m - 1.0) / 0.4, 0, 1) and by the luma term's grain support (P19);
 //   added after the luma correction.
-// ACUITY_TANGENT=0 removes the pre-pass and all four terms and gives P16's output exactly.
+// ACUITY_TANGENT=0 removes the pre-pass and all four terms and gives P16's output exactly on the pixel and compute paths
+// when ACUITY_PEAK_CEILING=0 (the temporal path also follows P20's growing-correction rule).
+// Supported-peak ceiling (P21, HQ): the thin-peak allowance is capped by what a blurred thin line's own profile
+// supports (see AcuityResolve), so isolated impulses and noise spikes get almost none of it while blurred lines keep
+// theirs. ACUITY_PEAK_CEILING=0 gives P20's output exactly.
 #ifndef ACUITY_TANGENT
     #define ACUITY_TANGENT 1 // HQ: 1 edge-directed terms (P17); 0 P16 (one pass fewer, about 0.3 ms faster at 4K)
 #endif
 #define _ACUITY_TANGENT (ACUITY_TANGENT && ACUITY_ADAPTIVE && !_ACUITY_LITE && !_ACUITY_SPARSE)
+#ifndef ACUITY_PEAK_CEILING
+    #define ACUITY_PEAK_CEILING 1 // HQ: 1 caps the thin-peak allowance by a blurred-line model (P21); 0 P20
+#endif
+#define _ACUITY_PEAK_CEILING (ACUITY_PEAK_CEILING && !_ACUITY_LITE && !_ACUITY_SPARSE)
+// scRGB highlight tail (P22): the working luma keeps sqrt(Y) / (1 + sqrt(Y)) up to 80 nits and continues as
+// 0.5 + ln(Y) / 8 above it (same value and slope at 80 nits; Y in 80-nit units). The old curve flattened toward 1,
+// so linear-light-blurred highlight edges were skewed and their dark side was barely restored. ACUITY_SCRGB_TAIL=0
+// gives P21's output exactly. No effect outside scRGB.
+#ifndef ACUITY_SCRGB_TAIL
+    #define ACUITY_SCRGB_TAIL 1 // scRGB: 1 logarithmic working-luma tail above 80 nits (P22); 0 P21
+#endif
 #define _ACUITY_TANGENT_REACH 3.0
 #define _ACUITY_TANGENT_WEIGHT 0.33
 #define _ACUITY_TANGENT_CAP 1.25
@@ -229,7 +244,11 @@ float AcuityLuma(float3 color)
 {
 #if BUFFER_COLOR_SPACE == 2
     float rootY = sqrt(max(dot(AcuityFinite(color), float3(0.2126, 0.7152, 0.0722)), 0.0));
+#if ACUITY_SCRGB_TAIL
+    return rootY <= 1.0 ? rootY / (1.0 + rootY) : 0.5 + 0.0866434 * log2(rootY * rootY);  // ln(Y) / 8 = log2(Y) ln(2) / 8
+#else
     return rootY / (1.0 + rootY);
+#endif
 #elif BUFFER_COLOR_SPACE == 3 || BUFFER_COLOR_SPACE == 4
     return dot(color, float3(0.2627, 0.6780, 0.0593));
 #else
@@ -574,9 +593,15 @@ float AcuityTangentBand(int2 pix, float band, float3 frame)
 // ramps in with the user Strength (off at <= 1.2, full from 2.0). Shared by the pixel and compute paths.
 float2 AcuityTangentDetailTerm(int2 pix, float3 frame)
 {
-    float2 tangentDetail = AcuityTangentDetail(pix, frame);
-    tangentDetail.x *= saturate((_ACUITY_DETAIL_FADE_END - AcuityRegionSoftness(pix)) * (1.0 / (_ACUITY_DETAIL_FADE_END - _ACUITY_DETAIL_FADE_START)));
-    tangentDetail.x *= saturate((AcuitySettings().x - _ACUITY_DETAIL_RAMP_START) * (1.0 / (_ACUITY_DETAIL_RAMP_END - _ACUITY_DETAIL_RAMP_START)));
+    // At or below the Strength ramp start the weight is exactly 0 and lerp(detail, x, 0) = detail, so the two
+    // bilinear pre-pass fetches and the regional lookup are skipped (uniform branch; same output, P21).
+    float2 tangentDetail = float2(0.0, 0.0);
+    [branch] if (AcuitySettings().x > _ACUITY_DETAIL_RAMP_START)
+    {
+        tangentDetail = AcuityTangentDetail(pix, frame);
+        tangentDetail.x *= saturate((_ACUITY_DETAIL_FADE_END - AcuityRegionSoftness(pix)) * (1.0 / (_ACUITY_DETAIL_FADE_END - _ACUITY_DETAIL_FADE_START)));
+        tangentDetail.x *= saturate((AcuitySettings().x - _ACUITY_DETAIL_RAMP_START) * (1.0 / (_ACUITY_DETAIL_RAMP_END - _ACUITY_DETAIL_RAMP_START)));
+    }
     return tangentDetail;
 }
 
@@ -666,6 +691,22 @@ AcuityProbe AcuityResolve(float c, float n, float s, float w, float e, float nw,
     float peakScale = 1.0 / (_ACUITY_PEAK_GATE * probe.contrast + _ACUITY_EPS);
     float peakAllowance = _ACUITY_PEAK * peak * probe.confidence * support * abs(far);
     float openUp = saturate(peakUp * peakScale), openDown = saturate(peakDown * peakScale);
+#if _ACUITY_PEAK_CEILING
+    {
+        // Supported-peak ceiling (P21). Across a thin line blurred by a Gaussian of width sigma, the heights over the
+        // 2 px background are h0 (centre) and h1 (1 px) with h1 / h0 = exp(-1 / (2 sigma^2)). A sharp render puts the
+        // line's area h0 sqrt(2 pi) sigma into about one pixel, so the centre needs at most h0 (sqrt(2 pi) sigma - 1)
+        // above its value. The allowance is capped there, on the axis profile across the line (larger |h0|); an
+        // impulse (h1 ~ 0) gets almost none, a blurred line keeps what its profile supports.
+        float bgH = 0.5 * (ww + ee), bgV = 0.5 * (nn + ss);
+        float h0H = c - bgH, h1H = 0.5 * (w + e) - bgH, h0V = c - bgV, h1V = 0.5 * (n + s) - bgV;
+        bool useH = abs(h0H) >= abs(h0V);
+        float h0 = useH ? h0H : h0V, h1 = useH ? h1H : h1V;
+        float q = saturate(h1 / (h0 + (h0 >= 0.0 ? 1e-6 : -1e-6)));
+        float sigma = sqrt(0.5 / max(-log(max(q, 1e-4)), 1e-3));
+        peakAllowance = min(peakAllowance, abs(h0) * max(2.5066 * sigma - 1.0, 0.0));
+    }
+#endif
     probe.upper = (high - c) + extra + peakAllowance * openUp + _ACUITY_EPS;
     probe.lower = (c - low) + extra + peakAllowance * openDown + _ACUITY_EPS;
     float normalized = amount / (amount >= 0.0 ? probe.upper : probe.lower);
@@ -854,9 +895,16 @@ float4 AcuityApply(float4 color, float c, float delta, float confidence)
     color.rgb = AcuityFinite(color.rgb);
     float4 source = color;
 #if BUFFER_COLOR_SPACE == 2
+#if ACUITY_SCRGB_TAIL
+    // Inverse of the working luma: sqrt(Y) = c / (1 - c) up to 0.5, exp(4 (c - 0.5)) above; target capped at Y = 65504.
+    float target = clamp(c + delta, 0.0, 1.886233);
+    float oldRoot = c <= 0.5 ? c / (1.0 - c) : exp2(5.7707802 * (c - 0.5));
+    float newRoot = target <= 0.5 ? target / (1.0 - target) : exp2(5.7707802 * (target - 0.5));
+#else
     float target = clamp(c + delta, 0.0, 0.996105);
     float oldRoot = c / max(1.0 - c, 0.003895);
     float newRoot = target / (1.0 - target);
+#endif
     float shift = (newRoot - oldRoot) * (newRoot + oldRoot);
     float limit = 0.6 * (oldRoot * oldRoot) + 0.018;
     shift = clamp(shift, -limit, limit);
@@ -957,12 +1005,18 @@ float4 AcuityPS(float4 position : SV_Position, float2 uv : TEXCOORD0,
 #endif
 }
 #else
-// Compute path. Each 16x16 group loads its 20x20 neighbourhood once into shared memory, converts it
+// Compute path. Each 16x16 group loads its 20x20 neighbourhood (22x22 in temporal mode) once into shared memory, converts it
 // to luma and cue once per texel, computes the horizontal and vertical slope terms once per texel,
 // and box-sums them, which reproduces the 18-triplet HQ estimator exactly at a fraction of the work.
 #define _ACUITY_GROUP 16
+#if _ACUITY_HISTORY && _ACUITY_TANGENT
+// Temporal mode: a 3-texel apron, so the history match's 3 px cross reads shared memory (still two fill passes per thread).
+#define _ACUITY_APRON 3
+#define _ACUITY_SPAN 22
+#else
 #define _ACUITY_APRON 2
 #define _ACUITY_SPAN 20
+#endif
 #define _ACUITY_INNER 18
 #define _ACUITY_GROUPS_X ((BUFFER_WIDTH + _ACUITY_GROUP - 1) / _ACUITY_GROUP)
 #define _ACUITY_GROUPS_Y ((BUFFER_HEIGHT + _ACUITY_GROUP - 1) / _ACUITY_GROUP)
@@ -978,8 +1032,8 @@ storage2D<uint> AcuityTagWrite { Texture = AcuityTileTags; };
 sampler2D<uint> AcuityHistoryRead1 { Texture = AcuityHistory1; MinFilter = POINT; MagFilter = POINT; MipFilter = POINT; };
 groupshared uint AcuityPreviousTag;
 #if _ACUITY_TANGENT
-// The previous history words of the 20x20 tile, loaded once per group: the match reads 9 per pixel with the
-// edge-directed terms (bit-exact with per-pixel loads; 4-6% faster temporal on the RTX 5070).
+// The previous history words of the 22x22 tile, loaded once per group: the match reads 17 per pixel with the
+// edge-directed terms (bit-exact with per-pixel loads; 4-6% faster temporal on the RTX 5070 in P18).
 groupshared uint AcuityTileHistory[_ACUITY_SPAN * _ACUITY_SPAN];
 #endif
 #endif
@@ -1057,7 +1111,7 @@ void AcuityCS(uint3 dispatchID : SV_DispatchThreadID, uint3 groupID : SV_GroupID
 #else
     for (uint j = groupIndex; j < uint(_ACUITY_INNER * _ACUITY_INNER); j += uint(_ACUITY_GROUP * _ACUITY_GROUP))
     {
-        int k = int(j / uint(_ACUITY_INNER) + 1u) * _ACUITY_SPAN + int(j % uint(_ACUITY_INNER) + 1u);
+        int k = int(j / uint(_ACUITY_INNER) + uint(_ACUITY_APRON - 1)) * _ACUITY_SPAN + int(j % uint(_ACUITY_INNER) + uint(_ACUITY_APRON - 1));
         float q = AcuityTileCue[k];
         AcuityTileSlope[j] = AcuityOverlap(AcuityTileCue[k - 1], q, AcuityTileCue[k + 1]) +
                              AcuityOverlap(AcuityTileCue[k - _ACUITY_SPAN], q, AcuityTileCue[k + _ACUITY_SPAN]);
@@ -1146,12 +1200,10 @@ void AcuityCS(uint3 dispatchID : SV_DispatchThreadID, uint3 groupID : SV_GroupID
                                   f16tof32(AcuityTileHistory[k + _ACUITY_SPAN - 1] & 65535u), f16tof32(AcuityTileHistory[k + _ACUITY_SPAN + 1] & 65535u));
         float4 differenceD = abs(previousD - float4(nw, ne, sw, se));
         change = max(change, max(max(differenceD.x, differenceD.y), max(differenceD.z, differenceD.w)));
-        float4 now3 = float4(AcuityLuma(AcuityFinite(tex2Dfetch(AcuityBackBuffer, clamp(pix + int2(0, -3), int2(0, 0), _ACUITY_LAST_PIXEL)).rgb)),
-                             AcuityLuma(AcuityFinite(tex2Dfetch(AcuityBackBuffer, clamp(pix + int2(0, 3), int2(0, 0), _ACUITY_LAST_PIXEL)).rgb)),
-                             AcuityLuma(AcuityFinite(tex2Dfetch(AcuityBackBuffer, clamp(pix + int2(-3, 0), int2(0, 0), _ACUITY_LAST_PIXEL)).rgb)),
-                             AcuityLuma(AcuityFinite(tex2Dfetch(AcuityBackBuffer, clamp(pix + int2(3, 0), int2(0, 0), _ACUITY_LAST_PIXEL)).rgb)));
-        float4 previous3 = float4(AcuityLoadLuma(pix + int2(0, -3), even), AcuityLoadLuma(pix + int2(0, 3), even),
-                                  AcuityLoadLuma(pix + int2(-3, 0), even), AcuityLoadLuma(pix + int2(3, 0), even));
+        // From the 3-texel tile apron (P20; P19 fetched these 8 values from the textures).
+        float4 now3 = float4(AcuityTileLuma[k - 3 * _ACUITY_SPAN], AcuityTileLuma[k + 3 * _ACUITY_SPAN], AcuityTileLuma[k - 3], AcuityTileLuma[k + 3]);
+        float4 previous3 = float4(f16tof32(AcuityTileHistory[k - 3 * _ACUITY_SPAN] & 65535u), f16tof32(AcuityTileHistory[k + 3 * _ACUITY_SPAN] & 65535u),
+                                  f16tof32(AcuityTileHistory[k - 3] & 65535u), f16tof32(AcuityTileHistory[k + 3] & 65535u));
         float4 difference3 = abs(previous3 - now3);
         change = max(change, max(max(difference3.x, difference3.y), max(difference3.z, difference3.w)));
 #else
@@ -1168,6 +1220,10 @@ void AcuityCS(uint3 dispatchID : SV_DispatchThreadID, uint3 groupID : SV_GroupID
         float weight = exp2(-clamp(AcuityFrameMS, 1.0, 160.0) / max(halfLife, 1e-3));
         float radius = min(0.0015 + 0.16 * probe.contrast, 0.032);
         float history = f16tof32(word >> 16u);
+        // P20: a correction that grows with the same sign is taken as it is. After the camera stops, temporal upscalers
+        // keep resolving detail for about 15 frames and the correction grows; blending toward the smaller history made
+        // the image up to 13% softer for that time. Shrinking and sign-changing corrections are blended as before.
+        weight = (history * delta > 0.0 && abs(history) < abs(delta)) ? 0.0 : weight;
         if (abs(history) <= 1.0)
             delta = clamp(delta + weight * clamp(history - delta, -radius, radius), -probe.lower, probe.upper);
     }

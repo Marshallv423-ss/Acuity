@@ -1,0 +1,7 @@
+qrisp_train luma RMSE vs reference, codes, A -> B: peak 14.421->14.364 flank 12.821->12.835 edge 22.197->22.269 other 2.183->2.183
+qrisp_train extra excess share: peak 24% flank 35% edge 30% other 11% | pixel share: peak 8% flank 26% edge 13% other 54%
+qrisp_train2 luma RMSE vs reference, codes, A -> B: peak 14.083->14.058 flank 13.805->13.827 edge 17.833->17.887 other 4.863->4.863
+qrisp_train2 extra excess share: peak 29% flank 43% edge 22% other 6% | pixel share: peak 16% flank 49% edge 13% other 22%
+dev luma RMSE vs reference, codes, A -> B: peak 9.847->9.885 flank 9.331->9.384 edge 14.444->14.586 other 1.455->1.462
+dev extra excess share: peak 50% flank 36% edge 13% other 1% | pixel share: peak 24% flank 54% edge 6% other 15%
+EXIT 0

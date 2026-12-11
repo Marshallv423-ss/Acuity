@@ -36,6 +36,7 @@
 /bench/gpu/*.asm
 /bench/gpu/*.f32
 /bench/research/native/
+/bench/research/native_*/
 /bench/research/reproduced/
 
 # Keep the documented in-game input and comparison crop.

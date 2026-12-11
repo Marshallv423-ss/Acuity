@@ -1,0 +1,188 @@
+{
+ "3840x2160": {
+  "P21 HQ fixed": {
+   "median": 0.407829,
+   "min": 0.405238,
+   "max": 0.441303
+  },
+  "P21 HQ default": {
+   "median": 1.023774,
+   "min": 1.006731,
+   "max": 1.082894
+  },
+  "P21 Fast fixed": {
+   "median": 0.276799,
+   "min": 0.270451,
+   "max": 0.296806
+  },
+  "P21 Fast default": {
+   "median": 0.498842,
+   "min": 0.497619,
+   "max": 0.532835
+  },
+  "P21 Lite fixed": {
+   "median": 0.113833,
+   "min": 0.112504,
+   "max": 0.126613
+  },
+  "P21 Lite default": {
+   "median": 0.42874,
+   "min": 0.416691,
+   "max": 0.46236
+  },
+  "H14 HQ fixed": {
+   "median": 0.723413,
+   "min": 0.70433,
+   "max": 0.777699
+  },
+  "H14 HQ default": {
+   "median": 1.600427,
+   "min": 1.5571,
+   "max": 1.717862
+  },
+  "H14 Fast fixed": {
+   "median": 0.505043,
+   "min": 0.498383,
+   "max": 0.539911
+  },
+  "H14 Fast default": {
+   "median": 0.914895,
+   "min": 0.892621,
+   "max": 0.978041
+  },
+  "H14 Lite fixed": {
+   "median": 0.227702,
+   "min": 0.221155,
+   "max": 0.24149
+  },
+  "H14 Lite default": {
+   "median": 0.831198,
+   "min": 0.830034,
+   "max": 0.914033
+  }
+ },
+ "2560x1440": {
+  "P21 HQ fixed": {
+   "median": 0.176198,
+   "min": 0.176009,
+   "max": 0.177298
+  },
+  "P21 HQ default": {
+   "median": 0.440178,
+   "min": 0.437221,
+   "max": 0.44404
+  },
+  "P21 Fast fixed": {
+   "median": 0.119317,
+   "min": 0.118608,
+   "max": 0.119396
+  },
+  "P21 Fast default": {
+   "median": 0.220402,
+   "min": 0.220228,
+   "max": 0.26107
+  },
+  "P21 Lite fixed": {
+   "median": 0.049328,
+   "min": 0.049313,
+   "max": 0.05973
+  },
+  "P21 Lite default": {
+   "median": 0.190059,
+   "min": 0.189614,
+   "max": 0.233477
+  },
+  "H14 HQ fixed": {
+   "median": 0.311853,
+   "min": 0.311835,
+   "max": 0.318958
+  },
+  "H14 HQ default": {
+   "median": 0.695204,
+   "min": 0.694983,
+   "max": 0.755887
+  },
+  "H14 Fast fixed": {
+   "median": 0.21822,
+   "min": 0.2182,
+   "max": 0.263948
+  },
+  "H14 Fast default": {
+   "median": 0.400448,
+   "min": 0.400151,
+   "max": 0.407329
+  },
+  "H14 Lite fixed": {
+   "median": 0.097358,
+   "min": 0.096971,
+   "max": 0.098332
+  },
+  "H14 Lite default": {
+   "median": 0.364995,
+   "min": 0.364678,
+   "max": 0.428047
+  }
+ },
+ "1920x1080": {
+  "P21 HQ fixed": {
+   "median": 0.098544,
+   "min": 0.097611,
+   "max": 0.098596
+  },
+  "P21 HQ default": {
+   "median": 0.242711,
+   "min": 0.242142,
+   "max": 0.249375
+  },
+  "P21 Fast fixed": {
+   "median": 0.06705,
+   "min": 0.066131,
+   "max": 0.067111
+  },
+  "P21 Fast default": {
+   "median": 0.126672,
+   "min": 0.126598,
+   "max": 0.157339
+  },
+  "P21 Lite fixed": {
+   "median": 0.027741,
+   "min": 0.027736,
+   "max": 0.033778
+  },
+  "P21 Lite default": {
+   "median": 0.109487,
+   "min": 0.109005,
+   "max": 0.109887
+  },
+  "H14 HQ fixed": {
+   "median": 0.175253,
+   "min": 0.175221,
+   "max": 0.215236
+  },
+  "H14 HQ default": {
+   "median": 0.395417,
+   "min": 0.394131,
+   "max": 0.470301
+  },
+  "H14 Fast fixed": {
+   "median": 0.122624,
+   "min": 0.121515,
+   "max": 0.122652
+  },
+  "H14 Fast default": {
+   "median": 0.228598,
+   "min": 0.228498,
+   "max": 0.22869
+  },
+  "H14 Lite fixed": {
+   "median": 0.054509,
+   "min": 0.054503,
+   "max": 0.066395
+  },
+  "H14 Lite default": {
+   "median": 0.208871,
+   "min": 0.207902,
+   "max": 0.248613
+  }
+ }
+}

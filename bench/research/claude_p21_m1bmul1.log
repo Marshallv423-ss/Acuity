@@ -1,0 +1,14 @@
+C:\Users\mrytm\AppData\Local\Programs\Python\Python312\Lib\site-packages\torchvision\models\_utils.py:208: UserWarning: The parameter 'pretrained' is deprecated since 0.13 and may be removed in the future, please use 'weights' instead.
+  warnings.warn(
+C:\Users\mrytm\AppData\Local\Programs\Python\Python312\Lib\site-packages\torchvision\models\_utils.py:223: UserWarning: Arguments other than a weight enum or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior is equivalent to passing `weights=AlexNet_Weights.IMAGENET1K_V1`. You can also use `weights=AlexNet_Weights.DEFAULT` to get the most up-to-date weights.
+  warnings.warn(msg)
+C:\Users\mrytm\AppData\Local\Programs\Python\Python312\Lib\site-packages\torchvision\models\_utils.py:223: UserWarning: Arguments other than a weight enum or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior is equivalent to passing `weights=VGG16_Weights.IMAGENET1K_V1`. You can also use `weights=VGG16_Weights.DEFAULT` to get the most up-to-date weights.
+  warnings.warn(msg)
+dev            n 8 (B vs A) g1.25: LP -4.65% DI -11.26% det -0.3103 oor -4.1%
+gameir_train   n 8 (B vs A) g1.25: LP +5.09% DI +1.35% det -0.3709 oor +1.8% | g1.35: LP +4.58% DI +0.39% det -0.5380 oor +1.5% | g1.45: LP +3.00% DI -0.63% det -0.6987 oor +0.7%
+qrisp_train2   n 8 (B vs A) g1.25: LP +8.39% DI +4.48% det -0.2468 oor -2.9% | g1.35: LP +8.33% DI +3.53% det -0.5269 oor -5.8%
+srgd_test      n 8 (B vs A) g1.15: LP +0.37% DI -2.00% det -0.0641 oor -0.4% | g1.25: LP -1.35% DI -4.50% det -0.1292 oor -0.8% | g1.35: LP -3.50% DI -4.74% det -0.1790 oor -1.2%
+splat_dev      n 8 (B vs A) g1.25: LP -14.95% DI -12.80% det -1.0687 oor -6.6% | g1.35: LP -15.54% DI -12.28% det -1.3000 oor -6.5% | g1.45: LP -14.64% DI -10.64% det -1.4496 oor -6.0%
+fh6_dev        n 8 (B vs A) g1.25: LP -0.38% DI -1.10% det -0.1031 oor -0.1%
+bsds_val       n 8 (B vs A) g1.25: LP -23.17% DI -16.07% det -2.6611 oor -10.1%
+EXIT 0

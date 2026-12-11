@@ -1,0 +1,10 @@
+C:\Users\mrytm\AppData\Local\Programs\Python\Python312\Lib\site-packages\torchvision\models\_utils.py:208: UserWarning: The parameter 'pretrained' is deprecated since 0.13 and may be removed in the future, please use 'weights' instead.
+  warnings.warn(
+C:\Users\mrytm\AppData\Local\Programs\Python\Python312\Lib\site-packages\torchvision\models\_utils.py:223: UserWarning: Arguments other than a weight enum or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior is equivalent to passing `weights=AlexNet_Weights.IMAGENET1K_V1`. You can also use `weights=AlexNet_Weights.DEFAULT` to get the most up-to-date weights.
+  warnings.warn(msg)
+C:\Users\mrytm\AppData\Local\Programs\Python\Python312\Lib\site-packages\torchvision\models\_utils.py:223: UserWarning: Arguments other than a weight enum or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior is equivalent to passing `weights=VGG16_Weights.IMAGENET1K_V1`. You can also use `weights=VGG16_Weights.DEFAULT` to get the most up-to-date weights.
+  warnings.warn(msg)
+ScifiBaseStartStop/0011 S: amp 1.728 lp 0.1463 g 1.221 stale 0.000 | P20: amp 1.496 lp 0.1456 g 1.232 stale 0.287 | P20mv: amp 1.495 lp 0.1456 g 1.232 stale 0.291 | T11: amp 1.438 lp 0.1478 g 1.229 stale 0.368 | T11mv: amp 1.437 lp 0.1478 g 1.230 stale 0.369
+SunTemple/0032 S: amp 2.030 lp 0.0563 g 1.238 stale 0.000 | P20: amp 1.597 lp 0.0546 g 1.256 stale 0.054 | P20mv: amp 1.597 lp 0.0546 g 1.256 stale 0.054 | T11: amp 1.559 lp 0.0552 g 1.253 stale 0.059 | T11mv: amp 1.559 lp 0.0552 g 1.253 stale 0.059
+SunTemple/0012 S: amp 1.615 lp 0.1683 g 1.281 stale 0.000 | P20: amp 1.417 lp 0.1689 g 1.289 stale 0.117 | P20mv: amp 1.426 lp 0.1690 g 1.290 stale 0.124 | T11: amp 1.358 lp 0.1695 g 1.282 stale 0.152 | T11mv: amp 1.372 lp 0.1696 g 1.282 stale 0.160
+EXIT

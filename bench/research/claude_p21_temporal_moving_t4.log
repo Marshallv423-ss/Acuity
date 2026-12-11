@@ -1,0 +1,19 @@
+C:\Users\mrytm\AppData\Local\Programs\Python\Python312\Lib\site-packages\torchvision\models\_utils.py:208: UserWarning: The parameter 'pretrained' is deprecated since 0.13 and may be removed in the future, please use 'weights' instead.
+  warnings.warn(
+C:\Users\mrytm\AppData\Local\Programs\Python\Python312\Lib\site-packages\torchvision\models\_utils.py:223: UserWarning: Arguments other than a weight enum or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior is equivalent to passing `weights=AlexNet_Weights.IMAGENET1K_V1`. You can also use `weights=AlexNet_Weights.DEFAULT` to get the most up-to-date weights.
+  warnings.warn(msg)
+C:\Users\mrytm\AppData\Local\Programs\Python\Python312\Lib\site-packages\torchvision\models\_utils.py:223: UserWarning: Arguments other than a weight enum or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior is equivalent to passing `weights=VGG16_Weights.IMAGENET1K_V1`. You can also use `weights=VGG16_Weights.DEFAULT` to get the most up-to-date weights.
+  warnings.warn(msg)
+SciFifacility/0000 e_in 1.75 cs300:amp 1.272 camp 1.049 lp 0.2350 cs1000:amp 1.272 camp 1.049 lp 0.2350
+SciFifacility/0020 e_in 1.64 cs300:amp 1.230 camp 1.004 lp 0.1569 cs1000:amp 1.230 camp 1.004 lp 0.1569
+FloodedGrounds/0016 e_in 1.35 cs300:amp 1.274 camp 1.033 lp 0.2261 cs1000:amp 1.273 camp 1.033 lp 0.2261
+CBApocalypse/0017 e_in 1.09 cs300:amp 1.361 camp 1.099 lp 0.1850 cs1000:amp 1.361 camp 1.099 lp 0.1850
+FloodedGroundsBridges/0008 e_in 1.79 cs300:amp 1.331 camp 1.021 lp 0.2789 cs1000:amp 1.331 camp 1.021 lp 0.2789
+ScifiBase/0008 e_in 1.23 cs300:amp 1.364 camp 1.109 lp 0.2434 cs1000:amp 1.364 camp 1.109 lp 0.2434
+ScifiBaseNightStartStop/0000 e_in 1.05 cs300:amp 1.341 camp 1.013 lp 0.1836 cs1000:amp 1.341 camp 1.013 lp 0.1836
+ScifiBaseNightStartStop/0019 e_in 1.24 cs300:amp 1.123 camp 1.004 lp 0.1553 cs1000:amp 1.123 camp 1.004 lp 0.1553
+ScifiBaseStartStop/0016 e_in 1.50 cs300:amp 1.268 camp 1.031 lp 0.1902 cs1000:amp 1.265 camp 1.031 lp 0.1902
+SunTemple/0021 e_in 1.90 cs300:amp 1.228 camp 1.016 lp 0.3329 cs1000:amp 1.227 camp 1.016 lp 0.3329
+SunTempleBush/0004 e_in 1.78 cs300:amp 1.299 camp 1.010 lp 0.2732 cs1000:amp 1.299 camp 1.010 lp 0.2732
+SunTempleLamps/0004 e_in 1.10 cs300:amp 1.308 camp 1.051 lp 0.1756 cs1000:amp 1.308 camp 1.051 lp 0.1756
+EXIT 0

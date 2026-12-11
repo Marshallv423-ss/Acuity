@@ -1,0 +1,9 @@
+splat_dev luma RMSE vs reference, codes, A -> B: peak 9.069->9.383 flank 9.026->9.030 edge 12.340->12.341 other 9.757->9.757
+splat_dev extra excess share: peak 97% flank 3% edge 0% other 0% | pixel share: peak 21% flank 59% edge 13% other 7%
+bsds_val luma RMSE vs reference, codes, A -> B: peak 6.132->6.167 flank 7.871->7.872 edge 8.395->8.396 other 2.227->2.233
+bsds_val extra excess share: peak 94% flank 5% edge 0% other 1% | pixel share: peak 33% flank 55% edge 9% other 3%
+dev luma RMSE vs reference, codes, A -> B: peak 9.847->9.864 flank 9.331->9.332 edge 14.444->14.444 other 1.455->1.455
+dev extra excess share: peak 94% flank 5% edge 1% other 0% | pixel share: peak 24% flank 54% edge 6% other 15%
+gameir_train luma RMSE vs reference, codes, A -> B: peak 11.881->11.909 flank 11.604->11.605 edge 20.346->20.347 other 3.032->3.033
+gameir_train extra excess share: peak 91% flank 8% edge 0% other 0% | pixel share: peak 19% flank 55% edge 12% other 14%
+EXIT 0

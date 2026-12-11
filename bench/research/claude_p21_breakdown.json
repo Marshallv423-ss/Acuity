@@ -1,0 +1,35 @@
+{
+ "3840x2160": {
+  "HQ fixed": 0.221172,
+  "HQ default": 0.696385,
+  "HQ stats+fixed": 0.536355,
+  "Fast fixed": 0.165013,
+  "Fast default": 0.248865,
+  "Fast stats+fixed": 0.197019,
+  "Lite fixed": 0.058897,
+  "Lite default": 0.179067,
+  "Lite stats+fixed": 0.091963
+ },
+ "2560x1440": {
+  "HQ fixed": 0.095274,
+  "HQ default": 0.284876,
+  "HQ stats+fixed": 0.237398,
+  "Fast fixed": 0.069703,
+  "Fast default": 0.114458,
+  "Fast stats+fixed": 0.089956,
+  "Lite fixed": 0.02617,
+  "Lite default": 0.083891,
+  "Lite stats+fixed": 0.045946
+ },
+ "1920x1080": {
+  "HQ fixed": 0.053154,
+  "HQ default": 0.16606,
+  "HQ stats+fixed": 0.13432,
+  "Fast fixed": 0.039218,
+  "Fast default": 0.067113,
+  "Fast stats+fixed": 0.054319,
+  "Lite fixed": 0.014787,
+  "Lite default": 0.0509,
+  "Lite stats+fixed": 0.029817
+ }
+}

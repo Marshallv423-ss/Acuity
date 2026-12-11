@@ -1,0 +1,19 @@
+C:\Users\mrytm\AppData\Local\Programs\Python\Python312\Lib\site-packages\torchvision\models\_utils.py:208: UserWarning: The parameter 'pretrained' is deprecated since 0.13 and may be removed in the future, please use 'weights' instead.
+  warnings.warn(
+C:\Users\mrytm\AppData\Local\Programs\Python\Python312\Lib\site-packages\torchvision\models\_utils.py:223: UserWarning: Arguments other than a weight enum or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior is equivalent to passing `weights=AlexNet_Weights.IMAGENET1K_V1`. You can also use `weights=AlexNet_Weights.DEFAULT` to get the most up-to-date weights.
+  warnings.warn(msg)
+C:\Users\mrytm\AppData\Local\Programs\Python\Python312\Lib\site-packages\torchvision\models\_utils.py:223: UserWarning: Arguments other than a weight enum or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior is equivalent to passing `weights=VGG16_Weights.IMAGENET1K_V1`. You can also use `weights=VGG16_Weights.DEFAULT` to get the most up-to-date weights.
+  warnings.warn(msg)
+SciFifacility/0000 e_in 1.75 dr2:amp 1.276 camp 1.050 lp 0.2343
+SciFifacility/0020 e_in 1.64 dr2:amp 1.232 camp 1.004 lp 0.1567
+FloodedGrounds/0016 e_in 1.35 dr2:amp 1.279 camp 1.033 lp 0.2256
+CBApocalypse/0017 e_in 1.09 dr2:amp 1.366 camp 1.100 lp 0.1841
+FloodedGroundsBridges/0008 e_in 1.79 dr2:amp 1.333 camp 1.021 lp 0.2784
+ScifiBase/0008 e_in 1.23 dr2:amp 1.367 camp 1.110 lp 0.2425
+ScifiBaseNightStartStop/0000 e_in 1.05 dr2:amp 1.345 camp 1.013 lp 0.1832
+ScifiBaseNightStartStop/0019 e_in 1.24 dr2:amp 1.125 camp 1.004 lp 0.1550
+ScifiBaseStartStop/0016 e_in 1.50 dr2:amp 1.275 camp 1.031 lp 0.1893
+SunTemple/0021 e_in 1.90 dr2:amp 1.229 camp 1.016 lp 0.3326
+SunTempleBush/0004 e_in 1.78 dr2:amp 1.301 camp 1.010 lp 0.2730
+SunTempleLamps/0004 e_in 1.10 dr2:amp 1.312 camp 1.051 lp 0.1751
+EXIT 0

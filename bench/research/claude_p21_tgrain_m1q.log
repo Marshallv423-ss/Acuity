@@ -1,0 +1,16 @@
+kodim01.png {'spatial dynamic dof': 2.454, 'spatial dynamic focus': 2.33, 'spatial static dof': 2.466, 'spatial static focus': 2.315, 'T dynamic dof': 2.148, 'T dynamic focus': 1.918, 'T static dof': 2.465, 'T static focus': 2.314}
+kodim02.png {'spatial dynamic dof': 1.281, 'spatial dynamic focus': 1.962, 'spatial static dof': 1.268, 'spatial static focus': 1.977, 'T dynamic dof': 1.277, 'T dynamic focus': 1.949, 'T static dof': 1.268, 'T static focus': 1.976}
+kodim03.png {'spatial dynamic dof': 1.644, 'spatial dynamic focus': 1.865, 'spatial static dof': 1.634, 'spatial static focus': 1.862, 'T dynamic dof': 1.489, 'T dynamic focus': 1.667, 'T static dof': 1.634, 'T static focus': 1.861}
+kodim04.png {'spatial dynamic dof': 1.598, 'spatial dynamic focus': 2.235, 'spatial static dof': 1.574, 'spatial static focus': 2.223, 'T dynamic dof': 1.469, 'T dynamic focus': 1.906, 'T static dof': 1.574, 'T static focus': 2.222}
+kodim05.png {'spatial dynamic dof': 2.898, 'spatial dynamic focus': 2.73, 'spatial static dof': 2.918, 'spatial static focus': 2.719, 'T dynamic dof': 2.474, 'T dynamic focus': 2.174, 'T static dof': 2.917, 'T static focus': 2.719}
+kodim06.png {'spatial dynamic dof': 2.284, 'spatial dynamic focus': 2.03, 'spatial static dof': 2.284, 'spatial static focus': 2.035, 'T dynamic dof': 1.991, 'T dynamic focus': 1.832, 'T static dof': 2.283, 'T static focus': 2.034}
+kodim07.png {'spatial dynamic dof': 2.639, 'spatial dynamic focus': 2.379, 'spatial static dof': 2.631, 'spatial static focus': 2.378, 'T dynamic dof': 2.282, 'T dynamic focus': 1.968, 'T static dof': 2.63, 'T static focus': 2.377}
+kodim08.png {'spatial dynamic dof': 2.907, 'spatial dynamic focus': 2.514, 'spatial static dof': 2.919, 'spatial static focus': 2.52, 'T dynamic dof': 2.479, 'T dynamic focus': 2.048, 'T static dof': 2.918, 'T static focus': 2.52}
+spatial dynamic dof      noise gain 2.213
+spatial dynamic focus    noise gain 2.256
+spatial static dof       noise gain 2.212
+spatial static focus     noise gain 2.253
+T dynamic dof            noise gain 1.951
+T dynamic focus          noise gain 1.933
+T static dof             noise gain 2.211
+T static focus           noise gain 2.253
